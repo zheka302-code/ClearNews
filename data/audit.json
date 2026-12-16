@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "runId": "sample-2026-12-17T08-00-00Z",
+  "startedAt": "2026-12-17T07:58:00.000Z",
+  "finishedAt": "2026-12-17T08:00:00.000Z",
+  "durationMs": 120000,
+  "status": "success",
+  "model": "gemini-2.5-flash",
+  "feedWritten": true,
+  "articleCount": 14,
+  "storyCount": 3,
+  "failedFeeds": [],
+  "warnings": [],
+  "error": null
+}

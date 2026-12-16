@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T08:00:00.000Z",
+  "storyCount": 3,
+  "stories": [
+    {
+      "id": "story_1a2b3c4d5e6f",
+      "title": "Bundestag beschließt Reform des Klimageldes",
+      "summary": "Der Bundestag hat eine Reform des Klimageldes beschlossen, die ab 2027 direkte Auszahlungen an alle Bürgerinnen und Bürger vorsieht. Die Finanzierung soll über Einnahmen aus der CO2-Bepreisung erfolgen, deren Höhe und Verteilung politisch umstritten bleibt. Während die Regierung die Entlastung kleinerer Einkommen betont, kritisieren Opposition und Verbände die unklare Gegenfinanzierung.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 20,
+      "rightPercent": 40,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T07:20:00.000Z",
+      "articles": [
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Klimageld-Reform: Entlastung ja, aber sozial gestaffelt",
+          "url": "https://taz.de/Klimageld-Reform/!6012345/",
+          "publishedAt": "2026-12-17T06:40:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Bundestag stimmte der Reform des Klimageldes zu.",
+            "Die erste Auszahlung ist für 2027 geplant.",
+            "Die Finanzierung stützt sich auf Einnahmen aus der CO2-Bepreisung."
+          ],
+          "omittedContext": "Der Artikel erklärt nur knapp, wie die CO2-Einnahmen zwischen Klimageld und anderen Haushaltsposten aufgeteilt werden.",
+          "framingNote": "Die taz betont die soziale Ausgestaltung und die Entlastung einkommensschwacher Haushalte."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bundestag bringt Klimageld auf den Weg",
+          "url": "https://www.spiegel.de/politik/deutschland/klimageld-bundestag-beschliesst-auszahlung-a-1234567",
+          "publishedAt": "2026-12-17T07:05:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Klimageld soll ab 2027 ausgezahlt werden.",
+            "Die Auszahlung soll über die Steuer-ID abgewickelt werden.",
+            "Die Opposition kritisierte die Höhe der geplanten Entlastung."
+          ],
+          "omittedContext": "Offen bleibt, wie hoch die tatsächliche Pro-Kopf-Auszahlung ausfallen wird.",
+          "framingNote": "Der SPIEGEL rahmt den Beschluss als lange erwarteten Schritt mit offenen Finanzierungsfragen."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Klimageld: Bundestag beschließt Auszahlung ab 2027",
+          "url": "https://www.tagesschau.de/inland/klimageld-bundestag-100.html",
+          "publishedAt": "2026-12-17T07:15:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Bundestag beschloss die Auszahlung des Klimageldes ab 2027.",
+            "Die Finanzierung erfolgt aus der CO2-Bepreisung.",
+            "Das Gesetz muss noch den Bundesrat passieren."
+          ],
+          "omittedContext": "Der Beitrag geht nicht darauf ein, welche Haushaltsmittel künftig für andere Klimamaßnahmen entfallen könnten.",
+          "framingNote": "Die Tagesschau berichtet sachlich und stellt den parlamentarischen Ablauf in den Vordergrund."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Klimageld beschlossen: Kritik an Finanzierung",
+          "url": "https://www.faz.net/aktuell/politik/inland/klimageld-beschlossen-kritik-finanzierung-12345678.html",
+          "publishedAt": "2026-12-17T06:55:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Regierung verteidigt die Reform als Entlastung der Bürger.",
+            "Wirtschaftsverbände bezweifeln die dauerhafte Finanzierbarkeit.",
+            "Die CO2-Einnahmen schwanken je nach Konjunktur."
+          ],
+          "omittedContext": "Der Artikel nennt keine konkreten Berechnungen zur Verteilungswirkung des Klimageldes.",
+          "framingNote": "Die FAZ stellt die Finanzierungsrisiken und die Kritik aus der Wirtschaft in den Mittelpunkt."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Klimageld kommt – doch wer zahlt die Zeche?",
+          "url": "https://www.welt.de/politik/deutschland/article123456789/klimageld-kommt-wer-zahlt-die-zeche.html",
+          "publishedAt": "2026-12-17T07:20:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Klimageld soll ab 2027 ausgezahlt werden.",
+            "Die Regierung plant eine Finanzierung aus der CO2-Bepreisung.",
+            "Kritiker warnen vor einer neuen Belastungswelle für den Mittelstand."
+          ],
+          "omittedContext": "Der Beitrag lässt offen, wie die Entlastung für einkommensschwache Haushalte konkret berechnet wurde.",
+          "framingNote": "Die WELT betont die Kostenfolgen und die Skepsis gegenüber staatlichen Umverteilungsplänen."
+        }
+      ]
+    },
+    {
+      "id": "story_2b3c4d5e6f70",
+      "title": "EU-Gipfel einigt sich auf gemeinsamen Migrationspakt",
+      "summary": "Die Staats- und Regierungschefs der EU haben sich nach langen Verhandlungen auf einen gemeinsamen Migrationspakt verständigt. Der Kompromiss sieht eine engere Zusammenarbeit bei Grenzschutz, Verfahren und der Verteilung von Schutzsuchenden vor. Menschenrechtsorganisationen und einzelne Mitgliedstaaten bewerten die Einigung unterschiedlich.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 40,
+      "rightPercent": 20,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T06:30:00.000Z",
+      "articles": [
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Migrationspakt der EU: Menschenrechte bleiben strittig",
+          "url": "https://taz.de/EU-Migrationspakt/!6012346/",
+          "publishedAt": "2026-12-17T05:30:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Staaten einigten sich auf einen Migrationspakt.",
+            "Der Pakt umfasst Grenzverfahren und Verteilungsregeln.",
+            "Menschenrechtsorganisationen kritisierten geplante Haftzentren."
+          ],
+          "omittedContext": "Der Artikel erläutert nicht, welche Staaten der Verteilung künftig tatsächlich zustimmen müssen.",
+          "framingNote": "Die taz akzentuiert menschenrechtliche Risiken und die Kritik zivilgesellschaftlicher Organisationen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "EU-Gipfel: Einigung auf Migrationspakt nach langer Nacht",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/eu-gipfel-migrationspakt-einigung",
+          "publishedAt": "2026-12-17T06:05:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Einigung fiel nach einer nächtlichen Verhandlungsrunde.",
+            "Der Pakt regelt Grenzschutz und Verfahren.",
+            "Einzelne Mitgliedstaaten behalten Ausnahmen."
+          ],
+          "omittedContext": "Unklar bleibt, wie die Finanzierung der neuen Grenzverfahren verteilt wird.",
+          "framingNote": "ZEIT Online beschreibt den Kompromiss als mühsam errungenen, aber unvollständigen Schritt."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "EU-Staaten beschließen gemeinsamen Migrationspakt",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-migrationspakt-100.html",
+          "publishedAt": "2026-12-17T06:20:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Staaten verständigten sich auf einen Migrationspakt.",
+            "Der Pakt soll Verfahren an den Außengrenzen vereinheitlichen.",
+            "Die Umsetzung beginnt schrittweise im kommenden Jahr."
+          ],
+          "omittedContext": "Der Beitrag geht nur kurz auf die Kritik von Menschenrechtsorganisationen ein.",
+          "framingNote": "Die Tagesschau berichtet nüchtern über den Beschluss und seine Umsetzungsschritte."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Migrationspakt: Was die EU-Einigung bedeutet",
+          "url": "https://www.zdf.de/nachrichten/politik/eu-migrationspakt-einigung-100.html",
+          "publishedAt": "2026-12-17T06:30:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Migrationspakt sieht gemeinsame Grenzverfahren vor.",
+            "Die Verteilung von Schutzsuchenden bleibt freiwillig.",
+            "Die EU-Kommission soll die Umsetzung koordinieren."
+          ],
+          "omittedContext": "Der Artikel erklärt nicht, welche Folgen der Pakt für einzelne Herkunftsländer hat.",
+          "framingNote": "ZDFheute ordnet die Einigung vor allem praktisch ein und erklärt die vorgesehenen Verfahren."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "EU-Migrationspakt: Ein Kompromiss mit offenen Fragen",
+          "url": "https://www.nzz.ch/international/eu-migrationspakt-kompromiss-ld.1234567",
+          "publishedAt": "2026-12-17T05:50:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU einigte sich auf einen Migrationspakt.",
+            "Die Verteilungsmechanismen bleiben umstritten.",
+            "Mehrere Staaten forderten Ausnahmen."
+          ],
+          "omittedContext": "Der Artikel nennt keine Schätzungen zu den erwarteten Kosten des Pakts.",
+          "framingNote": "Die NZZ betont die offenen Fragen und die Interessenkonflikte zwischen den Mitgliedstaaten."
+        }
+      ]
+    },
+    {
+      "id": "story_3c4d5e6f7081",
+      "title": "Wirtschaftsverbände kritisieren neue Tarifregeln",
+      "summary": "Wirtschaftsverbände haben die geplanten neuen Tarifregeln als zusätzliche Belastung für Unternehmen kritisiert. Die Bundesregierung verteidigt die Reform als Beitrag zu faireren Arbeitsbedingungen. Die Debatte konzentriert sich auf Kostenfolgen für den Mittelstand und die Flexibilität von Betrieben.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-16T19:10:00.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Tarifregeln: Wirtschaft warnt vor zusätzlicher Belastung",
+          "url": "https://www.faz.net/aktuell/wirtschaft/tarifregeln-wirtschaft-warnt-12345679.html",
+          "publishedAt": "2026-12-16T18:40:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Wirtschaftsverbände kritisieren die geplanten Tarifregeln.",
+            "Die Verbände verweisen auf zusätzliche Kosten für Betriebe.",
+            "Die Regierung hält an der Reform fest."
+          ],
+          "omittedContext": "Der Artikel nennt keine Aussagen von Gewerkschaften zur geplanten Reform.",
+          "framingNote": "Die FAZ stellt die Warnungen der Arbeitgeberseite und die Kostenfolgen in den Vordergrund."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Neue Tarifregeln stoßen bei Arbeitgebern auf Widerstand",
+          "url": "https://www.handelsblatt.com/politik/deutschland/tarifregeln-arbeitgeber-12345678.html",
+          "publishedAt": "2026-12-16T18:55:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Arbeitgeberverbände lehnen die neuen Tarifregeln ab.",
+            "Sie befürchten höhere Lohnkosten.",
+            "Das Bundesministerium für Arbeit verteidigt den Entwurf."
+          ],
+          "omittedContext": "Der Artikel geht nicht auf die erwarteten Auswirkungen auf Beschäftigte ein.",
+          "framingNote": "Das Handelsblatt fokussiert die unternehmerische Perspektive und die Sorge um Wettbewerbsfähigkeit."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Tarifreform: Schweizer Unternehmen blicken mit Sorge auf Berlin",
+          "url": "https://www.nzz.ch/wirtschaft/tarifreform-schweizer-unternehmen-ld.1234568",
+          "publishedAt": "2026-12-16T19:10:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schweizer Unternehmen beobachten die deutsche Tarifreform aufmerksam.",
+            "Die Reform könnte grenzüberschreitende Standortentscheidungen beeinflussen.",
+            "Die NZZ verweist auf unterschiedliche Arbeitsmarktregeln."
+          ],
+          "omittedContext": "Der Artikel erklärt nicht, wie viele Schweizer Firmen in Deutschland betroffen wären.",
+          "framingNote": "Die NZZ rahmt die Reform als Standortfaktor und betont die Perspektive der Wirtschaft."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Tarifregeln: Mittelstand fürchtet neue Kosten",
+          "url": "https://www.welt.de/wirtschaft/article123456790/tarifregeln-mittelstand-kosten.html",
+          "publishedAt": "2026-12-16T19:05:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Mittelstand warnt vor zusätzlichen Kosten durch die Tarifreform.",
+            "Die Regierung verweist auf faire Arbeitsbedingungen.",
+            "Die Verbände fordern Nachbesserungen am Entwurf."
+          ],
+          "omittedContext": "Der Beitrag lässt die Position der Gewerkschaften weitgehend unerwähnt.",
+          "framingNote": "Die WELT betont die Belastung mittelständischer Betriebe und die Skepsis gegenüber neuen Regeln."
+        }
+      ]
+    }
+  ]
+}

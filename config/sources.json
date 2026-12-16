@@ -1,0 +1,101 @@
+[
+  {
+    "id": "taz",
+    "name": "taz",
+    "rssUrl": "https://taz.de/!p4608;rss/",
+    "bias": "left",
+    "biasScore": -2,
+    "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+    "factuality": "high"
+  },
+  {
+    "id": "sueddeutsche",
+    "name": "Süddeutsche Zeitung",
+    "rssUrl": "https://rss.sueddeutsche.de/rss/Topthemen",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+    "factuality": "high"
+  },
+  {
+    "id": "zeit",
+    "name": "ZEIT Online",
+    "rssUrl": "https://newsfeed.zeit.de/index",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+    "factuality": "high"
+  },
+  {
+    "id": "spiegel",
+    "name": "DER SPIEGEL",
+    "rssUrl": "https://www.spiegel.de/schlagzeilen/index.rss",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+    "factuality": "high"
+  },
+  {
+    "id": "tagesschau",
+    "name": "Tagesschau",
+    "rssUrl": "https://www.tagesschau.de/xml/rss2/",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Norddeutscher Rundfunk (ARD)",
+    "factuality": "high"
+  },
+  {
+    "id": "zdfheute",
+    "name": "ZDFheute",
+    "rssUrl": "https://www.zdf.de/rss/zdf/nachrichten",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+    "factuality": "high"
+  },
+  {
+    "id": "deutschlandfunk",
+    "name": "Deutschlandfunk",
+    "rssUrl": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+    "factuality": "high"
+  },
+  {
+    "id": "faz",
+    "name": "FAZ.NET",
+    "rssUrl": "https://www.faz.net/rss/aktuell/",
+    "bias": "center_right",
+    "biasScore": 1,
+    "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "handelsblatt",
+    "name": "Handelsblatt",
+    "rssUrl": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+    "bias": "center_right",
+    "biasScore": 1,
+    "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+    "factuality": "high"
+  },
+  {
+    "id": "nzz",
+    "name": "NZZ",
+    "rssUrl": "https://www.nzz.ch/recent.rss",
+    "bias": "center_right",
+    "biasScore": 1,
+    "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+    "factuality": "high"
+  },
+  {
+    "id": "welt",
+    "name": "WELT",
+    "rssUrl": "https://www.welt.de/feeds/topnews.rss",
+    "bias": "right",
+    "biasScore": 2,
+    "ownership": "Axel Springer SE",
+    "factuality": "high"
+  }
+]
