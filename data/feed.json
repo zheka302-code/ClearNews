@@ -1,296 +1,330 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T03:32:11.462Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-17T06:42:05.270Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_9f493c16d3d5",
-      "title": "Ernennung von Pablo Hernández de Cos zum neuen EZB-Präsidenten",
-      "summary": "Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos offiziell zum Nachfolger von Christine Lagarde als Präsident der Europäischen Zentralbank ernannt. Er ist der erste Spanier in dieser Position und soll sein Amt im Februar antreten. Zudem wurde der Deutsche Brunnermeier als neuer Chefökonom der EZB benannt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-17T03:13:17.000Z",
+      "id": "story_8fecf896b1d7",
+      "title": "US-Präsident Trump legt Veto gegen Epstein-Aufklärungsgesetz ein",
+      "summary": "US-Präsident Donald Trump hat ein Gesetz zur weiteren Aufarbeitung des Missbrauchsskandals um Jeffrey Epstein mit einem Veto blockiert. Während Trump argumentiert, das Gesetz schade den Opfern, kritisieren Befürworter die mangelnde Transparenz. Der Kongress prüft nun, ob das Veto überstimmt werden kann.",
+      "articleCount": 8,
+      "sourceCount": 6,
+      "leftPercent": 25,
+      "centerPercent": 38,
+      "rightPercent": 37,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T06:35:12.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
-          "url": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
-          "publishedAt": "2026-12-17T03:13:17.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Aktenfreigabe blockiert: Trump legt Veto gegen Gesetz zu Aufarbeitung von Epstein-Skandal ein",
+          "url": "https://www.n-tv.de/politik/Trump-legt-Veto-gegen-Gesetz-zu-Aufarbeitung-von-Epstein-Skandal-ein-id31654333.html",
+          "publishedAt": "2026-12-17T06:35:12.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Hernández de Cos wird neuer EZB-Präsident",
-            "Deutscher Brunnermeier wird Chefökonom"
+            "Trump legt Veto gegen Epstein-Gesetz ein",
+            "Gesetz zielte auf mehr Transparenz bei Aktenfreigabe",
+            "Demokraten und Republikaner unterstützten den Vorstoß"
           ],
-          "omittedContext": "Der genaue Zeitpunkt des Amtsantritts und der Hintergrund der Personalentscheidung fehlen.",
-          "framingNote": "Sachlich-berichtende Meldung."
+          "omittedContext": "Die genauen rechtlichen Hürden für eine Überstimmung des Vetos durch den Kongress werden nicht detailliert erläutert.",
+          "framingNote": "Der Artikel rahmt das Veto als bewusste Blockade von Transparenz im Kontext von Trumps Wahlversprechen."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-          "publishedAt": "2026-12-16T23:29:23.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Epstein-Akten: Trump blockiert Gesetz mit Veto",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html",
+          "publishedAt": "2026-12-17T06:31:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "EU-Gipfel ernannte Hernández de Cos",
-            "Nachfolger von Christine Lagarde"
+            "Trump blockiert Gesetz zur Epstein-Aufarbeitung",
+            "Kongress könnte Veto überstimmen"
           ],
-          "omittedContext": "Hintergründe zur wirtschaftspolitischen Ausrichtung des neuen Präsidenten werden nicht beleuchtet.",
-          "framingNote": "Neutraler Nachrichtenbericht."
+          "omittedContext": "Die spezifischen Inhalte des Gesetzesentwurfs, die über die bloße Aktenfreigabe hinausgehen, fehlen.",
+          "framingNote": "Sachliche Darstellung des politischen Konflikts zwischen Präsident und Kongress."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Die USA nach den Midterms: Trump legt Veto gegen Gesetz zur Aufarbeitung des Epstein-Skandals ein – das Gesetz schade den Missbrauchsopfern, sagt er",
+          "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
+          "publishedAt": "2026-12-17T06:29:08.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump begründet Veto mit Schutz der Missbrauchsopfer"
+          ],
+          "omittedContext": "Die Hintergründe, warum das Gesetz laut Trump den Opfern schaden soll, bleiben unklar.",
+          "framingNote": "Kurze Meldung im Rahmen eines Live-Tickers zur US-Politik."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Epstein-Skandal: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+          "url": "https://www.zeit.de/news/2026-12/17/trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein",
+          "publishedAt": "2026-12-17T06:22:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump legt Veto gegen Epstein-Aufarbeitung ein"
+          ],
+          "omittedContext": "Keine inhaltlichen Details zur Begründung oder den Folgen.",
+          "framingNote": "Sehr knappe Schlagzeile ohne weiteren Text."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "EZB: Spanier Hernández de Cos wird neuer EZB-Präsident",
-          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html",
-          "publishedAt": "2026-12-16T22:20:30.000Z",
+          "title": "Epstein-Skandal: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+          "url": "https://www.handelsblatt.com/politik/international/epstein-skandal-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein/100278490.html",
+          "publishedAt": "2026-12-17T06:22:28.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Amtsantritt im Februar",
-            "Lagarde wechselt zum Weltwirtschaftsforum",
-            "De Cos gilt als Vertreter lockerer Geldpolitik"
+            "Trump unterschrieb vor einem Jahr Gesetz zur Aktenfreigabe",
+            "Aktuelles Veto blockiert neues Aufarbeitungsgesetz"
           ],
-          "omittedContext": "Die Auswirkungen auf die aktuelle Inflationsbekämpfung werden nur angedeutet.",
-          "framingNote": "Wirtschaftsfokussierte Einordnung."
+          "omittedContext": "Die Unterschiede zwischen dem alten Gesetz und dem neuen Entwurf werden nicht explizit benannt.",
+          "framingNote": "Hinterfragende Haltung zur Motivation des Präsidenten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "USA: Trump legt Veto gegen Freigabe weiterer Epstein-Akten ein",
+          "url": "https://www.handelsblatt.com/politik/international/usa-trump-legt-veto-gegen-freigabe-weiterer-epstein-akten-ein/100278493.html",
+          "publishedAt": "2026-12-17T06:20:33.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump blockiert Gesetz zur Epstein-Aufarbeitung"
+          ],
+          "omittedContext": "Es fehlen Informationen über die Reaktionen im Kongress.",
+          "framingNote": "Neutrale Nachrichtenzusammenfassung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Sexualstraftäter Jeffrey Epstein: Donald Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-veto-gesetz-jeffrey-epstein-aufarbeitung",
+          "publishedAt": "2026-12-17T06:14:12.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump verhindert Gesetz zur Aktenfreigabe",
+            "Abgeordnete könnten Veto überstimmen"
+          ],
+          "omittedContext": "Die politische Zusammensetzung des Kongresses, die für eine Überstimmung nötig wäre, fehlt.",
+          "framingNote": "Fokus auf den Machtkampf zwischen Exekutive und Legislative."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Präsident Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+          "url": "https://www.deutschlandfunk.de/praesident-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-100.html",
+          "publishedAt": "2026-12-17T05:39:54.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump legt Veto gegen Epstein-Aufarbeitung ein"
+          ],
+          "omittedContext": "Keine weiteren Details zum Gesetz oder den politischen Folgen.",
+          "framingNote": "Kurze, neutrale Agenturmeldung."
         }
       ]
     },
     {
-      "id": "story_01ae1245cdfb",
-      "title": "Spannungen zwischen Selenskyj und Trump im Ukraine-Krieg",
-      "summary": "Der ukrainische Präsident Wolodymyr Selenskyj hat US-Präsident Donald Trump öffentlich eine Parteinahme für Russland vorgeworfen. Trump hatte zuvor Selenskyj den Friedenswillen abgesprochen und Neuwahlen gefordert. Selenskyj bezeichnete Trumps Verhalten als unfair und bestritt, dass dieser noch als Vermittler fungieren könne.",
+      "id": "story_33c92dfc6eca",
+      "title": "Debatte um Kündigung der Rundfunkstaatsverträge durch AfD und BSW",
+      "summary": "Die AfD und das BSW fordern die Kündigung von Rundfunkstaatsverträgen, was eine breite politische Debatte über die Zukunft des öffentlich-rechtlichen Rundfunks ausgelöst hat. Während Befürworter der Kündigung auf Reformbedarf und Wahlfreiheit verweisen, warnen Kritiker vor einer Zerschlagung des Mediensystems. Die Diskussion erstreckt sich mittlerweile über mehrere Bundesländer, darunter Sachsen-Anhalt und Brandenburg.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T06:37:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "„Warum soll ich für irgendwas zahlen, was ich nicht nutze?“ – Leser zu ÖRR-Plänen von AfD und BSW",
+          "url": "https://www.focus.de/die-debatte/warum-soll-ich-fuer-irgendwas-zahlen-was-ich-nicht-nutze-leser-zu-oerr-plaenen-von-afd-und-bsw_c1d62cad-577d-48da-a4d0-1df3e06dac82.html",
+          "publishedAt": "2026-12-17T06:37:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD und BSW wollen Rundfunkverträge kündigen",
+            "Leser diskutieren über Reformen und Wahlfreiheit"
+          ],
+          "omittedContext": "Die rechtlichen Konsequenzen einer Kündigung der Staatsverträge werden nicht erläutert.",
+          "framingNote": "Fokus auf die Leser-Debatte und die subjektive Wahrnehmung der Rundfunkgebühren."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Medienpolitik - AfD in Brandenburg strebt ebenfalls Kündigung von Rundfunkstaatsverträgen an",
+          "url": "https://www.deutschlandfunk.de/afd-in-brandenburg-strebt-ebenfalls-kuendigung-von-rundfunkstaatsvertraegen-an-106.html",
+          "publishedAt": "2026-12-17T05:39:54.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD in Brandenburg strebt Kündigung der Rundfunkstaatsverträge an"
+          ],
+          "omittedContext": "Die Begründung der AfD für diesen Schritt wird nicht detailliert ausgeführt.",
+          "framingNote": "Sachliche Berichterstattung über die politische Forderung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
+          "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
+          "publishedAt": "2026-12-17T05:39:54.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kritik an Kündigungsplänen in Sachsen-Anhalt",
+            "MDR-Intendant warnt vor Zerschlagung",
+            "Kulturstaatsminister Weimer lehnt Kündigung ab"
+          ],
+          "omittedContext": "Die konkreten Reformvorschläge der AfD werden nicht im Detail gegenübergestellt.",
+          "framingNote": "Kritische Einordnung der AfD-Pläne durch Zitate von Institutionen und Politikern."
+        }
+      ]
+    },
+    {
+      "id": "story_cd6dafaedffc",
+      "title": "Urteil im Prozess gegen Andreas Scheuer erwartet",
+      "summary": "Das Berliner Landgericht verkündet heute das Urteil im Prozess gegen den ehemaligen Bundesverkehrsminister Andreas Scheuer. Im Zentrum steht der Vorwurf, Scheuer habe im Untersuchungsausschuss zur Pkw-Maut die Unwahrheit über die Kosten gesagt. Der Fall gilt als entscheidender Punkt in der politischen Karriere des ehemaligen CSU-Politikers.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T03:20:00.000Z",
+      "latestPublishedAt": "2026-12-17T06:06:36.000Z",
       "articles": [
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Selenskyj wirft Trump Parteinahme für Russland vor",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-wirft-trump-parteinahme-fuer-russland-vor-faz-110683325.html",
-          "publishedAt": "2026-12-17T03:20:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Selenskyj wirft Trump Parteinahme für Russland vor",
-            "Trump fordert Neuwahlen in der Ukraine",
-            "Austausch von über 1000 Kriegsgefangenen"
-          ],
-          "omittedContext": "Die Hintergründe des Gefangenenaustauschs werden nicht weiter ausgeführt.",
-          "framingNote": "Liveblog-Stil, fokussiert auf aktuelle Entwicklungen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
-          "url": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
-          "publishedAt": "2026-12-17T03:13:17.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Zwischen Lücken und Lügen",
+          "url": "https://www.zdfheute.de/briefing/scheuer-urteil-kunz-zdfheute-update-100.html",
+          "publishedAt": "2026-12-17T05:51:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Selenskyj: Trump steht auf Russlands Seite"
+            "Urteil gegen Andreas Scheuer steht an",
+            "Vorwurf: Falschaussage vor Untersuchungsausschuss"
           ],
-          "omittedContext": "Die Reaktion der US-Regierung auf diese Vorwürfe fehlt.",
-          "framingNote": "Kurze, direkte Zusammenfassung der Aussage."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
-          "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0",
-          "publishedAt": "2026-12-17T00:55:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Selenskyj kontert Trumps Vorwurf des fehlenden Friedenswillens"
-          ],
-          "omittedContext": "Die langfristigen diplomatischen Folgen für das Verhältnis Kiew-Washington werden nicht analysiert.",
-          "framingNote": "Fokussiert auf die persönliche Konfrontation."
-        }
-      ]
-    },
-    {
-      "id": "story_947163c7d5e9",
-      "title": "Israelische Parlamentsentscheidung zum Mediengesetz und Siedlungsbau",
-      "summary": "Das israelische Parlament hat ein unter Benjamin Netanjahu eingeführtes Mediengesetz aufgehoben, das den Regierungseinfluss auf Medien ausweiten sollte. Gleichzeitig treibt die neue Regierung unter Gadi Eisenkot den Siedlungsbau im Westjordanland mit der Billigung von über 3000 neuen Wohnungen voran. Diese Entscheidungen werfen Fragen zum politischen Kurs der neuen Koalition auf.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T03:27:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Israels Parlament kippt Netanjahus umstrittenes Mediengesetz",
-          "url": "https://www.focus.de/politik/ausland/israels-parlament-kippt-netanjahus-umstrittenes-mediengesetz_db97159e-9607-454d-b116-6b1a1c1519c4.html",
-          "publishedAt": "2026-12-17T03:27:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Parlament kippt Netanjahus Mediengesetz",
-            "Gadi Eisenkot ist neuer Ministerpräsident"
-          ],
-          "omittedContext": "Die politische Zusammensetzung der neuen Koalition wird nicht näher erläutert.",
-          "framingNote": "Analytisch, ordnet die Entscheidung in den Machtwechsel ein."
+          "omittedContext": "Die genauen Beweise oder Aussagen, die zu dem Vorwurf führten, werden nicht genannt.",
+          "framingNote": "Fokus auf die persönliche politische Verantwortung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Israel: Israels Parlament kippt Benjamin Netanjahus umstrittenes Mediengesetz",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/rundfunkgesetz-israel-knesset-benjamin-netanjahu-medien",
-          "publishedAt": "2026-12-17T03:24:44.000Z",
+          "title": "Andreas Scheuer: Urteil im Prozess gegen Ex-Minister Scheuer erwartet",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/andreas-scheuer-csu-pkw-maut-prozess-urteil-gerhard-schulz",
+          "publishedAt": "2026-12-17T05:48:58.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Parlament kippt Mediengesetz",
-            "Oppositionsabgeordnete versuchten Abstimmung zu verzögern"
+            "Berliner Landgericht verkündet Urteil zur Pkw-Maut",
+            "Scheuer soll über Kosten gelogen haben"
           ],
-          "omittedContext": "Die inhaltlichen Details des gekippten Gesetzes fehlen.",
-          "framingNote": "Sachlich-berichtend."
+          "omittedContext": "Die rechtliche Relevanz der Falschaussage vor einem Untersuchungsausschuss wird nicht weiter ausgeführt.",
+          "framingNote": "Sachliche Ankündigung des Urteils."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Über 3000 Wohnungen gebilligt – Israel treibt den Siedlungsbau im Westjordanland voran",
-          "url": "https://www.welt.de/politik/ausland/article6b23368913d9c2a4b2c3eb93/nahost-konflikt-israel-treibt-siedlungsbau-im-westjordanland-voran-auch-unter-neuer-regierung.html",
-          "publishedAt": "2026-12-17T01:50:05.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Andreas Scheuer: Aufstieg und Fall einer politischen Begabung",
+          "url": "https://www.faz.net/aktuell/politik/inland/andreas-scheuer-aufstieg-und-fall-einer-politischen-begabung-accg-201767188.html",
+          "publishedAt": "2026-12-17T06:06:36.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Über 3000 Wohnungen im Westjordanland gebilligt",
-            "Oberster Planungsrat traf Entscheidung"
+            "Andreas Scheuer war Verkehrsminister",
+            "Pkw-Maut als zentraler Punkt seines politischen Falls"
           ],
-          "omittedContext": "Die internationale Reaktion auf den Siedlungsbau wird nicht erwähnt.",
-          "framingNote": "Kritisch-berichtend."
+          "omittedContext": "Der aktuelle Prozess wird nur als Hintergrund für den politischen Werdegang genutzt.",
+          "framingNote": "Biografische Einordnung des politischen Aufstiegs und Falls."
         }
       ]
     },
     {
-      "id": "story_6d4435ecd892",
-      "title": "Google zahlt Milliardenstrafe wegen KI in US-Schulen",
-      "summary": "Google hat sich mit der US-Handelsaufsicht FTC auf eine Zahlung von einer Milliarde Dollar geeinigt. Grund für die Strafe war die Integration von KI-Funktionen in Suchmaschinen, die in US-Schulen eingesetzt wurden. Die US-Regierung betonte, dass die Technologie an sich nicht das Problem sei, sondern deren unzulässige Implementierung im Bildungsbereich.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T03:13:17.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Künstliche Intelligenz - Google stellt Suchmachschine ohne KI für US-Schulen bereit",
-          "url": "https://www.deutschlandfunk.de/google-stellt-suchmachschine-ohne-ki-fuer-us-schulen-bereit-100.html",
-          "publishedAt": "2026-12-17T03:13:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Google schließt Vergleich mit FTC",
-            "Suchmaschine ohne KI für US-Schulen bereitgestellt"
-          ],
-          "omittedContext": "Die genaue Höhe der Zahlung wird hier nicht genannt.",
-          "framingNote": "Kurze Meldung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-          "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b",
-          "publishedAt": "2026-12-16T23:53:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Google zahlt eine Milliarde Dollar",
-            "KI-Funktionen in Suchmaschine für Schulen integriert"
-          ],
-          "omittedContext": "Die langfristigen Auswirkungen auf den Einsatz von KI in Schulen bleiben offen.",
-          "framingNote": "Fokussiert auf die finanzielle Sanktion."
-        }
-      ]
-    },
-    {
-      "id": "story_6031d721c13f",
-      "title": "Erfolg der FC Bayern Frauen in der Champions League",
-      "summary": "Die Fußballerinnen des FC Bayern München haben sich durch einen 4:2-Sieg gegen den FC Barcelona vorzeitig für das Viertelfinale der Champions League qualifiziert. Der Erfolg gegen den Titelverteidiger gilt als Überraschung und deutliches Ausrufezeichen in der Gruppenphase. Die Münchnerinnen zeigten dabei eine starke Leistung gegen den favorisierten Gegner.",
+      "id": "story_4c858ea1fbbc",
+      "title": "FC Bayern Frauen siegen in der Champions League gegen Barcelona",
+      "summary": "Die Fußballerinnen des FC Bayern München haben in der Champions League einen überraschend deutlichen Sieg gegen den FC Barcelona erzielt. Nach einer frühen 3:0-Führung gewannen die Münchnerinnen die Partie klar. Spielerinnen und Trainer reagierten mit Erstaunen auf die eigene Leistung.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-16T22:16:38.000Z",
+      "latestPublishedAt": "2026-12-17T06:24:06.000Z",
       "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "CL-Viertelfinale fix: Famose Bayern-Frauen entzaubern Barça",
-          "url": "https://www.n-tv.de/sport/fussball/Famose-Bayern-Frauen-entzaubern-Barca-id31654039.html",
-          "publishedAt": "2026-12-16T22:16:38.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern-Frauen gewinnen 4:2 gegen Barcelona",
-            "Viertelfinale fix"
-          ],
-          "omittedContext": "Details zum Spielverlauf werden nur oberflächlich behandelt.",
-          "framingNote": "Sportbegeistert, lobend."
-        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "4:2-Erfolg: Bayern-Frauen entzaubern den FC Barcelona",
-          "url": "https://www.faz.net/aktuell/sport/fussball/bayern-frauen-entzaubern-barca-viertelfinale-fix-201783014.html",
-          "publishedAt": "2026-12-16T22:10:41.000Z",
+          "title": "Champions League: „Wie ein Fiebertraum“: Bayern-Frauen überrennen Barcelona",
+          "url": "https://www.faz.net/aktuell/sport/fussball/champions-league/fc-bayern-muenchen-frauen-besiegen-fc-barcelona-und-sind-mitfavorit-accg-201783490.html",
+          "publishedAt": "2026-12-17T06:24:06.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "4:2-Erfolg gegen FC Barcelona",
-            "Direkter Einzug ins Viertelfinale"
+            "FC Bayern führt nach 18 Minuten mit 3:0",
+            "FC Bayern gewinnt gegen Barcelona"
           ],
-          "omittedContext": "Die taktischen Gründe für den Sieg werden nicht analysiert.",
-          "framingNote": "Sachlich-sportlich."
+          "omittedContext": "Die Bedeutung des Sieges für die Tabellensituation in der Gruppe wird nicht erwähnt.",
+          "framingNote": "Sportjournalistische Begeisterung über den unerwarteten Spielverlauf."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Fußballerinnen so stark wie nie?: Staunender FC Bayern feiert kaum zu glaubenden \"Fiebertraum\"-Sieg",
+          "url": "https://www.n-tv.de/sport/fussball/Staunender-FC-Bayern-feiert-kaum-zu-glaubenden-Fiebertraum-Sieg-id31654357.html",
+          "publishedAt": "2026-12-17T05:45:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "FC Bayern zieht ins Viertelfinale ein",
+            "Sieg gegen Barcelona als 'Fiebertraum' bezeichnet"
+          ],
+          "omittedContext": "Die taktischen Gründe für den Erfolg werden nicht analysiert.",
+          "framingNote": "Fokus auf die emotionale Reaktion der Mannschaft."
         }
       ]
     }
