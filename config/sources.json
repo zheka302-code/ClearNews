@@ -97,5 +97,41 @@
     "biasScore": 2,
     "ownership": "Axel Springer SE",
     "factuality": "high"
+  },
+  {
+    "id": "dw",
+    "name": "Deutsche Welle",
+    "rssUrl": "https://dw.com/de/s/rss",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Bundesrepublik Deutschland (gemeinnütziger Anstalt)",
+    "factuality": "high"
+  },
+  {
+    "id": "correctiv",
+    "name": "correctiv",
+    "rssUrl": "https://correctiv.org/wpv2/feed/",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "correctiv e.V.",
+    "factuality": "high"
+  },
+  {
+    "id": "euvsdisinfo",
+    "name": "EU vs Disinfo",
+    "rssUrl": "https://euvsdisinfo.eu/feed/",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "European Commission",
+    "factuality": "high"
+  },
+  {
+    "id": "tagesschau-faktenfinder",
+    "name": "Tagesschau Faktenfinder",
+    "rssUrl": "https://www.tagesschau.de/faktenfinder/rss/",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Norddeutscher Rundfunk (ARD)",
+    "factuality": "high"
   }
 ]

@@ -17,6 +17,7 @@ import { fetchAllFeeds, loadSources } from './fetch-rss.ts';
 import { analyzeArticles } from './analyze.ts';
 
 const MODEL = 'gemini-3.5-flash-lite';
+const MAX_GEMINI_ARTICLES = 100;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const FEED_PATH = path.join(DATA_DIR, 'feed.json');
@@ -78,6 +79,9 @@ async function main(): Promise<void> {
     warnings.push(...fetchResult.warnings);
     articleCount = fetchResult.articles.length;
 
+    // Limit articles for Gemini analysis
+    const limitedArticles = fetchResult.articles.slice(0, MAX_GEMINI_ARTICLES);
+
     console.log(
       `[run] ${articleCount} eindeutige Artikel, ${failedFeeds.length} ausgefallene Feeds.`,
     );
@@ -94,7 +98,7 @@ async function main(): Promise<void> {
     }
 
     const analyzeResult = await analyzeArticles({
-      articles: fetchResult.articles,
+      articles: limitedArticles,
       sources,
       apiKey,
       model: MODEL,

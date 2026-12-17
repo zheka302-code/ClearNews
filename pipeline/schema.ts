@@ -33,6 +33,7 @@ export const SourceConfigSchema = z.object({
   biasScore: z.number().int().min(-2).max(2),
   ownership: z.string().min(1),
   factuality: FactualitySchema,
+  propagandaWarnings: z.array(z.string()).optional(),
 });
 
 export const FailedFeedSchema = z.object({

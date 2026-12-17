@@ -12,6 +12,7 @@ import type { FailedFeed, RawArticle, SourceConfig } from './schema.ts';
 
 const FETCH_TIMEOUT_MS = 10_000;
 const MAX_ARTICLES = 200;
+const MAX_GEMINI_ARTICLES = 100;
 const MAX_SUMMARY_LENGTH = 800;
 
 interface RssItem {
