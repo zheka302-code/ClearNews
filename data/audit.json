@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "runId": "0db777c8-16ea-4b99-8845-24f5fae76aa2",
-  "startedAt": "2026-12-17T00:02:25.709Z",
-  "finishedAt": "2026-12-17T00:02:27.995Z",
-  "durationMs": 2286,
+  "runId": "3542afd4-7433-430d-8654-b9765609d1ca",
+  "startedAt": "2026-12-17T00:08:52.827Z",
+  "finishedAt": "2026-12-17T00:08:56.125Z",
+  "durationMs": 3298,
   "status": "failed",
-  "model": "gemini-2.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "feedWritten": false,
   "articleCount": 200,
   "storyCount": 0,
@@ -14,5 +14,5 @@
     "215 Artikel wurden wegen des Limits von 200 verworfen.",
     "Bestehende data/feed.json wurde unverändert gelassen."
   ],
-  "error": "{\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}"
+  "error": "{\"error\":{\"code\":400,\"message\":\"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\"status\":\"INVALID_ARGUMENT\"}}"
 }
