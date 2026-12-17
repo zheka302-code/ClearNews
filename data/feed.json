@@ -1,298 +1,248 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T15:31:45.800Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-17T18:29:42.167Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_b5c8391ca60f",
-      "title": "Rüstungskooperation zwischen Deutschland und Israel",
-      "summary": "Deutschland und Israel haben einen Rüstungsdeal im Wert von 4,3 Milliarden Euro unterzeichnet. Das Abkommen umfasst die Lieferung von Präzisionsraketen an die Bundeswehr. Zudem ist eine gemeinsame Produktion der Rüstungsgüter in Deutschland geplant.",
-      "articleCount": 2,
+      "id": "story_d516e75875ff",
+      "title": "EZB hebt Leitzinsen zum dritten Mal an und besetzt Top-Positionen neu",
+      "summary": "Die Europäische Zentralbank hat ihren Leitzins im laufenden Jahr zum dritten Mal angehoben und liegt nun bei 2,75 Prozent, wobei Experten die Inflationsgefahr weiterhin als nicht vollständig gebannt ansehen. Parallel dazu wurden Spitzenämter bei der EZB neu vergeben, wobei der Spanier Hernández de Cos die Nachfolge an der Spitze antreten soll. Begleitet wird dies von der Feststellung, dass die Teuerung in der Eurozone trotz der geldpolitischen Schritte anhaltende Herausforderungen mit sich bringt.",
+      "articleCount": 3,
       "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:24:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Israel und Deutschland schließen Milliarden-Rüstungsdeal",
-          "url": "https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0",
-          "publishedAt": "2026-12-17T15:24:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Rüstungsdeal über 4,3 Milliarden Euro",
-            "Lieferung von Präzisionsraketen",
-            "Geplante gemeinsame Produktion in Deutschland"
-          ],
-          "omittedContext": "Die strategischen Hintergründe oder die politische Einordnung des Deals fehlen.",
-          "framingNote": "Sachliche Berichterstattung über ein Rüstungsabkommen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
-          "url": "https://www.handelsblatt.com/politik/international/ruestungskooperation-israel-milliarden-ruestungsdeal-mit-deutschland/100278712.html",
-          "publishedAt": "2026-12-17T15:09:30.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Umfang des Deals beträgt 4,3 Milliarden Euro",
-            "Bundeswehr erhält Präzisionsraketen",
-            "Gemeinsame Produktion in Deutschland vorgesehen"
-          ],
-          "omittedContext": "Keine Informationen zu den politischen Rahmenbedingungen oder Kritik am Deal.",
-          "framingNote": "Kurze, faktenorientierte Zusammenfassung."
-        }
-      ]
-    },
-    {
-      "id": "story_aae7eb90d6aa",
-      "title": "Störung durch vermummten Mann beim FC Bayern Training",
-      "summary": "Beim Training des FC Bayern München kam es zu einem Zwischenfall, bei dem ein vermummter Mann auf einen Flutlichtmast kletterte. Der Vorfall löste einen Einsatz von Spezialkräften aus. Der Mann forderte Gespräche mit Spielern und dem Trainer.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:24:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Dramatischer Vorfall bei Bayern-Training: Vermummter Mann klettert auf Flutlichtmast",
-          "url": "https://www.focus.de/sport/fussball/sek-einsatz-beim-fc-bayern-mann-klettert-auf-flutlichtmast_5ea51bcc-3987-4a16-a806-8eb0504519c0.html",
-          "publishedAt": "2026-12-17T15:24:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Vermummter Mann kletterte auf Flutlichtmast",
-            "SEK-Einsatz beim FC Bayern",
-            "Mann wollte Vincent Kompany und Joshua Kimmich sprechen"
-          ],
-          "omittedContext": "Der Ausgang des Vorfalls und der Zustand des Mannes werden nicht explizit genannt.",
-          "framingNote": "Fokus auf die Dramatik des Vorfalls."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Einsatz an der Säbener Straße: Mann klettert auf Flutlichtmast: SEK rückt beim FC Bayern an",
-          "url": "https://www.n-tv.de/sport/fussball/Mann-klettert-auf-Flutlichtmast-SEK-rueckt-beim-FC-Bayern-an-id31657476.html",
-          "publishedAt": "2026-12-17T15:18:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Vorfall an der Säbener Straße",
-            "SEK rückte an",
-            "Mann forderte Gespräch mit Bayern-Akteuren"
-          ],
-          "omittedContext": "Details zur Identität des Mannes oder zum weiteren Verlauf fehlen.",
-          "framingNote": "Bericht über einen Sicherheitszwischenfall beim Sportverein."
-        }
-      ]
-    },
-    {
-      "id": "story_56bc7c4a19e4",
-      "title": "Klimaklage gegen RWE durch Kläger aus Peru",
-      "summary": "Vier Personen aus Peru haben eine neue Klimaklage gegen den Energiekonzern RWE eingereicht. Sie fordern finanzielle Unterstützung für Schutzmaßnahmen gegen eine drohende Flutkatastrophe durch einen Gletschersee. Die Klage ist Teil einer fortlaufenden juristischen Auseinandersetzung.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
+      "leftPercent": 33,
+      "centerPercent": 67,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:12:55.000Z",
+      "latestPublishedAt": "2026-12-17T18:26:02.000Z",
       "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-          "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-          "publishedAt": "2026-12-17T15:12:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vier Kläger aus Peru",
-            "Klage gegen RWE",
-            "Forderung nach Schutz vor Flutkatastrophe durch Gletschersee"
-          ],
-          "omittedContext": "Die rechtliche Erfolgsaussicht oder bisherige Urteile in ähnlichen Fällen werden nicht erläutert.",
-          "framingNote": "Neutraler Bericht über eine zivilrechtliche Klage."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Umweltschutz - Neue Klimaklage aus Peru gegen Energiekonzern RWE",
-          "url": "https://www.deutschlandfunk.de/neue-klimaklage-aus-peru-gegen-energiekonzern-rwe-100.html",
-          "publishedAt": "2026-12-17T15:07:16.000Z",
+          "title": "Finanzen - EZB hebt Leitzins auf 2,75 Prozent an",
+          "url": "https://www.deutschlandfunk.de/ezb-hebt-leitzins-auf-2-75-prozent-an-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Neue Klimaklage gegen RWE",
-            "Kläger kommen aus Peru"
+            "Die Europäische Zentralbank hat den Leitzins auf 2,75 Prozent angehoben.",
+            "Es handelt sich um die dritte Leitzinserhöhung der EZB in diesem Jahr."
           ],
-          "omittedContext": "Details zu den Forderungen der Kläger oder dem Hintergrund der Klage fehlen.",
-          "framingNote": "Kurzmeldung ohne weiterführende Details."
-        }
-      ]
-    },
-    {
-      "id": "story_6f81f062b561",
-      "title": "Pläne für Teilkrankschreibungen im Arbeitsrecht",
-      "summary": "Die Bundesregierung plant die Einführung von Teilkrankschreibungen, um Fehlzeiten am Arbeitsplatz zu reduzieren. Es gibt erste Konzepte zur praktischen Umsetzung, die auch ein Mitspracherecht der Arbeitgeber vorsehen. Die Details zur Umsetzung sind jedoch noch in der Ausarbeitung.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:11:28.000Z",
-      "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Arbeitswelt: Teilkrankschreibung im Job - wie soll das gehen?",
-          "url": "https://www.handelsblatt.com/politik/deutschland/arbeitswelt-teilkrankschreibung-im-job-wie-soll-das-gehen/100278678.html",
-          "publishedAt": "2026-12-17T15:11:28.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Teilkrankschreibung als neues Modell",
-            "Ziel: Reduzierung von Fehlzeiten",
-            "Regeln befinden sich in der Entwicklung"
-          ],
-          "omittedContext": "Die Rolle der Arbeitgeber bei der Umsetzung wird nicht detailliert beschrieben.",
-          "framingNote": "Sachliche Information über geplante arbeitsrechtliche Änderungen."
+          "omittedContext": "Es fehlen konkrete Begründungen der EZB für diesen Schritt sowie detaillierte Aussagen über die Auswirkungen auf Verbraucher und Kredite.",
+          "framingNote": "Die Meldung ist kurz, rein sachlich und konzentriert sich auf die harten Fakten der Zinsentscheidung."
         },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Reduktion der Fehlzeiten: Wie Teilkrankschreibungen im Job funktionieren sollen",
-          "url": "https://www.n-tv.de/politik/Wie-Teilkrankschreibungen-im-Job-funktionieren-sollen-id31657094.html",
-          "publishedAt": "2026-12-17T15:06:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesregierung plant Teilkrankschreibungen",
-            "Ärzte und Arbeitgeber sollen Mitspracherecht haben"
-          ],
-          "omittedContext": "Der Zeitplan für die Einführung bleibt unklar.",
-          "framingNote": "Fokus auf die praktische Umsetzung und Beteiligung der Arbeitgeber."
-        }
-      ]
-    },
-    {
-      "id": "story_2aaeea6a12a4",
-      "title": "Reformpläne für das britische Oberhaus",
-      "summary": "Der britische Premierminister Burnham plant eine umfassende Reform des Parlaments. Er beabsichtigt, das Oberhaus (House of Lords) abzuschaffen und durch einen gewählten Senat zu ersetzen. Das Vorhaben ist Teil seiner politischen Agenda.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:26:50.000Z",
-      "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Großbritannien: Senat statt Oberhaus: Burnham will Parlament reformieren",
-          "url": "https://www.zeit.de/news/2026-12/17/andy-burnham-will-house-of-lords-abschaffen",
-          "publishedAt": "2026-12-17T15:26:50.000Z",
+          "title": "EZB wagt dritten Zinsschritt - Inflationsgefahr längst nicht gebannt",
+          "url": "https://www.zeit.de/video/2026-12/ezb-wagt-dritten-zinsschritt-inflationsgefahr-laengst-nicht-gebannt",
+          "publishedAt": "2026-12-17T18:24:55.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Burnham will Parlament reformieren",
-            "Ersetzung des Oberhauses durch einen Senat"
+            "Die EZB hat den Leitzins zum dritten Mal erhöht.",
+            "Die starke Teuerung ist nach Einschätzung des Berichts noch nicht im Griff."
           ],
-          "omittedContext": "Die politische Mehrheitsfähigkeit des Vorhabens wird nicht diskutiert.",
-          "framingNote": "Kurze Meldung über ein politisches Reformvorhaben."
+          "omittedContext": "Es wird nicht im Detail erläutert, welche wirtschaftlichen Sektoren am meisten unter der Geldpolitik leiden oder wie die Prognosen für das kommende Jahr aussehen.",
+          "framingNote": "Der Artikel analysiert die Zinsentscheidung kritisch im Hinblick auf die anhaltend hohe Inflation."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "\"House of Lords\" - Britischer Premier Burnham will Oberhaus durch gewählten Senat ersetzen",
-          "url": "https://www.deutschlandfunk.de/britischer-premier-burnham-will-oberhaus-durch-gewaehlten-senat-ersetzen-100.html",
-          "publishedAt": "2026-12-17T15:07:16.000Z",
+          "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
+          "url": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Premierminister Burnham plant Umbau des Parlaments",
-            "Abschaffung des Oberhauses in jetziger Form"
+            "Der Spanier Hernández de Cos wird neuer EZB-Präsident.",
+            "Der Deutsche Brunnermeier wird Chefökonom."
           ],
-          "omittedContext": "Keine Informationen zu den Reaktionen der Opposition.",
-          "framingNote": "Sachliche Darstellung der politischen Absicht."
+          "omittedContext": "Hintergründe zum Nominierungsverfahren oder Reaktionen aus anderen EU-Staaten werden nicht genannt.",
+          "framingNote": "Sachliche und kompakte Personalmeldung ohne wertende Zusätze."
         }
       ]
     },
     {
-      "id": "story_8640d059d213",
-      "title": "Stärkung Bonns als Behördenstandort",
-      "summary": "Die Bundesregierung plant, den ehemaligen Regierungssitz Bonn dauerhaft als bedeutenden Behördenstandort zu stärken. Eine entsprechende Vereinbarung soll die Rolle der Stadt festigen. Dies geschieht trotz der jahrzehntelangen Konzentration der Ministerien in Berlin.",
+      "id": "story_49715c12fe04",
+      "title": "Milliardenstrafe und neue Auflagen für TikTok in der EU",
+      "summary": "Wegen angeblich süchtig machender Funktionen und unzureichendem Jugendschutz hat die EU-Kommission eine Rekordstrafe in Höhe von 1,91 Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Die Behörde wirft dem Unternehmen einen Verstoß gegen den Digital Services Act vor und fordert grundlegende Änderungen an der App. Experten und Medien betonen derweil, dass rein formale Hinweise auf die Bildschirmzeit zur Problembewältigung kaum ausreichen dürften.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T18:26:02.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+          "url": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Kommission verhängt eine Strafe von 1,91 Milliarden Euro gegen TikTok.",
+            "Als Grund werden süchtig machende Funktionen und Verstöße gegen den Digital Services Act genannt.",
+            "Die Kommission fordert grundlegende Änderungen an der App."
+          ],
+          "omittedContext": "Es fehlen genaue technische Details darüber, welche Algorithmen konkret beanstandet werden oder wie TikTok auf die Strafe reagiert hat.",
+          "framingNote": "Der Artikel stellt die harten regulatorischen Maßnahmen der EU in den Vordergrund und bewertet die Vorwürfe als schwerwiegend."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft",
+          "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU verhängt 1,91 Milliarden Euro Bußgeld gegen TikTok.",
+            "Vorgeworfen wird ein unzureichender Schutz von Kindern und besonders gefährdeten Nutzern."
+          ],
+          "omittedContext": "Reaktionen von Verbraucherschützern oder eine Stellungnahme des betroffenen Unternehmens fehlen in diesem Überblick.",
+          "framingNote": "Der Text bietet eine faktenorientierte Zusammenfassung der Vorwürfe und der behördlichen Maßnahmen."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "»Ein Hinweis auf die Bildschirmzeit, den man mit einem Klick wegwischen kann, dürfte kaum ausreichen«",
+          "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4",
+          "publishedAt": "2026-12-17T18:14:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Kommission verhängt eine Rekordstrafe wegen suchterregenden Designs gegen TikTok."
+          ],
+          "omittedContext": "Die genaue rechtliche Begründung des Digital Services Acts im Detail wird nicht weiter aufgeschlüsselt.",
+          "framingNote": "Der Beitrag analysiert die Wirksamkeit bisheriger Schutzmechanismen kritisch und ordnet die Maßnahme meinungsstark ein."
+        }
+      ]
+    },
+    {
+      "id": "story_c341256012a9",
+      "title": "US-Kongress beschließt umfassendes Importverbot für chinesische Autos",
+      "summary": "Nach dem Senat hat nun auch das Repräsentantenhaus in den Vereinigten Staaten einem weitreichenden Importverbot für chinesische Fahrzeuge zugestimmt. Die Regelung sieht vor, den Import sowie den Verkauf und Bau von Autos aus China bis mindestens zum Jahr 2042 zu untersagen. Beobachter weisen darauf hin, dass diese protektionistische Maßnahme unter Umständen auch deutsche Hersteller treffen könnte, die auf dem US-Markt aktiv sind.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T18:26:02.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Nach Senat stimmt auch Repräsentantenhaus für Importverbot chinesischer Autos bis 2042",
+          "url": "https://www.deutschlandfunk.de/nach-senat-stimmt-auch-repraesentantenhaus-fuer-importverbot-chinesischer-autos-bis-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach dem Senat hat auch das Repräsentantenhaus für ein Importverbot chinesischer Autos gestimmt.",
+            "Das Verbot soll bis zum Jahr 2042 gelten."
+          ],
+          "omittedContext": "Die konkreten wirtschaftlichen und geopolitischen Hintergründe des Gesetzesentwurfs werden nicht näher beleuchtet.",
+          "framingNote": "Kurze, rein informative Nachricht über den parlamentarischen Prozess in den USA."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "US-Gesetz zum Importverbot: US-Repräsentantenhaus beschließt Importverbot für chinesische Autos",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/chinesische-autos-usa-import-verbot-repraesentantenhaus-donald-trump",
+          "publishedAt": "2026-12-17T18:16:46.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Abgeordnete stimmen mit großer Mehrheit für ein Fahrzeugimportverbot bis mindestens 2042.",
+            "Die Regelung könnte potenziell auch deutsche Hersteller betreffen."
+          ],
+          "omittedContext": "Es bleibt offen, wie China auf diesen Beschluss reagiert hat oder welche Ausnahmen es geben könnte.",
+          "framingNote": "Der Artikel hebt insbesondere die internationale Dimension und mögliche Nebeneffekte für europäische Konzerne hervor."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Senat stimmt für Importverbot chinesischer Autos bis 2042",
+          "url": "https://www.deutschlandfunk.de/senat-stimmt-fuer-importverbot-chinesischer-autos-bis-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Senat stimmt für ein Importverbot chinesischer Autos bis 2042.",
+            "Das Verbot umfasst auch den Verkauf und Bau in den USA."
+          ],
+          "omittedContext": "Es fehlen Stimmen der betroffenen Automobilindustrie oder wirtschaftspolitische Einschätzungen.",
+          "framingNote": "Sachlicher Bericht über die gesetzgeberischen Schritte im US-Kongress."
+        }
+      ]
+    },
+    {
+      "id": "story_b91b70bd909d",
+      "title": "EU leistet Nothilfe für Serbien nach verheerender Explosion in Sprengstofffabrik",
+      "summary": "Nach den schweren Explosionen in einer serbischen Sprengstofffabrik, bei denen 14 Menschen ums Leben kamen, greift die Europäische Union dem Land finanziell unter die Arme. EU-Kommissionspräsidentin von der Leyen kündigte während eines Besuchs in Belgrad Nothilfen in Höhe von 60 Millionen Euro an. Die Gelder sollen zur Bewältigung der Folgen und zur Unterstützung der betroffenen Region bereitgestellt werden.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T15:07:16.000Z",
+      "latestPublishedAt": "2026-12-17T18:26:02.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Ehemalige Hauptstadt - Bonn als Behördenstandort der Bundesregierung gestärkt",
-          "url": "https://www.deutschlandfunk.de/bonn-als-behoerdenstandort-der-bundesregierung-gestaerkt-100.html",
-          "publishedAt": "2026-12-17T15:07:16.000Z",
+          "title": "Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen",
+          "url": "https://www.deutschlandfunk.de/eu-will-60-millionen-euro-als-nothilfe-nach-explosion-in-serbischer-fabrik-bereitstellen-100.html",
+          "publishedAt": "2026-12-17T18:26:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bonn soll als Behördenstandort gestärkt werden"
+            "Bei Explosionen in einer serbischen Fabrik gab es 14 Tote.",
+            "Die EU will 60 Millionen Euro Nothilfe bereitstellen."
           ],
-          "omittedContext": "Details zur Vereinbarung oder zu den betroffenen Behörden fehlen.",
-          "framingNote": "Kurzmeldung über eine politische Entscheidung."
+          "omittedContext": "Die genauen Ursachen für die Explosionen in der Sprengstofffabrik werden in dieser Meldung nicht genannt.",
+          "framingNote": "Kompakte Kurzmeldung, die das Unglück mit der internationalen Finanzhilfe verknüpft."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Mehr als 27 Jahre nach dem Regierungsumzug will der Bund Bonn mit einer neuen Vereinbarung stärken",
-          "url": "https://www.spiegel.de/politik/deutschland/mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-bonn-mit-einer-neuen-vereinbarung-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced",
-          "publishedAt": "2026-12-17T15:07:00.000Z",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Sprengstofffabrik bei Belgrad: EU will Serbien nach Explosion mit 60 Millionen Euro unterstützen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-explosion-sprengstofflager-obrenovac-belgrad-baric",
+          "publishedAt": "2026-12-17T18:13:37.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Bund plant neue Vereinbarung zur Stärkung Bonns",
-            "Regierungsumzug liegt über 27 Jahre zurück"
+            "EU-Kommissionspräsidentin von der Leyen verspricht bei einem Besuch in Belgrad Nothilfe.",
+            "Es sollen insgesamt 60 Millionen Euro an Serbien fließen."
           ],
-          "omittedContext": "Die konkreten Maßnahmen zur Stärkung werden nicht genannt.",
-          "framingNote": "Einordnung der Entscheidung in den historischen Kontext des Regierungsumzugs."
+          "omittedContext": "Es wird nicht weiter ausgeführt, wie genau die Gelder verteilt oder welche konkreten Hilfsprojekte damit finanziert werden sollen.",
+          "framingNote": "Der Text legt den Schwerpunkt auf das politische Versprechen der EU-Spitze vor Ort."
         }
       ]
     }
