@@ -1,385 +1,236 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T09:39:29.468Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-17T12:35:09.967Z",
+  "storyCount": 3,
   "stories": [
     {
-      "id": "story_de7cf5d2cbae",
-      "title": "Verurteilung von Andreas Scheuer wegen Falschaussage",
-      "summary": "Das Landgericht Berlin hat den ehemaligen Bundesverkehrsminister Andreas Scheuer wegen Falschaussage im Untersuchungsausschuss zur Pkw-Maut zu einer Bewährungsstrafe verurteilt. Das Gericht sah es als erwiesen an, dass der CSU-Politiker vor dem Gremium unwahre Angaben gemacht hat. Das Urteil markiert den juristischen Schlusspunkt unter die langjährige Aufarbeitung der gescheiterten Pkw-Maut.",
+      "id": "story_00c16a1620de",
+      "title": "Milliardenstrafe der EU gegen TikTok wegen Suchtgefahr",
+      "summary": "Die Europäische Kommission hat eine Rekordstrafe von knapp zwei Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Grund für die Maßnahme nach dem Digital Services Act sind süchtig machende Funktionen und unzureichender Schutz für Jugendliche. Neben der Geldstrafe fordert Brüssel grundlegende Änderungen am App-Design.",
       "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 20,
-      "rightPercent": 40,
+      "sourceCount": 4,
+      "leftPercent": 20,
+      "centerPercent": 60,
+      "rightPercent": 20,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
+      "latestPublishedAt": "2026-12-17T12:32:51.000Z",
       "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Verstoß gegen EU-Gesetz: Warum TikTok fast zwei Milliarden Euro zahlen soll – und wie das Unternehmen reagiert",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-soll-1-91-milliarden-euro-strafe-zahlen-wie-das-unternehmen-reagiert-201784329.html",
+          "publishedAt": "2026-12-17T12:32:51.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Kommission verhängt eine Rekordstrafe gegen TikTok.",
+            "Grund sind Vorwürfe, die App mache Jugendliche abhängig und verursache gesundheitliche Schäden."
+          ],
+          "omittedContext": "Konkrete Details zur Umsetzung der App-Änderungen oder Fristen werden nicht genannt.",
+          "framingNote": "Sachlich, ordnet die Strafe direkt in den Kontext von EU-Gesetzgebung und Jugendschutz ein."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage zur Bewährungsstrafe verurteilt",
-          "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-zur-bewaehrungsstrafe-verurteilt-100.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+          "url": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html",
+          "publishedAt": "2026-12-17T12:24:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Andreas Scheuer wurde zu einer Bewährungsstrafe verurteilt",
-            "Urteil durch das Landgericht Berlin",
-            "Grund ist eine Falschaussage vor dem Untersuchungsausschuss des Bundestags"
+            "Die Geldstrafe beläuft sich auf 1,91 Milliarden Euro.",
+            "Die EU wirft TikTok einen Verstoß gegen den Digital Services Act vor.",
+            "Die Kommission verlangt grundlegende Änderungen der App."
           ],
-          "omittedContext": "Die genaue Dauer der Bewährungsstrafe wird nicht explizit genannt, obwohl andere Quellen sie mit sechs Monaten beziffern.",
-          "framingNote": "Sachlich-berichtende Darstellung des Urteilsspruchs."
+          "omittedContext": "Reaktionen des Unternehmens TikTok auf die Entscheidung werden nicht näher ausgeführt.",
+          "framingNote": "Informativ und präzise, nennt die genaue Euro-Summe und den zugrundeliegenden Gesetzesrahmen."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Pkw-Maut: Scheuer wegen Falschaussage zu 6 Monaten Haft auf Bewährung verurteilt",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/pkw-maut-bewaehrungsstrafe-gegen-andreas-scheuer-wegen-falschaussage",
-          "publishedAt": "2026-12-17T09:19:08.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft",
+          "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-100.html",
+          "publishedAt": "2026-12-17T12:24:59.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Andreas Scheuer ist zu einer Bewährungsstrafe verurteilt worden",
-            "Falschaussage in einem Untersuchungsausschuss zur Pkw-Maut"
+            "Die EU verhängte eine Strafe von 1,91 Milliarden Euro gegen TikTok.",
+            "Der Plattform wird vorgeworfen, nicht genug für den Schutz von Kindern und gefährdeten Nutzern zu tun."
           ],
-          "omittedContext": "Keine Details zur Höhe der Strafe oder zum zeitlichen Ablauf des Prozesses.",
-          "framingNote": "Kurze, faktenorientierte Zusammenfassung."
+          "omittedContext": "Technische Details zu den angeprangerten Algorithmen fehlen.",
+          "framingNote": "Fokus auf die Schutzaspekte für Minderjährige und die genaue Zusammensetzung des Vorwurfs."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
+          "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
+          "publishedAt": "2026-12-17T12:22:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU-Kommission verhängte eine Geldstrafe von 1,9 Milliarden Euro gegen TikTok.",
+            "Die Plattform verstößt laut Kommission gegen das Gesetz über digitale Dienste."
+          ],
+          "omittedContext": "Reaktionen von Branchenvertretern oder Experten bleiben unerwähnt.",
+          "framingNote": "Kompakter Nachrichtentelegramm-Stil mit Fokus auf die Kernfakten."
         },
         {
           "sourceId": "taz",
           "sourceName": "taz",
-          "title": "Urteil im Maut-Prozess: Scheuer wegen Falschaussage verurteilt",
-          "url": "https://taz.de/Urteil-im-Maut-Prozess/!6239313/",
-          "publishedAt": "2026-12-17T09:00:00.000Z",
+          "title": "EU, Sucht und Social Media: Milliardenstrafe gegen Tiktok",
+          "url": "https://taz.de/EU-Sucht-und-Social-Media/!6239388/",
+          "publishedAt": "2026-12-17T11:51:00.000Z",
           "bias": "left",
           "biasScore": -2,
           "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Andreas Scheuer zu Bewährungsstrafe verurteilt",
-            "Gericht sah Falschaussage zur Pkw-Maut als erwiesen an"
+            "Es handelt sich um die höchste Strafe, die die EU bisher gegen einen Digitalkonzern verhängt hat.",
+            "Auslöser für die Entscheidung ist das Design der App."
           ],
-          "omittedContext": "Keine Angaben zur genauen Dauer der Bewährungszeit.",
-          "framingNote": "Neutraler Nachrichtenbericht."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Maut-Prozess: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/maut-prozess-scheuer-wegen-falschaussage-verurteilt/100278288.html",
-          "publishedAt": "2026-12-17T08:54:55.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-            "Urteil durch das Landgericht Berlin",
-            "Bewährungsstrafe verhängt"
-          ],
-          "omittedContext": "Keine Informationen über die Reaktion des Verurteilten auf das Urteil.",
-          "framingNote": "Fokus auf die juristische Konsequenz."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-          "url": "https://www.focus.de/finanzen/news/ex-verkehrsminister-scheuer-wegen-falschaussage-verurteilt_9c48c223-1360-4d10-b951-1ca8968afcaa.html",
-          "publishedAt": "2026-12-17T08:54:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Landgericht Berlin verurteilt Andreas Scheuer",
-            "Grund: Falschaussage",
-            "Strafe: Bewährungsstrafe"
-          ],
-          "omittedContext": "Keine Einordnung der politischen Folgen für die CSU.",
-          "framingNote": "Kurze Meldung ohne zusätzliche Kommentierung."
+          "omittedContext": "Auswirkungen auf andere Social-Media-Plattformen werden nicht beleuchtet.",
+          "framingNote": "Betont den historischen Charakter der Strafe im Kontext der EU-Digitalpolitik."
         }
       ]
     },
     {
-      "id": "story_6ef6edb2c5de",
-      "title": "Bundestag verabschiedet Reformpaket für Mieterschutz",
-      "summary": "Der Bundestag hat ein umfassendes Reformpaket zur Stärkung des Mieterschutzes beschlossen. Die neuen Regelungen betreffen insbesondere Indexmieten, Kurzzeit-Mietverträge sowie die Vermietung möblierter Wohnungen. Ziel der Maßnahmen ist es, den Wohnungsmarkt stärker zu regulieren und Mieter vor überhöhten Kosten zu schützen.",
-      "articleCount": 6,
+      "id": "story_1e1cecc1bb86",
+      "title": "Tötung von UN-Soldaten in Syrien durch israelischen Beschuss",
+      "summary": "Bei Artilleriefeuer der israelischen Armee im Süden Syriens sind vier Blauhelmsoldaten der UN-Mission Undof getötet worden. Die Opfer stammten aus Nepal, was dort scharfe Verurteilungen und Forderungen nach Aufklärung auslöste. Israel bezeichnete den Vorfall als unbeabsichtigten Treffer und kündigte Untersuchungen an.",
+      "articleCount": 4,
       "sourceCount": 4,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T09:37:40.000Z",
+      "latestPublishedAt": "2026-12-17T12:31:52.000Z",
       "articles": [
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-          "publishedAt": "2026-12-17T09:37:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Israel tötet vier Uno-Soldaten in Syrien – der Druck auf Eisenkot steigt",
+          "url": "https://www.nzz.ch/international/israel-toetet-vier-uno-soldaten-in-syrien-der-druck-auf-eisenkot-steigt-ld.10095195",
+          "publishedAt": "2026-12-17T12:31:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag beschloss Reformpaket für Mieterschutz",
-            "Strengere Regeln für Indexmieten und Kurzzeit-Mietverträge",
-            "Regelungen für möblierte Wohnungen verschärft"
+            "Vier Uno-Soldaten wurden in Syrien getötet.",
+            "Israelische Angaben sprechen von einem versehentlichen Treffer."
           ],
-          "omittedContext": "Keine Angaben zum Inkrafttreten der neuen Gesetze.",
-          "framingNote": "Sachliche Zusammenfassung der gesetzgeberischen Entscheidung."
+          "omittedContext": "Die genauen Hintergründe des militärischen Einsatzes in der betroffenen Region werden nicht vertieft.",
+          "framingNote": "Geopolitisch einordnend, beleuchtet mögliche diplomatische Folgen für Damaskus und Washington."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Wohnungsmarkt - Bundestag entscheidet über besseren Mieterschutz",
-          "url": "https://www.deutschlandfunk.de/bundestag-entscheidet-ueber-besseren-mieterschutz-100.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "title": "Nepal - Regierung verlangt Aufklärung über Tod von UNO-Friedenssoldaten nach israelischem Angriff",
+          "url": "https://www.deutschlandfunk.de/regierung-verlangt-aufklaerung-ueber-tod-von-uno-friedenssoldaten-nach-israelischem-angriff-100.html",
+          "publishedAt": "2026-12-17T12:24:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag berät über Reformpaket für Mieterschutz"
+            "Die nepalesische Regierung verurteilt das Artillerie-Feuer der israelischen Armee scharf.",
+            "Der Vorfall betrifft eine UNO-Einrichtung im Süden Syriens."
           ],
-          "omittedContext": "Der Artikel nennt das Ergebnis der Beratung nicht, obwohl das Gesetz bereits verabschiedet wurde.",
-          "framingNote": "Vorausschauende Berichterstattung."
+          "omittedContext": "Reaktionen anderer internationaler Akteure außer Nepal werden nicht genannt.",
+          "framingNote": "Fokussiert sich stark auf die Perspektive und Reaktion der nepalesischen Regierung."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Mietrecht: Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
-          "url": "https://www.handelsblatt.com/politik/deutschland/mietrecht-bundestag-schraenkt-ausnahmen-von-der-mietpreisbremse-ein/100278577.html",
-          "publishedAt": "2026-12-17T09:30:07.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Nahost: Mindestens vier UN-Soldaten in Syrien bei Beschuss aus Israel getötet",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-beschiesst-versehentlich-un-einrichtung-in-syrien-faz-200583539.html",
+          "publishedAt": "2026-12-17T11:58:30.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
-            "Änderungen betreffen Möbelzuschlag, Kurzzeitverträge und Indexmieten"
+            "Mindestens vier UN-Soldaten wurden bei Beschuss aus Israel getötet.",
+            "Die israelische Armee spricht von einem unbeabsichtigten Treffer."
           ],
-          "omittedContext": "Keine Details zur Kritik des Mieterbundes, die im Summary erwähnt wird.",
-          "framingNote": "Fokus auf die Auswirkungen für Mieter."
+          "omittedContext": "Namen oder genaue Dienstgrade der getöteten Soldaten werden nicht genannt.",
+          "framingNote": "Aktualisester Liveticker-Stil, der den Vorfall in laufende Nahost-Entwicklungen einbettet."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Mietrecht: Bundestag verabschiedet Gesetz für verbesserten Mieterschutz",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/mietrecht-reform-bundesregierung-wohnungen-vermietung-indexmietvertrag-gxe",
-          "publishedAt": "2026-12-17T09:28:03.000Z",
+          "title": "UN-Soldaten aus Nepal: Israel tötet vier UN-Soldaten in Syrien",
+          "url": "https://www.zeit.de/video/2026-12/syrien-israel-hp-tt",
+          "publishedAt": "2026-12-17T11:57:17.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag verabschiedet Gesetz für Mieterschutz",
-            "Kurzzeitmietverträge auf acht Monate begrenzt",
-            "Informationspflicht bei Möblierzuschlag"
+            "Die getöteten UN-Soldaten stammten aus Nepal und gehörten zur Mission Undof.",
+            "Israel kündigte eine Untersuchung des Vorfalls an."
           ],
-          "omittedContext": "Keine Einordnung der politischen Mehrheitsverhältnisse bei der Abstimmung.",
-          "framingNote": "Faktenorientierte Zusammenfassung der Kernpunkte."
-        },
+          "omittedContext": "Langfristige Konsequenzen für die UN-Mission Undof in der Region fehlen.",
+          "framingNote": "Sachliche Zusammenfassung der gesicherten Fakten mit Nennung der Nationalität und Mission."
+        }
+      ]
+    },
+    {
+      "id": "story_8e7b0aff3f11",
+      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+      "summary": "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen Falschaussage im Untersuchungsausschuss zur gescheiterten Pkw-Maut verurteilt. Er erhielt eine Bewährungsstrafe von sechs Monaten. Die Verteidigung des CSU-Politikers legte umgehend Revision gegen das Urteil ein.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T12:24:59.000Z",
+      "articles": [
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Bundestag: Verschärfte Regeln für Indexmietverträge und Kurzzeitmiete",
-          "url": "https://www.zeit.de/news/2026-12/17/verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete",
-          "publishedAt": "2026-12-17T09:24:40.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage verurteilt",
+          "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-verurteilt-102.html",
+          "publishedAt": "2026-12-17T12:24:59.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag verschärft Regeln für Indexmietverträge und Kurzzeitmiete"
+            "Ex-Bundesverkehrsminister Scheuer wurde wegen Falschaussage verurteilt.",
+            "Das Strafmaß beträgt sechs Monate Freiheitsstrafe auf Bewährung.",
+            "Das Urteil wurde vom Landgericht Berlin gesprochen."
           ],
-          "omittedContext": "Keine weiteren Details zum Gesetzestext.",
-          "framingNote": "Kurze Schlagzeile."
+          "omittedContext": "Details zur Revision oder zur Reaktion der politischen Weggefährten fehlen in dieser Meldung.",
+          "framingNote": "Knappe, rein juristische Zusammenfassung der Gerichtsentscheidung."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundestag: Verschärfte Regeln für Indexmietverträge und Kurzzeitmiete",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete/100278572.html",
-          "publishedAt": "2026-12-17T09:24:40.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Landgericht Berlin: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+          "url": "https://www.faz.net/video/ex-verkehrsminister-scheuer-wegen-falschaussage-verurteilt-201784889.html",
+          "publishedAt": "2026-12-17T12:03:19.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Koalition verabschiedet Paket für Mieterschutz",
-            "Regelungen zu Möbelzuschlag, Indexmiete und Kündigung"
+            "Gegen Scheuer und einen mitangeklagten Staatssekretär wurden Bewährungsstrafen von sechs Monaten verhängt.",
+            "Die Verteidigung legte Revision gegen das Urteil ein."
           ],
-          "omittedContext": "Keine Angaben zur Oppositionshaltung.",
-          "framingNote": "Ratgeber-orientierter Stil."
-        }
-      ]
-    },
-    {
-      "id": "story_4dfad4e53912",
-      "title": "Anstieg der Zahl der Pflegebedürftigen in Deutschland",
-      "summary": "Die Zahl der pflegebedürftigen Menschen in Deutschland ist signifikant gestiegen. Aktuelle Daten beziffern die Anzahl auf über 6,4 Millionen Personen. Die Mehrheit der Betroffenen wird dabei im häuslichen Umfeld versorgt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Soziales - Zahl der Pflegebedürftigen auf mehr als 6,4 Millionen gestiegen",
-          "url": "https://www.deutschlandfunk.de/zahl-der-pflegebeduerftigen-auf-mehr-als-6-4-millionen-gestiegen-100.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zahl der Pflegebedürftigen auf über 6,4 Millionen gestiegen"
-          ],
-          "omittedContext": "Keine Angaben zum Vergleichszeitraum oder zur Versorgungsform.",
-          "framingNote": "Kurze, neutrale Meldung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
-          "publishedAt": "2026-12-17T09:34:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Etwa 6,4 Millionen Pflegebedürftige Ende 2025",
-            "Verdopplung der Zahl seit 2015"
-          ],
-          "omittedContext": "Keine Details zur erwähnten Pflegereform, die die Zahl senken könnte.",
-          "framingNote": "Einordnung der Daten durch historischen Vergleich."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Großteil wird zu Hause betreut: Zahl der Pflegebedürftigen steigt auf rund 6,4 Millionen",
-          "url": "https://www.n-tv.de/politik/Zahl-der-Pflegebeduerftigen-steigt-auf-rund-6-4-Millionen-id31654915.html",
-          "publishedAt": "2026-12-17T09:07:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Zahl der Pflegebedürftigen auf rund 6,4 Millionen gestiegen",
-            "Neun von zehn Betroffenen werden zu Hause betreut"
-          ],
-          "omittedContext": "Keine Angaben zur Finanzierung der Pflege.",
-          "framingNote": "Fokus auf die Versorgungsstruktur."
-        }
-      ]
-    },
-    {
-      "id": "story_b7f75bf9f55b",
-      "title": "Manuela Schwesig und die SPD-Spitze",
-      "summary": "Die designierte SPD-Vorsitzende Manuela Schwesig hat sich klar zur bestehenden schwarz-roten Koalition unter Bundeskanzler Merz bekannt. Trotz interner und externer Spekulationen über die Stabilität der Regierung betont Schwesig die Verbindlichkeit der Koalitionsvereinbarungen. Die SPD-Gremien haben zudem Hubertus Heil für die Doppelspitze nominiert.",
-      "articleCount": 5,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "SPD - Schwesig bekennt sich zur schwarz-roten Koalition",
-          "url": "https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-102.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Manuela Schwesig bekennt sich zur schwarz-roten Koalition",
-            "Bundeskanzler ist Merz"
-          ],
-          "omittedContext": "Keine Erwähnung der internen Parteistimmung.",
-          "framingNote": "Kurze politische Nachricht."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Neue Parteispitze - SPD-Politiker signalisieren Unterstützung für Heil und Schwesig - Union fordert Kompromissbereitschaft",
-          "url": "https://www.deutschlandfunk.de/spd-politiker-signalisieren-unterstuetzung-fuer-heil-und-schwesig-union-fordert-kompromissbereitscha-100.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD-Gremien nominieren Heil und Schwesig für den Vorsitz",
-            "Union fordert Kompromissbereitschaft"
-          ],
-          "omittedContext": "Keine Details zur inhaltlichen Ausrichtung der neuen Doppelspitze.",
-          "framingNote": "Bericht über parteiinterne Personalentscheidungen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Koalitions-Probleme - Wirtschaftsweisen-Vorsitzende warnt vor Scheitern von Schwarz-Rot",
-          "url": "https://www.deutschlandfunk.de/wirtschaftsweisen-vorsitzende-warnt-vor-scheitern-von-schwarz-rot-100.html",
-          "publishedAt": "2026-12-17T09:36:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vorsitzende des Wirtschafts-Sachverständigenrats warnt vor Bruch der Koalition"
-          ],
-          "omittedContext": "Keine Begründung für die Warnung vor dem Koalitionsbruch.",
-          "framingNote": "Warnender Unterton durch Expertenzitat."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Habe Vertrag mit ausgehandelt: Schwesig nennt angeblich geplanten Bruch der Koalition \"absurd\"",
-          "url": "https://www.n-tv.de/politik/Schwesig-nennt-angeblich-geplanten-Bruch-der-Koalition-absurd-id31654909.html",
-          "publishedAt": "2026-12-17T09:18:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig nennt geplanten Bruch der Koalition absurd",
-            "Schwesig war an Koalitionsverhandlungen im Bund beteiligt"
-          ],
-          "omittedContext": "Keine Details zu den angeblichen Spannungen zwischen Schwesig und Merz.",
-          "framingNote": "Reaktion auf politische Vorwürfe."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Schwesig stellt sich hinter Koalition und Kanzler",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
-          "publishedAt": "2026-12-17T09:08:27.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig bekennt sich zur Koalition",
-            "Schwesig kritisiert öffentlich ausgetragene Debatten"
-          ],
-          "omittedContext": "Keine Erwähnung der Rolle von Hubertus Heil.",
-          "framingNote": "Fokus auf Schwesigs Rolle als künftige Parteichefin."
+          "omittedContext": "Die genauen Aussagen, die im Untersuchungsausschuss als falsch gewertet wurden, werden nicht im Detail zitiert.",
+          "framingNote": "Sachlicher Bericht mit Fokus auf den juristischen Prozess und den Schritt der Revision."
         }
       ]
     }
