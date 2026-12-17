@@ -6,51 +6,22 @@ import { fileURLToPath } from 'node:url';
 import {
   AuditLogSchema,
   FeedOutputSchema,
+  SourceConfigSchema,
 } from './schema.ts';
 import type {
   AuditLog,
   AuditStatus,
   FailedFeed,
   FeedOutput,
+  RawArticle,
+  SourceConfig,
 } from './schema.ts';
 import { fetchAllFeeds, loadSources } from './fetch-rss.ts';
-import { analyzeArticles } from './analyze.ts';
+import { analyzeArticles, DEFAULT_GEMINI_MODEL } from './analyze.ts';
 
 const MODEL = 'gemini-3.5-flash-lite';
 const MAX_GEMINI_ARTICLES = 100;
-const MAX_GEMINI_RETRIES = 3;
-const GEMINI_RETRY_BASE_MS = 1000;
 
-async function withRetryGemini<T>(promise: Promise<T>, operation: string): Promise<T> {
-  let lastError: unknown;
-  for (let attempt = 1; attempt <= MAX_GEMINI_RETRIES; attempt += 1) {
-    try {
-      return await promise;
-    } catch (error) {
-      lastError = error;
-      const errorMessage =
-        error instanceof Error ? error.message : String(error);
-      const isOverload =
-        errorMessage.includes('503') ||
-        errorMessage.includes('UNAVAILABLE') ||
-        errorMessage.includes('overload');
-
-      if (attempt < MAX_GEMINI_RETRIES && isOverload) {
-        const backoffMs = GEMINI_RETRY_BASE_MS * 2 ** (attempt - 1);
-        console.warn(
-          `[run] Versuch ${attempt}/${MAX_GEMINI_RETRIES} fehlgeschlagen für ${operation}.`,
-        );
-        console.warn(
-          `[run] Überlastung erkannt, warte ${backoffMs}ms vor erneutem Versuch...`,
-        );
-        await new Promise((r) => setTimeout(r, backoffMs));
-        continue;
-      }
-      break;
-    }
-  }
-  throw lastError;
-}
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const FEED_PATH = path.join(DATA_DIR, 'feed.json');
@@ -59,6 +30,49 @@ const AUDIT_PATH = path.join(DATA_DIR, 'audit.json');
 async function writeJson(filePath: string, value: unknown): Promise<void> {
   const content = `${JSON.stringify(value, null, 2)}\n`;
   await writeFile(filePath, content, { encoding: 'utf8' });
+}
+
+function* fallingModels(
+  primaryModel: string,
+): Generator<string> {
+  yield primaryModel;
+  const fallback = process.env.GEMINI_FALLBACK_MODEL?.trim();
+  if (fallback && fallback !== primaryModel) {
+    yield fallback;
+  } else {
+    yield 'gemini-1.5-flash';
+    yield 'gemini-1.0-flash';
+  }
+}
+
+interface TryModelInput {
+  model: string;
+  articles: RawArticle[];
+  sources: SourceConfig[];
+  apiKey: string;
+}
+
+async function tryWithModel(
+  input: TryModelInput,
+): Promise<{ result: Awaited<ReturnType<typeof analyzeArticles>>; modelUsed: string } | null> {
+  try {
+    const result = await analyzeArticles({
+      articles: input.articles,
+      sources: input.sources,
+      apiKey: input.apiKey,
+      model: input.model,
+    });
+    return { result, modelUsed: input.model };
+  } catch (caught) {
+    const err = caught instanceof Error ? caught.message : String(caught);
+    console.warn(
+      `[run] Modell ${input.model} schlug nach Retries fehl: ${err.slice(
+        0,
+        Math.min(200, err.length),
+      )}`,
+    );
+    return null;
+  }
 }
 
 async function main(): Promise<void> {
@@ -71,6 +85,8 @@ async function main(): Promise<void> {
   let feedWritten = false;
   let status: AuditStatus = 'success';
   let error: string | null = null;
+  let modelUsed = MODEL;
+  let lastError: string | null = null;
 
   const finish = async (): Promise<void> => {
     const finishedAt = new Date();
@@ -81,7 +97,7 @@ async function main(): Promise<void> {
       finishedAt: finishedAt.toISOString(),
       durationMs: Math.max(0, finishedAt.getTime() - startedAt.getTime()),
       status,
-      model: MODEL,
+      model: modelUsed,
       feedWritten,
       articleCount,
       storyCount,
@@ -112,7 +128,19 @@ async function main(): Promise<void> {
     warnings.push(...fetchResult.warnings);
     articleCount = fetchResult.articles.length;
 
-    // Limit articles for Gemini analysis
+    // Log individual failed feeds
+    if (failedFeeds.length > 0) {
+      for (const feed of failedFeeds) {
+        console.warn(
+          `[run] Feed fehlgeschlagen: ${feed.sourceName} (${feed.sourceId}) - ${feed.error}`,
+        );
+      }
+      status = 'partial';
+      warnings.push(
+        `${failedFeeds.length} von ${sources.length} Feeds konnten nicht geladen werden.`,
+      );
+    }
+
     const limitedArticles = fetchResult.articles.slice(0, MAX_GEMINI_ARTICLES);
 
     console.log(
@@ -123,22 +151,36 @@ async function main(): Promise<void> {
       throw new Error('Keine aktuellen Artikel innerhalb der letzten 36 Stunden gefunden.');
     }
 
-    if (failedFeeds.length > 0) {
-      status = 'partial';
-      warnings.push(
-        `${failedFeeds.length} von ${sources.length} Feeds konnten nicht geladen werden.`,
-      );
-    }
+    const models = fallingModels(MODEL);
+    let analyzeResult: Awaited<ReturnType<typeof analyzeArticles>> | null = null;
 
-    const analyzeResult = await withRetryGemini(
-      analyzeArticles({
+    for (const model of models) {
+      console.log(`[run] Versuche mit Modell ${model}...`);
+      const attempt = tryWithModel({
+        model,
         articles: limitedArticles,
         sources,
         apiKey,
-        model: MODEL,
-      }),
-      'Gemini API Analyse',
-    );
+      });
+      const attemptResult = await attempt;
+      if (attemptResult?.result !== undefined) {
+        analyzeResult = attemptResult.result;
+        modelUsed = attemptResult.modelUsed;
+        console.log(
+          `[run] Modell ${model} erfolgreich nach Retries.`,
+        );
+        break;
+      }
+      if (attemptResult?.modelUsed !== undefined) {
+        lastError = attemptResult.modelUsed;
+      }
+    }
+
+    if (analyzeResult === null) {
+      throw new Error(
+        `Alle Modelle (${[...fallingModels(MODEL)].join(', ')}) schlugen nach Retries fehl.`,
+      );
+    }
 
     if (analyzeResult.stories.length === 0) {
       throw new Error(

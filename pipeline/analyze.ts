@@ -18,10 +18,13 @@ import type {
 
 export const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
-const MAX_RETRIES = 3;
-const RETRY_BASE_MS = 1000;
+const MAX_RETRIES = 5;
+const RETRY_BASE_MS = 2000;
 
-async function withRetry<T>(promise: Promise<T>, operation: string): Promise<T> {
+async function withRetry<T>(
+  promise: Promise<T>,
+  operation: string,
+): Promise<T> {
   let lastError: unknown;
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt += 1) {
     try {
@@ -34,17 +37,20 @@ async function withRetry<T>(promise: Promise<T>, operation: string): Promise<T> 
         errorMessage.includes('503') ||
         errorMessage.includes('UNAVAILABLE') ||
         errorMessage.includes('overload') ||
-        errorMessage.includes('RESOURCE_EXHAUSTED');
+        errorMessage.includes('RESOURCE_EXHAUSTED') ||
+        errorMessage.includes('429');
 
       if (attempt < MAX_RETRIES && isOverload) {
-        const backoffMs = RETRY_BASE_MS * 2 ** (attempt - 1);
+        const baseDelay = RETRY_BASE_MS * 2 ** (attempt - 1);
+        const jitter = Math.random() * 1000;
+        const delayMs = baseDelay + jitter;
         console.warn(
           `[analyze] Versuch ${attempt}/${MAX_RETRIES} fehlgeschlagen für ${operation}.`,
         );
         console.warn(
-          `[analyze] Überlastung erkannt, warte ${backoffMs}ms vor erneutem Versuch...`,
+          `[analyze] Überlastung erkannt, warte ${delayMs}ms vor erneutem Versuch...`,
         );
-        await new Promise((r) => setTimeout(r, backoffMs));
+        await new Promise((r) => setTimeout(r, delayMs));
         continue;
       }
       break;
