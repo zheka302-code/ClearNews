@@ -33,6 +33,16 @@ async function withRetry<T>(
       lastError = error;
       const errorMessage =
         error instanceof Error ? error.message : String(error);
+      const isNotFound =
+        errorMessage.includes('404') ||
+        errorMessage.includes('model not found') ||
+        errorMessage.includes('is not found for API version') ||
+        errorMessage.includes('is not supported for generateContent');
+
+      if (isNotFound) {
+        break;
+      }
+
       const isOverload =
         errorMessage.includes('503') ||
         errorMessage.includes('UNAVAILABLE') ||

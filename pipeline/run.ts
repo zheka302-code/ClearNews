@@ -39,9 +39,10 @@ function* fallingModels(
   const fallback = process.env.GEMINI_FALLBACK_MODEL?.trim();
   if (fallback && fallback !== primaryModel) {
     yield fallback;
-  } else {
-    yield 'gemini-1.5-flash';
-    yield 'gemini-1.0-flash';
+  }
+  const codeFallback = 'gemini-3.1-flash-lite';
+  if (codeFallback !== primaryModel && codeFallback !== fallback) {
+    yield codeFallback;
   }
 }
 
