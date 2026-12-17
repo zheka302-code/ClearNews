@@ -1,330 +1,385 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T06:42:05.270Z",
+  "generatedAt": "2026-12-17T09:39:29.468Z",
   "storyCount": 4,
   "stories": [
     {
-      "id": "story_8fecf896b1d7",
-      "title": "US-Präsident Trump legt Veto gegen Epstein-Aufklärungsgesetz ein",
-      "summary": "US-Präsident Donald Trump hat ein Gesetz zur weiteren Aufarbeitung des Missbrauchsskandals um Jeffrey Epstein mit einem Veto blockiert. Während Trump argumentiert, das Gesetz schade den Opfern, kritisieren Befürworter die mangelnde Transparenz. Der Kongress prüft nun, ob das Veto überstimmt werden kann.",
-      "articleCount": 8,
-      "sourceCount": 6,
-      "leftPercent": 25,
-      "centerPercent": 38,
-      "rightPercent": 37,
+      "id": "story_de7cf5d2cbae",
+      "title": "Verurteilung von Andreas Scheuer wegen Falschaussage",
+      "summary": "Das Landgericht Berlin hat den ehemaligen Bundesverkehrsminister Andreas Scheuer wegen Falschaussage im Untersuchungsausschuss zur Pkw-Maut zu einer Bewährungsstrafe verurteilt. Das Gericht sah es als erwiesen an, dass der CSU-Politiker vor dem Gremium unwahre Angaben gemacht hat. Das Urteil markiert den juristischen Schlusspunkt unter die langjährige Aufarbeitung der gescheiterten Pkw-Maut.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 20,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T06:35:12.000Z",
+      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
       "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Aktenfreigabe blockiert: Trump legt Veto gegen Gesetz zu Aufarbeitung von Epstein-Skandal ein",
-          "url": "https://www.n-tv.de/politik/Trump-legt-Veto-gegen-Gesetz-zu-Aufarbeitung-von-Epstein-Skandal-ein-id31654333.html",
-          "publishedAt": "2026-12-17T06:35:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump legt Veto gegen Epstein-Gesetz ein",
-            "Gesetz zielte auf mehr Transparenz bei Aktenfreigabe",
-            "Demokraten und Republikaner unterstützten den Vorstoß"
-          ],
-          "omittedContext": "Die genauen rechtlichen Hürden für eine Überstimmung des Vetos durch den Kongress werden nicht detailliert erläutert.",
-          "framingNote": "Der Artikel rahmt das Veto als bewusste Blockade von Transparenz im Kontext von Trumps Wahlversprechen."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Epstein-Akten: Trump blockiert Gesetz mit Veto",
-          "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html",
-          "publishedAt": "2026-12-17T06:31:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump blockiert Gesetz zur Epstein-Aufarbeitung",
-            "Kongress könnte Veto überstimmen"
-          ],
-          "omittedContext": "Die spezifischen Inhalte des Gesetzesentwurfs, die über die bloße Aktenfreigabe hinausgehen, fehlen.",
-          "framingNote": "Sachliche Darstellung des politischen Konflikts zwischen Präsident und Kongress."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Die USA nach den Midterms: Trump legt Veto gegen Gesetz zur Aufarbeitung des Epstein-Skandals ein – das Gesetz schade den Missbrauchsopfern, sagt er",
-          "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
-          "publishedAt": "2026-12-17T06:29:08.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump begründet Veto mit Schutz der Missbrauchsopfer"
-          ],
-          "omittedContext": "Die Hintergründe, warum das Gesetz laut Trump den Opfern schaden soll, bleiben unklar.",
-          "framingNote": "Kurze Meldung im Rahmen eines Live-Tickers zur US-Politik."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Epstein-Skandal: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-          "url": "https://www.zeit.de/news/2026-12/17/trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein",
-          "publishedAt": "2026-12-17T06:22:28.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump legt Veto gegen Epstein-Aufarbeitung ein"
-          ],
-          "omittedContext": "Keine inhaltlichen Details zur Begründung oder den Folgen.",
-          "framingNote": "Sehr knappe Schlagzeile ohne weiteren Text."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Epstein-Skandal: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-          "url": "https://www.handelsblatt.com/politik/international/epstein-skandal-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein/100278490.html",
-          "publishedAt": "2026-12-17T06:22:28.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump unterschrieb vor einem Jahr Gesetz zur Aktenfreigabe",
-            "Aktuelles Veto blockiert neues Aufarbeitungsgesetz"
-          ],
-          "omittedContext": "Die Unterschiede zwischen dem alten Gesetz und dem neuen Entwurf werden nicht explizit benannt.",
-          "framingNote": "Hinterfragende Haltung zur Motivation des Präsidenten."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "USA: Trump legt Veto gegen Freigabe weiterer Epstein-Akten ein",
-          "url": "https://www.handelsblatt.com/politik/international/usa-trump-legt-veto-gegen-freigabe-weiterer-epstein-akten-ein/100278493.html",
-          "publishedAt": "2026-12-17T06:20:33.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump blockiert Gesetz zur Epstein-Aufarbeitung"
-          ],
-          "omittedContext": "Es fehlen Informationen über die Reaktionen im Kongress.",
-          "framingNote": "Neutrale Nachrichtenzusammenfassung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Sexualstraftäter Jeffrey Epstein: Donald Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-veto-gesetz-jeffrey-epstein-aufarbeitung",
-          "publishedAt": "2026-12-17T06:14:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verhindert Gesetz zur Aktenfreigabe",
-            "Abgeordnete könnten Veto überstimmen"
-          ],
-          "omittedContext": "Die politische Zusammensetzung des Kongresses, die für eine Überstimmung nötig wäre, fehlt.",
-          "framingNote": "Fokus auf den Machtkampf zwischen Exekutive und Legislative."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "USA - Präsident Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-          "url": "https://www.deutschlandfunk.de/praesident-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-100.html",
-          "publishedAt": "2026-12-17T05:39:54.000Z",
+          "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage zur Bewährungsstrafe verurteilt",
+          "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-zur-bewaehrungsstrafe-verurteilt-100.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Trump legt Veto gegen Epstein-Aufarbeitung ein"
+            "Andreas Scheuer wurde zu einer Bewährungsstrafe verurteilt",
+            "Urteil durch das Landgericht Berlin",
+            "Grund ist eine Falschaussage vor dem Untersuchungsausschuss des Bundestags"
           ],
-          "omittedContext": "Keine weiteren Details zum Gesetz oder den politischen Folgen.",
-          "framingNote": "Kurze, neutrale Agenturmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_33c92dfc6eca",
-      "title": "Debatte um Kündigung der Rundfunkstaatsverträge durch AfD und BSW",
-      "summary": "Die AfD und das BSW fordern die Kündigung von Rundfunkstaatsverträgen, was eine breite politische Debatte über die Zukunft des öffentlich-rechtlichen Rundfunks ausgelöst hat. Während Befürworter der Kündigung auf Reformbedarf und Wahlfreiheit verweisen, warnen Kritiker vor einer Zerschlagung des Mediensystems. Die Diskussion erstreckt sich mittlerweile über mehrere Bundesländer, darunter Sachsen-Anhalt und Brandenburg.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T06:37:00.000Z",
-      "articles": [
+          "omittedContext": "Die genaue Dauer der Bewährungsstrafe wird nicht explizit genannt, obwohl andere Quellen sie mit sechs Monaten beziffern.",
+          "framingNote": "Sachlich-berichtende Darstellung des Urteilsspruchs."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Pkw-Maut: Scheuer wegen Falschaussage zu 6 Monaten Haft auf Bewährung verurteilt",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/pkw-maut-bewaehrungsstrafe-gegen-andreas-scheuer-wegen-falschaussage",
+          "publishedAt": "2026-12-17T09:19:08.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Andreas Scheuer ist zu einer Bewährungsstrafe verurteilt worden",
+            "Falschaussage in einem Untersuchungsausschuss zur Pkw-Maut"
+          ],
+          "omittedContext": "Keine Details zur Höhe der Strafe oder zum zeitlichen Ablauf des Prozesses.",
+          "framingNote": "Kurze, faktenorientierte Zusammenfassung."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Urteil im Maut-Prozess: Scheuer wegen Falschaussage verurteilt",
+          "url": "https://taz.de/Urteil-im-Maut-Prozess/!6239313/",
+          "publishedAt": "2026-12-17T09:00:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Andreas Scheuer zu Bewährungsstrafe verurteilt",
+            "Gericht sah Falschaussage zur Pkw-Maut als erwiesen an"
+          ],
+          "omittedContext": "Keine Angaben zur genauen Dauer der Bewährungszeit.",
+          "framingNote": "Neutraler Nachrichtenbericht."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Maut-Prozess: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/maut-prozess-scheuer-wegen-falschaussage-verurteilt/100278288.html",
+          "publishedAt": "2026-12-17T08:54:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+            "Urteil durch das Landgericht Berlin",
+            "Bewährungsstrafe verhängt"
+          ],
+          "omittedContext": "Keine Informationen über die Reaktion des Verurteilten auf das Urteil.",
+          "framingNote": "Fokus auf die juristische Konsequenz."
+        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "„Warum soll ich für irgendwas zahlen, was ich nicht nutze?“ – Leser zu ÖRR-Plänen von AfD und BSW",
-          "url": "https://www.focus.de/die-debatte/warum-soll-ich-fuer-irgendwas-zahlen-was-ich-nicht-nutze-leser-zu-oerr-plaenen-von-afd-und-bsw_c1d62cad-577d-48da-a4d0-1df3e06dac82.html",
-          "publishedAt": "2026-12-17T06:37:00.000Z",
+          "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+          "url": "https://www.focus.de/finanzen/news/ex-verkehrsminister-scheuer-wegen-falschaussage-verurteilt_9c48c223-1360-4d10-b951-1ca8968afcaa.html",
+          "publishedAt": "2026-12-17T08:54:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "AfD und BSW wollen Rundfunkverträge kündigen",
-            "Leser diskutieren über Reformen und Wahlfreiheit"
+            "Landgericht Berlin verurteilt Andreas Scheuer",
+            "Grund: Falschaussage",
+            "Strafe: Bewährungsstrafe"
           ],
-          "omittedContext": "Die rechtlichen Konsequenzen einer Kündigung der Staatsverträge werden nicht erläutert.",
-          "framingNote": "Fokus auf die Leser-Debatte und die subjektive Wahrnehmung der Rundfunkgebühren."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Medienpolitik - AfD in Brandenburg strebt ebenfalls Kündigung von Rundfunkstaatsverträgen an",
-          "url": "https://www.deutschlandfunk.de/afd-in-brandenburg-strebt-ebenfalls-kuendigung-von-rundfunkstaatsvertraegen-an-106.html",
-          "publishedAt": "2026-12-17T05:39:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "AfD in Brandenburg strebt Kündigung der Rundfunkstaatsverträge an"
-          ],
-          "omittedContext": "Die Begründung der AfD für diesen Schritt wird nicht detailliert ausgeführt.",
-          "framingNote": "Sachliche Berichterstattung über die politische Forderung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
-          "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
-          "publishedAt": "2026-12-17T05:39:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kritik an Kündigungsplänen in Sachsen-Anhalt",
-            "MDR-Intendant warnt vor Zerschlagung",
-            "Kulturstaatsminister Weimer lehnt Kündigung ab"
-          ],
-          "omittedContext": "Die konkreten Reformvorschläge der AfD werden nicht im Detail gegenübergestellt.",
-          "framingNote": "Kritische Einordnung der AfD-Pläne durch Zitate von Institutionen und Politikern."
+          "omittedContext": "Keine Einordnung der politischen Folgen für die CSU.",
+          "framingNote": "Kurze Meldung ohne zusätzliche Kommentierung."
         }
       ]
     },
     {
-      "id": "story_cd6dafaedffc",
-      "title": "Urteil im Prozess gegen Andreas Scheuer erwartet",
-      "summary": "Das Berliner Landgericht verkündet heute das Urteil im Prozess gegen den ehemaligen Bundesverkehrsminister Andreas Scheuer. Im Zentrum steht der Vorwurf, Scheuer habe im Untersuchungsausschuss zur Pkw-Maut die Unwahrheit über die Kosten gesagt. Der Fall gilt als entscheidender Punkt in der politischen Karriere des ehemaligen CSU-Politikers.",
-      "articleCount": 3,
-      "sourceCount": 3,
+      "id": "story_6ef6edb2c5de",
+      "title": "Bundestag verabschiedet Reformpaket für Mieterschutz",
+      "summary": "Der Bundestag hat ein umfassendes Reformpaket zur Stärkung des Mieterschutzes beschlossen. Die neuen Regelungen betreffen insbesondere Indexmieten, Kurzzeit-Mietverträge sowie die Vermietung möblierter Wohnungen. Ziel der Maßnahmen ist es, den Wohnungsmarkt stärker zu regulieren und Mieter vor überhöhten Kosten zu schützen.",
+      "articleCount": 6,
+      "sourceCount": 4,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T06:06:36.000Z",
+      "latestPublishedAt": "2026-12-17T09:37:40.000Z",
       "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Zwischen Lücken und Lügen",
-          "url": "https://www.zdfheute.de/briefing/scheuer-urteil-kunz-zdfheute-update-100.html",
-          "publishedAt": "2026-12-17T05:51:00.000Z",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+          "publishedAt": "2026-12-17T09:37:40.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Urteil gegen Andreas Scheuer steht an",
-            "Vorwurf: Falschaussage vor Untersuchungsausschuss"
+            "Bundestag beschloss Reformpaket für Mieterschutz",
+            "Strengere Regeln für Indexmieten und Kurzzeit-Mietverträge",
+            "Regelungen für möblierte Wohnungen verschärft"
           ],
-          "omittedContext": "Die genauen Beweise oder Aussagen, die zu dem Vorwurf führten, werden nicht genannt.",
-          "framingNote": "Fokus auf die persönliche politische Verantwortung."
+          "omittedContext": "Keine Angaben zum Inkrafttreten der neuen Gesetze.",
+          "framingNote": "Sachliche Zusammenfassung der gesetzgeberischen Entscheidung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wohnungsmarkt - Bundestag entscheidet über besseren Mieterschutz",
+          "url": "https://www.deutschlandfunk.de/bundestag-entscheidet-ueber-besseren-mieterschutz-100.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundestag berät über Reformpaket für Mieterschutz"
+          ],
+          "omittedContext": "Der Artikel nennt das Ergebnis der Beratung nicht, obwohl das Gesetz bereits verabschiedet wurde.",
+          "framingNote": "Vorausschauende Berichterstattung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Mietrecht: Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
+          "url": "https://www.handelsblatt.com/politik/deutschland/mietrecht-bundestag-schraenkt-ausnahmen-von-der-mietpreisbremse-ein/100278577.html",
+          "publishedAt": "2026-12-17T09:30:07.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
+            "Änderungen betreffen Möbelzuschlag, Kurzzeitverträge und Indexmieten"
+          ],
+          "omittedContext": "Keine Details zur Kritik des Mieterbundes, die im Summary erwähnt wird.",
+          "framingNote": "Fokus auf die Auswirkungen für Mieter."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Andreas Scheuer: Urteil im Prozess gegen Ex-Minister Scheuer erwartet",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/andreas-scheuer-csu-pkw-maut-prozess-urteil-gerhard-schulz",
-          "publishedAt": "2026-12-17T05:48:58.000Z",
+          "title": "Mietrecht: Bundestag verabschiedet Gesetz für verbesserten Mieterschutz",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/mietrecht-reform-bundesregierung-wohnungen-vermietung-indexmietvertrag-gxe",
+          "publishedAt": "2026-12-17T09:28:03.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Berliner Landgericht verkündet Urteil zur Pkw-Maut",
-            "Scheuer soll über Kosten gelogen haben"
+            "Bundestag verabschiedet Gesetz für Mieterschutz",
+            "Kurzzeitmietverträge auf acht Monate begrenzt",
+            "Informationspflicht bei Möblierzuschlag"
           ],
-          "omittedContext": "Die rechtliche Relevanz der Falschaussage vor einem Untersuchungsausschuss wird nicht weiter ausgeführt.",
-          "framingNote": "Sachliche Ankündigung des Urteils."
+          "omittedContext": "Keine Einordnung der politischen Mehrheitsverhältnisse bei der Abstimmung.",
+          "framingNote": "Faktenorientierte Zusammenfassung der Kernpunkte."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Andreas Scheuer: Aufstieg und Fall einer politischen Begabung",
-          "url": "https://www.faz.net/aktuell/politik/inland/andreas-scheuer-aufstieg-und-fall-einer-politischen-begabung-accg-201767188.html",
-          "publishedAt": "2026-12-17T06:06:36.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundestag: Verschärfte Regeln für Indexmietverträge und Kurzzeitmiete",
+          "url": "https://www.zeit.de/news/2026-12/17/verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete",
+          "publishedAt": "2026-12-17T09:24:40.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Andreas Scheuer war Verkehrsminister",
-            "Pkw-Maut als zentraler Punkt seines politischen Falls"
+            "Bundestag verschärft Regeln für Indexmietverträge und Kurzzeitmiete"
           ],
-          "omittedContext": "Der aktuelle Prozess wird nur als Hintergrund für den politischen Werdegang genutzt.",
-          "framingNote": "Biografische Einordnung des politischen Aufstiegs und Falls."
+          "omittedContext": "Keine weiteren Details zum Gesetzestext.",
+          "framingNote": "Kurze Schlagzeile."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundestag: Verschärfte Regeln für Indexmietverträge und Kurzzeitmiete",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete/100278572.html",
+          "publishedAt": "2026-12-17T09:24:40.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Koalition verabschiedet Paket für Mieterschutz",
+            "Regelungen zu Möbelzuschlag, Indexmiete und Kündigung"
+          ],
+          "omittedContext": "Keine Angaben zur Oppositionshaltung.",
+          "framingNote": "Ratgeber-orientierter Stil."
         }
       ]
     },
     {
-      "id": "story_4c858ea1fbbc",
-      "title": "FC Bayern Frauen siegen in der Champions League gegen Barcelona",
-      "summary": "Die Fußballerinnen des FC Bayern München haben in der Champions League einen überraschend deutlichen Sieg gegen den FC Barcelona erzielt. Nach einer frühen 3:0-Führung gewannen die Münchnerinnen die Partie klar. Spielerinnen und Trainer reagierten mit Erstaunen auf die eigene Leistung.",
-      "articleCount": 2,
-      "sourceCount": 2,
+      "id": "story_4dfad4e53912",
+      "title": "Anstieg der Zahl der Pflegebedürftigen in Deutschland",
+      "summary": "Die Zahl der pflegebedürftigen Menschen in Deutschland ist signifikant gestiegen. Aktuelle Daten beziffern die Anzahl auf über 6,4 Millionen Personen. Die Mehrheit der Betroffenen wird dabei im häuslichen Umfeld versorgt.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "centerPercent": 100,
+      "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T06:24:06.000Z",
+      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
       "articles": [
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Champions League: „Wie ein Fiebertraum“: Bayern-Frauen überrennen Barcelona",
-          "url": "https://www.faz.net/aktuell/sport/fussball/champions-league/fc-bayern-muenchen-frauen-besiegen-fc-barcelona-und-sind-mitfavorit-accg-201783490.html",
-          "publishedAt": "2026-12-17T06:24:06.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Soziales - Zahl der Pflegebedürftigen auf mehr als 6,4 Millionen gestiegen",
+          "url": "https://www.deutschlandfunk.de/zahl-der-pflegebeduerftigen-auf-mehr-als-6-4-millionen-gestiegen-100.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "FC Bayern führt nach 18 Minuten mit 3:0",
-            "FC Bayern gewinnt gegen Barcelona"
+            "Zahl der Pflegebedürftigen auf über 6,4 Millionen gestiegen"
           ],
-          "omittedContext": "Die Bedeutung des Sieges für die Tabellensituation in der Gruppe wird nicht erwähnt.",
-          "framingNote": "Sportjournalistische Begeisterung über den unerwarteten Spielverlauf."
+          "omittedContext": "Keine Angaben zum Vergleichszeitraum oder zur Versorgungsform.",
+          "framingNote": "Kurze, neutrale Meldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
+          "publishedAt": "2026-12-17T09:34:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Etwa 6,4 Millionen Pflegebedürftige Ende 2025",
+            "Verdopplung der Zahl seit 2015"
+          ],
+          "omittedContext": "Keine Details zur erwähnten Pflegereform, die die Zahl senken könnte.",
+          "framingNote": "Einordnung der Daten durch historischen Vergleich."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Fußballerinnen so stark wie nie?: Staunender FC Bayern feiert kaum zu glaubenden \"Fiebertraum\"-Sieg",
-          "url": "https://www.n-tv.de/sport/fussball/Staunender-FC-Bayern-feiert-kaum-zu-glaubenden-Fiebertraum-Sieg-id31654357.html",
-          "publishedAt": "2026-12-17T05:45:00.000Z",
+          "title": "Großteil wird zu Hause betreut: Zahl der Pflegebedürftigen steigt auf rund 6,4 Millionen",
+          "url": "https://www.n-tv.de/politik/Zahl-der-Pflegebeduerftigen-steigt-auf-rund-6-4-Millionen-id31654915.html",
+          "publishedAt": "2026-12-17T09:07:43.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "FC Bayern zieht ins Viertelfinale ein",
-            "Sieg gegen Barcelona als 'Fiebertraum' bezeichnet"
+            "Zahl der Pflegebedürftigen auf rund 6,4 Millionen gestiegen",
+            "Neun von zehn Betroffenen werden zu Hause betreut"
           ],
-          "omittedContext": "Die taktischen Gründe für den Erfolg werden nicht analysiert.",
-          "framingNote": "Fokus auf die emotionale Reaktion der Mannschaft."
+          "omittedContext": "Keine Angaben zur Finanzierung der Pflege.",
+          "framingNote": "Fokus auf die Versorgungsstruktur."
+        }
+      ]
+    },
+    {
+      "id": "story_b7f75bf9f55b",
+      "title": "Manuela Schwesig und die SPD-Spitze",
+      "summary": "Die designierte SPD-Vorsitzende Manuela Schwesig hat sich klar zur bestehenden schwarz-roten Koalition unter Bundeskanzler Merz bekannt. Trotz interner und externer Spekulationen über die Stabilität der Regierung betont Schwesig die Verbindlichkeit der Koalitionsvereinbarungen. Die SPD-Gremien haben zudem Hubertus Heil für die Doppelspitze nominiert.",
+      "articleCount": 5,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T09:36:03.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "SPD - Schwesig bekennt sich zur schwarz-roten Koalition",
+          "url": "https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-102.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Manuela Schwesig bekennt sich zur schwarz-roten Koalition",
+            "Bundeskanzler ist Merz"
+          ],
+          "omittedContext": "Keine Erwähnung der internen Parteistimmung.",
+          "framingNote": "Kurze politische Nachricht."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Neue Parteispitze - SPD-Politiker signalisieren Unterstützung für Heil und Schwesig - Union fordert Kompromissbereitschaft",
+          "url": "https://www.deutschlandfunk.de/spd-politiker-signalisieren-unterstuetzung-fuer-heil-und-schwesig-union-fordert-kompromissbereitscha-100.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD-Gremien nominieren Heil und Schwesig für den Vorsitz",
+            "Union fordert Kompromissbereitschaft"
+          ],
+          "omittedContext": "Keine Details zur inhaltlichen Ausrichtung der neuen Doppelspitze.",
+          "framingNote": "Bericht über parteiinterne Personalentscheidungen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Koalitions-Probleme - Wirtschaftsweisen-Vorsitzende warnt vor Scheitern von Schwarz-Rot",
+          "url": "https://www.deutschlandfunk.de/wirtschaftsweisen-vorsitzende-warnt-vor-scheitern-von-schwarz-rot-100.html",
+          "publishedAt": "2026-12-17T09:36:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vorsitzende des Wirtschafts-Sachverständigenrats warnt vor Bruch der Koalition"
+          ],
+          "omittedContext": "Keine Begründung für die Warnung vor dem Koalitionsbruch.",
+          "framingNote": "Warnender Unterton durch Expertenzitat."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Habe Vertrag mit ausgehandelt: Schwesig nennt angeblich geplanten Bruch der Koalition \"absurd\"",
+          "url": "https://www.n-tv.de/politik/Schwesig-nennt-angeblich-geplanten-Bruch-der-Koalition-absurd-id31654909.html",
+          "publishedAt": "2026-12-17T09:18:31.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig nennt geplanten Bruch der Koalition absurd",
+            "Schwesig war an Koalitionsverhandlungen im Bund beteiligt"
+          ],
+          "omittedContext": "Keine Details zu den angeblichen Spannungen zwischen Schwesig und Merz.",
+          "framingNote": "Reaktion auf politische Vorwürfe."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+          "publishedAt": "2026-12-17T09:08:27.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig bekennt sich zur Koalition",
+            "Schwesig kritisiert öffentlich ausgetragene Debatten"
+          ],
+          "omittedContext": "Keine Erwähnung der Rolle von Hubertus Heil.",
+          "framingNote": "Fokus auf Schwesigs Rolle als künftige Parteichefin."
         }
       ]
     }
