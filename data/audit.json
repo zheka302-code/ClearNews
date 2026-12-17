@@ -1,17 +1,38 @@
 {
   "version": 1,
-  "runId": "469bd683-34bf-4ab0-802d-e8a55180b825",
-  "startedAt": "2026-12-17T00:37:31.758Z",
-  "finishedAt": "2026-12-17T00:37:49.032Z",
-  "durationMs": 17274,
-  "status": "success",
+  "runId": "7a76d928-f773-4c88-8da5-3429ba733ca5",
+  "startedAt": "2026-12-17T00:53:17.039Z",
+  "finishedAt": "2026-12-17T00:53:26.154Z",
+  "durationMs": 9115,
+  "status": "failed",
   "model": "gemini-3.5-flash-lite",
-  "feedWritten": true,
+  "feedWritten": false,
   "articleCount": 200,
-  "storyCount": 8,
-  "failedFeeds": [],
-  "warnings": [
-    "215 Artikel wurden wegen des Limits von 200 verworfen."
+  "storyCount": 0,
+  "failedFeeds": [
+    {
+      "sourceId": "dw",
+      "sourceName": "Deutsche Welle",
+      "url": "https://dw.com/de/s/rss",
+      "error": "HTTP 404"
+    },
+    {
+      "sourceId": "correctiv",
+      "sourceName": "correctiv",
+      "url": "https://correctiv.org/wpv2/feed/",
+      "error": "HTTP 404"
+    },
+    {
+      "sourceId": "tagesschau-faktenfinder",
+      "sourceName": "Tagesschau Faktenfinder",
+      "url": "https://www.tagesschau.de/faktenfinder/rss/",
+      "error": "HTTP 404"
+    }
   ],
-  "error": null
+  "warnings": [
+    "214 Artikel wurden wegen des Limits von 200 verworfen.",
+    "3 von 15 Feeds konnten nicht geladen werden.",
+    "Bestehende data/feed.json wurde unverändert gelassen."
+  ],
+  "error": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
 }
