@@ -18,6 +18,39 @@ import { analyzeArticles } from './analyze.ts';
 
 const MODEL = 'gemini-3.5-flash-lite';
 const MAX_GEMINI_ARTICLES = 100;
+const MAX_GEMINI_RETRIES = 3;
+const GEMINI_RETRY_BASE_MS = 1000;
+
+async function withRetryGemini<T>(promise: Promise<T>, operation: string): Promise<T> {
+  let lastError: unknown;
+  for (let attempt = 1; attempt <= MAX_GEMINI_RETRIES; attempt += 1) {
+    try {
+      return await promise;
+    } catch (error) {
+      lastError = error;
+      const errorMessage =
+        error instanceof Error ? error.message : String(error);
+      const isOverload =
+        errorMessage.includes('503') ||
+        errorMessage.includes('UNAVAILABLE') ||
+        errorMessage.includes('overload');
+
+      if (attempt < MAX_GEMINI_RETRIES && isOverload) {
+        const backoffMs = GEMINI_RETRY_BASE_MS * 2 ** (attempt - 1);
+        console.warn(
+          `[run] Versuch ${attempt}/${MAX_GEMINI_RETRIES} fehlgeschlagen für ${operation}.`,
+        );
+        console.warn(
+          `[run] Überlastung erkannt, warte ${backoffMs}ms vor erneutem Versuch...`,
+        );
+        await new Promise((r) => setTimeout(r, backoffMs));
+        continue;
+      }
+      break;
+    }
+  }
+  throw lastError;
+}
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const FEED_PATH = path.join(DATA_DIR, 'feed.json');
@@ -97,12 +130,15 @@ async function main(): Promise<void> {
       );
     }
 
-    const analyzeResult = await analyzeArticles({
-      articles: limitedArticles,
-      sources,
-      apiKey,
-      model: MODEL,
-    });
+    const analyzeResult = await withRetryGemini(
+      analyzeArticles({
+        articles: limitedArticles,
+        sources,
+        apiKey,
+        model: MODEL,
+      }),
+      'Gemini API Analyse',
+    );
 
     if (analyzeResult.stories.length === 0) {
       throw new Error(

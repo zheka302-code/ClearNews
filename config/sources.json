@@ -110,7 +110,7 @@
   {
     "id": "correctiv",
     "name": "correctiv",
-    "rssUrl": "https://correctiv.org/wpv2/feed/",
+    "rssUrl": "https://correctiv.org/feed/",
     "bias": "center_left",
     "biasScore": -1,
     "ownership": "correctiv e.V.",
@@ -128,10 +128,82 @@
   {
     "id": "tagesschau-faktenfinder",
     "name": "Tagesschau Faktenfinder",
-    "rssUrl": "https://www.tagesschau.de/faktenfinder/rss/",
+    "rssUrl": "https://www.tagesschau.de/faktenfinder/feed/",
     "bias": "center",
     "biasScore": 0,
     "ownership": "Norddeutscher Rundfunk (ARD)",
+    "factuality": "high"
+  },
+  {
+    "id": "tagesspiegel",
+    "name": "Tagesspiegel",
+    "rssUrl": "https://www.tagesspiegel.de/rss/",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "Tagesspiegel GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "focus",
+    "name": "Focus",
+    "rssUrl": "https://www.focus.de/rss/",
+    "bias": "center_right",
+    "biasScore": 1,
+    "ownership": "Focus Medien GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "n-tv",
+    "name": "n-tv",
+    "rssUrl": "https://www.n-tv.de/rss",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "n-tv Nachrichrichten GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "rp-online",
+    "name": "RP Online",
+    "rssUrl": "https://www.rp-online.de/rss",
+    "bias": "center_right",
+    "biasScore": 1,
+    "ownership": "Rheinisch-Pfälzische Verlagsdruckerei GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "merkur",
+    "name": "Merkur",
+    "rssUrl": "https://www.merkur.de/rss",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "MediaControl GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "swp",
+    "name": "Südwest Presse",
+    "rssUrl": "https://www.swp.de/rss",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "Südwest Presse GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "westfalen-blatt",
+    "name": "Westfalen-Blatt",
+    "rssUrl": "https://www.westfalen-blatt.de/rss",
+    "bias": "center",
+    "biasScore": 0,
+    "ownership": "Westfalen-Blatt GmbH",
+    "factuality": "high"
+  },
+  {
+    "id": "rnz",
+    "name": "Rhein-Neckar-Zeitung",
+    "rssUrl": "https://www.rnz.de/rss",
+    "bias": "center_left",
+    "biasScore": -1,
+    "ownership": "Rhein-Neckar-Zeitung GmbH",
     "factuality": "high"
   }
 ]

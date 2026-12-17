@@ -18,6 +18,41 @@ import type {
 
 export const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
+const MAX_RETRIES = 3;
+const RETRY_BASE_MS = 1000;
+
+async function withRetry<T>(promise: Promise<T>, operation: string): Promise<T> {
+  let lastError: unknown;
+  for (let attempt = 1; attempt <= MAX_RETRIES; attempt += 1) {
+    try {
+      return await promise;
+    } catch (error) {
+      lastError = error;
+      const errorMessage =
+        error instanceof Error ? error.message : String(error);
+      const isOverload =
+        errorMessage.includes('503') ||
+        errorMessage.includes('UNAVAILABLE') ||
+        errorMessage.includes('overload') ||
+        errorMessage.includes('RESOURCE_EXHAUSTED');
+
+      if (attempt < MAX_RETRIES && isOverload) {
+        const backoffMs = RETRY_BASE_MS * 2 ** (attempt - 1);
+        console.warn(
+          `[analyze] Versuch ${attempt}/${MAX_RETRIES} fehlgeschlagen für ${operation}.`,
+        );
+        console.warn(
+          `[analyze] Überlastung erkannt, warte ${backoffMs}ms vor erneutem Versuch...`,
+        );
+        await new Promise((r) => setTimeout(r, backoffMs));
+        continue;
+      }
+      break;
+    }
+  }
+  throw lastError;
+}
+
 const AI_ARTICLE_ANALYSIS = z.object({
   articleId: z.string().min(1),
   keyFacts: z.array(z.string().min(1)).min(1),
@@ -168,16 +203,19 @@ export async function analyzeArticles(
   const resolvedModel = model?.trim() || DEFAULT_GEMINI_MODEL;
 
   const ai = new GoogleGenAI({ apiKey });
-  const response = await ai.models.generateContent({
-    model: resolvedModel,
-    contents: buildPrompt(articles),
-    config: {
-      systemInstruction: SYSTEM_INSTRUCTION,
-      responseMimeType: 'application/json',
-      temperature: 0.2,
-      maxOutputTokens: 32768,
-    },
-  });
+  const response = await withRetry(
+    ai.models.generateContent({
+      model: resolvedModel,
+      contents: buildPrompt(articles),
+      config: {
+        systemInstruction: SYSTEM_INSTRUCTION,
+        responseMimeType: 'application/json',
+        temperature: 0.2,
+        maxOutputTokens: 32768,
+      },
+    }),
+    'Gemini API Aufruf',
+  );
 
   const text = response.text;
   if (!text || text.trim().length === 0) {
