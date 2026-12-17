@@ -16,7 +16,7 @@ import type {
 import { fetchAllFeeds, loadSources } from './fetch-rss.ts';
 import { analyzeArticles } from './analyze.ts';
 
-const MODEL = 'gemini-2.5-flash';
+const MODEL = 'gemini-3.5-flash-lite';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const FEED_PATH = path.join(DATA_DIR, 'feed.json');
