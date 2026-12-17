@@ -1,15 +1,18 @@
 {
   "version": 1,
-  "runId": "sample-2026-12-17T08-00-00Z",
-  "startedAt": "2026-12-17T07:58:00.000Z",
-  "finishedAt": "2026-12-17T08:00:00.000Z",
-  "durationMs": 120000,
-  "status": "success",
+  "runId": "0db777c8-16ea-4b99-8845-24f5fae76aa2",
+  "startedAt": "2026-12-17T00:02:25.709Z",
+  "finishedAt": "2026-12-17T00:02:27.995Z",
+  "durationMs": 2286,
+  "status": "failed",
   "model": "gemini-2.5-flash",
-  "feedWritten": true,
-  "articleCount": 14,
-  "storyCount": 3,
+  "feedWritten": false,
+  "articleCount": 200,
+  "storyCount": 0,
   "failedFeeds": [],
-  "warnings": [],
-  "error": null
+  "warnings": [
+    "215 Artikel wurden wegen des Limits von 200 verworfen.",
+    "Bestehende data/feed.json wurde unverändert gelassen."
+  ],
+  "error": "{\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}"
 }
