@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "runId": "7a76d928-f773-4c88-8da5-3429ba733ca5",
-  "startedAt": "2026-12-17T00:53:17.039Z",
-  "finishedAt": "2026-12-17T00:53:26.154Z",
-  "durationMs": 9115,
-  "status": "failed",
-  "model": "gemini-3.5-flash-lite",
-  "feedWritten": false,
+  "runId": "46915995-0cc0-4416-9ea5-dcfaea9088cd",
+  "startedAt": "2026-12-17T01:13:54.952Z",
+  "finishedAt": "2026-12-17T01:14:28.284Z",
+  "durationMs": 33332,
+  "status": "partial",
+  "model": "gemini-3.1-flash-lite",
+  "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 0,
+  "storyCount": 8,
   "failedFeeds": [
     {
       "sourceId": "dw",
@@ -17,22 +17,51 @@
       "error": "HTTP 404"
     },
     {
-      "sourceId": "correctiv",
-      "sourceName": "correctiv",
-      "url": "https://correctiv.org/wpv2/feed/",
+      "sourceId": "tagesschau-faktenfinder",
+      "sourceName": "Tagesschau Faktenfinder",
+      "url": "https://www.tagesschau.de/faktenfinder/feed/",
       "error": "HTTP 404"
     },
     {
-      "sourceId": "tagesschau-faktenfinder",
-      "sourceName": "Tagesschau Faktenfinder",
-      "url": "https://www.tagesschau.de/faktenfinder/rss/",
+      "sourceId": "tagesspiegel",
+      "sourceName": "Tagesspiegel",
+      "url": "https://www.tagesspiegel.de/rss/",
+      "error": "HTTP 404"
+    },
+    {
+      "sourceId": "rp-online",
+      "sourceName": "RP Online",
+      "url": "https://www.rp-online.de/rss",
+      "error": "HTTP 403"
+    },
+    {
+      "sourceId": "merkur",
+      "sourceName": "Merkur",
+      "url": "https://www.merkur.de/rss",
+      "error": "HTTP 404"
+    },
+    {
+      "sourceId": "swp",
+      "sourceName": "Südwest Presse",
+      "url": "https://www.swp.de/rss",
+      "error": "HTTP 404"
+    },
+    {
+      "sourceId": "westfalen-blatt",
+      "sourceName": "Westfalen-Blatt",
+      "url": "https://www.westfalen-blatt.de/rss",
+      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: N"
+    },
+    {
+      "sourceId": "rnz",
+      "sourceName": "Rhein-Neckar-Zeitung",
+      "url": "https://www.rnz.de/rss",
       "error": "HTTP 404"
     }
   ],
   "warnings": [
-    "214 Artikel wurden wegen des Limits von 200 verworfen.",
-    "3 von 15 Feeds konnten nicht geladen werden.",
-    "Bestehende data/feed.json wurde unverändert gelassen."
+    "591 Artikel wurden wegen des Limits von 200 verworfen.",
+    "8 von 23 Feeds konnten nicht geladen werden."
   ],
-  "error": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  "error": null
 }

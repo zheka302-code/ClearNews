@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T00:37:49.031Z",
+  "generatedAt": "2026-12-17T01:14:28.280Z",
   "storyCount": 8,
   "stories": [
     {
-      "id": "story_20f878c2a774",
-      "title": "Pablo Hernández de Cos wird neuer Präsident der Europäischen Zentralbank",
-      "summary": "Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank ernannt. Er tritt im Februar die Nachfolge von Christine Lagarde an, die zum Weltwirtschaftsforum nach Davos wechselt. Der 55-Jährige übernimmt das Amt inmitten hoher Inflation und gilt in der Geldpolitik als Vertreter eines eher lockeren Ansatzes.",
+      "id": "story_20085cd91a44",
+      "title": "Ernennung von Pablo Hernández de Cos zum EZB-Präsidenten",
+      "summary": "Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos offiziell zum neuen Präsidenten der Europäischen Zentralbank ernannt. Er tritt die Nachfolge von Christine Lagarde an, die zum Weltwirtschaftsforum wechselt. Die Amtszeit des 55-Jährigen beginnt im Februar.",
       "articleCount": 9,
-      "sourceCount": 8,
-      "leftPercent": 22,
+      "sourceCount": 7,
+      "leftPercent": 11,
       "centerPercent": 33,
-      "rightPercent": 45,
+      "rightPercent": 56,
       "blindspotType": "none",
       "latestPublishedAt": "2026-12-16T23:54:36.000Z",
       "articles": [
@@ -27,10 +27,10 @@
           "factuality": "high",
           "keyFacts": [
             "Pablo Hernández de Cos wird neuer EZB-Präsident",
-            "Deutscher Brunnermeier wird Chefökonom"
+            "Er ist Spanier"
           ],
-          "omittedContext": "Es fehlen Details über den genauen Zeitplan und die formellen Zustimmungsprozesse im EU-Parlament.",
-          "framingNote": "Der Artikel berichtet sachlich und knapp über die Neubesetzung der Spitzenposten."
+          "omittedContext": "Der Artikel nennt keine Details zum Amtsantritt oder zum Vorgänger.",
+          "framingNote": "Kurze, sachliche Meldung."
         },
         {
           "sourceId": "tagesschau",
@@ -43,80 +43,29 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "EU-Gipfel hat Pablo Hernández de Cos zum neuen EZB-Chef ernannt",
-            "Er ist der Nachfolger von Christine Lagarde",
-            "Der Spanier ist 55 Jahre alt"
+            "EU-Gipfel hat Hernández de Cos ernannt",
+            "Er ist 55 Jahre alt",
+            "Nachfolger von Christine Lagarde"
           ],
-          "omittedContext": "Hintergründe zu den politischen Verhandlungen im Vorfeld der Entscheidung werden nicht beleuchtet.",
-          "framingNote": "Der öffentlich-rechtliche Sender berichtet standardisiert und informativ über das offizielle Ergebnis des EU-Gipfels."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Nachfolge von Lagarde: Spanier Hernández de Cos wird neuer EZB-Präsident",
-          "url": "https://www.faz.net/aktuell/finanzen/hernandez-de-cos-wird-neuer-ezb-praesident-201783047.html",
-          "publishedAt": "2026-12-16T22:48:59.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "EU-Staats- und Regierungschefs ernannten Pablo Hernández de Cos zum EZB-Präsidenten",
-            "Die offizielle Billigung erfolgte am späten Mittwochabend"
-          ],
-          "omittedContext": "Auswirkungen seiner künftigen Geldpolitik auf die Märkte werden kaum vertieft.",
-          "framingNote": "Die FAZ informiert kompakt und sachlich über die Top-Personalie."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Euro in guten Händen“ – Hernández de Cos wird neuer EZB-Präsident",
-          "url": "https://www.welt.de/wirtschaft/article6b2310fd2f70ce7336a30a99/europaeische-zentralbank-euro-in-guten-haenden-hernandez-de-cos-wird-neuer-ezb-praesident.html",
-          "publishedAt": "2026-12-16T22:45:16.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Hernández de Cos startet im Februar seine achtjährige Amtszeit",
-            "Er wurde von Kanzler Merz und weiteren EU-Staatschefs nominiert"
-          ],
-          "omittedContext": "Die genauen wirtschaftspolitischen Herausforderungen im Detail bleiben unterbelichtet.",
-          "framingNote": "WELT rahmt die Personalie positiv und hebt die Unterstützung durch deutsche und europäische Spitzenpolitiker hervor."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Spanier Hernández de Cos zum künftigen EZB-Chef ernannt",
-          "url": "https://www.zdfheute.de/politik/ausland/pablo-hernandez-de-cos-praesident-europaeische-zentralbank-ezb-100.html",
-          "publishedAt": "2026-12-16T22:24:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Pablo Hernández de Cos zum künftigen EZB-Chef ernannt",
-            "Rantspräsident António Costa gratulierte auf X"
-          ],
-          "omittedContext": "Die konkreten Gegenkandidaten oder der genaue Abstimmungsverlauf werden nicht genannt.",
-          "framingNote": "ZDFheute fasst die wichtigsten Fakten kurz und präzise zusammen."
+          "omittedContext": "Keine Informationen zu seiner geldpolitischen Ausrichtung.",
+          "framingNote": "Neutraler Nachrichtenbericht."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "EZB: Spanier Hernández de Cos wird neuer EZB-Präsident",
-          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html",
-          "publishedAt": "2026-12-16T22:20:30.000Z",
+          "title": "Hohe Inflation im Euroraum: Pablo Hernández de Cos übernimmt die EZB in schwieriger Zeit",
+          "url": "https://www.handelsblatt.com/politik/deutschland/hohe-inflation-im-euroraum-pablo-hernandez-de-cos-uebernimmt-die-ezb-in-schwieriger-zeit/100278448.html",
+          "publishedAt": "2026-12-16T23:30:06.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "De Cos übernimmt im Februar nahtlos von Christine Lagarde",
-            "Er gilt als Vertreter einer eher lockereren Geldpolitik"
+            "Erstmals stellt Spanien den EZB-Präsidenten",
+            "Amtsantritt inmitten hoher Inflation"
           ],
-          "omittedContext": "Die genauen Mechanismen von Lagardes Wechsel nach Davos werden nicht weiter erläutert.",
-          "framingNote": "Das Handelsblatt ordnet den künftigen EZB-Chef wirtschaftspolitisch ein."
+          "omittedContext": "Keine explizite Erwähnung des genauen Startdatums.",
+          "framingNote": "Analytisch orientiert, beleuchtet die wirtschaftliche Ausgangslage."
         },
         {
           "sourceId": "zeit",
@@ -129,11 +78,27 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Pablo Hernández de Cos löst Christine Lagarde als EZB-Präsident ab",
-            "António Costa gratulierte dem Spanier auf X"
+            "Pablo Hernández de Cos löst Christine Lagarde ab",
+            "Ratspräsident António Costa gratulierte"
           ],
-          "omittedContext": "Die breiteren wirtschaftlichen Rahmenbedingungen des Euroraums werden nur minimal erwähnt.",
-          "framingNote": "ZEIT Online beschränkt sich auf die Vermeldung der offiziellen Ernennung."
+          "omittedContext": "Keine Informationen zu seinem beruflichen Hintergrund.",
+          "framingNote": "Sachliche Zusammenfassung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Spanier Hernández de Cos zum künftigen EZB-Chef ernannt",
+          "url": "https://www.focus.de/finanzen/spanier-hernandez-de-cos-zum-kuenftigen-ezb-chef-ernannt_a4945fbc-bd76-4020-87f6-e839e6bebd4c.html",
+          "publishedAt": "2026-12-16T22:01:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Pablo Hernández de Cos wird neuer EZB-Präsident"
+          ],
+          "omittedContext": "Sehr knappe Meldung ohne Kontext zu Lagarde oder dem EU-Gipfel.",
+          "framingNote": "Kurzmeldung."
         },
         {
           "sourceId": "handelsblatt",
@@ -146,506 +111,189 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Pablo Hernández de Cos ist der erste spanische EZB-Präsident",
-            "Er ist der Nachfolger von Christine Lagarde"
+            "Erster spanischer EZB-Präsident",
+            "Nachfolger von Christine Lagarde"
           ],
-          "omittedContext": "Wie die übrigen Mitgliedstaaten auf die Nominierung reagierten, wird nicht im Detail ausgeführt.",
-          "framingNote": "Das Handelsblatt betont die historische Dimension als erster spanischer EZB-Chef."
-        },
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Zukünftiger EZB-Chef Hernández de Cos: Herr über den Euro",
-          "url": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
-          "publishedAt": "2026-12-16T17:20:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Pablo Hernández de Cos übernimmt die Führung der Europäischen Zentralbank",
-            "Er verfolgt einen anderen Ansatz als seine Vorgängerin"
-          ],
-          "omittedContext": "Welche konkreten Konsequenzen sein Ansatz für Sparer oder Kreditnehmer haben könnte, fehlt.",
-          "framingNote": "Die taz analysiert den Führungswechsel kritisch-analytisch."
-        }
-      ]
-    },
-    {
-      "id": "story_6ff34a6d63bf",
-      "title": "EU und Indien unterzeichnen historisches Freihandelsabkommen",
-      "summary": "Nach rund zwei Jahrzehnten Verhandlungen haben die Europäische Union und Indien ein umfassendes Handelsabkommen unterzeichnet. Damit wird eine neue Freihandelszone geschaffen, die rund zwei Milliarden Menschen umfasst. Ziel des Abkommens ist es unter anderem, Zölle abzubauen und den Handel mit Waren und Dienstleistungen deutlich zu erleichtern.",
-      "articleCount": 5,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 40,
-      "rightPercent": 60,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach rund 20 Jahren - EU unterzeichnet Handelsabkommen mit Indien - die Kernpunkte",
-          "url": "https://www.deutschlandfunk.de/eu-unterzeichnet-handelsabkommen-mit-indien-die-kernpunkte-102.html",
-          "publishedAt": "2026-12-16T23:54:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU und Indien unterzeichnen Handelsabkommen nach rund 20 Jahren",
-            "Schafft Freihandelszone für etwa zwei Milliarden Menschen",
-            "Regelt den Handel mit Waren und Dienstleistungen"
-          ],
-          "omittedContext": "Kritische Stimmen von Umwelt- oder Menschenrechtsorganisationen werden in dieser Meldung nicht erwähnt.",
-          "framingNote": "Der Deutschlandfunk präsentiert die Nachricht als wirtschaftlichen Meilenstein."
+          "omittedContext": "Keine Details zur geldpolitischen Haltung.",
+          "framingNote": "Fokus auf die historische Bedeutung der Personalie."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Handel: EU und Indien besiegeln die „Mutter aller Abkommen“",
-          "url": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
-          "publishedAt": "2026-12-16T17:53:35.000Z",
+          "title": "EZB: Spanier Hernández de Cos wird neuer EZB-Präsident",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html",
+          "publishedAt": "2026-12-16T22:20:30.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Europas Exporteure sollen bis zu vier Milliarden Euro jährlich an Zöllen sparen",
-            "Drei deutsche Schlüsselbranchen profitieren besonders"
+            "Amtsantritt im Februar",
+            "Lagarde wechselt zum Weltwirtschaftsforum",
+            "De Cos gilt als Vertreter lockerer Geldpolitik"
           ],
-          "omittedContext": "Mögliche negative Auswirkungen auf bestimmte Wirtschaftszweige in Europa oder Indien bleiben unerwähnt.",
-          "framingNote": "Das Handelsblatt fokussiert stark auf die finanziellen Vorteile für europäische und deutsche Unternehmen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Freihandel: Freihandelsabkommen zwischen EU und Indien unterzeichnet",
-          "url": "https://www.handelsblatt.com/politik/deutschland/freihandel-freihandelsabkommen-zwischen-eu-und-indien-unterzeichnet/100278379.html",
-          "publishedAt": "2026-12-16T16:14:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Freihandelsabkommen zwischen EU und Indien unterzeichnet",
-            "Das Abkommen bietet Chancen für die Auto- und Pharmaindustrie"
-          ],
-          "omittedContext": "Die Ratifizierungsrisiken in den nationalen Parlamenten werden nicht vertieft.",
-          "framingNote": "Das Handelsblatt hebt die industriellen Exportchancen hervor."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-          "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-          "publishedAt": "2026-12-16T16:07:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU und Indien haben das Freihandelsabkommen nach langer Vorbereitungszeit unterzeichnet",
-            "Die Verhandlungen dauerten jahrelang"
-          ],
-          "omittedContext": "Die genauen Ausnahmen und Schutzklauseln für sensible Branchen werden nicht genannt.",
-          "framingNote": "Die Tagesschau liefert einen sachlichen Überblick über die Historie und Kerninhalte des Abkommens."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Today: Drei Indien-Deals in einer Woche: Was das Land für den Westen so attraktiv macht",
-          "url": "https://www.handelsblatt.com/audio/today/today-drei-indien-deals-in-einer-woche-was-das-land-fuer-den-westen-so-attraktiv-macht/100278407.html",
-          "publishedAt": "2026-12-16T16:43:23.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Indien hat Handelsabkommen mit der EU, den USA und Kanada auf den Weg gebracht",
-            "Das Land positioniert sich als China-Alternative"
-          ],
-          "omittedContext": "Geopolitische Risiken oder innenpolitische Bedingungen in Indien werden nicht näher beleuchtet.",
-          "framingNote": "Das Handelsblatt rahmt Indien als strategischen Gewinner im globalen Handelsgefüge."
-        }
-      ]
-    },
-    {
-      "id": "story_e71d1f593f61",
-      "title": "Manuela Schwesig und Hubertus Heil kandidieren als SPD-Doppelspitze",
-      "summary": "Der SPD-Vorstand und das Präsidium haben sich einstimmig für eine neue Parteispitze ausgesprochen. Demnach sollen Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig und der frühere Bundesarbeitsminister Hubertus Heil die Partei künftig gemeinsam führen. Über die Personalie soll auf einem Bundesparteitag im Januar entschieden werden.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 20,
-      "centerPercent": 60,
-      "rightPercent": 20,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
-          "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
-          "publishedAt": "2026-12-16T23:54:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hubertus Heil und Manuela Schwesig wollen die SPD gemeinsam führen",
-            "Schwesig gab die Kandidatur am Abend bekannt",
-            "Vorbereitende Vorstellung in Präsidium und Vorstand erfolgte am selben Tag"
-          ],
-          "omittedContext": "Die Hintergründe des vorherigen parteiinternen Findungsprozesses oder Gegenkandidaten werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk berichtet nüchtern und sachlich über die offizielle Bekanntgabe."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-          "publishedAt": "2026-12-16T21:37:14.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Präsidium und Vorstand nominierten Schwesig und Heil einstimmig",
-            "Entscheidung fällt auf Bundesparteitag Mitte Januar"
-          ],
-          "omittedContext": "Mögliche parteiinterne Widerstände oder Kritik an der Nominierung werden ausgespart.",
-          "framingNote": "Die Tagesschau informiert formal und verlässlich über den Beschluss der SPD-Gremien."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Neue Genossen-Führung: SPD-Präsidium nominiert Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig",
-          "url": "https://www.handelsblatt.com/politik/deutschland/spd-praesidium-nominiert-hubertus-heil-als-co-vorsitzenden-neben-schwesig/100273065.html",
-          "publishedAt": "2026-12-16T20:48:36.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hubertus Heil wird als Co-Vorsitzender neben Manuela Schwesig nominiert",
-            "Wahl durch den Parteitag im Januar geplant"
-          ],
-          "omittedContext": "Die genauen Machtstrukturen und Erwartungen an das neue Duo werden nur angerissen.",
-          "framingNote": "Das Handelsblatt beleuchtet die Personalie mit Fokus auf die strategische Neuausrichtung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "SPD: Machtkampf um Hubertus Heil als Co-Parteichef belastet Partei",
-          "url": "https://www.spiegel.de/politik/spd-machtkampf-um-hubertus-heil-als-co-parteichef-belastet-partei-a-082530cf-676d-480e-b3dd-d6d91051a62f",
-          "publishedAt": "2026-12-16T19:30:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD-Gremien schlagen Heil und Schwesig einstimmig vor",
-            "Dem Vorschlag ging ein interner Machtkampf voraus"
-          ],
-          "omittedContext": "Die genauen Details und Akteure des vorausgegangenen Machtkampfs werden nicht detailliert benannt.",
-          "framingNote": "Der Spiegel fokussiert stark auf die Konflikte und Belastungen für die Partei im Vorfeld."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-          "publishedAt": "2026-12-16T16:31:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hubertus Heil soll neben Manuela Schwesig an die Parteispitze rücken",
-            "Heil ist seit 1988 SPD-Mitglied und war zuvor Generalsekretär"
-          ],
-          "omittedContext": "Die programmatischen Inhalte, für die das künftige Duo stehen will, fehlen weitgehend.",
-          "framingNote": "Die Tagesschau zeichnet ein persönliches Porträt von Hubertus Heil und seiner politischen Laufbahn."
-        }
-      ]
-    },
-    {
-      "id": "story_8e70153b8a01",
-      "title": "Israelisches Militär trifft irrtümlich UN-Einrichtung in Syrien mit Toten",
-      "summary": "Bei einem israelischen Artillerieangriff im Süden Syriens ist nach UNO-Angaben eine UN-Einrichtung getroffen worden. Mindestens vier nepalesische Blauhelmsoldaten kamen dabei ums Leben, weitere wurden verletzt. Das israelische Militär sprach von einem unbeabsichtigten Treffer und kündigte eine Untersuchung an, während Syrien von einem Völkerrechtsbruch spricht.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Syrien - Vier Blauhelmsoldaten bei israelischem Beschuss getötet",
-          "url": "https://www.deutschlandfunk.de/vier-blauhelmsoldaten-bei-israelischem-beschuss-getoetet-100.html",
-          "publishedAt": "2026-12-16T23:54:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vier nepalesische Blauhelmsoldaten bei israelischem Artillerieangriff in Südsyrien getötet",
-            "Angaben basieren auf jüngsten UNO-Meldungen"
-          ],
-          "omittedContext": "Die politischen Reaktionen anderer Staaten auf den Vorfall werden nicht erwähnt.",
-          "framingNote": "Der Deutschlandfunk meldet den Vorfall kurz und direkt basierend auf UN-Angaben."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "UN-Soldaten bei israelischem Beschuss getötet",
-          "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-          "publishedAt": "2026-12-16T23:08:28.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vier UN-Soldaten bei israelischem Beschuss in Syrien getötet",
-            "Israelische Armee sprach von unbeabsichtigtem Treffer und kündigt Untersuchung an",
-            "Syrien wirft Israel Völkerrechtsbruch vor"
-          ],
-          "omittedContext": "Die genauen Koordinaten oder die militärische Lage vor Ort werden nicht detailliert erläutert.",
-          "framingNote": "Die Tagesschau berichtet ausgewogen unter Einbezug der Positionen beider Konfliktparteien."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Israels Militär tötet offenbar versehentlich vier Uno-Soldaten",
-          "url": "https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-vier-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22",
-          "publishedAt": "2026-12-16T21:00:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Artilleriegeschoss traf Uno-Einrichtung im Südwesten Syriens",
-            "Es gibt mehrere Tote und Verletzte",
-            "Regierungschef Eisenkot kündigte Untersuchung an"
-          ],
-          "omittedContext": "Es fehlen Informationen über den Zustand der verletzten Soldaten.",
-          "framingNote": "Der Spiegel hebt die Rolle des neuen israelischen Premiers hervor, der eine Untersuchung ankündigte."
+          "omittedContext": "Keine Erwähnung der EU-Gipfel-Entscheidung im Detail.",
+          "framingNote": "Wirtschaftsjournalistischer Fokus."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "Israel trifft eine Uno-Einrichtung in Syrien – vier Blauhelmsoldaten getötet",
-          "url": "https://www.nzz.ch/international/israel-versehentlich-uno-einrichtung-in-syrien-getroffen-ld.10094511",
-          "publishedAt": "2026-12-16T20:48:35.000Z",
+          "title": "MELDUNGEN WIRTSCHAFT - Nun ist es offiziell: Spanier Hernández de Cos wird neuer EZB-Präsident",
+          "url": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+          "publishedAt": "2026-12-16T22:32:41.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Uno-Mission auf den Golanhöhen überwacht Zone zwischen Israel und Syrien",
-            "Einrichtung wurde Ziel israelischen Feuers",
-            "Vier Blauhelmsoldaten getötet"
+            "Pablo Hernández de Cos wird neuer EZB-Präsident"
           ],
-          "omittedContext": "Die strategische Bedeutung des genauen Angriffsgebiets wird nicht vertieft.",
-          "framingNote": "Die NZZ beschreibt den Vorfall sachlich mit Fokus auf den Rahmen der Golanhöhen-Mission."
-        }
-      ]
-    },
-    {
-      "id": "story_421c05d21ec3",
-      "title": "Sachsen-Anhalt: Landtag beschließt Kündigung der Medienstaatsverträge",
-      "summary": "Der Landtag von Sachsen-Anhalt hat mit den Stimmen von AfD und BSW grünes Licht für die Kündigung der Rundfunkstaatsverträge gegeben. Der Schritt ruft breite Kritik hervor, unter anderem von Intendanten und Politikern anderer Parteien, die eine Schwächung oder Zerschlagung des öffentlich-rechtlichen Rundfunks befürchten. Befürworter hingegen fordern einen grundlegenden Umbau des bisherigen Systems.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
-          "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
-          "publishedAt": "2026-12-16T23:54:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sachsen-Anhalt plant Kündigung der Medienstaatsverträge",
-            "MDR-Intendant wirft AfD Zerschlagung des ÖRR vor",
-            "Kulturstaatsminister Weimer kritisiert den Schritt als falsch"
-          ],
-          "omittedContext": "Die genauen juristischen Schritte und Fristen für den Ausstieg werden nicht im Detail erklärt.",
-          "framingNote": "Der Deutschlandfunk stellt die scharfe Kritik von Politik und Intendanten an den Plänen in den Vordergrund."
+          "omittedContext": "Keine weiteren Details.",
+          "framingNote": "Kurze Wirtschaftsmeldung."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Medienstaatsverträge: \"Es gibt keinen Ausstieg ohne Einstieg\"",
-          "url": "https://www.zdfheute.de/politik/deutschland/medienstaatsvertraege-afd-sachsen-anhalt-gersdorf-100.html",
-          "publishedAt": "2026-12-16T20:40:00.000Z",
+          "title": "Spanier Hernández de Cos zum künftigen EZB-Chef ernannt",
+          "url": "https://www.zdfheute.de/politik/ausland/pablo-hernandez-de-cos-praesident-europaeische-zentralbank-ezb-100.html",
+          "publishedAt": "2026-12-16T22:24:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Landtag in Sachsen-Anhalt hat Kündigung der Rundfunkstaatsverträge beschlossen",
-            "Medienrechtler weist auf rechtliche Grenzen hin (\"Kein Ausstieg ohne Einstieg\")"
+            "Ernennung durch EU-Staats- und Regierungschefs",
+            "Gratulation durch António Costa"
           ],
-          "omittedContext": "Die konkreten politischen Motive der Antragsteller werden nicht vertieft.",
-          "framingNote": "ZDFheute beleuchtet das Thema unter Einbezug rechtlicher Experteneinschätzungen."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Medienverträge: Sachsen-Anhalt stellt Weichen für Kündigung",
-          "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html",
-          "publishedAt": "2026-12-16T16:08:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "AfD und BSW stimmten für Antrag zur Kündigung der Medienstaatsverträge",
-            "Sachsen-Anhalt stellt damit die Weichen für den Ausstieg"
-          ],
-          "omittedContext": "Die finanziellen Konsequenzen für den Rundfunkbeitrag oder andere Bundesländer fehlen.",
-          "framingNote": "ZDFheute berichtet sachlich über den parlamentarischen Beschluss."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Staatsverträge: Einen echten Plan für den ÖRR hat die AfD in Sachsen-Anhalt nicht",
-          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/einen-echten-plan-fuer-den-oerr-haben-afd-und-bsw-nicht-201782543.html",
-          "publishedAt": "2026-12-16T17:08:05.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kündigung der Rundfunkstaatsverträge mit Stimmen von AfD und BSW beschlossen",
-            "Kritik an unklaren Reformplänen der Initiatoren"
-          ],
-          "omittedContext": "Wie ein alternativer „Grundfunk“ konkret ausgestaltet werden soll, bleibt unklar.",
-          "framingNote": "Die FAZ kritisiert indirekt die Substanzlosigkeit der Reformpläne von AfD und BSW."
+          "omittedContext": "Keine Informationen zu seiner Person oder politischen Ausrichtung.",
+          "framingNote": "Neutraler Bericht."
         }
       ]
     },
     {
-      "id": "story_42a47d70c612",
-      "title": "Sachsen-Anhalt: Aufregung um drohendes Aus für Frauenhäuser und Finanzierungszusage",
-      "summary": "Die von einer Haushaltssperre in Sachsen-Anhalt bedrohten Frauenhäuser und Beratungsstellen haben bundesweit für Entsetzen und politische Debatten gesorgt. Kritiker warfen der Landesregierung vor, den Schutz gewaltbetroffener Frauen infrage zu stellen. Nach massiver Kritik ruderte Ministerpräsident Ulrich Siegmund zurück und sicherte die Finanzierung der Einrichtungen zu.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 60,
-      "centerPercent": 20,
-      "rightPercent": 20,
+      "id": "story_1b476cdab945",
+      "title": "Ukraine-Krieg: Selenskyj kritisiert Donald Trump",
+      "summary": "Der ukrainische Präsident Wolodymyr Selenskyj hat US-Präsident Donald Trump vorgeworfen, im Ukraine-Krieg Partei für Russland zu ergreifen. Hintergrund sind Trumps Äußerungen, in denen er Selenskyj den Willen zum Frieden abgesprochen hatte. Die diplomatischen Spannungen zwischen Kiew und Washington nehmen damit weiter zu.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 33,
+      "centerPercent": 17,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
+      "latestPublishedAt": "2026-12-17T00:55:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Neue AfD-Regierung - Aufregung um drohendes Aus für Frauenhäuser in Sachsen-Anhalt",
-          "url": "https://www.deutschlandfunk.de/aufregung-um-drohendes-aus-fuer-frauenhaeuser-in-sachsen-anhalt-102.html",
-          "publishedAt": "2026-12-16T23:54:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "CDU-Parteivize Breher bezeichnet mögliches Aus für Frauenhäuser in Sachsen-Anhalt als inakzeptabel"
-          ],
-          "omittedContext": "Die exakten Haushaltszahlen und Ursachen der Haushaltssperre werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk berichtet knapp über die Kritik aus den eigenen Reihen der Union."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Frauenhäuser in Sachsen-Anhalt: Siegmund sichert Frauenhäusern nach Kritik weitere Finanzierung zu",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/frauenhaeuser-sachsen-anhalt-afd-ulrich-siegmund-finanzierung-haushaltssperre",
-          "publishedAt": "2026-12-16T23:03:53.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ulrich Siegmund sichert Frauenhäusern nach Kritik weitere Finanzierung zu",
-            "Zuvor hatten angekündigte Kürzungen Entsetzen ausgelöst"
-          ],
-          "omittedContext": "Die Hintergründe der ursprünglichen Kürzungspläne werden nicht beleuchtet.",
-          "framingNote": "ZEIT Online dokumentiert die Kehrtwende des Ministerpräsidenten nach öffentlichem Druck."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Wir stehen selbstverständlich zu Frauenhäusern“, verspricht Siegmund – und beklagt „Hysterie“",
-          "url": "https://www.welt.de/politik/article6b22fe0013d9c2a4b2c3e9b5/sachsen-anhalt-wir-stehen-selbstverstaendlich-zu-frauenhaeusern-verspricht-siegmund-und-beklagt-hysterie.html",
-          "publishedAt": "2026-12-16T21:21:56.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Ulrich Siegmund verspricht Finanzierung der Frauenhäuser",
-            "Er bezeichnet die Kritik zuvor als „Hysterie“ und „Panikmache“"
-          ],
-          "omittedContext": "Die langfristige rechtliche Absicherung der Gelder bleibt unklar.",
-          "framingNote": "WELT zitiert Siegmund direkt und rahmt die Kritik teilweise als überzogen ein."
-        },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Sachsen-Anhalt: Stehen die Frauenhäuser wegen der Haushaltssperre vor dem Aus?",
-          "url": "https://www.spiegel.de/panorama/sachsen-anhalt-stehen-die-frauenhaeuser-wegen-der-haushaltssperre-vor-dem-aus-a-3b4e89aa-db44-47d3-908b-9fd47feb519e",
-          "publishedAt": "2026-12-16T18:28:00.000Z",
+          "title": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
+          "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0",
+          "publishedAt": "2026-12-17T00:55:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "19 Frauenhäuser in Sachsen-Anhalt waren zum neuen Jahr gefährdet",
-            "AfD-Sozialminister stellt Finanzierung in Aussicht"
+            "Selenskyj wirft Trump Parteinahme für Russland vor",
+            "Trump sprach der Ukraine den Willen zum Frieden ab"
           ],
-          "omittedContext": "Wie die Mittel trotz der allgemeinen Haushaltssperre fließen sollen, wird nicht im Detail erklärt.",
-          "framingNote": "Der Spiegel beschreibt die Verunsicherung vor Ort und die darauffolgende Reaktion der Regierung."
+          "omittedContext": "Keine Erwähnung der G20-Kontext-Details.",
+          "framingNote": "Fokus auf die persönliche Konfrontation zwischen den Staatschefs."
         },
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Haushaltssperre der AfD-Landesregierung: Frauenhäuser in Sachsen-Anhalt auf der Kippe",
-          "url": "https://taz.de/Haushaltssperre-der-AfD-Landesregierung/!6239015/",
-          "publishedAt": "2026-12-16T18:42:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
+          "url": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
+          "publishedAt": "2026-12-16T23:54:36.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Haushaltssperre der AfD-Landesregierung in Sachsen-Anhalt bedroht Frauenhäuser",
-            "Die AfD hielt sich zunächst bedeckt"
+            "Selenskyj: Trump steht auf Russlands Seite"
           ],
-          "omittedContext": "Die konkrete Höhe der fehlenden Mittel wird nicht beziffert.",
-          "framingNote": "Die taz kritisiert den Umgang der Landesregierung mit zivilgesellschaftlichen Strukturen scharf."
+          "omittedContext": "Keine Hintergründe zu den Aussagen Trumps.",
+          "framingNote": "Kurze Nachrichtenzusammenfassung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Selenskyj wirft Trump Parteinahme zugunsten Russlands vor",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-16T23:31:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Selenskyj wirft Trump Parteinahme für Putin vor",
+            "Rumänien schoss verdächtiges Objekt ab"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Äußerungen Trumps.",
+          "framingNote": "Nachrichten-Ticker-Stil."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor",
+          "url": "https://www.welt.de/politik/ausland/article6b2310d32f70ce7336a30a91/ukraine-krieg-steht-auf-russlands-seite-selenskyj-wirft-trump-gefaehrliche-naehe-zu-putin-vor.html",
+          "publishedAt": "2026-12-16T23:03:03.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump nannte Putin einen Freund",
+            "Selenskyj wirft Trump Nähe zu Putin vor"
+          ],
+          "omittedContext": "Keine Erwähnung der Friedensvorwürfe Trumps.",
+          "framingNote": "Zuspitzende Formulierung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Selenski bezichtigt Trump der Parteinahme für Russland +++ Mehrere Tote nach russischem Angriff in Charkiw",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-selenski-bezichtigt-trump-der-parteinahme-fuer-russland-mehrere-tote-nach-russischem-angriff-in-charkiw-ld.10021245",
+          "publishedAt": "2026-12-16T22:46:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Selenskyj bezichtigt Trump der Parteinahme",
+            "Tote nach Angriff in Charkiw"
+          ],
+          "omittedContext": "Keine Details zum Kontext der Trump-Aussagen.",
+          "framingNote": "Live-Ticker-Format."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Selenskyj: Trump steht auf Russlands Seite",
+          "url": "https://www.focus.de/politik/ausland/selenskyj-trump-steht-auf-russlands-seite_537dd192-19d5-493a-9d7d-c55fa17bd988.html",
+          "publishedAt": "2026-12-16T22:46:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump lud Selenskyj nicht zum G20-Gipfel ein",
+            "Trump warf Selenskyj Friedenshinderung vor"
+          ],
+          "omittedContext": "Keine Erwähnung der Reaktion Selenskyjs im Detail.",
+          "framingNote": "Fokus auf die diplomatische Ausgrenzung."
         }
       ]
     },
     {
-      "id": "story_16bf668f52b7",
-      "title": "Google zahlt Rekordstrafe von einer Milliarde Dollar wegen KI in US-Schulen",
-      "summary": "Google hat in den USA einen Vergleich mit der Handelsaufsicht FTC geschlossen und muss eine Milliarde Dollar zahlen. Grund dafür waren integrierte KI-Funktionen in einer Version seiner Suchmaschine für Schulen. Laut US-Regierung war die Technologie an sich nicht das Problem, sondern deren Einbindung in diesem speziellen Bildungskontext.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
+      "id": "story_4b72955e951d",
+      "title": "Google zahlt Milliardenstrafe wegen KI in US-Schulen",
+      "summary": "Google hat sich mit der US-Handelsaufsicht FTC auf eine Zahlung von einer Milliarde Dollar geeinigt. Grund für die Strafe ist die Integration von KI-Funktionen in Suchmaschinen, die speziell für Schulen bereitgestellt wurden. Google hat zudem zugesagt, Schulen die Deaktivierung dieser Funktionen zu ermöglichen.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 33,
+      "centerPercent": 17,
+      "rightPercent": 50,
       "blindspotType": "none",
       "latestPublishedAt": "2026-12-16T23:54:36.000Z",
       "articles": [
@@ -660,11 +308,11 @@
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Google schließt Vergleich mit Handelsaufsicht FTC in den USA",
-            "Suchmaschine ohne KI für US-Schulen bereitgestellt"
+            "Google schloss Vergleich mit FTC",
+            "Streit um KI an US-Schulen"
           ],
-          "omittedContext": "Die genauen technischen Details der Schulversion werden nicht beschrieben.",
-          "framingNote": "Der Deutschlandfunk berichtet sachlich über die Einigung im Regulierungsstreit."
+          "omittedContext": "Keine Erwähnung der Strafhöhe.",
+          "framingNote": "Kurze Nachricht."
         },
         {
           "sourceId": "spiegel",
@@ -677,12 +325,11 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Google muss eine Milliarde Dollar Strafe zahlen",
-            "KI-Funktionen waren in Suchmaschine für Schulen integriert",
-            "Die KI-Technologie als solche war laut US-Regierung nicht das Problem"
+            "Google zahlt eine Milliarde Dollar",
+            "KI-Funktionen in Suchmaschine für Schulen integriert"
           ],
-          "omittedContext": "Die langfristigen geschäftlichen Konsequenzen für Google auf dem Bildungsmarkt werden nicht analysiert.",
-          "framingNote": "Der Spiegel betont die Höhe der Strafe und die regulatorischen Hintergründe."
+          "omittedContext": "Keine Details zur rechtlichen Begründung der Strafe.",
+          "framingNote": "Sachlich, fokussiert auf die Strafe."
         },
         {
           "sourceId": "handelsblatt",
@@ -695,11 +342,11 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Google zahlt eine Milliarde Dollar wegen KI in US-Schulen",
-            "Nach Einschreiten der US-Regierung kam es zu einer Kehrtwende"
+            "Google zahlt eine Milliarde Dollar",
+            "Kehrtwende nach Einschreiten der US-Regierung"
           ],
-          "omittedContext": "Reaktionen von Schulen oder Elternverbänden fehlen in der Meldung.",
-          "framingNote": "Das Handelsblatt fasst die wirtschaftlichen und regulatorischen Aspekte kompakt zusammen."
+          "omittedContext": "Keine Details zur Art der KI-Funktionen.",
+          "framingNote": "Wirtschaftsbericht."
         },
         {
           "sourceId": "zeit",
@@ -712,18 +359,377 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Google zahlt Strafe in Milliardenhöhe wegen KI-Anwendungen in Suchmaschinen für Schulen",
-            "Schulen sollen KI-Funktionen künftig deaktivieren können"
+            "Google zahlt eine Milliarde Dollar",
+            "Schulen sollen KI künftig deaktivieren können"
           ],
-          "omittedContext": "Die genauen Vertragsbedingungen des Vergleichs werden nicht im Detail aufgeführt.",
-          "framingNote": "ZEIT Online berichtet sachlich über den Ausgang des Verfahrens."
+          "omittedContext": "Keine Details zum regulatorischen Prozess.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Business-Ticker: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-reiche-sichert-gasversorgung-mit-zusaetzlichen-massnahmen-ab-faz-200452404.html",
+          "publishedAt": "2026-12-16T21:47:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Gemini-Chatbot in Suchmaschine für Schulen eingebaut"
+          ],
+          "omittedContext": "Keine Details zur Milliardenzahlung im Textkörper.",
+          "framingNote": "Business-Ticker."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+          "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278437.html",
+          "publishedAt": "2026-12-16T21:10:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Google zahlt eine Milliarde Dollar",
+            "Heftiger Gegenwind in den USA"
+          ],
+          "omittedContext": "Keine Details zur rechtlichen Grundlage.",
+          "framingNote": "Wirtschaftsbericht."
         }
       ]
     },
     {
-      "id": "story_1f00760e78d3",
-      "title": "Wolodymyr Selenskyj wirft US-Präsident Donald Trump Parteinahme für Russland vor",
-      "summary": "Der ukrainische Präsident Wolodymyr Selenskyj hat US-Präsident Donald Trump vorgeworfen, sich im Ukraine-Krieg auf die Seite Russlands zu stellen. Auslöser waren jüngste Äußerungen Trumps nach dem G20-Gipfel, in denen er den russischen Präsidenten als Freund bezeichnet und die Ukraine attackiert hatte. International sorgt dieser offene Konflikt für erhebliche Besorgnis.",
+      "id": "story_ccfb3b70374d",
+      "title": "Israelischer Beschuss trifft UN-Einrichtung in Syrien",
+      "summary": "Bei einem israelischen Artillerieangriff im Süden Syriens wurden vier Blauhelmsoldaten getötet. Die israelische Armee bezeichnete den Vorfall als unbeabsichtigten Treffer und kündigte eine Untersuchung an. Syrien wirft Israel einen Bruch des Völkerrechts vor.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 75,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Syrien - Vier Blauhelmsoldaten bei israelischem Beschuss getötet",
+          "url": "https://www.deutschlandfunk.de/vier-blauhelmsoldaten-bei-israelischem-beschuss-getoetet-100.html",
+          "publishedAt": "2026-12-16T23:54:36.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vier nepalesische Blauhelmsoldaten getötet",
+            "Israelischer Artillerieangriff in Syrien"
+          ],
+          "omittedContext": "Keine Erwähnung der israelischen Stellungnahme.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "UN-Soldaten bei israelischem Beschuss getötet",
+          "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+          "publishedAt": "2026-12-16T23:08:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Israel spricht von unbeabsichtigtem Treffer",
+            "Syrien wirft Israel Bruch des Völkerrechts vor"
+          ],
+          "omittedContext": "Keine Erwähnung der Nationalität der Soldaten.",
+          "framingNote": "Neutraler Bericht."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Israel: UN-Einrichtung in Syrien \"aus Versehen\" getroffen",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-syrien-angriff-un-einrichtung-blauhelme-100.html",
+          "publishedAt": "2026-12-16T21:24:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vier Blauhelmsoldaten getötet",
+            "Israelische Armee untersucht Vorfall"
+          ],
+          "omittedContext": "Keine Erwähnung der syrischen Reaktion.",
+          "framingNote": "Kurze Nachricht."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Israels Militär tötet offenbar versehentlich vier Uno-Soldaten",
+          "url": "https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-vier-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22",
+          "publishedAt": "2026-12-16T21:00:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Israelisches Artilleriegeschoss traf UN-Einrichtung",
+            "Eisenkot kündigte Untersuchung an"
+          ],
+          "omittedContext": "Keine Erwähnung der Nationalität der Soldaten.",
+          "framingNote": "Sachlich."
+        }
+      ]
+    },
+    {
+      "id": "story_b7df81241477",
+      "title": "Manuela Schwesig und Hubertus Heil als SPD-Spitzenteam",
+      "summary": "Manuela Schwesig und Hubertus Heil wurden vom SPD-Präsidium und dem Parteivorstand einstimmig als Kandidaten für die neue Doppelspitze nominiert. Die endgültige Entscheidung über die Neuaufstellung der Parteiführung fällt auf einem Bundesparteitag Mitte Januar. Die Nominierung beendet die Spekulationen über die künftige Führung der Partei.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-16T23:54:36.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+          "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
+          "publishedAt": "2026-12-16T23:54:36.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig und Heil kandidieren gemeinsam",
+            "Vorstellung im SPD-Präsidium"
+          ],
+          "omittedContext": "Keine Erwähnung des Parteitags.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
+          "url": "https://www.handelsblatt.com/politik/deutschland/personalaufstellung-der-spd-schwesig-tritt-mit-heil-fuer-spd-spitze-an/100278168.html",
+          "publishedAt": "2026-12-16T21:52:15.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig tritt mit Heil an",
+            "Lange Ungewissheit über Personalie"
+          ],
+          "omittedContext": "Keine Erwähnung des Parteitags.",
+          "framingNote": "Analytisch."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+          "publishedAt": "2026-12-16T21:37:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Einstimmige Nominierung durch Vorstand",
+            "Entscheidung auf Parteitag Mitte Januar"
+          ],
+          "omittedContext": "Keine Details zur Vorgeschichte der Findung.",
+          "framingNote": "Neutraler Bericht."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Schwesig kandidiert mit Heil für SPD-Vorsitz",
+          "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html",
+          "publishedAt": "2026-12-16T21:25:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig und Heil als Kandidaten-Team",
+            "Vorstellung im Präsidium"
+          ],
+          "omittedContext": "Keine Erwähnung des Parteitags.",
+          "framingNote": "Kurze Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_0df4f9d7f2df",
+      "title": "Israelischer Siedlungsbau im Westjordanland",
+      "summary": "Die neue israelische Regierung unter Gadi Eisenkot treibt den Siedlungsbau im besetzten Westjordanland voran. Der Oberste Planungsrat hat den Bau von mehr als 3.000 neuen Wohnungen genehmigt. Dies steht im Kontrast zu früheren Ankündigungen Eisenkots, gegen gewalttätige Siedler vorgehen zu wollen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
+      "centerPercent": 0,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T00:47:22.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Auch unter neuer Regierung: Israel treibt Siedlungsbau im Westjordanland voran",
+          "url": "https://www.zeit.de/news/2026-12/17/israel-treibt-siedlungsbau-im-westjordanland-voran",
+          "publishedAt": "2026-12-17T00:47:22.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Israel treibt Siedlungsbau voran"
+          ],
+          "omittedContext": "Keine Details zur Anzahl der Wohnungen.",
+          "framingNote": "Kurze Meldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Auch unter neuer Regierung: Israel treibt Siedlungsbau im Westjordanland voran",
+          "url": "https://www.handelsblatt.com/politik/international/auch-unter-neuer-regierung-israel-treibt-siedlungsbau-im-westjordanland-voran/100278451.html",
+          "publishedAt": "2026-12-17T00:47:22.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr als 3.000 neue Wohnungen geplant",
+            "Entscheidung des Obersten Planungsrats"
+          ],
+          "omittedContext": "Keine Erwähnung der Eisenkot-Aussagen zu Siedlern.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Israel: Neuer Premier Eisenkot lässt Siedlungsbau im Westjordanland zu",
+          "url": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd",
+          "publishedAt": "2026-12-16T22:20:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Eisenkot hatte Vorgehen gegen Siedler versprochen",
+            "Mehr als 3.000 Wohnungen genehmigt"
+          ],
+          "omittedContext": "Keine Erwähnung des Obersten Planungsrats.",
+          "framingNote": "Kritisch-analytisch."
+        }
+      ]
+    },
+    {
+      "id": "story_d6b2bda792c9",
+      "title": "Erfolg für Bayern Münchens Fußballerinnen in der Champions League",
+      "summary": "Die Fußballerinnen des FC Bayern München haben sich durch einen 4:2-Sieg gegen den FC Barcelona vorzeitig für das Viertelfinale der Champions League qualifiziert. Klara Bühl erzielte dabei zwei Tore gegen den Titelverteidiger. Der Sieg gilt als bedeutendes Ausrufezeichen im europäischen Frauenfußball.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-16T22:29:20.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Champions League der Frauen: Bayern gewinnt gegen Barcelona und zieht ins Viertelfinale ein",
+          "url": "https://www.zeit.de/sport/2026-12/bayern-muenchen-fc-barcelona-champions-league-frauen",
+          "publishedAt": "2026-12-16T22:29:20.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bayern München gewinnt gegen Barcelona",
+            "Klara Bühl schoss zwei Tore"
+          ],
+          "omittedContext": "Keine Erwähnung des Viertelfinal-Einzugs.",
+          "framingNote": "Sportbericht."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "CL-Viertelfinale fix: Famose Bayern-Frauen entzaubern Barça",
+          "url": "https://www.n-tv.de/sport/fussball/Famose-Bayern-Frauen-entzaubern-Barca-id31654039.html",
+          "publishedAt": "2026-12-16T22:16:38.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Viertelfinale fix",
+            "Sieg gegen Titelverteidiger Barcelona"
+          ],
+          "omittedContext": "Keine Torschützen genannt.",
+          "framingNote": "Begeisterter Sportbericht."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "4:2-Erfolg: Bayern-Frauen entzaubern den FC Barcelona",
+          "url": "https://www.faz.net/aktuell/sport/fussball/bayern-frauen-entzaubern-barca-viertelfinale-fix-201783014.html",
+          "publishedAt": "2026-12-16T22:10:41.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "4:2-Erfolg",
+            "Direkter Einzug ins Viertelfinale"
+          ],
+          "omittedContext": "Keine Torschützen genannt.",
+          "framingNote": "Sportbericht."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Blitzstart-Bayern überrumpeln Barcelona",
+          "url": "https://www.zdfheute.de/sport/fussball-frauen-champions-league-fc-bayern-muenchen-fc-barcelona-ligaphase-100.html",
+          "publishedAt": "2026-12-16T21:58:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sprung ins Viertelfinale geschafft"
+          ],
+          "omittedContext": "Keine Details zum Spielverlauf.",
+          "framingNote": "Kurzer Sportbericht."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Famose Bayern-Frauen entzaubern Barça: Viertelfinale fix",
+          "url": "https://www.focus.de/sport/famose-bayern-frauen-entzaubern-barca-viertelfinale-fix_96398175-3c63-4c95-b532-d1a1831e5ac5.html",
+          "publishedAt": "2026-12-16T22:03:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Viertelfinale fix",
+            "Sieg gegen Barcelona"
+          ],
+          "omittedContext": "Keine Torschützen genannt.",
+          "framingNote": "Sportbericht."
+        }
+      ]
+    },
+    {
+      "id": "story_cb0b9a7108c2",
+      "title": "Debatte um Frauenhäuser in Sachsen-Anhalt",
+      "summary": "Nach angekündigten Kürzungen bei Schutzeinrichtungen für Frauen in Sachsen-Anhalt hat Ministerpräsident Ulrich Siegmund nach massiver Kritik die weitere Finanzierung zugesichert. Zuvor hatten Frauenhäuser vor Schließungen gewarnt, was zu einer breiten öffentlichen Debatte führte. Siegmund bezeichnete die Kritik als Panikmache.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
@@ -735,53 +741,52 @@
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
-          "url": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
+          "title": "Neue AfD-Regierung - Aufregung um drohendes Aus für Frauenhäuser in Sachsen-Anhalt",
+          "url": "https://www.deutschlandfunk.de/aufregung-um-drohendes-aus-fuer-frauenhaeuser-in-sachsen-anhalt-102.html",
           "publishedAt": "2026-12-16T23:54:36.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Selenskyj wirft US-Präsident Trump Parteinahme für Russland vor",
-            "Vorwurf wurde im Rahmen des Ukraine-Kiegs geäußert"
+            "Drohendes Aus für Frauenhäuser in Sachsen-Anhalt"
           ],
-          "omittedContext": "Reaktionen aus Washington auf die schweren Vorwürfe Selenskyjs fehlen.",
-          "framingNote": "Der Deutschlandfunk meldet die Aussagen des ukrainischen Präsidenten direkt und ohne Einordnung."
+          "omittedContext": "Keine Erwähnung der späteren Zusicherung durch Siegmund.",
+          "framingNote": "Kritisch."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Selenskyj wirft Trump Parteinahme zugunsten Russlands vor",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-16T23:31:17.000Z",
+          "title": "Frauenhäuser in Sachsen-Anhalt: Siegmund sichert Frauenhäusern nach Kritik weitere Finanzierung zu",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/frauenhaeuser-sachsen-anhalt-afd-ulrich-siegmund-finanzierung-haushaltssperre",
+          "publishedAt": "2026-12-16T23:03:53.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Selenskyj wirft Trump Parteinahme zugunsten Russlands vor",
-            "Rumänien schießt zudem ein verdächtiges Objekt ab"
+            "Siegmund sichert Finanzierung zu",
+            "Zuvor Proteste gegen Kürzungen"
           ],
-          "omittedContext": "Der genaue Zusammenhang zwischen Trumps G20-Äußerungen und der ukrainischen Reaktion wird kurz gehalten.",
-          "framingNote": "ZEIT Online bettet die Äußerungen in einen Liveblog ein."
+          "omittedContext": "Keine Details zur ursprünglichen Kürzungsabsicht.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor",
-          "url": "https://www.welt.de/politik/ausland/article6b2310d32f70ce7336a30a91/ukraine-krieg-steht-auf-russlands-seite-selenskyj-wirft-trump-gefaehrliche-naehe-zu-putin-vor.html",
-          "publishedAt": "2026-12-16T23:03:03.000Z",
+          "title": "„Wir stehen selbstverständlich zu Frauenhäusern“, verspricht Siegmund – und beklagt „Hysterie“",
+          "url": "https://www.welt.de/politik/article6b22fe0013d9c2a4b2c3e9b5/sachsen-anhalt-wir-stehen-selbstverstaendlich-zu-frauenhaeusern-verspricht-siegmund-und-beklagt-hysterie.html",
+          "publishedAt": "2026-12-16T21:21:56.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump nannte Russlands Präsidenten einen „Freund“",
-            "Selenskyj wirft Trump gefährliche Nähe zu Putin vor"
+            "Siegmund verspricht Finanzierung",
+            "Siegmund beklagt Hysterie"
           ],
-          "omittedContext": "Die strategischen Folgen für die westliche Militärhilfe an die Ukraine werden nicht vertieft.",
-          "framingNote": "WELT akzentuiert die scharfe Wortwahl Selenskyjs und Trumps vorausgegangene Äußerungen stark."
+          "omittedContext": "Keine Details zur ursprünglichen Planung.",
+          "framingNote": "Fokus auf die Rhetorik des Ministerpräsidenten."
         }
       ]
     }
