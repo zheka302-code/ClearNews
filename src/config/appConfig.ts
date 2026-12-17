@@ -1,8 +1,8 @@
 export const REMOTE_FEED_URL =
-  'https://raw.githubusercontent.com/DEIN-GITHUB-USER/PerspektivRadar/main/data/feed.json';
+  'https://raw.githubusercontent.com/zheka302-code/ClearNews/main/data/feed.json';
 
 export const REMOTE_AUDIT_URL =
-  'https://raw.githubusercontent.com/DEIN-GITHUB-USER/PerspektivRadar/main/data/audit.json';
+  'https://raw.githubusercontent.com/zheka302-code/ClearNews/main/data/audit.json';
 
 const PLACEHOLDER_MARKERS = [
   'dein-github-user',
