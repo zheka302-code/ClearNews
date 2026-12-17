@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 
-import { GoogleGenAI, Type } from '@google/genai';
+import { GoogleGenAI } from '@google/genai';
 import { z } from 'zod';
 
 import {
@@ -8,7 +8,6 @@ import {
   MIN_CLUSTER_SOURCES,
   StoryClusterSchema,
 } from './schema.ts';
-import type { Schema } from '@google/genai';
 import type {
   ArticlePerspective,
   BlindspotType,
@@ -16,6 +15,8 @@ import type {
   SourceConfig,
   StoryCluster,
 } from './schema.ts';
+
+export const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
 const AI_ARTICLE_ANALYSIS = z.object({
   articleId: z.string().min(1),
@@ -41,82 +42,14 @@ const SYSTEM_INSTRUCTION = [
   'Gruppiere ausschließlich Artikel, die dasselbe konkrete Ereignis bzw. dieselbe Nachrichtengeschichte behandeln.',
   'Ein Cluster ist nur gültig, wenn er Artikel aus mindestens zwei unterschiedlichen Quellen (sourceId) enthält.',
   'Erfinde niemals Fakten, Zitate, Zahlen oder Zusammenhänge. Nutze ausschließlich Informationen aus den gelieferten Artikeln.',
-  'Bilde höchstens 20 Themen-Cluster und lasse Artikel weg, die sich keinem Cluster zuordnen lassen.',
+  `Bilde höchstens ${MAX_STORIES} Themen-Cluster und lasse Artikel weg, die sich keinem Cluster zuordnen lassen.`,
   'Formuliere für jedes Cluster einen neutralen Titel und eine Zusammenfassung aus exakt drei Sätzen.',
   'Für jeden Artikel im Cluster: keyFacts enthält 2 bis 5 überprüfbare Fakten, die der Artikel tatsächlich nennt.',
   'omittedContext beschreibt, welcher für das Verständnis relevante Kontext im jeweiligen Artikel fehlt oder nur unzureichend erklärt wird.',
   'framingNote beschreibt neutral, wie die jeweilige Quelle das Thema sprachlich oder inhaltlich rahmt.',
-  'Verwende ausschließlich articleId-Werte aus der Eingabe. Gib reines JSON gemäß Schema zurück.',
+  'Verwende ausschließlich articleId-Werte aus der Eingabe.',
+  'Gib ausschließlich gültiges JSON exakt in dieser Struktur zurück: {"clusters":[{"title":"...","summary":"...","articles":[{"articleId":"...","keyFacts":["..."],"omittedContext":"...","framingNote":"..."}]}]}.',
 ].join(' ');
-
-const RESPONSE_SCHEMA: Schema = {
-  type: Type.OBJECT,
-  properties: {
-    clusters: {
-      type: Type.ARRAY,
-      description:
-        'Themen-Cluster mit mindestens zwei unterschiedlichen Quellen.',
-      maxItems: String(MAX_STORIES),
-      items: {
-        type: Type.OBJECT,
-        properties: {
-          title: {
-            type: Type.STRING,
-            description: 'Neutraler, prägnanter Titel des Themas.',
-          },
-          summary: {
-            type: Type.STRING,
-            description:
-              'Neutrale Zusammenfassung aus exakt drei Sätzen ohne Wertung.',
-          },
-          articles: {
-            type: Type.ARRAY,
-            description: 'Artikel des Clusters mit individueller Analyse.',
-            minItems: String(MIN_CLUSTER_SOURCES),
-            items: {
-              type: Type.OBJECT,
-              properties: {
-                articleId: {
-                  type: Type.STRING,
-                  description: 'Exakte id eines Eingabe-Artikels.',
-                },
-                keyFacts: {
-                  type: Type.ARRAY,
-                  description: '2 bis 5 überprüfbare Fakten aus dem Artikel.',
-                  items: { type: Type.STRING },
-                },
-                omittedContext: {
-                  type: Type.STRING,
-                  description: 'Fehlender oder unzureichender Kontext.',
-                },
-                framingNote: {
-                  type: Type.STRING,
-                  description: 'Neutrale Beschreibung des Framings.',
-                },
-              },
-              required: [
-                'articleId',
-                'keyFacts',
-                'omittedContext',
-                'framingNote',
-              ],
-              propertyOrdering: [
-                'articleId',
-                'keyFacts',
-                'omittedContext',
-                'framingNote',
-              ],
-            },
-          },
-        },
-        required: ['title', 'summary', 'articles'],
-        propertyOrdering: ['title', 'summary', 'articles'],
-      },
-    },
-  },
-  required: ['clusters'],
-  propertyOrdering: ['clusters'],
-};
 
 export interface Spectrum {
   leftPercent: number;
@@ -145,7 +78,7 @@ export function computeSpectrum(
 
   const exact = counts.map((count) => (count / total) * 100);
   const rounded = exact.map((value) => Math.floor(value));
-  let remainder = 100 - rounded.reduce((sum, value) => sum + value, 0);
+  const remainder = 100 - rounded.reduce((sum, value) => sum + value, 0);
 
   const order = exact
     .map((value, index) => ({
@@ -203,7 +136,7 @@ function buildPrompt(articles: RawArticle[]): string {
     'Hier sind die aktuellen Artikel als JSON:',
     JSON.stringify(payload),
     '',
-    'Bilde die Themen-Cluster gemäß Systemanweisung und Antwortschema.',
+    'Bilde die Themen-Cluster gemäß Systemanweisung und gib reines JSON zurück.',
   ].join('\n');
 }
 
@@ -221,7 +154,7 @@ export interface AnalyzeInput {
   articles: RawArticle[];
   sources: SourceConfig[];
   apiKey: string;
-  model: string;
+  model?: string;
 }
 
 export interface AnalyzeResult {
@@ -232,15 +165,15 @@ export async function analyzeArticles(
   input: AnalyzeInput,
 ): Promise<AnalyzeResult> {
   const { articles, sources, apiKey, model } = input;
+  const resolvedModel = model?.trim() || DEFAULT_GEMINI_MODEL;
 
   const ai = new GoogleGenAI({ apiKey });
   const response = await ai.models.generateContent({
-    model,
+    model: resolvedModel,
     contents: buildPrompt(articles),
     config: {
       systemInstruction: SYSTEM_INSTRUCTION,
       responseMimeType: 'application/json',
-      responseSchema: RESPONSE_SCHEMA,
       temperature: 0.2,
       maxOutputTokens: 32768,
     },
