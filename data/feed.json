@@ -1,236 +1,298 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T12:35:09.967Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-17T15:31:45.800Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_00c16a1620de",
-      "title": "Milliardenstrafe der EU gegen TikTok wegen Suchtgefahr",
-      "summary": "Die Europäische Kommission hat eine Rekordstrafe von knapp zwei Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Grund für die Maßnahme nach dem Digital Services Act sind süchtig machende Funktionen und unzureichender Schutz für Jugendliche. Neben der Geldstrafe fordert Brüssel grundlegende Änderungen am App-Design.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 20,
-      "centerPercent": 60,
-      "rightPercent": 20,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T12:32:51.000Z",
-      "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Verstoß gegen EU-Gesetz: Warum TikTok fast zwei Milliarden Euro zahlen soll – und wie das Unternehmen reagiert",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-soll-1-91-milliarden-euro-strafe-zahlen-wie-das-unternehmen-reagiert-201784329.html",
-          "publishedAt": "2026-12-17T12:32:51.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Die EU-Kommission verhängt eine Rekordstrafe gegen TikTok.",
-            "Grund sind Vorwürfe, die App mache Jugendliche abhängig und verursache gesundheitliche Schäden."
-          ],
-          "omittedContext": "Konkrete Details zur Umsetzung der App-Änderungen oder Fristen werden nicht genannt.",
-          "framingNote": "Sachlich, ordnet die Strafe direkt in den Kontext von EU-Gesetzgebung und Jugendschutz ein."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-          "url": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html",
-          "publishedAt": "2026-12-17T12:24:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Geldstrafe beläuft sich auf 1,91 Milliarden Euro.",
-            "Die EU wirft TikTok einen Verstoß gegen den Digital Services Act vor.",
-            "Die Kommission verlangt grundlegende Änderungen der App."
-          ],
-          "omittedContext": "Reaktionen des Unternehmens TikTok auf die Entscheidung werden nicht näher ausgeführt.",
-          "framingNote": "Informativ und präzise, nennt die genaue Euro-Summe und den zugrundeliegenden Gesetzesrahmen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft",
-          "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-100.html",
-          "publishedAt": "2026-12-17T12:24:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die EU verhängte eine Strafe von 1,91 Milliarden Euro gegen TikTok.",
-            "Der Plattform wird vorgeworfen, nicht genug für den Schutz von Kindern und gefährdeten Nutzern zu tun."
-          ],
-          "omittedContext": "Technische Details zu den angeprangerten Algorithmen fehlen.",
-          "framingNote": "Fokus auf die Schutzaspekte für Minderjährige und die genaue Zusammensetzung des Vorwurfs."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
-          "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
-          "publishedAt": "2026-12-17T12:22:52.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die EU-Kommission verhängte eine Geldstrafe von 1,9 Milliarden Euro gegen TikTok.",
-            "Die Plattform verstößt laut Kommission gegen das Gesetz über digitale Dienste."
-          ],
-          "omittedContext": "Reaktionen von Branchenvertretern oder Experten bleiben unerwähnt.",
-          "framingNote": "Kompakter Nachrichtentelegramm-Stil mit Fokus auf die Kernfakten."
-        },
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "EU, Sucht und Social Media: Milliardenstrafe gegen Tiktok",
-          "url": "https://taz.de/EU-Sucht-und-Social-Media/!6239388/",
-          "publishedAt": "2026-12-17T11:51:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Es handelt sich um die höchste Strafe, die die EU bisher gegen einen Digitalkonzern verhängt hat.",
-            "Auslöser für die Entscheidung ist das Design der App."
-          ],
-          "omittedContext": "Auswirkungen auf andere Social-Media-Plattformen werden nicht beleuchtet.",
-          "framingNote": "Betont den historischen Charakter der Strafe im Kontext der EU-Digitalpolitik."
-        }
-      ]
-    },
-    {
-      "id": "story_1e1cecc1bb86",
-      "title": "Tötung von UN-Soldaten in Syrien durch israelischen Beschuss",
-      "summary": "Bei Artilleriefeuer der israelischen Armee im Süden Syriens sind vier Blauhelmsoldaten der UN-Mission Undof getötet worden. Die Opfer stammten aus Nepal, was dort scharfe Verurteilungen und Forderungen nach Aufklärung auslöste. Israel bezeichnete den Vorfall als unbeabsichtigten Treffer und kündigte Untersuchungen an.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
+      "id": "story_b5c8391ca60f",
+      "title": "Rüstungskooperation zwischen Deutschland und Israel",
+      "summary": "Deutschland und Israel haben einen Rüstungsdeal im Wert von 4,3 Milliarden Euro unterzeichnet. Das Abkommen umfasst die Lieferung von Präzisionsraketen an die Bundeswehr. Zudem ist eine gemeinsame Produktion der Rüstungsgüter in Deutschland geplant.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T12:31:52.000Z",
+      "latestPublishedAt": "2026-12-17T15:24:00.000Z",
       "articles": [
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Israel tötet vier Uno-Soldaten in Syrien – der Druck auf Eisenkot steigt",
-          "url": "https://www.nzz.ch/international/israel-toetet-vier-uno-soldaten-in-syrien-der-druck-auf-eisenkot-steigt-ld.10095195",
-          "publishedAt": "2026-12-17T12:31:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vier Uno-Soldaten wurden in Syrien getötet.",
-            "Israelische Angaben sprechen von einem versehentlichen Treffer."
-          ],
-          "omittedContext": "Die genauen Hintergründe des militärischen Einsatzes in der betroffenen Region werden nicht vertieft.",
-          "framingNote": "Geopolitisch einordnend, beleuchtet mögliche diplomatische Folgen für Damaskus und Washington."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nepal - Regierung verlangt Aufklärung über Tod von UNO-Friedenssoldaten nach israelischem Angriff",
-          "url": "https://www.deutschlandfunk.de/regierung-verlangt-aufklaerung-ueber-tod-von-uno-friedenssoldaten-nach-israelischem-angriff-100.html",
-          "publishedAt": "2026-12-17T12:24:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die nepalesische Regierung verurteilt das Artillerie-Feuer der israelischen Armee scharf.",
-            "Der Vorfall betrifft eine UNO-Einrichtung im Süden Syriens."
-          ],
-          "omittedContext": "Reaktionen anderer internationaler Akteure außer Nepal werden nicht genannt.",
-          "framingNote": "Fokussiert sich stark auf die Perspektive und Reaktion der nepalesischen Regierung."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Nahost: Mindestens vier UN-Soldaten in Syrien bei Beschuss aus Israel getötet",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-beschiesst-versehentlich-un-einrichtung-in-syrien-faz-200583539.html",
-          "publishedAt": "2026-12-17T11:58:30.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens vier UN-Soldaten wurden bei Beschuss aus Israel getötet.",
-            "Die israelische Armee spricht von einem unbeabsichtigten Treffer."
-          ],
-          "omittedContext": "Namen oder genaue Dienstgrade der getöteten Soldaten werden nicht genannt.",
-          "framingNote": "Aktualisester Liveticker-Stil, der den Vorfall in laufende Nahost-Entwicklungen einbettet."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "UN-Soldaten aus Nepal: Israel tötet vier UN-Soldaten in Syrien",
-          "url": "https://www.zeit.de/video/2026-12/syrien-israel-hp-tt",
-          "publishedAt": "2026-12-17T11:57:17.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Israel und Deutschland schließen Milliarden-Rüstungsdeal",
+          "url": "https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0",
+          "publishedAt": "2026-12-17T15:24:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Die getöteten UN-Soldaten stammten aus Nepal und gehörten zur Mission Undof.",
-            "Israel kündigte eine Untersuchung des Vorfalls an."
+            "Rüstungsdeal über 4,3 Milliarden Euro",
+            "Lieferung von Präzisionsraketen",
+            "Geplante gemeinsame Produktion in Deutschland"
           ],
-          "omittedContext": "Langfristige Konsequenzen für die UN-Mission Undof in der Region fehlen.",
-          "framingNote": "Sachliche Zusammenfassung der gesicherten Fakten mit Nennung der Nationalität und Mission."
+          "omittedContext": "Die strategischen Hintergründe oder die politische Einordnung des Deals fehlen.",
+          "framingNote": "Sachliche Berichterstattung über ein Rüstungsabkommen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
+          "url": "https://www.handelsblatt.com/politik/international/ruestungskooperation-israel-milliarden-ruestungsdeal-mit-deutschland/100278712.html",
+          "publishedAt": "2026-12-17T15:09:30.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Umfang des Deals beträgt 4,3 Milliarden Euro",
+            "Bundeswehr erhält Präzisionsraketen",
+            "Gemeinsame Produktion in Deutschland vorgesehen"
+          ],
+          "omittedContext": "Keine Informationen zu den politischen Rahmenbedingungen oder Kritik am Deal.",
+          "framingNote": "Kurze, faktenorientierte Zusammenfassung."
         }
       ]
     },
     {
-      "id": "story_8e7b0aff3f11",
-      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-      "summary": "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen Falschaussage im Untersuchungsausschuss zur gescheiterten Pkw-Maut verurteilt. Er erhielt eine Bewährungsstrafe von sechs Monaten. Die Verteidigung des CSU-Politikers legte umgehend Revision gegen das Urteil ein.",
+      "id": "story_aae7eb90d6aa",
+      "title": "Störung durch vermummten Mann beim FC Bayern Training",
+      "summary": "Beim Training des FC Bayern München kam es zu einem Zwischenfall, bei dem ein vermummter Mann auf einen Flutlichtmast kletterte. Der Vorfall löste einen Einsatz von Spezialkräften aus. Der Mann forderte Gespräche mit Spielern und dem Trainer.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T12:24:59.000Z",
+      "latestPublishedAt": "2026-12-17T15:24:00.000Z",
       "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Dramatischer Vorfall bei Bayern-Training: Vermummter Mann klettert auf Flutlichtmast",
+          "url": "https://www.focus.de/sport/fussball/sek-einsatz-beim-fc-bayern-mann-klettert-auf-flutlichtmast_5ea51bcc-3987-4a16-a806-8eb0504519c0.html",
+          "publishedAt": "2026-12-17T15:24:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Vermummter Mann kletterte auf Flutlichtmast",
+            "SEK-Einsatz beim FC Bayern",
+            "Mann wollte Vincent Kompany und Joshua Kimmich sprechen"
+          ],
+          "omittedContext": "Der Ausgang des Vorfalls und der Zustand des Mannes werden nicht explizit genannt.",
+          "framingNote": "Fokus auf die Dramatik des Vorfalls."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Einsatz an der Säbener Straße: Mann klettert auf Flutlichtmast: SEK rückt beim FC Bayern an",
+          "url": "https://www.n-tv.de/sport/fussball/Mann-klettert-auf-Flutlichtmast-SEK-rueckt-beim-FC-Bayern-an-id31657476.html",
+          "publishedAt": "2026-12-17T15:18:07.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Vorfall an der Säbener Straße",
+            "SEK rückte an",
+            "Mann forderte Gespräch mit Bayern-Akteuren"
+          ],
+          "omittedContext": "Details zur Identität des Mannes oder zum weiteren Verlauf fehlen.",
+          "framingNote": "Bericht über einen Sicherheitszwischenfall beim Sportverein."
+        }
+      ]
+    },
+    {
+      "id": "story_56bc7c4a19e4",
+      "title": "Klimaklage gegen RWE durch Kläger aus Peru",
+      "summary": "Vier Personen aus Peru haben eine neue Klimaklage gegen den Energiekonzern RWE eingereicht. Sie fordern finanzielle Unterstützung für Schutzmaßnahmen gegen eine drohende Flutkatastrophe durch einen Gletschersee. Die Klage ist Teil einer fortlaufenden juristischen Auseinandersetzung.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T15:12:55.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+          "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+          "publishedAt": "2026-12-17T15:12:55.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vier Kläger aus Peru",
+            "Klage gegen RWE",
+            "Forderung nach Schutz vor Flutkatastrophe durch Gletschersee"
+          ],
+          "omittedContext": "Die rechtliche Erfolgsaussicht oder bisherige Urteile in ähnlichen Fällen werden nicht erläutert.",
+          "framingNote": "Neutraler Bericht über eine zivilrechtliche Klage."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage verurteilt",
-          "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-verurteilt-102.html",
-          "publishedAt": "2026-12-17T12:24:59.000Z",
+          "title": "Umweltschutz - Neue Klimaklage aus Peru gegen Energiekonzern RWE",
+          "url": "https://www.deutschlandfunk.de/neue-klimaklage-aus-peru-gegen-energiekonzern-rwe-100.html",
+          "publishedAt": "2026-12-17T15:07:16.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Ex-Bundesverkehrsminister Scheuer wurde wegen Falschaussage verurteilt.",
-            "Das Strafmaß beträgt sechs Monate Freiheitsstrafe auf Bewährung.",
-            "Das Urteil wurde vom Landgericht Berlin gesprochen."
+            "Neue Klimaklage gegen RWE",
+            "Kläger kommen aus Peru"
           ],
-          "omittedContext": "Details zur Revision oder zur Reaktion der politischen Weggefährten fehlen in dieser Meldung.",
-          "framingNote": "Knappe, rein juristische Zusammenfassung der Gerichtsentscheidung."
-        },
+          "omittedContext": "Details zu den Forderungen der Kläger oder dem Hintergrund der Klage fehlen.",
+          "framingNote": "Kurzmeldung ohne weiterführende Details."
+        }
+      ]
+    },
+    {
+      "id": "story_6f81f062b561",
+      "title": "Pläne für Teilkrankschreibungen im Arbeitsrecht",
+      "summary": "Die Bundesregierung plant die Einführung von Teilkrankschreibungen, um Fehlzeiten am Arbeitsplatz zu reduzieren. Es gibt erste Konzepte zur praktischen Umsetzung, die auch ein Mitspracherecht der Arbeitgeber vorsehen. Die Details zur Umsetzung sind jedoch noch in der Ausarbeitung.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T15:11:28.000Z",
+      "articles": [
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Landgericht Berlin: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-          "url": "https://www.faz.net/video/ex-verkehrsminister-scheuer-wegen-falschaussage-verurteilt-201784889.html",
-          "publishedAt": "2026-12-17T12:03:19.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Arbeitswelt: Teilkrankschreibung im Job - wie soll das gehen?",
+          "url": "https://www.handelsblatt.com/politik/deutschland/arbeitswelt-teilkrankschreibung-im-job-wie-soll-das-gehen/100278678.html",
+          "publishedAt": "2026-12-17T15:11:28.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Gegen Scheuer und einen mitangeklagten Staatssekretär wurden Bewährungsstrafen von sechs Monaten verhängt.",
-            "Die Verteidigung legte Revision gegen das Urteil ein."
+            "Teilkrankschreibung als neues Modell",
+            "Ziel: Reduzierung von Fehlzeiten",
+            "Regeln befinden sich in der Entwicklung"
           ],
-          "omittedContext": "Die genauen Aussagen, die im Untersuchungsausschuss als falsch gewertet wurden, werden nicht im Detail zitiert.",
-          "framingNote": "Sachlicher Bericht mit Fokus auf den juristischen Prozess und den Schritt der Revision."
+          "omittedContext": "Die Rolle der Arbeitgeber bei der Umsetzung wird nicht detailliert beschrieben.",
+          "framingNote": "Sachliche Information über geplante arbeitsrechtliche Änderungen."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Reduktion der Fehlzeiten: Wie Teilkrankschreibungen im Job funktionieren sollen",
+          "url": "https://www.n-tv.de/politik/Wie-Teilkrankschreibungen-im-Job-funktionieren-sollen-id31657094.html",
+          "publishedAt": "2026-12-17T15:06:54.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung plant Teilkrankschreibungen",
+            "Ärzte und Arbeitgeber sollen Mitspracherecht haben"
+          ],
+          "omittedContext": "Der Zeitplan für die Einführung bleibt unklar.",
+          "framingNote": "Fokus auf die praktische Umsetzung und Beteiligung der Arbeitgeber."
+        }
+      ]
+    },
+    {
+      "id": "story_2aaeea6a12a4",
+      "title": "Reformpläne für das britische Oberhaus",
+      "summary": "Der britische Premierminister Burnham plant eine umfassende Reform des Parlaments. Er beabsichtigt, das Oberhaus (House of Lords) abzuschaffen und durch einen gewählten Senat zu ersetzen. Das Vorhaben ist Teil seiner politischen Agenda.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T15:26:50.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Großbritannien: Senat statt Oberhaus: Burnham will Parlament reformieren",
+          "url": "https://www.zeit.de/news/2026-12/17/andy-burnham-will-house-of-lords-abschaffen",
+          "publishedAt": "2026-12-17T15:26:50.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Burnham will Parlament reformieren",
+            "Ersetzung des Oberhauses durch einen Senat"
+          ],
+          "omittedContext": "Die politische Mehrheitsfähigkeit des Vorhabens wird nicht diskutiert.",
+          "framingNote": "Kurze Meldung über ein politisches Reformvorhaben."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "\"House of Lords\" - Britischer Premier Burnham will Oberhaus durch gewählten Senat ersetzen",
+          "url": "https://www.deutschlandfunk.de/britischer-premier-burnham-will-oberhaus-durch-gewaehlten-senat-ersetzen-100.html",
+          "publishedAt": "2026-12-17T15:07:16.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Premierminister Burnham plant Umbau des Parlaments",
+            "Abschaffung des Oberhauses in jetziger Form"
+          ],
+          "omittedContext": "Keine Informationen zu den Reaktionen der Opposition.",
+          "framingNote": "Sachliche Darstellung der politischen Absicht."
+        }
+      ]
+    },
+    {
+      "id": "story_8640d059d213",
+      "title": "Stärkung Bonns als Behördenstandort",
+      "summary": "Die Bundesregierung plant, den ehemaligen Regierungssitz Bonn dauerhaft als bedeutenden Behördenstandort zu stärken. Eine entsprechende Vereinbarung soll die Rolle der Stadt festigen. Dies geschieht trotz der jahrzehntelangen Konzentration der Ministerien in Berlin.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-17T15:07:16.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ehemalige Hauptstadt - Bonn als Behördenstandort der Bundesregierung gestärkt",
+          "url": "https://www.deutschlandfunk.de/bonn-als-behoerdenstandort-der-bundesregierung-gestaerkt-100.html",
+          "publishedAt": "2026-12-17T15:07:16.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bonn soll als Behördenstandort gestärkt werden"
+          ],
+          "omittedContext": "Details zur Vereinbarung oder zu den betroffenen Behörden fehlen.",
+          "framingNote": "Kurzmeldung über eine politische Entscheidung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Mehr als 27 Jahre nach dem Regierungsumzug will der Bund Bonn mit einer neuen Vereinbarung stärken",
+          "url": "https://www.spiegel.de/politik/deutschland/mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-bonn-mit-einer-neuen-vereinbarung-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced",
+          "publishedAt": "2026-12-17T15:07:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Bund plant neue Vereinbarung zur Stärkung Bonns",
+            "Regierungsumzug liegt über 27 Jahre zurück"
+          ],
+          "omittedContext": "Die konkreten Maßnahmen zur Stärkung werden nicht genannt.",
+          "framingNote": "Einordnung der Entscheidung in den historischen Kontext des Regierungsumzugs."
         }
       ]
     }
