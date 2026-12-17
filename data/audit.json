@@ -1,18 +1,17 @@
 {
   "version": 1,
-  "runId": "3542afd4-7433-430d-8654-b9765609d1ca",
-  "startedAt": "2026-12-17T00:08:52.827Z",
-  "finishedAt": "2026-12-17T00:08:56.125Z",
-  "durationMs": 3298,
-  "status": "failed",
+  "runId": "4dda490d-03e3-4d8f-bc59-c79b925cb6ac",
+  "startedAt": "2026-12-17T00:11:02.522Z",
+  "finishedAt": "2026-12-17T00:11:30.079Z",
+  "durationMs": 27557,
+  "status": "success",
   "model": "gemini-3.5-flash-lite",
-  "feedWritten": false,
+  "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 0,
+  "storyCount": 9,
   "failedFeeds": [],
   "warnings": [
-    "215 Artikel wurden wegen des Limits von 200 verworfen.",
-    "Bestehende data/feed.json wurde unverändert gelassen."
+    "215 Artikel wurden wegen des Limits von 200 verworfen."
   ],
-  "error": "{\"error\":{\"code\":400,\"message\":\"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\"status\":\"INVALID_ARGUMENT\"}}"
+  "error": null
 }
