@@ -1,128 +1,360 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T18:32:33.238Z",
-  "storyCount": 1,
+  "generatedAt": "2026-12-18T21:25:55.544Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_289a3f2a9186",
-      "title": "Deutscher Erfolg bei der Handball-EM der Frauen",
-      "summary": "Die deutsche Frauen-Handballnationalmannschaft hat das Halbfinale gegen Ungarn mit 29:25 gewonnen und steht damit im EM-Finale. Es ist die erste Teilnahme an einem EM-Endspiel für die DHB-Auswahl seit 32 Jahren. Das Team trifft im Finale am Sonntag auf den Gewinner der Partie zwischen Norwegen und Frankreich.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
-      "centerPercent": 50,
-      "rightPercent": 33,
+      "id": "story_18e7fd53e3fc",
+      "title": "Debatte um AfD-Verbotsverfahren",
+      "summary": "Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots gefordert. Bundesinnenminister Dobrindt lehnt die Einberufung dieses Gremiums jedoch ab, da er sie für ineffektiv hält. Parallel dazu prüft die neue Landesregierung in Sachsen-Anhalt, ob die Einstufung des dortigen AfD-Verbandes als rechtsextremistisch aufgehoben werden kann.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T18:26:16.000Z",
+      "latestPublishedAt": "2026-12-18T21:08:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "EM - Deutsche Handballerinnen erreichen Finale",
-          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-finale-100.html",
-          "publishedAt": "2026-12-18T18:26:16.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland hat das EM-Halbfinale gegen Ungarn mit 29:25 gewonnen",
-            "Das Spiel fand in Kattowitz statt",
-            "Es ist das erste EM-Finale für deutsche Handballerinnen seit 32 Jahren",
-            "Die Auswahl wird von Bundestrainer Markus Gaugisch betreut"
-          ],
-          "omittedContext": "Es werden keine Details zur genauen sportlichen Dynamik im Spielverlauf oder zur taktischen Aufstellung genannt.",
-          "framingNote": "Sachlicher und sportjournalistischer Bericht über den historischen Erfolg des Nationalteams."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Handball-EM im Liveticker: Halbfinale zwischen Deutschland und Ungarn",
-          "url": "https://www.focus.de/sport/handball/handball-em-im-liveticker-halbfinal-kracher-zwischen-deutschland-und-ungarn_aa7f1c7d-21b6-4adf-a02b-118ef9879e50.html",
-          "publishedAt": "2026-12-18T18:24:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland spielt im Halbfinale der Handball-EM gegen Ungarn",
-            "Die DHB-Frauen stehen erstmals seit 32 Jahren im EM-Finale",
-            "Das Team greift nach dem historischen Gold"
-          ],
-          "omittedContext": "Das genaue Spielergebnis wird in der Zusammenfassung des Livetickers nicht explizit beziffert.",
-          "framingNote": "Emotionalisierender und mitfiebernder Liveticker-Stil."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
-          "url": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
-          "publishedAt": "2026-12-18T18:20:14.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland gewinnt 29:25 gegen Ungarn",
-            "Die deutschen Handballerinnen ziehen ungeschlagen ins EM-Endspiel ein",
-            "Gegner im Finale ist entweder Norwegen oder Frankreich"
-          ],
-          "omittedContext": "Hintergründe zur Historie des Frauenhandballs in Deutschland oder tiefergehende Analysen fehlen.",
-          "framingNote": "Kompakter und informativer Sportbericht."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Sieg gegen Ungarn: Deutsche Handballerinnen ziehen ins EM-Finale ein",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-frauen-handballnationalmannschaft-steht-im-em-finale-201790555.html",
-          "publishedAt": "2026-12-18T18:19:02.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland besiegt Ungarn mit 29:25",
-            "Die Mannschaft zieht in das EM-Finale ein",
-            "Es ist eine Premiere nach 32 Jahren"
-          ],
-          "omittedContext": "Es wird nicht näher auf den weiteren Turnierverlauf der ungarischen Mannschaft eingegangen.",
-          "framingNote": "Klassischer, solider Sportjournalismus."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Traum vom Titel lebt: Deutschlands Handballerinnen ziehen dominant ins erste EM-Finale seit 32 Jahren ein",
-          "url": "https://www.n-tv.de/sport/handball/Deutschlands-Handballerinnen-ziehen-dominant-ins-erste-EM-Finale-seit-32-Jahren-ein-id31662455.html",
-          "publishedAt": "2026-12-18T18:17:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "DHB-Frauen gewinnen 29:25 gegen Ungarn",
-            "Erste EM-Medaille seit 32 Jahren steht fest",
-            "Finale findet am Sonntag statt"
-          ],
-          "omittedContext": "Die genauen statistischen Werte der einzelnen Spielerinnen werden nicht aufgeführt.",
-          "framingNote": "Enthusiastischer und erfolgsorientierter Nachrichtenton."
-        },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "DHB-Frauen nach Sieg gegen Ungarn im EM-Endspiel",
-          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html",
-          "publishedAt": "2026-12-18T18:17:00.000Z",
+          "title": "Prüfung von AfD-Verbot: \"Richtigen Zeitpunkt gibt es nie\"",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-thiele-arbeitsgruppe-100.html",
+          "publishedAt": "2026-12-18T21:08:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Deutschland steht im EM-Endspiel der Handball-Frauen",
-            "Das Team setzte sich im Halbfinale klar gegen Ungarn durch",
-            "Finalgegner ist am Sonntag Norwegen oder Frankreich"
+            "Bundesrat votiert für Bund-Länder-Arbeitsgruppe zum AfD-Verbot",
+            "Staatsrechtler Alexander Thiele befürwortet das Vorgehen"
           ],
-          "omittedContext": "Konkrete Spielanteile oder Auszeichnungen einzelner Spielerinnen bleiben unerwähnt.",
-          "framingNote": "Neutraler und sachlicher Kurubericht des öffentlich-rechtlichen Senders."
+          "omittedContext": "Die konkrete Haltung der Bundesregierung und die rechtlichen Hürden eines Verbotsverfahrens werden nur oberflächlich behandelt.",
+          "framingNote": "Neutraler, informativer Ton mit Fokus auf die juristische Einordnung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
+          "url": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-100.html",
+          "publishedAt": "2026-12-18T20:50:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Dobrindt will Arbeitsgruppe nicht einberufen",
+            "Begründung: Sachsen-Anhalt ist in der Gruppe vertreten"
+          ],
+          "omittedContext": "Die Hintergründe, warum die Beteiligung eines Bundeslandes die Arbeit der Gruppe rechtlich blockieren würde, bleiben unklar.",
+          "framingNote": "Sachlich-berichtend, stützt sich auf Presseberichte."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+          "publishedAt": "2026-12-18T19:25:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat fordert Arbeitsgruppe",
+            "Dobrindt hält Gremium für wenig sinnvoll"
+          ],
+          "omittedContext": "Die genaue Zusammensetzung und das Mandat der geforderten Arbeitsgruppe werden nicht detailliert erläutert.",
+          "framingNote": "Neutraler Nachrichtenstil."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
+          "url": "https://www.deutschlandfunk.de/sachsen-anhalts-afd-regierung-will-afd-einstufung-als-rechtsextremistisch-pruefen-lassen-100.html",
+          "publishedAt": "2026-12-18T20:50:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sachsen-Anhalt prüft Aufhebung der Einstufung als rechtsextremistisch",
+            "Entscheidung innerhalb von zwei Wochen angekündigt"
+          ],
+          "omittedContext": "Die rechtliche Tragweite einer solchen Entscheidung auf Landesebene im Vergleich zum Bundesverfassungsschutz wird nicht vertieft.",
+          "framingNote": "Berichtend, zitiert Aussagen des Ministerpräsidenten."
+        }
+      ]
+    },
+    {
+      "id": "story_dc2ec5b533d0",
+      "title": "FC Bayern München siegt gegen Werder Bremen",
+      "summary": "Der FC Bayern München hat das letzte Bundesligaspiel des Jahres gegen Werder Bremen gewonnen. Trotz einer durchwachsenen Hinrunde zeigten die Münchner eine souveräne Leistung. Werder Bremen beendet das Jahr hingegen mit einer Niederlagenserie.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T21:23:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Fußball-Bundesliga: FC Bayern München beendet das Jahr mit Heimsieg gegen Werder Bremen",
+          "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-das-jahr-mit-heimsieg-gegen-werder-bremen-a-6c802711-2897-4c4f-8543-229f4afb25dc",
+          "publishedAt": "2026-12-18T21:23:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "FC Bayern gewinnt gegen Werder Bremen",
+            "Bayern geht als Verfolger in die Winterpause"
+          ],
+          "omittedContext": "Keine Details zu den Torschützen oder dem Spielverlauf.",
+          "framingNote": "Sportjournalistische Einordnung der Saisonleistung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Upamecano macht Sieg klar: FC Bayern schlägt Werder Bremen",
+          "url": "https://www.focus.de/sport/fussball/fc-bayern-werder-bremen-im-liveticker-bundesliga-am-freitag_74f42d99-4fdf-4d41-931a-aa9b2c545c30.html",
+          "publishedAt": "2026-12-18T21:23:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Torschützen: Luis Diaz und Dayot Upamecano",
+            "Bayern bleibt an Dortmund dran"
+          ],
+          "omittedContext": "Die sportliche Krise der Vorwochen wird nur am Rande erwähnt.",
+          "framingNote": "Fokussiert auf das Spielergebnis."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Werder verschläft erste Hälfte: Schlimmste Befürchtungen im Keim erstickt: FC Bayern kann noch gewinnen",
+          "url": "https://www.n-tv.de/sport/fussball/Schlimmste-Befuerchtungen-im-Keim-erstickt-FC-Bayern-kann-noch-gewinnen-id31662646.html",
+          "publishedAt": "2026-12-18T21:22:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bayern gewinnt ungefährdet",
+            "Werder Bremen mit bitterer Pleitenserie"
+          ],
+          "omittedContext": "Keine Angaben zu den Torschützen.",
+          "framingNote": "Kritisch gegenüber der Leistung von Werder Bremen."
+        }
+      ]
+    },
+    {
+      "id": "story_5d9f49e598f9",
+      "title": "US-Sanktionen gegen Unternehmen wegen Chip-Exporten",
+      "summary": "Die US-Regierung hat 47 weitere Unternehmen auf eine Sanktionsliste gesetzt. Hintergrund sind Ermittlungen zu illegalen Exporten von Hochleistungschips, insbesondere nach China. Die Maßnahmen sollen Sicherheitsinteressen der USA schützen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T21:15:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796",
+          "publishedAt": "2026-12-18T21:15:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "47 Firmen auf US-Sanktionsliste",
+            "Handelsminister Lutnick erweitert schwarze Liste"
+          ],
+          "omittedContext": "Die genaue Verbindung der Firmen zu Nvidia wird nur angedeutet.",
+          "framingNote": "Analytisch, ordnet das Thema in den Kontext der US-Sicherheitspolitik ein."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Megaspeed weiter im Visier: Nvidia-Skandal: USA setzen 47 Firmen auf schwarze Liste",
+          "url": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-USA-setzen-47-Firmen-auf-schwarze-Liste-id31662602.html",
+          "publishedAt": "2026-12-18T20:15:38.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Exportbeschränkungen gegen zahlreiche Unternehmen",
+            "Tochter der Firma Megaspeed betroffen"
+          ],
+          "omittedContext": "Die rechtliche Grundlage der Sanktionen wird nicht im Detail erklärt.",
+          "framingNote": "Fokussiert auf den Skandalcharakter."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
+          "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
+          "publishedAt": "2026-12-18T19:56:18.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "47 weitere Unternehmen sanktioniert",
+            "Ziel: Unterbindung illegaler Chip-Weitergabe nach China"
+          ],
+          "omittedContext": "Keine Nennung spezifischer Firmennamen außer der allgemeinen Erwähnung.",
+          "framingNote": "Wirtschaftsorientierte Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_e197aa6fbe93",
+      "title": "Erfolg der deutschen Handballerinnen bei der EM",
+      "summary": "Die deutsche Frauen-Handballnationalmannschaft hat das EM-Finale erreicht. Im Halbfinale in Kattowitz setzte sich das Team gegen Ungarn durch. Es ist das erste Mal seit 32 Jahren, dass die DHB-Frauen im Finale eines EM-Turniers stehen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T21:25:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Handball-Frauen ziehen dank Defensiv-Gala ins EM-Finale ein",
+          "url": "https://www.focus.de/sport/handball/handball-em-im-liveticker-halbfinal-kracher-zwischen-deutschland-und-ungarn_aa7f1c7d-21b6-4adf-a02b-118ef9879e50.html",
+          "publishedAt": "2026-12-18T21:25:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "DHB-Frauen stehen im EM-Finale",
+            "Gegner im Finale ist Frankreich"
+          ],
+          "omittedContext": "Das Ergebnis des Halbfinales wird nicht explizit genannt.",
+          "framingNote": "Enthusiastisch, betont den historischen Erfolg."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "EM - Deutsche Handballerinnen erreichen Finale",
+          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-finale-100.html",
+          "publishedAt": "2026-12-18T20:50:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sieg gegen Ungarn mit 29:25",
+            "Halbfinale fand in Kattowitz statt"
+          ],
+          "omittedContext": "Keine Erwähnung des Finalgegners.",
+          "framingNote": "Sachlich-sportliche Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_939160966afd",
+      "title": "NHL-Spiele in Düsseldorf",
+      "summary": "Im Rahmen der NHL-Gastspiele in Düsseldorf trafen die Ottawa Senators auf die Chicago Blackhawks. Die Blackhawks gewannen die Partie deutlich. Das Spiel bot sportlich wenig Höhepunkte.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T21:07:14.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Blackhawks siegen deutlich: NHL in Düsseldorf: Stützle und Senators kommen unter die Räder",
+          "url": "https://www.n-tv.de/sport/eishockey/NHL-in-Duesseldorf-Stuetzle-und-Senators-kommen-unter-die-Raeder-id31662672.html",
+          "publishedAt": "2026-12-18T21:07:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Chicago Blackhawks siegen deutlich gegen Ottawa Senators",
+            "Spiel fand in Düsseldorf statt"
+          ],
+          "omittedContext": "Keine Angabe zum genauen Endstand.",
+          "framingNote": "Kritisch gegenüber der sportlichen Qualität des Events."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "NHL in Düsseldorf: Stützle und Ottawa verlieren NHL-Spektakel in Düsseldorf",
+          "url": "https://www.zeit.de/news/2026-12/18/stuetzle-und-ottawa-verlieren-nhl-spektakel-in-duesseldorf",
+          "publishedAt": "2026-12-18T21:04:02.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ottawa Senators verlieren in Düsseldorf",
+            "NHL-Gastspiel"
+          ],
+          "omittedContext": "Keine Details zum Spielverlauf.",
+          "framingNote": "Kurze, knappe Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_280bf487f608",
+      "title": "Russische Armeeaufstockung",
+      "summary": "Der russische Präsident Wladimir Putin hat erneut eine Aufstockung der Armee angeordnet. Es ist die fünfte Erhöhung der Truppenstärke in diesem Jahr. Als Grund werden unter anderem die Nato-Beitritte von Schweden und Finnland genannt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T20:50:47.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
+          "url": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-100.html",
+          "publishedAt": "2026-12-18T20:50:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Putin ordnet fünfte Armeeaufstockung in diesem Jahr an"
+          ],
+          "omittedContext": "Keine Angaben zur Anzahl der zusätzlichen Soldaten.",
+          "framingNote": "Sachliche Kurzmeldung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "2200 Soldaten mehr: Putin ordnet fünfte Armeeaufstockung in diesem Jahr an",
+          "url": "https://www.n-tv.de/politik/Putin-ordnet-fuenfte-Armeeaufstockung-in-diesem-Jahr-an-id31662493.html",
+          "publishedAt": "2026-12-18T19:28:48.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "2200 Soldaten werden zusätzlich eingezogen",
+            "Armee seit Frühling um 50.000 Soldaten gewachsen"
+          ],
+          "omittedContext": "Die strategischen Auswirkungen der Aufstockung werden nur kurz angerissen.",
+          "framingNote": "Einordnend, nennt konkrete Zahlen."
         }
       ]
     }
