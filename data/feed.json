@@ -1,251 +1,343 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T06:39:44.944Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-18T09:38:42.901Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_d251764f89f8",
-      "title": "Debatte über ein mögliches AfD-Verbotsverfahren",
-      "summary": "Der Bundesrat berät über die Einleitung einer Prüfung für ein mögliches AfD-Verbotsverfahren. Während ein breites Bündnis zur Eile mahnt, gibt es aus der Politik unterschiedliche Ansätze wie den Vorschlag eines unabhängigen Expertengremiums. Experten und Politiker diskutieren kontrovers über die rechtlichen Hürden und die politische Sinnhaftigkeit eines solchen Schrittes.",
-      "articleCount": 6,
+      "id": "story_2af8bed41bec",
+      "title": "Debatte über AfD-Verbotsverfahren im Bundesrat",
+      "summary": "Der Bundesrat berät über die Einsetzung einer Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsverfahrens. Die Initiative wird von zehn Bundesländern getragen und stößt auf Unterstützung durch hochrangige Politiker wie Bundesbildungsministerin Prien. Kritiker und Befürworter liefern sich eine hitzige Debatte über die Erfolgsaussichten und die politische Notwendigkeit eines solchen Schrittes.",
+      "articleCount": 5,
       "sourceCount": 5,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-18T06:29:48.000Z",
+      "leftPercent": 20,
+      "centerPercent": 20,
+      "rightPercent": 60,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T09:36:14.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Prüfung von AfD-Verbotsverfahren - Prien (CDU) stellt sich hinter Antrag für Bund-Länder-Arbeitsgruppe",
+          "url": "https://www.deutschlandfunk.de/prien-cdu-stellt-sich-hinter-antrag-fuer-bund-laender-arbeitsgruppe-104.html",
+          "publishedAt": "2026-12-18T09:36:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zehn Bundesländer haben einen Antrag zur Prüfung eines AfD-Verbots gestellt",
+            "Bundesbildungsministerin Prien unterstützt den Antrag ausdrücklich"
+          ],
+          "omittedContext": "Die genauen rechtlichen Hürden für ein Parteiverbot in Deutschland werden nicht detailliert erläutert.",
+          "framingNote": "Die Quelle berichtet neutral über die politische Unterstützung der Ministerin."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Bundesrat: Prüfung von AfD-Verbot, Siegmund-Debüt, 35 Gesetze",
+          "url": "https://www.focus.de/politik/deutschland/rede-angemeldet-siegmund-am-freitag-erstmals-im-bundesrat_ad854610-01ff-45d9-9eed-01a9f7863bd6.html",
+          "publishedAt": "2026-12-18T09:21:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat entscheidet über Kommission zur Prüfung eines AfD-Verbots",
+            "Ulrich Siegmund hat eine Rede angemeldet"
+          ],
+          "omittedContext": "Die Hintergründe, warum gerade jetzt die Prüfung angestrebt wird, fehlen.",
+          "framingNote": "Der Artikel ist als Newsticker formatiert und bietet einen Überblick über die Tagesordnung."
+        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: CSU lehnt Prüfung eines AfD-Verbots ab",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-reiche-zu-gasversorgung-werden-ueber-den-winter-kommen-faz-110093143.html",
-          "publishedAt": "2026-12-18T06:29:48.000Z",
+          "title": "Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot",
+          "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ein-verbotsverfahren-koennte-die-afd-maessigen-201781635.html",
+          "publishedAt": "2026-12-18T09:20:42.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bundesrat stimmt heute über AfD-Verbotsprüfung ab",
-            "CSU lehnt Prüfung eines AfD-Verbots ab"
+            "Debatte über AfD-Verbot wird hitzig geführt",
+            "Autor hält Zweifel am Verbot für leicht entkräftbar"
           ],
-          "omittedContext": "Die genauen rechtlichen Voraussetzungen für ein Parteiverbot nach dem Grundgesetz werden nicht detailliert erläutert.",
-          "framingNote": "Sachliche Berichterstattung im Rahmen eines Liveblogs."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor - Bundesrat entscheidet heute über Prüfung",
-          "url": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-bundesrat-entscheidet-heute-ueber-pruefu-100.html",
-          "publishedAt": "2026-12-18T06:20:25.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Innenminister Dobrindt schlägt unabhängiges Expertengremium zur Prüfung der Verfassungstreue vor",
-            "Bundesrat entscheidet heute über Prüfverfahren"
-          ],
-          "omittedContext": "Die Positionen der anderen Parteien im Bundesrat zum Dobrindt-Vorschlag fehlen.",
-          "framingNote": "Neutraler, informativer Bericht über den politischen Alternativvorschlag."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Mögliches AfD-Parteiverbot: \"Nicht alles ist politisch sinnvoll, was das Grundgesetz erlaubt\"",
-          "url": "https://www.n-tv.de/politik/Nicht-alles-ist-politisch-sinnvoll-was-das-Grundgesetz-erlaubt-id31653318.html",
-          "publishedAt": "2026-12-18T06:24:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat plant Einrichtung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-            "Christine Landfried äußert sich skeptisch gegenüber einem Parteiverbot"
-          ],
-          "omittedContext": "Es wird nicht explizit genannt, welche konkreten verfassungsrechtlichen Hürden Landfried als problematisch ansieht.",
-          "framingNote": "Analytisch-kritische Einordnung durch Expertenmeinung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Diskussion um AfD-Verbotsverfahren - Breites Bündnis mahnt in offenem Brief zu Eile",
-          "url": "https://www.deutschlandfunk.de/breites-buendnis-mahnt-in-offenem-brief-zu-eile-110.html",
-          "publishedAt": "2026-12-18T06:20:25.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Breites Bündnis fordert Eile bei der Entscheidung über AfD-Verbotsprüfung",
-            "Bundesrat entscheidet heute über das Verfahren"
-          ],
-          "omittedContext": "Die Zusammensetzung des Bündnisses wird nicht näher spezifiziert.",
-          "framingNote": "Sachliche Zusammenfassung der zivilgesellschaftlichen Forderung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-          "publishedAt": "2026-12-18T06:06:45.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bund-Länder-Arbeitsgruppe berät über rechtlichen Umgang mit der AfD",
-            "Ein AfD-Verbotsverfahren ist eine der Optionen"
-          ],
-          "omittedContext": "Die Erfolgsaussichten eines solchen Verfahrens vor dem Bundesverfassungsgericht werden nur allgemein als hochhürdig beschrieben.",
-          "framingNote": "Erklärender Journalismus zur Einordnung des Verfahrens."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundesrat: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab/100278815.html",
-          "publishedAt": "2026-12-18T05:53:07.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat stimmt über Prüfung eines AfD-Verbotsantrags ab",
-            "Verbotsverfahren erfordern hohe rechtliche Hürden"
-          ],
-          "omittedContext": "Es fehlen Details zu den konkreten Beweisen oder Vorwürfen, die eine Prüfung rechtfertigen würden.",
-          "framingNote": "Kurze, sachliche Zusammenfassung der Ausgangslage."
-        }
-      ]
-    },
-    {
-      "id": "story_a5ac14629454",
-      "title": "Proteste gegen die neue Regierung in Israel",
-      "summary": "In Israel halten die Proteste gegen die Regierung von Ministerpräsident Gadi Eisenkot an. Es kommt regelmäßig zu Ausschreitungen und Zusammenstößen zwischen Regierungsgegnern und der Polizei. Berichte erwähnen zudem rassistische Übergriffe und die Beteiligung rechtsextremer Akteure an den Unruhen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-18T06:22:28.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Heftige Proteste gegen Regierung: Rechtsextremer Ex-Minister mischt bei Krawallen in Israel mit",
-          "url": "https://www.n-tv.de/politik/Rechtsextremer-Ex-Minister-mischt-bei-Krawallen-in-Israel-mit-id31658954.html",
-          "publishedAt": "2026-12-18T06:22:28.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Proteste gegen die Eisenkot-Regierung in Israel dauern an",
-            "Berichte über rassistische Übergriffe und religiös motivierte Attacken"
-          ],
-          "omittedContext": "Die Hintergründe der Regierungsbildung unter Eisenkot werden nicht erläutert.",
-          "framingNote": "Berichtend mit Fokus auf die Eskalation der Gewalt."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel",
-          "url": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-zwischen-regierungsgegnern-und-polizei-in-israel-100.html",
-          "publishedAt": "2026-12-18T06:20:25.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Erneute Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel",
-            "Proteste richten sich gegen die Regierung von Ministerpräsident Eisenkot"
-          ],
-          "omittedContext": "Die spezifischen Forderungen der Regierungsgegner werden nicht genannt.",
-          "framingNote": "Kurze, faktenbasierte Meldung."
+          "omittedContext": "Es fehlen konkrete Belege für die genannten Zweifel.",
+          "framingNote": "Der Artikel nimmt eine klare, befürwortende Position zum Verbotsverfahren ein."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Israel: Proteste gegen neue Regierung Eisenkot",
-          "url": "https://www.zeit.de/video/2026-12/israel-proteste-gegen-neue-regierung-eisenkot",
-          "publishedAt": "2026-12-18T06:05:30.000Z",
+          "title": "Bundesrat: Arbeitsgruppe zur AfD: Hamburg rechnet mit elf Unterstützern",
+          "url": "https://www.zeit.de/news/2026-12/18/grote-zu-dobrindt-vorschlag-wir-wollen-das-gleiche",
+          "publishedAt": "2026-12-18T09:20:40.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Proteste gegen die Regierung Eisenkot in Israel",
-            "Ausschreitungen am Donnerstagabend in Jerusalem"
+            "Hamburg rechnet mit elf Unterstützern für die Arbeitsgruppe"
           ],
-          "omittedContext": "Es fehlen Informationen über Verletzte oder Festnahmen.",
-          "framingNote": "Kurze, neutrale Nachricht."
+          "omittedContext": "Die Zusammensetzung der Unterstützergruppe wird nicht weiter spezifiziert.",
+          "framingNote": "Kurze, sachliche Meldung über den Stand der Abstimmung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Der deutsche Bundesrat stimmt über Arbeitsgruppe zur Prüfung von AfD-Verbotsverfahren ab",
+          "url": "https://www.nzz.ch/international/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413",
+          "publishedAt": "2026-12-18T09:14:41.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat stimmt über Arbeitsgruppe zur Prüfung ab"
+          ],
+          "omittedContext": "Keine inhaltliche Bewertung des Verbotsverfahrens.",
+          "framingNote": "Neutraler Hinweis auf den Livestream der Debatte."
         }
       ]
     },
     {
-      "id": "story_766ba0498d67",
-      "title": "Nominierung von Seda Başay-Yildiz als Bundespräsidentin",
-      "summary": "Die Partei Die Linke hat die Anwältin Seda Başay-Yildiz als Kandidatin für das Amt der Bundespräsidentin nominiert. Başay-Yildiz ist bekannt für ihre Arbeit als Anwältin der NSU-Opfer. Sie hat ihre Kandidatur bereits öffentlich bestätigt.",
+      "id": "story_ac59dbb3e9dc",
+      "title": "Überstimmung des Veto von US-Präsident Trump zu Epstein-Gesetz",
+      "summary": "Der US-Kongress hat das Veto von Präsident Trump gegen ein Gesetz zur Offenlegung der Epstein-Akten mit der erforderlichen Zwei-Drittel-Mehrheit überstimmt. Sowohl der Senat als auch das Repräsentantenhaus votierten gegen den Präsidenten, was als deutliche politische Niederlage gewertet wird. Die US-Regierung kündigte dennoch rechtliche Schritte gegen die Umsetzung des Gesetzes an.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T09:36:14.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+          "url": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html",
+          "publishedAt": "2026-12-18T09:36:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Senat und Repräsentantenhaus überstimmten Trumps Veto",
+            "Zwei-Drittel-Mehrheit in beiden Kammern erreicht"
+          ],
+          "omittedContext": "Der Inhalt des Epstein-Gesetzes wird nicht näher erläutert.",
+          "framingNote": "Sachliche Berichterstattung über den parlamentarischen Vorgang."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "USA: „Früher oder später muss Trumps Vorherrschaft ein Ende finden“",
+          "url": "https://www.handelsblatt.com/politik/international/usa-frueher-oder-spaeter-muss-trumps-vorherrschaft-ein-ende-finden/100278905.html",
+          "publishedAt": "2026-12-18T09:23:19.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Kongress überstimmte Trumps Veto",
+            "Beobachter sehen darin einen möglichen Umschwung"
+          ],
+          "omittedContext": "Die genauen politischen Konsequenzen für die Präsidentschaft bleiben spekulativ.",
+          "framingNote": "Analytischer Ton, der die Schwächung der Autorität betont."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Niederlage im Parlament: US-Kongress überstimmt Trump - bröckelt seine Autorität?",
+          "url": "https://www.handelsblatt.com/politik/international/niederlage-im-parlament-us-kongress-ueberstimmt-trump-broeckelt-seine-autoritaet/100278904.html",
+          "publishedAt": "2026-12-18T09:10:23.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Kongress überstimmte Trumps Veto",
+            "Präsident wirkt nach der Abstimmung geschwächt"
+          ],
+          "omittedContext": "Die rechtliche Argumentation des Präsidenten für sein Veto fehlt.",
+          "framingNote": "Fokussiert auf die politische Symbolik der Niederlage."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Jeffrey Epstein: Justizminister Todd Blanche kündigt rechtliche Schritte gegen Gesetz an",
+          "url": "https://www.spiegel.de/ausland/jeffrey-epstein-justizminister-todd-blanche-kuendigt-rechtliche-schritte-gegen-gesetz-an-a-1502ecd7-bc06-44c9-913f-c42f92b5e601",
+          "publishedAt": "2026-12-18T09:10:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Justizminister Todd Blanche kündigt rechtliche Schritte gegen das Gesetz an"
+          ],
+          "omittedContext": "Die Erfolgsaussichten der angekündigten Klage werden nicht bewertet.",
+          "framingNote": "Berichtet über die Reaktion der Regierung auf die Niederlage."
+        }
+      ]
+    },
+    {
+      "id": "story_7ad60b2195b2",
+      "title": "Bundesrat beschließt Spritpreisdeckel",
+      "summary": "Der Bundesrat hat der Einführung eines Spritpreisdeckels zugestimmt, der ab Januar 2027 gelten soll. Die Bundesregierung machte den Ländern im Vorfeld Zugeständnisse, um den Gang in den Vermittlungsausschuss zu verhindern. Die Maßnahme soll auf die derzeit hohen Preise für Diesel und Benzin reagieren.",
+      "articleCount": 5,
+      "sourceCount": 4,
+      "leftPercent": 80,
+      "centerPercent": 0,
+      "rightPercent": 20,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T09:35:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Spritpreise: Bundesrat beschließt Spritpreisdeckel ab Januar",
+          "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966",
+          "publishedAt": "2026-12-18T09:35:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat stimmt Spritpreisdeckel zu",
+            "Regelung gilt ab Januar 2027"
+          ],
+          "omittedContext": "Details zur Ausgestaltung des Deckels fehlen.",
+          "framingNote": "Sachliche Information über die Entscheidung."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Bundespolitik: Bundesrat stimmt für Spritpreisdeckel",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-spritpreisdeckel-bundesrat-li.3587609",
+          "publishedAt": "2026-12-18T09:28:15.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat stimmt für Spritpreisdeckel",
+            "Inkrafttreten Anfang kommenden Jahres"
+          ],
+          "omittedContext": "Keine Erwähnung der politischen Verhandlungen im Vorfeld.",
+          "framingNote": "Kurze, neutrale Nachricht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Tanken: Bundesrat gibt grünes Licht für Spritpreisdeckel",
+          "url": "https://www.zeit.de/news/2026-12/18/bund-und-laender-steuern-auf-einigung-bei-spritpreisdeckel-zu",
+          "publishedAt": "2026-12-18T09:24:52.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat gibt grünes Licht für Spritpreisdeckel"
+          ],
+          "omittedContext": "Keine weiteren Details.",
+          "framingNote": "Kurzmeldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Tanken: Bundesrat gibt grünes Licht für Spritpreisdeckel",
+          "url": "https://www.handelsblatt.com/politik/deutschland/tanken-bundesrat-gibt-gruenes-licht-fuer-spritpreisdeckel/100278895.html",
+          "publishedAt": "2026-12-18T09:24:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung machte Ländern Zugeständnisse",
+            "Vermittlungsausschuss wurde verhindert"
+          ],
+          "omittedContext": "Die Art der Zugeständnisse wird nicht präzisiert.",
+          "framingNote": "Fokussiert auf den politischen Prozess hinter der Entscheidung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundesrat: Bundesrat gibt grünes Licht für Spritpreisdeckel",
+          "url": "https://www.zeit.de/news/2026-12/18/bundesrat-gibt-gruenes-licht-fuer-spritpreisdeckel",
+          "publishedAt": "2026-12-18T09:20:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat gibt grünes Licht für Spritpreisdeckel"
+          ],
+          "omittedContext": "Keine weiteren Details.",
+          "framingNote": "Kurzmeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_08e59ceb60aa",
+      "title": "Anstieg der Wohnungsbau-Genehmigungen",
+      "summary": "Die Zahl der Baugenehmigungen für Wohnungen in Deutschland zeigt zum Jahresende 2026 einen deutlichen Anstieg. Trotz gestiegener Kosten durch Energie, Materialien und Zinsen wurden zuletzt 22.500 neue Wohnungen genehmigt. Experten beobachten diese Entwicklung vor dem Hintergrund der anhaltenden Belastungen für den Bausektor.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T06:19:15.000Z",
+      "latestPublishedAt": "2026-12-18T09:36:14.000Z",
       "articles": [
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "NSU-Opfer-Anwältin Basay-Yildiz kandidiert für Steinmeier-Nachfolge",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
-          "publishedAt": "2026-12-18T06:19:15.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wirtschaft - Zahl der Wohnungsbau-Genehmigungen steigt",
+          "url": "https://www.deutschlandfunk.de/zahl-der-wohnungsbau-genehmigungen-steigt-100.html",
+          "publishedAt": "2026-12-18T09:36:14.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Linke nominiert Seda Başay-Yildiz als Bundespräsidentin",
-            "Başay-Yildiz war Anwältin der NSU-Opfer"
+            "Anstieg der Baugenehmigungen für Wohnungen zum Jahresende"
           ],
-          "omittedContext": "Die Erfolgsaussichten der Kandidatur im aktuellen politischen Gefüge werden nicht thematisiert.",
-          "framingNote": "Porträtierende Berichterstattung über die Kandidatin."
+          "omittedContext": "Keine konkreten Zahlen genannt.",
+          "framingNote": "Sachliche Zusammenfassung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Bundespräsidentenwahl: Linke will Anwältin Basay-Yildiz als Bundespräsidentin",
-          "url": "https://www.zeit.de/news/2026-12/18/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin",
-          "publishedAt": "2026-12-18T06:14:56.000Z",
+          "title": "Zahlen für den Oktober: Baugenehmigungen für Wohnungen ziehen wieder an",
+          "url": "https://www.zeit.de/news/2026-12/18/baugenehmigungen-fuer-wohnungen-ziehen-wieder-an",
+          "publishedAt": "2026-12-18T09:26:12.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Linke will Anwältin Basay-Yildiz als Bundespräsidentin",
-            "Nominierung durch Die Linke"
+            "Baugenehmigungen für Wohnungen ziehen wieder an"
           ],
-          "omittedContext": "Keine weiteren Details zur Person oder zum Wahlprozess.",
-          "framingNote": "Kurze, neutrale Meldung."
+          "omittedContext": "Keine weiteren Details.",
+          "framingNote": "Kurzmeldung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Bundespräsidentenwahl: Linke will Anwältin Basay-Yildiz als Bundespräsidentin",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesidentenwahl-linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin/100278853.html",
-          "publishedAt": "2026-12-18T06:14:56.000Z",
+          "title": "Zahlen für den Oktober: Baugenehmigungen für Wohnungen ziehen wieder an",
+          "url": "https://www.handelsblatt.com/politik/deutschland/zahlen-fuer-den-oktober-baugenehmigungen-fuer-wohnungen-ziehen-wieder-an/100278872.html",
+          "publishedAt": "2026-12-18T09:26:12.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Linke nominiert Seda Basay-Yildiz als Bundespräsidentin",
-            "Sie vertrat Angehörige eines NSU-Opfers"
+            "22.500 neue Wohnungen genehmigt",
+            "Energie, Materialien und Zinsen verteuern Bauvorhaben"
           ],
-          "omittedContext": "Keine Informationen zu anderen potenziellen Kandidaten.",
-          "framingNote": "Sachliche Nachricht."
+          "omittedContext": "Die langfristige Auswirkung auf den Wohnungsmarkt bleibt offen.",
+          "framingNote": "Wirtschaftsorientierte Analyse der Zahlen."
         }
       ]
     }
