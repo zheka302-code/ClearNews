@@ -1,458 +1,614 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T00:36:36.546Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-18T03:37:01.690Z",
+  "storyCount": 9,
   "stories": [
     {
-      "id": "story_955457904363",
-      "title": "US-Kongress überstimmt Trumps Veto zu den Epstein-Akten",
-      "summary": "Nach dem Repräsentantenhaus hat auch der US-Senat das Veto von US-Präsident Donald Trump gegen die Freigabe weiterer Epstein-Akten mit der notwendigen Zwei-Drittel-Mehrheit überstimmt. Das Vorgehen gilt als deutliche politische Niederlage für den Präsidenten, da sich ihm fast die gesamte republikanische Partei im Kongress entgegenstellte. Beobachter werten diesen parteiübergreifenden Schulterschluss als Vorboten eines beschleunigten Machtverfalls vor einem bevorstehenden Mehrheitswechsel im Kongress.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 60,
-      "centerPercent": 20,
-      "rightPercent": 20,
+      "id": "story_d3f36a6ceec0",
+      "title": "Proteste gegen die israelische Regierung",
+      "summary": "In Israel kommt es erneut zu gewaltsamen Zusammenstößen zwischen Regierungsgegnern und der Polizei. An den Protesten beteiligen sich verschiedene gesellschaftliche Gruppen, darunter auch ehemalige Regierungsmitglieder. Die Sicherheitslage bleibt angespannt, während die Regierung unter Ministerpräsident Eisenkot mit Kritik konfrontiert ist.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "latestPublishedAt": "2026-12-18T03:23:56.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Proteste münden in Gewalt: Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+          "url": "https://www.zeit.de/news/2026-12/18/israel-zusammenstoesse-zwischen-regierungsgegnern-und-polizei",
+          "publishedAt": "2026-12-18T03:23:56.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel",
+            "Proteste münden in Gewalt"
+          ],
+          "omittedContext": "Es fehlen Details zu den spezifischen Forderungen der Demonstranten und der genauen Dauer der Proteste.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf die Eskalation der Gewalt."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Proteste münden in Gewalt: Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+          "url": "https://www.handelsblatt.com/politik/international/proteste-muenden-in-gewalt-israel-zusammenstoesse-zwischen-regierungsgegnern-und-polizei/100278816.html",
+          "publishedAt": "2026-12-18T03:23:56.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Dutzende Festnahmen bei Protesten",
+            "Teilnahme von ultraorthodoxen Juden und einem rechtsextremen Ex-Minister"
+          ],
+          "omittedContext": "Die Hintergründe der neuen Regierungspolitik, die die Proteste auslöst, werden nur oberflächlich angerissen.",
+          "framingNote": "Betont die heterogene Zusammensetzung der Protestierenden und die Gewalt."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-          "url": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-110.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "title": "Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel",
+          "url": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-zwischen-regierungsgegnern-und-polizei-in-israel-100.html",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Senat und Repräsentantenhaus haben Trumps Veto überstimmt",
-            "In beiden Kammern wurde eine Zwei-Drittel-Mehrheit erreicht",
-            "Es geht um Akten im Fall Epstein"
+            "Proteste gegen die neue Regierung von Ministerpräsident Eisenkot",
+            "Erneute Ausschreitungen in Israel"
           ],
-          "omittedContext": "Die genauen Hintergründe und Inhalte der freizugebenden Dokumente werden im Artikel nicht im Detail beleuchtet.",
-          "framingNote": "Sachlich, neutral und berichtend über den legislativen Vorgang."
+          "omittedContext": "Keine Informationen über die Anzahl der Teilnehmer oder die Dauer der Unruhen.",
+          "framingNote": "Kurze, neutrale Zusammenfassung der Ereignisse."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Donald Trump hat sich selbst blamiert – und nun hat er gleich drei Probleme",
-          "url": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049",
-          "publishedAt": "2026-12-17T21:44:00.000Z",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Proteste in Israel: Erneut Ausschreitungen bei Anti-Regierungs-Demos in Israel",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-jerusalem-itamar-ben-gvir",
+          "publishedAt": "2026-12-18T01:49:58.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "204 republikanische Abgeordnete stimmten gegen Trump",
-            "Im Senat folgte ihm nur noch ein Getreuer",
-            "Präsident wollte Freigabe der Epstein-Akten verhindern"
+            "Zehn Festnahmen bei Kundgebungen in mehreren Städten",
+            "Ehemalige Regierungsmitglieder unter den Demonstrierenden"
           ],
-          "omittedContext": "Konkrete Namen oder Details zu den Inhalten der Akten werden nicht genannt.",
-          "framingNote": "Pointiert und dramatisierend mit Fokus auf den Machtverlust des US-Präsidenten."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Reaktionen nach überstimmtem Veto: „Das war heute eine große Lektion für ihn“",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-reaktionen-li.3593852",
-          "publishedAt": "2026-12-17T21:30:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kongress erzwingt Freigabe weiterer Epstein-Akten",
-            "Republikanerin Katie Britt betont Bedeutung von Transparenz und Rechenschaft"
-          ],
-          "omittedContext": "Der genaue zeitliche Ablauf der Umsetzung oder rechtliche Hürden werden nicht erläutert.",
-          "framingNote": "Fokussiert auf die Reaktionen und moralischen Argumente beteiligter Politiker."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Schachmatt“ – Für Trump eine Klatsche, für J.D. Vance ein Problem",
-          "url": "https://www.welt.de/politik/ausland/plus6b2446b1c696b5361dcb3099/epstein-veto-schachmatt-fuer-trump-eine-klatsche-fuer-j-d-vance-ein-problem.html",
-          "publishedAt": "2026-12-17T21:06:37.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Trumps Veto und Überstimmung sind eine Klatsche für den Präsidenten",
-            "Vorgeschmack auf die Zeit unter einer demokratischen Mehrheit",
-            "Bedeutet ein Problem für J.D. Vance"
-          ],
-          "omittedContext": "Die konkreten Auswirkungen auf die Präsidentschaft von J.D. Vance bleiben spekulativ.",
-          "framingNote": "Analytisch und bewertend im Hinblick auf die innenpolitischen Machtstrukturen."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Epstein-Files: Sogar die eigenen Leute fertigen Donald Trump ab",
-          "url": "https://www.sueddeutsche.de/politik/usa-trump-kongress-niederlage-epstein-files-li.3597751",
-          "publishedAt": "2026-12-17T20:12:24.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Präsident legt Veto gegen Gesetz zur Freigabe von Epstein-Akten ein",
-            "Repräsentantenhaus und Senat überstimmen den Einspruch nahezu geschlossen",
-            "Fast alle Republikaner stimmten gegen Trump"
-          ],
-          "omittedContext": "Die historischen oder juristischen Details des Veto-Prozesses in der US-Verfassung werden ausgespart.",
-          "framingNote": "Betont den parteiinternen Bruch und die Isolation des Präsidenten."
+          "omittedContext": "Die genauen Orte der Proteste werden nicht spezifiziert.",
+          "framingNote": "Fokussiert auf die polizeilichen Maßnahmen und die Beteiligung prominenter Akteure."
         }
       ]
     },
     {
-      "id": "story_7fa8fc569311",
-      "title": "Debatte über AfD-Verbotsverfahren und Dobrindts Alternativvorschlag",
-      "summary": "Kurz vor der Abstimmung des Bundesrates über eine Initiative zur Prüfung eines AfD-Verbotsverfahrens hat Bundesinnenminister Alexander Dobrindt einen Alternativvorschlag vorgelegt. Demnach soll ein unabhängiges Gremium aus sechs Experten die Verfassungstreue von Parteien überprüfen. Während das Modell bei einigen Parteien auf Skepsis stößt, lehnen Landespolitiker wie Sachsens Ministerpräsident Kretschmer ein Verbotsverfahren ebenfalls ab.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "id": "story_45bb9bf9ceda",
+      "title": "Debatte über ein mögliches AfD-Verbotsverfahren",
+      "summary": "Der Bundesrat berät über eine Initiative zur Prüfung eines AfD-Verbotsverfahrens, die von zehn Bundesländern unterstützt wird. Bundesinnenminister Dobrindt hat als Alternative die Einrichtung eines unabhängigen Expertengremiums zur Prüfung der Verfassungstreue von Parteien vorgeschlagen. Ein breites Bündnis mahnt die Politik angesichts der Debatte zur Eile.",
+      "articleCount": 7,
+      "sourceCount": 4,
+      "leftPercent": 29,
+      "centerPercent": 57,
+      "rightPercent": 14,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:20:05.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundesrat: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
+          "url": "https://www.zeit.de/news/2026-12/18/bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab",
+          "publishedAt": "2026-12-18T03:20:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab"
+          ],
+          "omittedContext": "Es fehlen Informationen über die rechtlichen Hürden eines Parteiverbots.",
+          "framingNote": "Neutraler Hinweis auf den anstehenden Abstimmungsprozess."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundesrat: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab/100278815.html",
+          "publishedAt": "2026-12-18T03:20:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Hohe Hürden für Parteiverbot",
+            "Bundesrat entscheidet über vorbereitenden Schritt"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Vorwürfen gegen die AfD.",
+          "framingNote": "Erklärend, ordnet den Prozess in den verfassungsrechtlichen Kontext ein."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor",
           "url": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-102.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Innenminister Dobrindt hat einen Alternativvorschlag vorgelegt",
-            "Ein unabhängiges Expertengremium soll die Verfassungstreue von Parteien prüfen",
-            "Die Entscheidung des Bundesrates steht unmittelbar bevor"
+            "Innenminister Dobrindt legt Alternativvorschlag vor",
+            "Vorschlag eines unabhängigen Expertengremiums"
           ],
-          "omittedContext": "Die genaue Zusammensetzung und rechtliche Bindung des Gremiums bleiben unklar.",
-          "framingNote": "Informiert sachlich über den Vorstoß des Bundesinnenministers."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Sachsen wird nicht zustimmen\": Kretschmer hält nichts vom AfD-Prüfverfahren",
-          "url": "https://www.n-tv.de/politik/Kretschmer-haelt-nichts-vom-AfD-Pruefverfahren-id31658582.html",
-          "publishedAt": "2026-12-18T00:10:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Sachsens Ministerpräsident Kretschmer lehnt das AfD-Prüfverfahren ab",
-            "Dobrindts Alternativvorschlag kommt bei den Grünen schlecht an",
-            "Der Bundesrat stimmt über das Verfahren ab"
-          ],
-          "omittedContext": "Die Argumente der Befürworter eines Verbotsverfahrens werden nicht detailliert aufgeführt.",
-          "framingNote": "Konzentriert sich auf die politischen Reaktionen und den Widerstand einzelner Länder."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Vor Bundesratsabstimmung: Dobrindt schlägt Expertengremium statt AfD-Verbotsverfahren vor",
-          "url": "https://www.n-tv.de/politik/Dobrindt-schlaegt-Expertengremium-statt-AfD-Verbotsverfahren-vor-id31658417.html",
-          "publishedAt": "2026-12-17T21:17:51.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat stimmt über Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots ab",
-            "Dobrindt hält dies für wenig zielführend",
-            "Vorschlag sieht ein unabhängiges Expertengremium vor"
-          ],
-          "omittedContext": "Die genauen Erfolgs- oder Hürdenkriterien eines offiziellen Parteiverbotsverfahrens nach dem Grundgesetz werden nicht erklärt.",
-          "framingNote": "Ausgewogene Berichterstattung über den anstehenden parlamentarischen Prozess."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Dobrindt: Sechs Richter sollen über AfD-Verbot entscheiden",
-          "url": "https://www.focus.de/politik/deutschland/dobrindt-sechs-richter-sollen-ueber-afd-verbot-entscheiden_7a4a26a7-7ea9-46bc-b16d-dde7d14904a8.html",
-          "publishedAt": "2026-12-17T19:48:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Dobrindt schlägt sechs Richter beziehungsweise Experten für ein Gremium vor",
-            "Überprüfung der Verfassungstreue von Parteien soll unabhängig erfolgen"
-          ],
-          "omittedContext": "Die Einordnung, wie ein solches Gremium im Vergleich zu einem Verbotsantrag beim Bundesverfassungsgericht rechtlich einzustufen ist, fehlt.",
-          "framingNote": "Kurz und prägnant auf den Kern des politischen Vorschlags fokussiert."
-        }
-      ]
-    },
-    {
-      "id": "story_16429007a73b",
-      "title": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-      "summary": "Die EU-Kommission hat wegen süchtig machender Funktionen und unzureichendem Jugendschutz eine Rekordstrafe von 1,91 Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Nach Ansicht der Behörde verstößt der Anbieter damit gegen den Digital Services Act. Neben der Zahlung fordert die Kommission grundlegende Änderungen an der Gestaltung der App.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-          "url": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-102.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Strafe in Höhe von 1,91 Milliarden Euro verhängt",
-            "TikTok wird Verstoß gegen den Digital Services Act vorgeworfen",
-            "Kommission fordert grundlegende Änderungen der App"
-          ],
-          "omittedContext": "Reaktionen von TikTok auf die Entscheidung oder mögliche juristische Schritte werden nicht genannt.",
-          "framingNote": "Streng faktenorientierte Berichterstattung über die Entscheidung der EU-Kommission."
+          "omittedContext": "Die Position der Länder, die das Verbot fordern, wird nur kurz erwähnt.",
+          "framingNote": "Fokussiert auf die politische Initiative des Innenministers."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft",
-          "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-102.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "title": "Bundesrat - Entscheidung über Prüfung der Chancen eines AfD-Verbotsverfahrens",
+          "url": "https://www.deutschlandfunk.de/entscheidung-ueber-pruefung-der-chancen-eines-afd-verbotsverfahrens-102.html",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "EU verhängt 1,91 Milliarden Euro Strafe gegen TikTok",
-            "Plattform wird unzureichender Schutz von Kindern und Minderjährigen vorgeworfen",
-            "Es handelt sich um einen Überblick über die Vorwürfe"
+            "Bundesrat entscheidet über Initiative zur Prüfung eines AfD-Verbots"
           ],
-          "omittedContext": "Technische Details zur Funktionsweise der Algorithmen werden nicht vertieft.",
-          "framingNote": "Erklärender und strukturierter Überblick über die Hintergründe des Bußgeldes."
+          "omittedContext": "Keine Hintergründe zur Initiative selbst.",
+          "framingNote": "Kurze, sachliche Ankündigung."
         },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Süchtig machendes Design: TikTok muss Milliardenstrafe zahlen",
-          "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
-          "publishedAt": "2026-12-17T21:51:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU-Kommission verhängt Rekordstrafe gegen TikTok",
-            "Süchtig machendes Design wird kritisiert",
-            "Kritiker bezweifeln, dass die Strafe für ausreichende Änderungen sorgt"
-          ],
-          "omittedContext": "Die genauen Summen oder finanziellen Kennzahlen von TikTok zur Einordnung der Strafe fehlen.",
-          "framingNote": "Kritischer Unterton hinsichtlich der Wirksamkeit der behördlichen Maßnahme."
-        }
-      ]
-    },
-    {
-      "id": "story_0b13cf53bf3c",
-      "title": "Bundestag beschließt Verschärfung des Reservestärkungsgesetzes",
-      "summary": "Der Deutsche Bundestag hat das Gesetz zur Stärkung der Reserve gebilligt, womit künftig Wehrübungen für Reservisten auch in Friedenszeiten verpflichtend werden können. Das bisherige Prinzip der doppelten Freiwilligkeit wird dadurch aufgehoben. Zudem ist vorgesehen, die Personalstärke der Reserve bis zum Jahr 2033 auf mindestens 200.000 Menschen aufzustocken.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
-      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
-          "url": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "title": "Diskussion um AfD-Verbotsverfahren - Breites Bündnis mahnt in offenem Brief zu Eile",
+          "url": "https://www.deutschlandfunk.de/breites-buendnis-mahnt-in-offenem-brief-zu-eile-110.html",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundestag hat für das Reservestärkungsgesetz gestimmt",
-            "Gesetz dient der Stärkung von Landes- und Bündnisverteidigung"
+            "Breites Bündnis mahnt zur Eile bei der Entscheidung über ein Prüfverfahren"
           ],
-          "omittedContext": "Die genauen Mechanismen und Ausnahmen für die Verpflichtung von Reservisten werden nicht genannt.",
-          "framingNote": "Knappe Nachricht im Rahmen einer Meldungsübersicht."
+          "omittedContext": "Die Zusammensetzung des Bündnisses wird nicht näher erläutert.",
+          "framingNote": "Betont den gesellschaftlichen Druck auf die Politik."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-          "publishedAt": "2026-12-18T00:07:46.000Z",
+          "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+          "publishedAt": "2026-12-18T02:03:27.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Wehrübung für Reservisten zukünftig verpflichtend",
-            "Bundestag beschließt Gesetz zur Stärkung der Reserve",
-            "Reserve soll bis 2033 auf mindestens 200.000 Menschen aufgestockt werden"
+            "Zehn Bundesländer unterstützen Initiative",
+            "Einrichtung einer Arbeitsgruppe mit dem Bund geplant"
           ],
-          "omittedContext": "Mögliche finanzielle Belastungen oder Kritik aus der Opposition werden nicht thematisiert.",
-          "framingNote": "Sachlich, klarer Fokus auf die zentralen Gesetzesinhalte."
+          "omittedContext": "Keine Details zu den Inhalten der geplanten Arbeitsgruppe.",
+          "framingNote": "Sachlich, ordnet die Initiative der Länder ein."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-reserve-gesetz-wehruebung-reservisten-doppelte-freiwilligkeit-nato",
-          "publishedAt": "2026-12-17T23:27:34.000Z",
+          "title": "AfD-Parteiverbot: Dobrindt schlägt neues Gremium in Debatte um AfD-Verbot vor",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/verfassungstreue-parteien-expertengremium-alexander-dobrindt",
+          "publishedAt": "2026-12-18T01:25:47.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Prinzip der doppelten Freiwilligkeit wird gestrichen",
-            "Reservisten können auch in Friedenszeiten zu Wehrübungen verpflichtet werden",
-            "Bundestag stärkt die Bundeswehr-Reserve"
+            "Dobrindt lehnt Bund-Länder-Gruppe ab",
+            "Dobrindt schlägt alternatives Gremium vor"
           ],
-          "omittedContext": "Konkrete Reaktionen von Verbänden oder Betroffenen fehlen.",
-          "framingNote": "Faktenbetonte und direkte Darstellung des Beschlusses."
+          "omittedContext": "Die Argumentation der Befürworter des Verbotsverfahrens fehlt.",
+          "framingNote": "Konzentriert sich auf die Ablehnung des Ministers."
         }
       ]
     },
     {
-      "id": "story_baa5dd5de1d9",
-      "title": "SC Freiburg zieht in das Achtelfinale der Conference League ein",
-      "summary": "Fußball-Bundesligist SC Freiburg hat am letzten Spieltag der Ligaphase direkt das Achtelfinale der UEFA Conference League erreicht. Die Breisgauer setzten sich in Litauen gegen FK Kauno Zalgiris durch. Überschattet wurde die Partie von einem Schreckmoment, als der gegnerische Torhüter nach einem Zusammenprall medizinisch behandelt werden musste.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
+      "id": "story_bdf4d3eec1dd",
+      "title": "Manuela Schwesig und die politische Agenda der SPD",
+      "summary": "Die designierte SPD-Parteichefin Manuela Schwesig positioniert sich zu zentralen Themen wie der Rente mit 63 und dem Umgang mit der AfD. In Interviews betont sie ihre Erfahrung als Regierungschefin und ihre Kompromissbereitschaft. Dabei grenzt sie sich in Rentenfragen deutlich von der Union ab.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 34,
+      "centerPercent": 33,
       "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:05:24.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Rentenreform: Manuela Schwesig will an »Rente mit 63« festhalten",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/rente-mit-63-manuela-schwesig-spd-koalition",
+          "publishedAt": "2026-12-18T03:05:24.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig will an Rente mit 63 festhalten",
+            "Bekenntnis zur Kompromissbereitschaft"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Kompromissvorschlägen.",
+          "framingNote": "Sachlich, fokussiert auf die rentenpolitische Position."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Conference-League: Freiburg zieht ins Achtelfinale ein",
-          "url": "https://www.deutschlandfunk.de/conference-league-freiburg-zieht-ins-achtelfinale-ein-102.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "title": "Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+          "url": "https://www.deutschlandfunk.de/designierte-spd-parteichefin-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-100.html",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "SC Freiburg zieht ins Achtelfinale der Conference League ein"
+            "Schwesig bekräftigt Forderung nach Erhalt der abschlagsfreien Rente nach 45 Beitragsjahren"
           ],
-          "omittedContext": "Keine Details zum Spielverlauf, Torschützen oder dem Gegner im Artikel enthalten.",
-          "framingNote": "Kurze Nachricht im Nachrichtenticker-Format."
+          "omittedContext": "Keine Einordnung der finanziellen Auswirkungen.",
+          "framingNote": "Kurze Zusammenfassung der politischen Forderung."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Conference League: Freiburg gewinnt glanzlos in Litauen und zieht ins Achtelfinale ein",
-          "url": "https://www.faz.net/aktuell/sport/fussball/sc-freiburg-gewinnt-in-conference-league-gegen-fk-kauno-zalgiris-201305725.html",
-          "publishedAt": "2026-12-17T22:06:23.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Sie haben die Wähler betrogen“ – Schwesig rechnet mit Siegmunds AfD ab",
+          "url": "https://www.welt.de/vermischtes/article6b248fd0c696b5361dcb322a/schwesig-rechnet-in-talkshow-mit-siegmunds-afd-ab-sie-haben-die-waehler-betrogen.html",
+          "publishedAt": "2026-12-18T01:49:14.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Freiburg gewinnt in Litauen gegen FK Kauno Zalgiris",
-            "Achtelfinaleinzug durch Platz zwei in der Tabelle perfekt gemacht",
-            "Pflichtaufgabe in der ersten Halbzeit erfüllt"
+            "Schwesig rechnet mit AfD-Ministerpräsident Siegmund ab",
+            "Kritik an der Union in Rentenfragen"
           ],
-          "omittedContext": "Der medizinische Vorfall zu Beginn des Spiels wird hier nicht erwähnt.",
-          "framingNote": "Sportjournalistisch nüchterne Zusammenfassung der Partie."
+          "omittedContext": "Die genauen Vorwürfe gegen Siegmund werden nicht im Detail ausgeführt.",
+          "framingNote": "Betont den konfrontativen Stil der Politikerin."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Auswärtssieg in Litauen: SC Freiburg erreicht Achtelfinale der Conference League direkt",
-          "url": "https://www.n-tv.de/sport/fussball/SC-Freiburg-erreicht-Achtelfinale-der-Conference-League-direkt-id31658476.html",
-          "publishedAt": "2026-12-17T22:01:15.000Z",
+          "title": "Künftige SPD-Chefin bei Illner : Schwesig flext in Richtung Merz: Ich habe noch nie nicht regiert",
+          "url": "https://www.n-tv.de/politik/Schwesig-flext-in-Richtung-Merz-Ich-habe-noch-nie-nicht-regiert-id31658688.html",
+          "publishedAt": "2026-12-18T01:44:39.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "SC Freiburg erreicht Achtelfinale direkt durch 3:0-Sieg",
-            "Spielbeginn mit Schreckmoment nach Zusammenprall mit Torhüter",
-            "Tore fielen teilweise bereits in der ersten Hälfte"
+            "Schwesig betont ihre Regierungserfahrung",
+            "Warnung vor Normalisierung der AfD"
           ],
-          "omittedContext": "Die langfristigen Aussichten im Turnier werden nicht bewertet.",
-          "framingNote": "Dynamischer Sportbericht mit Fokus auf prägnante Spielszenen."
+          "omittedContext": "Die Reaktion von Friedrich Merz auf die Aussagen fehlt.",
+          "framingNote": "Analytisch, ordnet das Auftreten bei 'Maybrit Illner' ein."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Neue SPD-Spitze: Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+          "url": "https://www.handelsblatt.com/politik/deutschland/neue-spd-spitze-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren/100278790.html",
+          "publishedAt": "2026-12-18T00:49:10.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren"
+          ],
+          "omittedContext": "Keine Details zum geplanten Treffen mit Merz.",
+          "framingNote": "Fokussiert auf die rentenpolitische Konfrontation mit der Union."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Manuela Schwesig bei Maybrit Illner: »Ich habe noch nie was anderes gemacht als Regieren«",
+          "url": "https://www.spiegel.de/kultur/tv/manuela-schwesig-bei-maybrit-illner-ich-habe-noch-nie-was-anderes-gemacht-als-regieren-a-21a3c1ab-fefa-4d51-a959-912293a2f6d5",
+          "publishedAt": "2026-12-18T02:33:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig betont ihre Erfahrung als Regierungschefin",
+            "Keine Angriffe gegen Friedrich Merz"
+          ],
+          "omittedContext": "Die inhaltliche Debatte bei Illner wird nur ausschnittsweise wiedergegeben.",
+          "framingNote": "Porträtiert Schwesig als kühle und erfahrene Strategin."
         }
       ]
     },
     {
-      "id": "story_b8475608f6a6",
-      "title": "Deutschland und Israel vereinbaren Rüstungsvertrag über Milliarden",
-      "summary": "Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen, um die militärische Kooperation auszubauen. Konkret sieht die Vereinbarung vor, die Bundeswehr unter anderem mit Boden-Boden-Raketen sowie entsprechenden Übungsraketen zu beliefern. Der Vertrag wurde von beiden Seiten offiziell besiegelt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "id": "story_a2dcdb9df1a7",
+      "title": "Netflix sichert sich Übertragungsrechte für Fußball-Weltmeisterschaften",
+      "summary": "Der Streaming-Anbieter Netflix hat sich die Übertragungsrechte für die Fußball-Weltmeisterschaften der Männer in den Jahren 2030 und 2034 für den US-Markt gesichert. Der Deal hat ein Volumen von rund 3,75 Milliarden Dollar. FIFA-Präsident Gianni Infantino begrüßte die Vereinbarung als lukrativ.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T02:42:17.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Raketenlieferung - Israel und Deutschland vereinbaren Rüstungsvertrag",
-          "url": "https://www.deutschlandfunk.de/israel-und-deutschland-vereinbaren-ruestungsvertrag-104.html",
-          "publishedAt": "2026-12-18T00:13:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Turniere 2030 und 2034: Netflix sichert sich US-Übertragungsrechte für Fußball-WM",
+          "url": "https://www.handelsblatt.com/unternehmen/it-medien/turniere-2030-und-2034-netflix-sichert-sich-us-uebertragungsrechte-fuer-fussball-wm/100278799.html",
+          "publishedAt": "2026-12-18T02:42:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Deutschland und Israel schließen Rüstungsvertrag in Milliardenhöhe",
-            "Lieferung von Raketen vereinbart"
+            "Netflix sichert sich US-Übertragungsrechte für WM 2030 und 2034",
+            "FIFA-Chef Infantino lobt den Deal"
           ],
-          "omittedContext": "Finanzierungsdetails und genaue Stückzahlen der Raketen werden nicht genannt.",
-          "framingNote": "Kompakte Kurzmeldung ohne Hintergrundanalyse."
+          "omittedContext": "Keine Informationen über Auswirkungen auf andere Märkte oder Sender.",
+          "framingNote": "Wirtschaftsorientiert, betont den Vorstoß in den Live-Sport-Markt."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
-          "url": "https://www.zeit.de/news/2026-12/17/israel-milliarden-ruestungsdeal-mit-deutschland",
-          "publishedAt": "2026-12-17T23:37:52.000Z",
+          "title": "USA: Netflix erwirbt Fußball-WM-Rechte für die USA",
+          "url": "https://www.zeit.de/sport/2026-12/netflix-fussball-weltmeisterschaft-uebertragungsrechte-usa-fifa",
+          "publishedAt": "2026-12-18T01:51:18.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Milliarden-Rüstungsdeal zwischen Deutschland und Israel vereinbart"
+            "Netflix zahlt rund 3,75 Milliarden Dollar für WM-Rechte in den USA"
           ],
-          "omittedContext": "Der gesamte Text ist eine Überschrift ohne weiteren Fließtext.",
-          "framingNote": "Sehr kurze redaktionelle Verknüpfung."
-        },
+          "omittedContext": "Keine Details zur Strategie von Netflix im Sportbereich.",
+          "framingNote": "Sachlich, fokussiert auf die finanzielle Dimension."
+        }
+      ]
+    },
+    {
+      "id": "story_a0fb44e85890",
+      "title": "Unruhen im Kosovo nach Festnahme von Ramush Haradinaj",
+      "summary": "Nach einer handgreiflichen Auseinandersetzung im Parlament von Pristina wurde der ehemalige Regierungschef des Kosovo, Ramush Haradinaj, festgenommen. Die Festnahme löste in der Folge Ausschreitungen aus. Die politische Lage im Land ist durch diese Ereignisse weiter destabilisiert.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:20:01.000Z",
+      "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
-          "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
-          "publishedAt": "2026-12-17T21:04:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Gewalt im Kosovo: Nach Ohrfeige im Parlament: Festnahme von Ex-Regierungschef löst Protest aus",
+          "url": "https://www.faz.net/aktuell/politik/ausland/ramush-haradinaj-festnahme-nach-ohrfeige-im-kosovo-parlament-loest-proteste-aus-accg-201787185.html",
+          "publishedAt": "2026-12-18T03:20:01.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
-            "Vertrag sieht Lieferung von Boden-Boden-Raketen und Übungsraketen an die Bundeswehr vor"
+            "Ramush Haradinaj ohrfeigt Abgeordneten im Parlament",
+            "Festnahme von Haradinaj löst Ausschreitungen aus"
           ],
-          "omittedContext": "Geopolitische Implikationen des Rüstungsdeals werden nicht weiter diskutiert.",
-          "framingNote": "Sachlicher und informativer Nachrichtenbeitrag."
+          "omittedContext": "Die Hintergründe des Streits im Parlament werden nicht erläutert.",
+          "framingNote": "Berichtet über den Vorfall als Eskalation der politischen Kultur."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Kosovo: Festnahme von Oppositionsführer Haradinaj löst Ausschreitungen aus",
+          "url": "https://www.spiegel.de/ausland/kosovo-festnahme-von-oppositionsfuehrer-haradinaj-loest-ausschreitungen-aus-a-6b1136c0-85be-4a21-96b9-58e87c1da46f",
+          "publishedAt": "2026-12-18T01:36:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Handgreiflichkeiten im Parlament",
+            "Ausschreitungen vor der Polizeiwache"
+          ],
+          "omittedContext": "Keine Informationen über den aktuellen Status von Haradinaj.",
+          "framingNote": "Beschreibend, betont die chaotischen Szenen."
+        }
+      ]
+    },
+    {
+      "id": "story_4715383b5782",
+      "title": "US-Handelsminister Lutnick unter Druck wegen Nvidia-Affäre",
+      "summary": "US-Handelsminister Lutnick steht wegen des Schmuggels von Nvidia-Chips nach China in der Kritik. Während einer Anhörung im US-Senat wies er Vorwürfe zurück, der zeitweise entlassene Nvidia-Chef Huang trage eine Mitschuld. Lutnick behauptete stattdessen, Huangs Geliebte werde angeklagt, was vom Justizminister jedoch widersprochen wurde.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:07:24.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Haftbefehl für Alice Huang?: US-Handelsminister Lutnick gerät bei Nvidia-Anhörung unter Druck",
+          "url": "https://www.n-tv.de/wirtschaft/US-Handelsminister-Lutnick-geraet-bei-Nvidia-Anhoerung-unter-Druck-id31658720.html",
+          "publishedAt": "2026-12-18T03:07:24.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Lutnick verteidigt Nvidia-Chef Huang vor US-Senat",
+            "Justizminister widerspricht Lutnicks Behauptung über Anklage gegen Huangs Geliebte"
+          ],
+          "omittedContext": "Die genauen Hintergründe des Chip-Schmuggels bleiben unklar.",
+          "framingNote": "Kritisch, hebt die Widersprüche zwischen Minister und Justiz hervor."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang",
+          "url": "https://www.deutschlandfunk.de/us-handelsminister-lutnick-verteidigt-sich-gegen-vorwuerfe-im-fall-von-nvidia-chef-huang-104.html",
+          "publishedAt": "2026-12-18T03:02:59.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Lutnick weist Vorwürfe von Versäumnissen zurück"
+          ],
+          "omittedContext": "Der Widerspruch des Justizministers wird nicht erwähnt.",
+          "framingNote": "Sachlich, konzentriert sich auf die Verteidigung des Ministers."
+        }
+      ]
+    },
+    {
+      "id": "story_692da1e2dd43",
+      "title": "Weihnachtsspezialitäten und ihre Kosten",
+      "summary": "Verbraucher müssen sich beim diesjährigen Festessen auf unterschiedliche Preisentwicklungen einstellen. Während einige Lebensmittel teurer geworden sind, gibt es bei anderen Produkten Entlastungen. Die Kosten für Klassiker wie Gans, Karpfen und Lebkuchen variieren je nach Marktlage.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:10:05.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Weihnachtsspezialitäten: Gans, Karpfen und Lebkuchen - so viel kostet das Festessen",
+          "url": "https://www.zeit.de/news/2026-12/18/gans-karpfen-und-lebkuchen-so-viel-kostet-das-festessen",
+          "publishedAt": "2026-12-18T03:10:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Thema: Kosten für Festessen wie Gans, Karpfen und Lebkuchen"
+          ],
+          "omittedContext": "Keine konkreten Preisbeispiele oder Daten.",
+          "framingNote": "Kurze Themenankündigung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Weihnachtsspezialitäten: Gans, Karpfen und Lebkuchen - so viel kostet das Festessen",
+          "url": "https://www.handelsblatt.com/politik/deutschland/weihnachtsspezialitaeten-gans-karpfen-und-lebkuchen-so-viel-kostet-das-festessen/100278811.html",
+          "publishedAt": "2026-12-18T03:10:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Preisunterschiede bei Lebensmitteln für das Festessen",
+            "Teils steigende Kosten, teils Entlastung"
+          ],
+          "omittedContext": "Keine konkreten Zahlen oder Prognosen.",
+          "framingNote": "Verbraucherorientiert."
+        }
+      ]
+    },
+    {
+      "id": "story_72b68c5a84de",
+      "title": "Psychologische Aspekte der Weihnachtsmann-Lüge",
+      "summary": "Die Tradition, Kindern vom Weihnachtsmann oder Christkind als Geschenkebringer zu erzählen, wird psychologisch hinterfragt. Experten diskutieren, wie Kinder mit der Entdeckung der Wahrheit umgehen und welche Auswirkungen dies auf das Vertrauensverhältnis zu den Eltern haben kann.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:00:44.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Psychologie: Wie schlimm ist die Weihnachtsmann-Lüge?",
+          "url": "https://www.zeit.de/news/2026-12/18/wie-schlimm-ist-die-weihnachtsmann-luege",
+          "publishedAt": "2026-12-18T03:00:44.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Thema: Psychologische Bewertung der Weihnachtsmann-Lüge"
+          ],
+          "omittedContext": "Keine Expertenmeinungen oder Studien zitiert.",
+          "framingNote": "Kurze Themenankündigung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Psychologie: Wie schlimm ist die Weihnachtsmann-Lüge?",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/psychologie-wie-schlimm-ist-die-weihnachtsmann-luege/100278804.html",
+          "publishedAt": "2026-12-18T03:00:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kinder lernen, dass Geschenke vom Weihnachtsmann kommen",
+            "Eltern riskieren, als Lügner dazustehen"
+          ],
+          "omittedContext": "Keine konkreten Ratschläge für Eltern.",
+          "framingNote": "Reflektierend, beleuchtet die Perspektive der Kinder."
+        }
+      ]
+    },
+    {
+      "id": "story_6a5cbe023c9e",
+      "title": "Wintersonnenwende und die Dauer der Tage",
+      "summary": "Am 21. Dezember erreicht die Sonne ihren tiefsten Mittagsstand, was als Wintersonnenwende bezeichnet wird. Danach werden die Tage wieder länger, auch wenn dieser Effekt zunächst nur minimal spürbar ist.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T03:00:43.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Wintersonnenwende: Die Tage werden wieder länger – zumindest minimal",
+          "url": "https://www.zeit.de/news/2026-12/18/die-tage-werden-wieder-laenger-zumindest-minimal",
+          "publishedAt": "2026-12-18T03:00:43.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Thema: Wintersonnenwende und Tageslänge"
+          ],
+          "omittedContext": "Keine astronomischen Details.",
+          "framingNote": "Kurze Themenankündigung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Wintersonnenwende: Die Tage werden wieder länger – zumindest minimal",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/wintersonnenwende-die-tage-werden-wieder-laenger-zumindest-minimal/100278803.html",
+          "publishedAt": "2026-12-18T03:00:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sonne erreicht am 21. Dezember tiefsten Mittagsstand",
+            "Tage werden danach wieder länger"
+          ],
+          "omittedContext": "Keine Informationen über die Bedeutung der Sonnenwende.",
+          "framingNote": "Sachlich, informativ."
         }
       ]
     }
