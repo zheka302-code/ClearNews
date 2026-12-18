@@ -1,348 +1,200 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T12:36:52.938Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-18T15:30:45.180Z",
+  "storyCount": 3,
   "stories": [
     {
-      "id": "story_fe457079d9ce",
+      "id": "story_eedc514c3bdb",
       "title": "Bundesrat beschließt Prüfung eines AfD-Verbotsverfahrens",
-      "summary": "Der Bundesrat hat mit den Stimmen von zwölf Ländern die Einrichtung einer Bund-Länder-Arbeitsgruppe beschlossen. Diese soll bis November kommenden Jahres die Erfolgsaussichten eines Verbotsverfahrens gegen die AfD oder einen Ausschluss von der Parteifinanzierung untersuchen. Das Vorhaben löst in der Politik und Medienlandschaft intensive Reaktionen sowie Diskussionen über die rechtlichen Hürden und alternativen Maßnahmen aus.",
-      "articleCount": 7,
-      "sourceCount": 5,
-      "leftPercent": 14,
-      "centerPercent": 72,
-      "rightPercent": 14,
+      "summary": "Der Bundesrat hat mit einer deutlichen Mehrheit die Einrichtung einer Bund-Länder-Arbeitsgruppe beschlossen, die Erfolgsaussichten eines AfD-Verbotsverfahrens oder eines Ausschlusses von der Parteienfinanzierung prüfen soll. Während Befürworter den Schritt als notwendige Verteidigung der Demokratie betrachten, kritisieren AfD-Vertreter und einige Rechtsexperten das Vorhaben als politisch motiviert oder juristisch zweifelhaft. Die Arbeitsgruppe soll ihre Ergebnisse bis November des kommenden Jahres vorlegen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T12:29:55.000Z",
+      "latestPublishedAt": "2026-12-18T15:12:32.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsantrag: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren",
+          "publishedAt": "2026-12-18T15:12:32.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat beschließt Prüfung eines AfD-Verbotsverfahrens",
+            "Klare Mehrheit der Landesregierungen stimmt für den Antrag"
+          ],
+          "omittedContext": "Details zur Zusammensetzung der Arbeitsgruppe oder spezifische rechtliche Hürden werden nicht genannt.",
+          "framingNote": "Sachlich-berichtend, Fokus auf den Beschluss des Bundesrats."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
           "url": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html",
-          "publishedAt": "2026-12-18T12:29:55.000Z",
+          "publishedAt": "2026-12-18T15:08:03.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Bundesrat stimmte für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens.",
-            "Die Untersuchung soll bis November nächsten Jahres klären, ob die Voraussetzungen für ein Verbot oder einen Ausschluss von der Parteifinanzierung vorliegen.",
-            "Zehn Bundesländer hatten den entsprechenden Entschließungsantrag eingebracht."
+            "Arbeitsgruppe soll bis November nächsten Jahres Ergebnisse liefern",
+            "Zehn Bundesländer brachten den Entschließungsantrag ein"
           ],
-          "omittedContext": "Es wird nicht im Detail auf die konkreten juristischen Hürden oder die Positionen aller einzelnen 16 Bundesländer eingegangen.",
-          "framingNote": "Die Darstellung ist sachlich, informativ und konzentriert sich auf die institutionellen Beschlüsse des Bundesrates."
+          "omittedContext": "Die Gegenpositionen der AfD oder kritische Stimmen von Verfassungsrechtlern fehlen.",
+          "framingNote": "Neutral, informativ, Fokus auf den Zeitplan und die Struktur der Arbeitsgruppe."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
-          "publishedAt": "2026-12-18T12:25:41.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundesrat hat einen Plan zur Prüfung eines AfD-Verbotsverfahrens beschlossen.",
-            "Zwölf der 16 Bundesländer stimmten für den Entschließungsantrag.",
-            "Es wird eine entsprechende Bund-Länder-Arbeitsgruppe eingerichtet."
-          ],
-          "omittedContext": "Die genauen Argumente der Gegenstimmen oder Details zum zeitlichen Ablauf des Verfahrens fehlen.",
-          "framingNote": "Der Artikel fasst das Ereignis neutral und kompakt zusammen."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-          "publishedAt": "2026-12-18T12:25:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Eine neu eingerichtete Bund-Länder-Arbeitsgruppe prüft den rechtlichen Umgang mit der AfD, inklusive eines möglichen Verbots."
-          ],
-          "omittedContext": "Es wird keine finale Einschätzung zur tatsächlichen politischen Umsetzbarkeit oder zum genauen Ausgang des Verfahrens gegeben.",
-          "framingNote": "Der Beitrag analysiert das Thema stärker aus einer juristischen und erklärenden Perspektive."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-          "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
-          "publishedAt": "2026-12-18T12:25:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundesrat beschloss die Bildung einer Arbeitsgruppe für ein mögliches AfD-Prüfverfahren.",
-            "Die Mehrheit der 16 Länder stimmte dafür."
-          ],
-          "omittedContext": "Die genaue namentliche Verteilung der zustimmenden und ablehnenden Länder wird nicht aufgeführt.",
-          "framingNote": "Kurze, faktenorientierte Agenturmeldung ohne emotionale Wertung."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Live: Erster Schritt zum AfD-Verbot",
-          "url": "https://www.zdfheute.de/video/zdfheute-live/afd-verbot-bundesrat-initiative-pruefverfahren-video-100.html",
-          "publishedAt": "2026-12-18T12:15:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundesrat hat eine Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots eingesetzt.",
-            "Auch ein Ausschluss von der staatlichen Parteifinanzierung wird in Betracht gezogen."
-          ],
-          "omittedContext": "Konkrete juristische Gutachten oder Details zur Zusammensetzung der Arbeitsgruppe fehlen.",
-          "framingNote": "Begleitet den Vorgang im Live-Format mit direktem Fokus auf den ersten Schritt zu einem möglichen Verbot."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Erste Sitzung mit Ulrich Siegmund: „Das ist nicht Normalität!“ - Bundesrat verschärft Kurs gegen AfD",
-          "url": "https://www.sueddeutsche.de/politik/bundesrat-afd-verbotsverfahren-li.3598276",
-          "publishedAt": "2026-12-18T12:10:22.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwölf von sechzehn Bundesländern fordern die Einsetzung der Arbeitsgruppe.",
-            "Sachsen-Anhalt und Bayern stimmten gegen den Antrag."
-          ],
-          "omittedContext": "Die genauen Motive der einzelnen abweichenden Bundesländer werden nur angerissen.",
-          "framingNote": "Betont den föderalen Konflikt und die unterschiedlichen Haltungen der Bundesländer."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Gegen die AfD gibt es mehr Mittel als das Komplettverbot",
-          "url": "https://www.focus.de/politik/deutschland/gegen-die-afd-gibt-es-mehr-mittel-als-das-komplettverbot_06c02427-bf78-4b87-b0fe-20aa2e070f65.html",
-          "publishedAt": "2026-12-18T12:24:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundesrat: Länder stimmen für Kommission, die AfD-Verbotsverfahren prüfen soll",
+          "url": "https://www.handelsblatt.com/video/politik/bundesrat-laender-stimmen-fuer-kommission-die-afd-verbotsverfahren-pruefen-soll/100279043.html",
+          "publishedAt": "2026-12-18T14:57:22.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Der Bundesrat spricht sich für die Prüfung eines AfD-Verbotsverfahrens aus.",
-            "Es existieren laut dem Bericht neben dem Komplettverbot auch diverse andere politische und rechtliche Mittel gegen die Partei."
+            "Bayern und Sachsen-Anhalt stimmten gegen den Antrag",
+            "Sachsen und Hessen enthielten sich"
           ],
-          "omittedContext": "Die spezifischen Erfolgsaussichten der alternativen Mittel werden nicht vertieft erläutert.",
-          "framingNote": "Argumentiert analytisch und ordnet das Verbot in einen breiteren Strauß möglicher politischer Reaktionen ein."
-        }
-      ]
-    },
-    {
-      "id": "story_1dbcab26c407",
-      "title": "Die Linke nominiert Seda Basay-Yildiz als Bundespräsidentin",
-      "summary": "Die Partei Die Linke schlägt die Frankfurter Anwältin Seda Basay-Yildiz als Kandidatin für das Amt der Bundespräsidentin vor. Sie soll bei der Wahl durch die Bundesversammlung am 30. Januar antreten. Die Nominierung der bekannten NSU-Opfer-Anwältin wird Beobachtern zufolge vor allem als symbolischer Schritt gewertet.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T12:33:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Linke nominiert NSU-Opfer-Anwältin als Bundespräsidentin",
-          "url": "https://www.zdfheute.de/politik/deutschland/bundespraesidentin-linke-kandidatin-basay-yildiz-100.html",
-          "publishedAt": "2026-12-18T12:33:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Linke nominiert die Anwältin Seda Basay-Yildiz als Bundespräsidentin.",
-            "Die Amtszeit des aktuellen Bundespräsidenten Steinmeier endet 2027.",
-            "Die Nominierung wird als starkes Symbol gewertet."
-          ],
-          "omittedContext": "Es wird nicht beleuchtet, wie hoch die realen Chancen der Kandidatin bei der Bundesversammlung angesichtsheits der Mehrheitsverhältnisse sind.",
-          "framingNote": "Ordnet die Personalie in den Kontext der kommenden Bundespräsidentenwahl ein und betont den symbolischen Charakter."
+          "omittedContext": "Die Begründungen für die Enthaltungen oder die Ablehnung durch einzelne Länder werden nur oberflächlich angedeutet.",
+          "framingNote": "Fokus auf das Abstimmungsverhalten der einzelnen Bundesländer."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Parteien - Linke will Anwältin Basay-Yildiz als Bundespräsidentin",
-          "url": "https://www.deutschlandfunk.de/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin-102.html",
-          "publishedAt": "2026-12-18T12:29:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Linke schlägt Seda Basay-Yildiz für die Bundesversammlung am 30. Januar vor.",
-            "Parteichef Pantisano äußerte sich lobend über ihren Einsatz für ein faires Land."
-          ],
-          "omittedContext": "Nähere Details zur Person oder ihrer bisherigen Arbeit außer der anwaltlichen Tätigkeit im NSU-Komplex fehlen.",
-          "framingNote": "Sachlicher Bericht mit Fokus auf die Aussagen der Parteispitze."
-        }
-      ]
-    },
-    {
-      "id": "story_497eeb03518c",
-      "title": "Neues Gesetz zur IP-Adressen-Speicherung im Bundestag beschlossen",
-      "summary": "Der Deutsche Bundestag hat eine neue gesetzliche Regelung zur Speicherpflicht von IP-Adressen beschlossen. Die Maßnahme soll Ermittlungsbehörden bei der Verfolgung von Straftaten im Internet unterstützen. Das Thema war zuvor jahrelang Gegenstand kontroverser politischer und datenschutzrechtlicher Auseinandersetzungen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T12:29:55.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Internet - Bundestag beschließt Speicherpflicht für IP-Adressen",
-          "url": "https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html",
-          "publishedAt": "2026-12-18T12:29:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen."
-          ],
-          "omittedContext": "Details zu Speicherdauern, konkreten Ausnahmeregelungen oder den Stimmverhältnissen werden nicht genannt.",
-          "framingNote": "Sehr knappe, rein vermeldende Kurzmeldung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
-          "publishedAt": "2026-12-18T12:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundestag beschloss eine dreimonatige Speicherpflicht von IP-Adressen.",
-            "Die Regelung ist Teil des langjährigen Streits um die Vorratsdatenspeicherung zur Kriminalitätsbekämpfung im Netz."
-          ],
-          "omittedContext": "Die konkrete Kritik von Datenschützern an der nun beschlossenen dreimonatigen Frist wird nicht vertieft.",
-          "framingNote": "Informativ und kontextualisierend, stellt den Bezug zum jahrelangen politischen Streit her."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
-          "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
-          "publishedAt": "2026-12-18T12:17:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen.",
-            "Im Vorfeld gab es eine lange politische Abwägung zwischen Ermittlerinteressen und Datenschutz."
-          ],
-          "omittedContext": "Der genaue Gesetzestext oder die exakten Bedingungen für den Zugriff der Behörden fehlen.",
-          "framingNote": "Neutraler, ausgleichender Bericht, der die widerstreitenden Interessen von Beginn an beleuchtet."
-        }
-      ]
-    },
-    {
-      "id": "story_f5e22a371595",
-      "title": "Tragisches Bootsunglück vor der Küste von Lampedusa",
-      "summary": "Vor der italienischen Insel Lampedusa ist erneut ein Flüchtlingsboot untergegangen. Bei dem Unglück kamen mindestens 14 Menschen ums Leben, darunter überwiegend Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt nach wie vor als die gefährlichste Migrationsroute nach Europa.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T12:29:55.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Flüchtlinge - Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-          "url": "https://www.deutschlandfunk.de/mindestens-14-tote-bei-bootsunglueck-vor-lampedusa-100.html",
-          "publishedAt": "2026-12-18T12:29:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 14 Tote bei einem Bootsunglück nahe Lampedusa.",
-            "Das Unglück ereignete sich vor der italienischen Insel."
-          ],
-          "omittedContext": "Es fehlen Angaben zur genauen Gesamtzahl der Passagiere an Bord und zu laufenden Rettungsmaßnahmen für Vermisste.",
-          "framingNote": "Kompakte, rein ereignisbezogene Agenturmeldung ohne stilistische Zusätze."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-          "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
-          "publishedAt": "2026-12-18T12:20:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Flüchtlingsboot ist kurz vor Erreichen der Küste von Lampedusa untergegangen.",
-            "Es gibt mindestens 14 Tote, überwiegend Frauen und Kinder."
-          ],
-          "omittedContext": "Hintergründe zu den Schlepperstrukturen oder der Herkunft der Migranten werden nicht genannt.",
-          "framingNote": "Betont die anhaltende humanitäre Gefahr der zentralen Mittelmeerroute."
-        }
-      ]
-    },
-    {
-      "id": "story_23d57825ebbb",
-      "title": "Neuer Angriff auf die Krim-Brücke in der Ukraine",
-      "summary": "Die strategisch wichtige Krim-Brücke ist erneut Ziel eines Angriffs geworden. Nach Angaben des russischen Verkehrsministerium wurde der Verkehr vorübergehend für mehrere Stunden eingestellt und später wieder aufgenommen. Nach vorliegenden Berichten gab es bei dem Vorfall keine Verletzten.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T12:29:55.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Neuer Angriff auf Krim-Brücke",
-          "url": "https://www.deutschlandfunk.de/neuer-angriff-auf-krim-bruecke-102.html",
-          "publishedAt": "2026-12-18T12:29:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Ukraine hat erneut die Brücke zur annektierten Halbinsel Krim angegriffen."
-          ],
-          "omittedContext": "Details zu Art und Ausmaß der Beschädigungen der Brücke durch den Angriff fehlen völlig.",
-          "framingNote": "Kurze, reine Newsmeldung ohne Kontextualisierung."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Krim-Brücke erneut attackiert – Verkehr mehrere Stunden eingestellt",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-angriffe-li.3597521",
-          "publishedAt": "2026-12-18T11:59:39.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund",
+          "url": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee",
+          "publishedAt": "2026-12-18T14:54:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Die Krim-Brücke wurde erneut attackiert.",
-            "Der Verkehr war für mehrere Stunden eingestellt worden und läuft mittlerweile wieder.",
-            "Es gab keine Verletzten."
+            "Ulrich Siegmund steht im Zentrum der Debatte",
+            "Große Mehrheit der Länder stimmte für die Arbeitsgruppe"
           ],
-          "omittedContext": "Wer den Angriff konkret ausgeführt hat und mit welchen Mitteln, wird aus russischer Sicht oder allgemein nicht verifiziert dargestellt.",
-          "framingNote": "Konzentriert sich auf die praktischen Auswirkungen des Angriffs auf den Verkehr und bleibt faktennah."
+          "omittedContext": "Die genauen Argumente von Siegmund gegen die Prüfung werden nicht detailliert ausgeführt.",
+          "framingNote": "Fokus auf die politische Auseinandersetzung zwischen den Ministerpräsidenten und Siegmund."
+        }
+      ]
+    },
+    {
+      "id": "story_ca8846f60656",
+      "title": "Designierte SPD-Spitze bekennt sich zur Koalition",
+      "summary": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil haben sich in Berlin offiziell zur Fortführung der Koalition mit der Union bekannt. Sie betonten die Notwendigkeit, die Bundesregierung nicht nur stabil zu halten, sondern auch inhaltliche Erfolge zu erzielen. Dabei wurden Themen wie die Rentenreform und der Schutz der Demokratie als Schwerpunkte ihrer künftigen Arbeit hervorgehoben.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-18T15:08:03.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Berlin - Designierte SPD-Vorsitzenden Schwesig und Heil bekennen sich zur Bundesregierung",
+          "url": "https://www.deutschlandfunk.de/designierte-spd-vorsitzenden-schwesig-und-heil-bekennen-sich-zur-bundesregierung-102.html",
+          "publishedAt": "2026-12-18T15:08:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig und Heil bekennen sich zur Koalition mit der Union",
+            "Schwesig fordert abschlagsfreie Rente nach vielen Beschäftigungsjahren"
+          ],
+          "omittedContext": "Die interne Stimmung in der SPD-Basis zur neuen Führung wird nicht thematisiert.",
+          "framingNote": "Neutral, Fokus auf die inhaltlichen Aussagen der Pressekonferenz."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Manuela Schwesig und Hubertus Heil: Designierte SPD-Spitze bekennt sich zu Regierungsarbeit mit Union",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/hubertus-heil-spd-vorsitz-manuela-schwesig-niedersachsen-gxe",
+          "publishedAt": "2026-12-18T15:05:23.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schwesig und Heil präsentieren sich als künftige SPD-Führung",
+            "Fokus auf Schutz der Demokratie und schwarz-rote Koalition"
+          ],
+          "omittedContext": "Die Hintergründe des Wechsels an der SPD-Spitze werden nicht erläutert.",
+          "framingNote": "Analytisch, ordnet die Personalie in den Kontext der Regierungsarbeit ein."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Stehen in der Verantwortung\": Designierter SPD-Chef Heil schwört Partei auf Bündnistreue ein",
+          "url": "https://www.n-tv.de/politik/Designierter-SPD-Chef-Heil-schwoert-Partei-auf-Buendnistreue-ein-id31661409.html",
+          "publishedAt": "2026-12-18T14:53:49.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Wahl zum Co-Vorsitz auf dem Parteitag Mitte Januar geplant",
+            "Heil betont Bündnistreue"
+          ],
+          "omittedContext": "Die konkreten inhaltlichen Differenzen innerhalb der Koalition werden nicht benannt.",
+          "framingNote": "Fokus auf die parteiinterne Einbindung und die strategische Ausrichtung."
+        }
+      ]
+    },
+    {
+      "id": "story_b6d2b8bd469f",
+      "title": "Bund plant Entlastungen für die Pharmaindustrie",
+      "summary": "Die Bundesregierung plant Entlastungen für die Pharmaindustrie, nachdem Unternehmen ab 2027 höhere Rabatte an die Krankenkassen abführen müssen. Ein Entwurf aus zwei Ministerien sieht hierfür einen Millionenbetrag vor, um die Branche zu unterstützen. Die Finanzierung dieser Hilfen ist jedoch Gegenstand von Kritik, da sie aus dem Gesundheitsfonds stammen soll.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-18T15:28:11.000Z",
+      "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bund: Bis zu 700 Millionen Euro: Koalition plant Entlastung für Pharmaindustrie",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bund-700-millionen-euro-koalition-plant-entlastung-fuer-pharmaindustrie/100278907.html",
+          "publishedAt": "2026-12-18T15:28:11.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Koalition plant Entlastung für Pharmaindustrie",
+            "Entlastungsvolumen bis zu 700 Millionen Euro"
+          ],
+          "omittedContext": "Die genaue Herkunft der Mittel wird hier nicht explizit als Gesundheitsfonds benannt.",
+          "framingNote": "Wirtschaftsorientiert, Fokus auf die politische Reaktion auf Branchenkritik."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Beitragszahler nicht belastet: Bund will Pharma-Industrie mit Millionenbetrag unterstützen",
+          "url": "https://www.n-tv.de/politik/Bund-will-Pharma-Industrie-mit-Millionenbetrag-unterstuetzen-id31661344.html",
+          "publishedAt": "2026-12-18T15:00:24.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Hilfen sollen ab 2028 jährlich fließen",
+            "AOK kritisiert Finanzierung aus dem Gesundheitsfonds"
+          ],
+          "omittedContext": "Die ursprüngliche Kritik der Pharmaindustrie an den Rabatten wird nur kurz erwähnt.",
+          "framingNote": "Kritisch-analytisch, beleuchtet die Interessenkonflikte zwischen Kassen und Industrie."
         }
       ]
     }
