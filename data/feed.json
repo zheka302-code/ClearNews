@@ -1,37 +1,72 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:29:30.060Z",
+  "generatedAt": "2026-12-18T00:36:36.546Z",
   "storyCount": 6,
   "stories": [
     {
-      "id": "story_e17b9775eb1f",
-      "title": "Überstimmung des US-Präsidenten-Vetos zum Epstein-Gesetz",
-      "summary": "Der US-Kongress hat das Veto von Präsident Trump gegen ein Gesetz zur Veröffentlichung von Epstein-Akten mit der nötigen Zwei-Drittel-Mehrheit überstimmt. Sowohl das Repräsentantenhaus als auch der Senat votierten gegen den Präsidenten. Die Entscheidung ermöglicht die Offenlegung der Dokumente und wird als politische Niederlage für Trump gewertet.",
+      "id": "story_955457904363",
+      "title": "US-Kongress überstimmt Trumps Veto zu den Epstein-Akten",
+      "summary": "Nach dem Repräsentantenhaus hat auch der US-Senat das Veto von US-Präsident Donald Trump gegen die Freigabe weiterer Epstein-Akten mit der notwendigen Zwei-Drittel-Mehrheit überstimmt. Das Vorgehen gilt als deutliche politische Niederlage für den Präsidenten, da sich ihm fast die gesamte republikanische Partei im Kongress entgegenstellte. Beobachter werten diesen parteiübergreifenden Schulterschluss als Vorboten eines beschleunigten Machtverfalls vor einem bevorstehenden Mehrheitswechsel im Kongress.",
       "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
+      "sourceCount": 4,
+      "leftPercent": 60,
       "centerPercent": 20,
-      "rightPercent": 40,
+      "rightPercent": 20,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T21:23:17.000Z",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-          "url": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html",
-          "publishedAt": "2026-12-17T21:23:17.000Z",
+          "url": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-110.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Senat und Repräsentantenhaus überstimmten Trumps Veto",
-            "Zwei-Drittel-Mehrheit in beiden Kammern erreicht",
-            "Gesetz betrifft Epstein-Akten"
+            "Senat und Repräsentantenhaus haben Trumps Veto überstimmt",
+            "In beiden Kammern wurde eine Zwei-Drittel-Mehrheit erreicht",
+            "Es geht um Akten im Fall Epstein"
           ],
-          "omittedContext": "Die genauen Inhalte der Epstein-Akten oder die spezifischen Gründe für Trumps Veto werden nicht detailliert erläutert.",
-          "framingNote": "Sachlich-berichtend über den parlamentarischen Vorgang."
+          "omittedContext": "Die genauen Hintergründe und Inhalte der freizugebenden Dokumente werden im Artikel nicht im Detail beleuchtet.",
+          "framingNote": "Sachlich, neutral und berichtend über den legislativen Vorgang."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Donald Trump hat sich selbst blamiert – und nun hat er gleich drei Probleme",
+          "url": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049",
+          "publishedAt": "2026-12-17T21:44:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "204 republikanische Abgeordnete stimmten gegen Trump",
+            "Im Senat folgte ihm nur noch ein Getreuer",
+            "Präsident wollte Freigabe der Epstein-Akten verhindern"
+          ],
+          "omittedContext": "Konkrete Namen oder Details zu den Inhalten der Akten werden nicht genannt.",
+          "framingNote": "Pointiert und dramatisierend mit Fokus auf den Machtverlust des US-Präsidenten."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "USA: Reaktionen nach überstimmtem Veto: „Das war heute eine große Lektion für ihn“",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-reaktionen-li.3593852",
+          "publishedAt": "2026-12-17T21:30:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kongress erzwingt Freigabe weiterer Epstein-Akten",
+            "Republikanerin Katie Britt betont Bedeutung von Transparenz und Rechenschaft"
+          ],
+          "omittedContext": "Der genaue zeitliche Ablauf der Umsetzung oder rechtliche Hürden werden nicht erläutert.",
+          "framingNote": "Fokussiert auf die Reaktionen und moralischen Argumente beteiligter Politiker."
         },
         {
           "sourceId": "welt",
@@ -44,11 +79,12 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Veto-Überstimmung durch Kongress",
-            "Politischer Rückschlag für Trump"
+            "Trumps Veto und Überstimmung sind eine Klatsche für den Präsidenten",
+            "Vorgeschmack auf die Zeit unter einer demokratischen Mehrheit",
+            "Bedeutet ein Problem für J.D. Vance"
           ],
-          "omittedContext": "Die rechtlichen Details des Gesetzesentwurfs fehlen.",
-          "framingNote": "Analytisch-kommentierend mit Fokus auf die politische Schwächung Trumps."
+          "omittedContext": "Die konkreten Auswirkungen auf die Präsidentschaft von J.D. Vance bleiben spekulativ.",
+          "framingNote": "Analytisch und bewertend im Hinblick auf die innenpolitischen Machtstrukturen."
         },
         {
           "sourceId": "sueddeutsche",
@@ -61,174 +97,62 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Repräsentantenhaus und Senat überstimmten Veto",
-            "Fast alle Republikaner stimmten gegen den Präsidenten"
+            "US-Präsident legt Veto gegen Gesetz zur Freigabe von Epstein-Akten ein",
+            "Repräsentantenhaus und Senat überstimmen den Einspruch nahezu geschlossen",
+            "Fast alle Republikaner stimmten gegen Trump"
           ],
-          "omittedContext": "Der Prozess der Veto-Überstimmung wird nur oberflächlich beschrieben.",
-          "framingNote": "Fokussiert auf die parteiinterne Isolation Trumps."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA: Auch US-Senat überstimmt Donald Trumps Veto im Fall Epstein",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/auch-us-senat-ueberstimmt-donald-trumps-veto-im-fall-epstein",
-          "publishedAt": "2026-12-17T20:11:14.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Senat überstimmte Trumps Veto",
-            "Gesetz zur Aufarbeitung des Epstein-Skandals tritt in Kraft"
-          ],
-          "omittedContext": "Hintergründe zur politischen Debatte im Vorfeld fehlen.",
-          "framingNote": "Kurze, neutrale Nachrichtenmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Kommentar: Trump steht vor einem unkalkulierbaren Risiko",
-          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-verheerende-niederlage-im-kongress-trumps-macht-schwindet/100278764.html",
-          "publishedAt": "2026-12-17T20:13:48.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kongress setzt Veto außer Kraft",
-            "Epstein-Dokumente werden veröffentlicht"
-          ],
-          "omittedContext": "Die Auswirkungen auf die laufende Präsidentschaft werden spekulativ behandelt.",
-          "framingNote": "Kommentierend mit dramatisierender Wortwahl ('Trump-Dämmerung')."
+          "omittedContext": "Die historischen oder juristischen Details des Veto-Prozesses in der US-Verfassung werden ausgespart.",
+          "framingNote": "Betont den parteiinternen Bruch und die Isolation des Präsidenten."
         }
       ]
     },
     {
-      "id": "story_50d4ba95eed4",
-      "title": "US-Handelsminister Lutnick in der Nvidia-Affäre",
-      "summary": "US-Handelsminister Lutnick steht wegen Vorwürfen im Zusammenhang mit dem Schmuggel von Nvidia-Chips nach China unter Druck. Während einer Anhörung wies er die Anschuldigungen zurück und beschuldigte seinerseits Finanzminister Bessent. Der Fall hat eine Debatte über mögliche Versäumnisse innerhalb der US-Regierung ausgelöst.",
+      "id": "story_7fa8fc569311",
+      "title": "Debatte über AfD-Verbotsverfahren und Dobrindts Alternativvorschlag",
+      "summary": "Kurz vor der Abstimmung des Bundesrates über eine Initiative zur Prüfung eines AfD-Verbotsverfahrens hat Bundesinnenminister Alexander Dobrindt einen Alternativvorschlag vorgelegt. Demnach soll ein unabhängiges Gremium aus sechs Experten die Verfassungstreue von Parteien überprüfen. Während das Modell bei einigen Parteien auf Skepsis stößt, lehnen Landespolitiker wie Sachsens Ministerpräsident Kretschmer ein Verbotsverfahren ebenfalls ab.",
       "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T21:27:17.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-          "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-          "publishedAt": "2026-12-17T21:27:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Handelsminister Lutnick streitet Vorwürfe ab",
-            "Konflikt mit Finanzminister Bessent und Justizminister Blanche"
-          ],
-          "omittedContext": "Die konkreten Beweise oder Vorwürfe gegen Lutnick werden nicht spezifiziert.",
-          "framingNote": "Berichtet über die Zuspitzung der internen Regierungskonflikte."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang",
-          "url": "https://www.deutschlandfunk.de/us-handelsminister-lutnick-verteidigt-sich-gegen-vorwuerfe-im-fall-von-nvidia-chef-huang-100.html",
-          "publishedAt": "2026-12-17T21:23:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Anhörung zur Affäre um Nvidia-Chef Huang",
-            "Lutnick weist Vorwürfe von Versäumnissen zurück"
-          ],
-          "omittedContext": "Die Rolle von Nvidia-Chef Huang in der Affäre bleibt unklar.",
-          "framingNote": "Neutraler Bericht über die Anhörung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Nvidia-Affäre: US-Handelsminister Lutnick weist Vorwürfe zurück – und beschuldigt Finanzminister Bessent",
-          "url": "https://www.handelsblatt.com/politik/international/nvidia-affaere-us-handelsminister-lutnick-weist-vorwuerfe-zurueck/100274230.html",
-          "publishedAt": "2026-12-17T21:01:44.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Senat untersucht Schmuggel von Nvidia-Chips nach China",
-            "Lutnick kündigt neue Anklage an"
-          ],
-          "omittedContext": "Die rechtliche Grundlage für die angekündigte Anklage wird nicht genannt.",
-          "framingNote": "Fokussiert auf die Konfrontation im Senat."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Nvidia-Affäre: Ich war's nicht",
-          "url": "https://www.sueddeutsche.de/politik/nvidia-handelsminister-lutnick-verantwortung-li.3597938",
-          "publishedAt": "2026-12-17T20:35:35.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Lutnick im Zentrum der Nvidia-Affäre",
-            "Minister weist Verantwortung von sich"
-          ],
-          "omittedContext": "Detaillierte Hintergründe zum Chip-Schmuggel fehlen.",
-          "framingNote": "Analytisch, hinterfragt die Glaubwürdigkeit des Ministers."
-        }
-      ]
-    },
-    {
-      "id": "story_4252c5eb5fff",
-      "title": "Debatte um AfD-Verbotsverfahren",
-      "summary": "Vor einer Entscheidung des Bundesrats über ein mögliches AfD-Verbotsverfahren hat Innenminister Dobrindt einen Alternativvorschlag zur Prüfung der Verfassungstreue von Parteien durch ein Expertengremium eingebracht. Ein breites Bündnis mahnt unterdessen zur Eile bei der Entscheidung. Die Debatte wird durch Berichte über Kontakte zwischen AfD-Politikern und Rechtsextremisten weiter befeuert.",
-      "articleCount": 4,
-      "sourceCount": 2,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T21:23:17.000Z",
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor",
-          "url": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-100.html",
-          "publishedAt": "2026-12-17T21:23:17.000Z",
+          "url": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-102.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Dobrindt schlägt unabhängiges Expertengremium vor",
-            "Bundesrat entscheidet über Prüfverfahren"
+            "Innenminister Dobrindt hat einen Alternativvorschlag vorgelegt",
+            "Ein unabhängiges Expertengremium soll die Verfassungstreue von Parteien prüfen",
+            "Die Entscheidung des Bundesrates steht unmittelbar bevor"
           ],
-          "omittedContext": "Die Zusammensetzung des Expertengremiums wird nicht erläutert.",
-          "framingNote": "Sachlich-informativ."
+          "omittedContext": "Die genaue Zusammensetzung und rechtliche Bindung des Gremiums bleiben unklar.",
+          "framingNote": "Informiert sachlich über den Vorstoß des Bundesinnenministers."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Diskussion um AfD-Verbotsverfahren - Breites Bündnis mahnt in offenem Brief zu Eile",
-          "url": "https://www.deutschlandfunk.de/breites-buendnis-mahnt-in-offenem-brief-zu-eile-100.html",
-          "publishedAt": "2026-12-17T21:23:17.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Sachsen wird nicht zustimmen\": Kretschmer hält nichts vom AfD-Prüfverfahren",
+          "url": "https://www.n-tv.de/politik/Kretschmer-haelt-nichts-vom-AfD-Pruefverfahren-id31658582.html",
+          "publishedAt": "2026-12-18T00:10:36.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bündnis mahnt zur Eile bei AfD-Verbotsprüfung"
+            "Sachsens Ministerpräsident Kretschmer lehnt das AfD-Prüfverfahren ab",
+            "Dobrindts Alternativvorschlag kommt bei den Grünen schlecht an",
+            "Der Bundesrat stimmt über das Verfahren ab"
           ],
-          "omittedContext": "Die Namen der Bündnispartner werden nicht genannt.",
-          "framingNote": "Neutraler Bericht über den zivilgesellschaftlichen Druck."
+          "omittedContext": "Die Argumente der Befürworter eines Verbotsverfahrens werden nicht detailliert aufgeführt.",
+          "framingNote": "Konzentriert sich auf die politischen Reaktionen und den Widerstand einzelner Länder."
         },
         {
           "sourceId": "n-tv",
@@ -241,186 +165,294 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bundesrat stimmt über Bund-Länder-Gruppe ab",
-            "Dobrindt hält Verbotsverfahren für wenig zielführend"
+            "Bundesrat stimmt über Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots ab",
+            "Dobrindt hält dies für wenig zielführend",
+            "Vorschlag sieht ein unabhängiges Expertengremium vor"
           ],
-          "omittedContext": "Die rechtlichen Hürden für ein Parteienverbot werden nicht erklärt.",
-          "framingNote": "Fokussiert auf die politische Strategie des Innenministers."
+          "omittedContext": "Die genauen Erfolgs- oder Hürdenkriterien eines offiziellen Parteiverbotsverfahrens nach dem Grundgesetz werden nicht erklärt.",
+          "framingNote": "Ausgewogene Berichterstattung über den anstehenden parlamentarischen Prozess."
         },
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Kontakte zu AfD-Politikern: Wie Rechtsextremist Martin Sellner in Sachsen-Anhalt seine Präsenz aufbaut",
-          "url": "https://www.n-tv.de/politik/Wie-Rechtsextremist-Martin-Sellner-in-Sachsen-Anhalt-seine-Praesenz-aufbaut-id31658343.html",
-          "publishedAt": "2026-12-17T20:03:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Dobrindt: Sechs Richter sollen über AfD-Verbot entscheiden",
+          "url": "https://www.focus.de/politik/deutschland/dobrindt-sechs-richter-sollen-ueber-afd-verbot-entscheiden_7a4a26a7-7ea9-46bc-b16d-dde7d14904a8.html",
+          "publishedAt": "2026-12-17T19:48:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Martin Sellner plant Präsenz in Magdeburg",
-            "Berichte über enge Kontakte zwischen AfD und Rechtsextremisten"
+            "Dobrindt schlägt sechs Richter beziehungsweise Experten für ein Gremium vor",
+            "Überprüfung der Verfassungstreue von Parteien soll unabhängig erfolgen"
           ],
-          "omittedContext": "Die rechtliche Relevanz der Kontakte für ein Verbotsverfahren wird nicht diskutiert.",
-          "framingNote": "Kritisch-investigativ."
+          "omittedContext": "Die Einordnung, wie ein solches Gremium im Vergleich zu einem Verbotsantrag beim Bundesverfassungsgericht rechtlich einzustufen ist, fehlt.",
+          "framingNote": "Kurz und prägnant auf den Kern des politischen Vorschlags fokussiert."
         }
       ]
     },
     {
-      "id": "story_04ac5533200f",
-      "title": "Darts-WM: Paul Krohne scheidet aus",
-      "summary": "Der deutsche Darts-Spieler Paul Krohne ist bei seinem WM-Debüt in London ausgeschieden. Trotz einer 2:0-Satzführung verlor er gegen den Engländer Bradley Brooks. Damit endete die deutsche Siegesserie bei diesem Turnier.",
+      "id": "story_16429007a73b",
+      "title": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+      "summary": "Die EU-Kommission hat wegen süchtig machender Funktionen und unzureichendem Jugendschutz eine Rekordstrafe von 1,91 Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Nach Ansicht der Behörde verstößt der Anbieter damit gegen den Digital Services Act. Neben der Zahlung fordert die Kommission grundlegende Änderungen an der Gestaltung der App.",
       "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T20:43:17.000Z",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
       "articles": [
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Paul Krohne bei WM-Debüt raus: Zum ersten Mal nimmt das Darts-Drama kein gutes Ende",
-          "url": "https://www.n-tv.de/sport/darts/Zum-ersten-Mal-nimmt-das-Darts-Drama-kein-gutes-Ende-id31658368.html",
-          "publishedAt": "2026-12-17T20:43:17.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+          "url": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-102.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Paul Krohne bei WM-Debüt ausgeschieden",
-            "Verlust nach 2:0-Führung"
+            "Strafe in Höhe von 1,91 Milliarden Euro verhängt",
+            "TikTok wird Verstoß gegen den Digital Services Act vorgeworfen",
+            "Kommission fordert grundlegende Änderungen der App"
           ],
-          "omittedContext": "Die Bedeutung des Turniers im Kontext der Darts-Weltrangliste fehlt.",
-          "framingNote": "Sportjournalistisch, leicht emotionalisierend."
+          "omittedContext": "Reaktionen von TikTok auf die Entscheidung oder mögliche juristische Schritte werden nicht genannt.",
+          "framingNote": "Streng faktenorientierte Berichterstattung über die Entscheidung der EU-Kommission."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft",
+          "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-102.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "EU verhängt 1,91 Milliarden Euro Strafe gegen TikTok",
+            "Plattform wird unzureichender Schutz von Kindern und Minderjährigen vorgeworfen",
+            "Es handelt sich um einen Überblick über die Vorwürfe"
+          ],
+          "omittedContext": "Technische Details zur Funktionsweise der Algorithmen werden nicht vertieft.",
+          "framingNote": "Erklärender und strukturierter Überblick über die Hintergründe des Bußgeldes."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Süchtig machendes Design: TikTok muss Milliardenstrafe zahlen",
+          "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
+          "publishedAt": "2026-12-17T21:51:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "EU-Kommission verhängt Rekordstrafe gegen TikTok",
+            "Süchtig machendes Design wird kritisiert",
+            "Kritiker bezweifeln, dass die Strafe für ausreichende Änderungen sorgt"
+          ],
+          "omittedContext": "Die genauen Summen oder finanziellen Kennzahlen von TikTok zur Einordnung der Strafe fehlen.",
+          "framingNote": "Kritischer Unterton hinsichtlich der Wirksamkeit der behördlichen Maßnahme."
+        }
+      ]
+    },
+    {
+      "id": "story_0b13cf53bf3c",
+      "title": "Bundestag beschließt Verschärfung des Reservestärkungsgesetzes",
+      "summary": "Der Deutsche Bundestag hat das Gesetz zur Stärkung der Reserve gebilligt, womit künftig Wehrübungen für Reservisten auch in Friedenszeiten verpflichtend werden können. Das bisherige Prinzip der doppelten Freiwilligkeit wird dadurch aufgehoben. Zudem ist vorgesehen, die Personalstärke der Reserve bis zum Jahr 2033 auf mindestens 200.000 Menschen aufzustocken.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
+          "url": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundestag hat für das Reservestärkungsgesetz gestimmt",
+            "Gesetz dient der Stärkung von Landes- und Bündnisverteidigung"
+          ],
+          "omittedContext": "Die genauen Mechanismen und Ausnahmen für die Verpflichtung von Reservisten werden nicht genannt.",
+          "framingNote": "Knappe Nachricht im Rahmen einer Meldungsübersicht."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+          "publishedAt": "2026-12-18T00:07:46.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Wehrübung für Reservisten zukünftig verpflichtend",
+            "Bundestag beschließt Gesetz zur Stärkung der Reserve",
+            "Reserve soll bis 2033 auf mindestens 200.000 Menschen aufgestockt werden"
+          ],
+          "omittedContext": "Mögliche finanzielle Belastungen oder Kritik aus der Opposition werden nicht thematisiert.",
+          "framingNote": "Sachlich, klarer Fokus auf die zentralen Gesetzesinhalte."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-reserve-gesetz-wehruebung-reservisten-doppelte-freiwilligkeit-nato",
+          "publishedAt": "2026-12-17T23:27:34.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Prinzip der doppelten Freiwilligkeit wird gestrichen",
+            "Reservisten können auch in Friedenszeiten zu Wehrübungen verpflichtet werden",
+            "Bundestag stärkt die Bundeswehr-Reserve"
+          ],
+          "omittedContext": "Konkrete Reaktionen von Verbänden oder Betroffenen fehlen.",
+          "framingNote": "Faktenbetonte und direkte Darstellung des Beschlusses."
+        }
+      ]
+    },
+    {
+      "id": "story_baa5dd5de1d9",
+      "title": "SC Freiburg zieht in das Achtelfinale der Conference League ein",
+      "summary": "Fußball-Bundesligist SC Freiburg hat am letzten Spieltag der Ligaphase direkt das Achtelfinale der UEFA Conference League erreicht. Die Breisgauer setzten sich in Litauen gegen FK Kauno Zalgiris durch. Überschattet wurde die Partie von einem Schreckmoment, als der gegnerische Torhüter nach einem Zusammenprall medizinisch behandelt werden musste.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Conference-League: Freiburg zieht ins Achtelfinale ein",
+          "url": "https://www.deutschlandfunk.de/conference-league-freiburg-zieht-ins-achtelfinale-ein-102.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "SC Freiburg zieht ins Achtelfinale der Conference League ein"
+          ],
+          "omittedContext": "Keine Details zum Spielverlauf, Torschützen oder dem Gegner im Artikel enthalten.",
+          "framingNote": "Kurze Nachricht im Nachrichtenticker-Format."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Nach 2:0-Führung: Deutscher Neuling bei Darts-WM raus",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutscher-paul-krohne-scheidet-bei-darts-wm-in-london-aus-201786905.html",
-          "publishedAt": "2026-12-17T20:32:02.000Z",
+          "title": "Conference League: Freiburg gewinnt glanzlos in Litauen und zieht ins Achtelfinale ein",
+          "url": "https://www.faz.net/aktuell/sport/fussball/sc-freiburg-gewinnt-in-conference-league-gegen-fk-kauno-zalgiris-201305725.html",
+          "publishedAt": "2026-12-17T22:06:23.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Paul Krohne verliert gegen Bradley Brooks",
-            "Erste Niederlage eines deutschen Spielers"
+            "Freiburg gewinnt in Litauen gegen FK Kauno Zalgiris",
+            "Achtelfinaleinzug durch Platz zwei in der Tabelle perfekt gemacht",
+            "Pflichtaufgabe in der ersten Halbzeit erfüllt"
           ],
-          "omittedContext": "Keine weiteren Details zum Spielverlauf.",
-          "framingNote": "Kurz und sachlich."
+          "omittedContext": "Der medizinische Vorfall zu Beginn des Spiels wird hier nicht erwähnt.",
+          "framingNote": "Sportjournalistisch nüchterne Zusammenfassung der Partie."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Turnier in London: «Erstmal zum Pinkeln»: Deutscher Neuling bei Darts-WM raus",
-          "url": "https://www.zeit.de/news/2026-12/17/erstmal-zum-pinkeln-deutscher-neuling-bei-darts-wm-raus",
-          "publishedAt": "2026-12-17T20:21:08.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Auswärtssieg in Litauen: SC Freiburg erreicht Achtelfinale der Conference League direkt",
+          "url": "https://www.n-tv.de/sport/fussball/SC-Freiburg-erreicht-Achtelfinale-der-Conference-League-direkt-id31658476.html",
+          "publishedAt": "2026-12-17T22:01:15.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Deutscher Neuling bei Darts-WM raus"
+            "SC Freiburg erreicht Achtelfinale direkt durch 3:0-Sieg",
+            "Spielbeginn mit Schreckmoment nach Zusammenprall mit Torhüter",
+            "Tore fielen teilweise bereits in der ersten Hälfte"
           ],
-          "omittedContext": "Keine inhaltlichen Details zum Spiel.",
-          "framingNote": "Kurze Meldung."
+          "omittedContext": "Die langfristigen Aussichten im Turnier werden nicht bewertet.",
+          "framingNote": "Dynamischer Sportbericht mit Fokus auf prägnante Spielszenen."
         }
       ]
     },
     {
-      "id": "story_25a4457c822e",
-      "title": "Vereitelte russische Sabotageversuche in Rumänien",
-      "summary": "Der rumänische Geheimdienst hat nach eigenen Angaben russische Sabotageversuche gegen Militäranlagen, Waffenschmieden und Energieinfrastruktur vereitelt. Es wurden Muster bei der Anwerbung von Tätern identifiziert. Die Meldung erfolgt vor dem Hintergrund erhöhter Spannungen in der Region.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T21:00:49.000Z",
+      "id": "story_b8475608f6a6",
+      "title": "Deutschland und Israel vereinbaren Rüstungsvertrag über Milliarden",
+      "summary": "Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen, um die militärische Kooperation auszubauen. Konkret sieht die Vereinbarung vor, die Bundeswehr unter anderem mit Boden-Boden-Raketen sowie entsprechenden Übungsraketen zu beliefern. Der Vertrag wurde von beiden Seiten offiziell besiegelt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-18T00:13:19.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Raketenlieferung - Israel und Deutschland vereinbaren Rüstungsvertrag",
+          "url": "https://www.deutschlandfunk.de/israel-und-deutschland-vereinbaren-ruestungsvertrag-104.html",
+          "publishedAt": "2026-12-18T00:13:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland und Israel schließen Rüstungsvertrag in Milliardenhöhe",
+            "Lieferung von Raketen vereinbart"
+          ],
+          "omittedContext": "Finanzierungsdetails und genaue Stückzahlen der Raketen werden nicht genannt.",
+          "framingNote": "Kompakte Kurzmeldung ohne Hintergrundanalyse."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Militäranlagen in Gefahr: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
-          "url": "https://www.zeit.de/news/2026-12/17/rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt",
-          "publishedAt": "2026-12-17T21:00:49.000Z",
+          "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
+          "url": "https://www.zeit.de/news/2026-12/17/israel-milliarden-ruestungsdeal-mit-deutschland",
+          "publishedAt": "2026-12-17T23:37:52.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Rumäniens Geheimdienst vereitelt Sabotageversuche"
+            "Milliarden-Rüstungsdeal zwischen Deutschland und Israel vereinbart"
           ],
-          "omittedContext": "Details zu den Tätern oder den Methoden fehlen.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Der gesamte Text ist eine Überschrift ohne weiteren Fließtext.",
+          "framingNote": "Sehr kurze redaktionelle Verknüpfung."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Militäranlagen in Gefahr: Rumäniens Geheimdienst: Russische Sabotageversuche vereitelt",
-          "url": "https://www.handelsblatt.com/politik/international/militaeranlagen-in-gefahr-rumaeniens-geheimdienst-russische-sabotageversuche-vereitelt/100278776.html",
-          "publishedAt": "2026-12-17T21:00:49.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+          "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
+          "publishedAt": "2026-12-17T21:04:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sabotageversuche gegen Militärstützpunkte und Energieanlagen",
-            "Geheimdienst beschreibt Anwerbemuster"
+            "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+            "Vertrag sieht Lieferung von Boden-Boden-Raketen und Übungsraketen an die Bundeswehr vor"
           ],
-          "omittedContext": "Die Quelle der Anwerbung (z.B. staatliche russische Stellen) wird nicht explizit belegt.",
-          "framingNote": "Sachlich-analytisch."
-        }
-      ]
-    },
-    {
-      "id": "story_0f207fb0df41",
-      "title": "EU-Staaten vertagen Entscheidung zum Verbrenner-Aus",
-      "summary": "Die EU-Staaten haben eine Entscheidung über die Ausgestaltung des Verbrenner-Aus vertagt. Es wird weiterhin über mögliche Lockerungen gerungen. Eine Einigung war ursprünglich für Ende des Jahres angestrebt worden.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-17T20:41:47.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Auto: EU-Staaten vertagen Entscheidung zu Verbrenner-Aus",
-          "url": "https://www.zeit.de/news/2026-12/17/eu-staaten-vertagen-entscheidung-zu-verbrenner-aus",
-          "publishedAt": "2026-12-17T20:41:47.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU-Staaten vertagen Entscheidung zum Verbrenner-Aus"
-          ],
-          "omittedContext": "Die spezifischen Streitpunkte der Lockerungen werden nicht genannt.",
-          "framingNote": "Kurze Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Auto: EU-Staaten vertagen Entscheidung zu Verbrenner-Aus",
-          "url": "https://www.handelsblatt.com/politik/deutschland/auto-eu-staaten-vertagen-entscheidung-zu-verbrenner-aus/100278773.html",
-          "publishedAt": "2026-12-17T20:41:47.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Einigung zum Verbrenner-Aus vertagt",
-            "Ringen um Ausgestaltung von Lockerungen"
-          ],
-          "omittedContext": "Die Positionen der einzelnen Mitgliedsstaaten fehlen.",
-          "framingNote": "Sachlich-berichtend."
+          "omittedContext": "Geopolitische Implikationen des Rüstungsdeals werden nicht weiter diskutiert.",
+          "framingNote": "Sachlicher und informativer Nachrichtenbeitrag."
         }
       ]
     }
