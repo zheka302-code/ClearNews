@@ -1,200 +1,128 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:30:45.180Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-18T18:32:33.238Z",
+  "storyCount": 1,
   "stories": [
     {
-      "id": "story_eedc514c3bdb",
-      "title": "Bundesrat beschließt Prüfung eines AfD-Verbotsverfahrens",
-      "summary": "Der Bundesrat hat mit einer deutlichen Mehrheit die Einrichtung einer Bund-Länder-Arbeitsgruppe beschlossen, die Erfolgsaussichten eines AfD-Verbotsverfahrens oder eines Ausschlusses von der Parteienfinanzierung prüfen soll. Während Befürworter den Schritt als notwendige Verteidigung der Demokratie betrachten, kritisieren AfD-Vertreter und einige Rechtsexperten das Vorhaben als politisch motiviert oder juristisch zweifelhaft. Die Arbeitsgruppe soll ihre Ergebnisse bis November des kommenden Jahres vorlegen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T15:12:32.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "AfD-Verbotsantrag: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren",
-          "publishedAt": "2026-12-18T15:12:32.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat beschließt Prüfung eines AfD-Verbotsverfahrens",
-            "Klare Mehrheit der Landesregierungen stimmt für den Antrag"
-          ],
-          "omittedContext": "Details zur Zusammensetzung der Arbeitsgruppe oder spezifische rechtliche Hürden werden nicht genannt.",
-          "framingNote": "Sachlich-berichtend, Fokus auf den Beschluss des Bundesrats."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-          "url": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html",
-          "publishedAt": "2026-12-18T15:08:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Arbeitsgruppe soll bis November nächsten Jahres Ergebnisse liefern",
-            "Zehn Bundesländer brachten den Entschließungsantrag ein"
-          ],
-          "omittedContext": "Die Gegenpositionen der AfD oder kritische Stimmen von Verfassungsrechtlern fehlen.",
-          "framingNote": "Neutral, informativ, Fokus auf den Zeitplan und die Struktur der Arbeitsgruppe."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundesrat: Länder stimmen für Kommission, die AfD-Verbotsverfahren prüfen soll",
-          "url": "https://www.handelsblatt.com/video/politik/bundesrat-laender-stimmen-fuer-kommission-die-afd-verbotsverfahren-pruefen-soll/100279043.html",
-          "publishedAt": "2026-12-18T14:57:22.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern und Sachsen-Anhalt stimmten gegen den Antrag",
-            "Sachsen und Hessen enthielten sich"
-          ],
-          "omittedContext": "Die Begründungen für die Enthaltungen oder die Ablehnung durch einzelne Länder werden nur oberflächlich angedeutet.",
-          "framingNote": "Fokus auf das Abstimmungsverhalten der einzelnen Bundesländer."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund",
-          "url": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee",
-          "publishedAt": "2026-12-18T14:54:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Ulrich Siegmund steht im Zentrum der Debatte",
-            "Große Mehrheit der Länder stimmte für die Arbeitsgruppe"
-          ],
-          "omittedContext": "Die genauen Argumente von Siegmund gegen die Prüfung werden nicht detailliert ausgeführt.",
-          "framingNote": "Fokus auf die politische Auseinandersetzung zwischen den Ministerpräsidenten und Siegmund."
-        }
-      ]
-    },
-    {
-      "id": "story_ca8846f60656",
-      "title": "Designierte SPD-Spitze bekennt sich zur Koalition",
-      "summary": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil haben sich in Berlin offiziell zur Fortführung der Koalition mit der Union bekannt. Sie betonten die Notwendigkeit, die Bundesregierung nicht nur stabil zu halten, sondern auch inhaltliche Erfolge zu erzielen. Dabei wurden Themen wie die Rentenreform und der Schutz der Demokratie als Schwerpunkte ihrer künftigen Arbeit hervorgehoben.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-18T15:08:03.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Berlin - Designierte SPD-Vorsitzenden Schwesig und Heil bekennen sich zur Bundesregierung",
-          "url": "https://www.deutschlandfunk.de/designierte-spd-vorsitzenden-schwesig-und-heil-bekennen-sich-zur-bundesregierung-102.html",
-          "publishedAt": "2026-12-18T15:08:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig und Heil bekennen sich zur Koalition mit der Union",
-            "Schwesig fordert abschlagsfreie Rente nach vielen Beschäftigungsjahren"
-          ],
-          "omittedContext": "Die interne Stimmung in der SPD-Basis zur neuen Führung wird nicht thematisiert.",
-          "framingNote": "Neutral, Fokus auf die inhaltlichen Aussagen der Pressekonferenz."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Manuela Schwesig und Hubertus Heil: Designierte SPD-Spitze bekennt sich zu Regierungsarbeit mit Union",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/hubertus-heil-spd-vorsitz-manuela-schwesig-niedersachsen-gxe",
-          "publishedAt": "2026-12-18T15:05:23.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig und Heil präsentieren sich als künftige SPD-Führung",
-            "Fokus auf Schutz der Demokratie und schwarz-rote Koalition"
-          ],
-          "omittedContext": "Die Hintergründe des Wechsels an der SPD-Spitze werden nicht erläutert.",
-          "framingNote": "Analytisch, ordnet die Personalie in den Kontext der Regierungsarbeit ein."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Stehen in der Verantwortung\": Designierter SPD-Chef Heil schwört Partei auf Bündnistreue ein",
-          "url": "https://www.n-tv.de/politik/Designierter-SPD-Chef-Heil-schwoert-Partei-auf-Buendnistreue-ein-id31661409.html",
-          "publishedAt": "2026-12-18T14:53:49.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Wahl zum Co-Vorsitz auf dem Parteitag Mitte Januar geplant",
-            "Heil betont Bündnistreue"
-          ],
-          "omittedContext": "Die konkreten inhaltlichen Differenzen innerhalb der Koalition werden nicht benannt.",
-          "framingNote": "Fokus auf die parteiinterne Einbindung und die strategische Ausrichtung."
-        }
-      ]
-    },
-    {
-      "id": "story_b6d2b8bd469f",
-      "title": "Bund plant Entlastungen für die Pharmaindustrie",
-      "summary": "Die Bundesregierung plant Entlastungen für die Pharmaindustrie, nachdem Unternehmen ab 2027 höhere Rabatte an die Krankenkassen abführen müssen. Ein Entwurf aus zwei Ministerien sieht hierfür einen Millionenbetrag vor, um die Branche zu unterstützen. Die Finanzierung dieser Hilfen ist jedoch Gegenstand von Kritik, da sie aus dem Gesundheitsfonds stammen soll.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
+      "id": "story_289a3f2a9186",
+      "title": "Deutscher Erfolg bei der Handball-EM der Frauen",
+      "summary": "Die deutsche Frauen-Handballnationalmannschaft hat das Halbfinale gegen Ungarn mit 29:25 gewonnen und steht damit im EM-Finale. Es ist die erste Teilnahme an einem EM-Endspiel für die DHB-Auswahl seit 32 Jahren. Das Team trifft im Finale am Sonntag auf den Gewinner der Partie zwischen Norwegen und Frankreich.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 17,
       "centerPercent": 50,
-      "rightPercent": 50,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T15:28:11.000Z",
+      "latestPublishedAt": "2026-12-18T18:26:16.000Z",
       "articles": [
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bund: Bis zu 700 Millionen Euro: Koalition plant Entlastung für Pharmaindustrie",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bund-700-millionen-euro-koalition-plant-entlastung-fuer-pharmaindustrie/100278907.html",
-          "publishedAt": "2026-12-18T15:28:11.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "EM - Deutsche Handballerinnen erreichen Finale",
+          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-finale-100.html",
+          "publishedAt": "2026-12-18T18:26:16.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Koalition plant Entlastung für Pharmaindustrie",
-            "Entlastungsvolumen bis zu 700 Millionen Euro"
+            "Deutschland hat das EM-Halbfinale gegen Ungarn mit 29:25 gewonnen",
+            "Das Spiel fand in Kattowitz statt",
+            "Es ist das erste EM-Finale für deutsche Handballerinnen seit 32 Jahren",
+            "Die Auswahl wird von Bundestrainer Markus Gaugisch betreut"
           ],
-          "omittedContext": "Die genaue Herkunft der Mittel wird hier nicht explizit als Gesundheitsfonds benannt.",
-          "framingNote": "Wirtschaftsorientiert, Fokus auf die politische Reaktion auf Branchenkritik."
+          "omittedContext": "Es werden keine Details zur genauen sportlichen Dynamik im Spielverlauf oder zur taktischen Aufstellung genannt.",
+          "framingNote": "Sachlicher und sportjournalistischer Bericht über den historischen Erfolg des Nationalteams."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Handball-EM im Liveticker: Halbfinale zwischen Deutschland und Ungarn",
+          "url": "https://www.focus.de/sport/handball/handball-em-im-liveticker-halbfinal-kracher-zwischen-deutschland-und-ungarn_aa7f1c7d-21b6-4adf-a02b-118ef9879e50.html",
+          "publishedAt": "2026-12-18T18:24:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland spielt im Halbfinale der Handball-EM gegen Ungarn",
+            "Die DHB-Frauen stehen erstmals seit 32 Jahren im EM-Finale",
+            "Das Team greift nach dem historischen Gold"
+          ],
+          "omittedContext": "Das genaue Spielergebnis wird in der Zusammenfassung des Livetickers nicht explizit beziffert.",
+          "framingNote": "Emotionalisierender und mitfiebernder Liveticker-Stil."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
+          "url": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
+          "publishedAt": "2026-12-18T18:20:14.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland gewinnt 29:25 gegen Ungarn",
+            "Die deutschen Handballerinnen ziehen ungeschlagen ins EM-Endspiel ein",
+            "Gegner im Finale ist entweder Norwegen oder Frankreich"
+          ],
+          "omittedContext": "Hintergründe zur Historie des Frauenhandballs in Deutschland oder tiefergehende Analysen fehlen.",
+          "framingNote": "Kompakter und informativer Sportbericht."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Sieg gegen Ungarn: Deutsche Handballerinnen ziehen ins EM-Finale ein",
+          "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-frauen-handballnationalmannschaft-steht-im-em-finale-201790555.html",
+          "publishedAt": "2026-12-18T18:19:02.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland besiegt Ungarn mit 29:25",
+            "Die Mannschaft zieht in das EM-Finale ein",
+            "Es ist eine Premiere nach 32 Jahren"
+          ],
+          "omittedContext": "Es wird nicht näher auf den weiteren Turnierverlauf der ungarischen Mannschaft eingegangen.",
+          "framingNote": "Klassischer, solider Sportjournalismus."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Beitragszahler nicht belastet: Bund will Pharma-Industrie mit Millionenbetrag unterstützen",
-          "url": "https://www.n-tv.de/politik/Bund-will-Pharma-Industrie-mit-Millionenbetrag-unterstuetzen-id31661344.html",
-          "publishedAt": "2026-12-18T15:00:24.000Z",
+          "title": "Traum vom Titel lebt: Deutschlands Handballerinnen ziehen dominant ins erste EM-Finale seit 32 Jahren ein",
+          "url": "https://www.n-tv.de/sport/handball/Deutschlands-Handballerinnen-ziehen-dominant-ins-erste-EM-Finale-seit-32-Jahren-ein-id31662455.html",
+          "publishedAt": "2026-12-18T18:17:43.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Hilfen sollen ab 2028 jährlich fließen",
-            "AOK kritisiert Finanzierung aus dem Gesundheitsfonds"
+            "DHB-Frauen gewinnen 29:25 gegen Ungarn",
+            "Erste EM-Medaille seit 32 Jahren steht fest",
+            "Finale findet am Sonntag statt"
           ],
-          "omittedContext": "Die ursprüngliche Kritik der Pharmaindustrie an den Rabatten wird nur kurz erwähnt.",
-          "framingNote": "Kritisch-analytisch, beleuchtet die Interessenkonflikte zwischen Kassen und Industrie."
+          "omittedContext": "Die genauen statistischen Werte der einzelnen Spielerinnen werden nicht aufgeführt.",
+          "framingNote": "Enthusiastischer und erfolgsorientierter Nachrichtenton."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "DHB-Frauen nach Sieg gegen Ungarn im EM-Endspiel",
+          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html",
+          "publishedAt": "2026-12-18T18:17:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland steht im EM-Endspiel der Handball-Frauen",
+            "Das Team setzte sich im Halbfinale klar gegen Ungarn durch",
+            "Finalgegner ist am Sonntag Norwegen oder Frankreich"
+          ],
+          "omittedContext": "Konkrete Spielanteile oder Auszeichnungen einzelner Spielerinnen bleiben unerwähnt.",
+          "framingNote": "Neutraler und sachlicher Kurubericht des öffentlich-rechtlichen Senders."
         }
       ]
     }
