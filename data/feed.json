@@ -1,395 +1,309 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T18:25:55.648Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-19T21:22:24.614Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_ff3bd8249fdf",
-      "title": "Gedenken an das Attentat am Breitscheidplatz",
-      "summary": "Zehn Jahre nach dem Terroranschlag auf dem Berliner Breitscheidplatz hat Bundespräsident Frank-Walter Steinmeier der Opfer gedacht. Dabei beklagte er ein Versagen des Staates und betonte, dass den Angehörigen neben ihrem Verlust auch ein schwerer Kampf um Hilfe und Anerkennung abverlangt wurde. Auch in aktuellen Berichten und Liveblogs wird hervorgehoben, dass der Staat damals nicht ausreichend auf Bedrohungen vorbereitet war.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
+      "id": "story_acb9b4d2f30a",
+      "title": "Gedenken an das Breitscheidplatz-Attentat und Kritik an staatlichem Versagen",
+      "summary": "Zum zehnten Jahrestag des Terroranschlags am Berliner Breitscheidplatz haben Politiker und Hinterbliebene der Opfer gedacht. Bundespräsident Steinmeier beklagte dabei ein Versagen des Staates und betonte, den Angehörigen sei neben ihrem Verlust auch ein schwerer Kampf um Hilfe und Anerkennung abverlangt worden. Die Gedenkfeiern fanden nur wenige Stunden nach der Festnahme eines islamistischen Gefährders in Berlin statt.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T21:08:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
-          "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-100.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
+          "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-102.html",
+          "publishedAt": "2026-12-19T21:08:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundespräsident Steinmeier hat bei der Gedenkfeier ein Versagen des Staates beklagt",
-            "Den Angehörigen wurde ein Kampf um Hilfe und Anerkennung abverlangt",
-            "Der Staat konnte sein Versprechen von Sicherheit nicht einlösen"
+            "Bundespräsident Steinmeier hat bei der Gedenkfeier ein Versagen des Staates beklagt.",
+            "Den Angehörigen sei neben dem Verlust auch ein Kampf um Hilfe und Anerkennung abverlangt worden.",
+            "Der Staat habe sein Versprechen von Sicherheit nicht einlösen können."
           ],
-          "omittedContext": "Es werden keine Details zu den konkreten politischen Konsequenzen oder den juristischen Aufarbeitungen des damaligen Anschlags genannt.",
-          "framingNote": "Der Artikel beleuchtet die Zeremonie vor allem aus der Perspektive der institutionellen Selbstkritik und des Staatsversagens."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: Steinmeier: Staat war nicht ausreichend auf Terror vorbereitet",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-steinmeier-staat-war-nicht-ausreichend-auf-terror-vorbereitet-faz-110093143.html",
-          "publishedAt": "2026-12-19T18:18:10.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundespräsident Steinmeier gedenkt der Opfer des Breitscheidplatz-Anschlags",
-            "Steinmeier erklärt, der Staat sei nicht ausreichend auf Terror vorbereitet gewesen",
-            "Weitere Themen im Liveblog sind SPD-Gremien und die AfD-Verbotsdebatte"
-          ],
-          "omittedContext": "Als Liveblog-Beitrag fehlen vertiefende Hintergründe zu den einzelnen Meldungen, da sie nur fortlaufend getickert werden.",
-          "framingNote": "Kompakte Nachrichtenzusammenstellung im Liveblog-Format, die das Gedenken direkt mit aktuellen politischen Entwicklungen verknüpft."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Steinmeier: Staat war \"nicht ausreichend\" auf Terror vorbereitet",
-          "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
-          "publishedAt": "2026-12-19T18:00:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt wurde der Opfer gedacht",
-            "Bundespräsident Steinmeier hielt eine Rede",
-            "Der Staat habe sein Sicherheitsversprechen nicht einlösen können"
-          ],
-          "omittedContext": "Der Beitrag bleibt sehr kurz und lässt konkrete Stimmen von Hinterbliebenen oder Forderungen nach weiteren Reformen aus.",
-          "framingNote": "Nüchterne und sachliche Wiedergabe der zentralen Aussagen des Bundespräsidenten ohne emotionale Überhöhung."
-        }
-      ]
-    },
-    {
-      "id": "story_f8cb8daa15dc",
-      "title": "Neuer Vorstand der Freien Wähler in Bayern",
-      "summary": "Nach dem Tod von Hubert Aiwanger haben sich die Freien Wähler in Bayern für eine Doppelspitze an der Parteispitze entschieden. Gewählt wurden der Landesdigitalminister Fabian Mehring sowie Sonja Rahm, die Landrätin von Rhön-Grabfeld. Das neue Führungsteam soll die Partei nach dem Verlust ihres langjährigen Vorsitzenden stabilisieren.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 67,
-      "centerPercent": 33,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach Tod Aiwangers - Freie Wähler in Bayern wählen Mehring und Rahm zu neuen Landesvorsitzenden",
-          "url": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-waehlen-mehring-und-rahm-zu-neuen-landesvorsitzenden-100.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Freien Wähler in Bayern haben eine neue Doppelspitze gewählt",
-            "Landesdigitalminister Mehring und Landrätin Rahm übernehmen den Vorsitz",
-            "Die Neubesetzung erfolgt nach dem Tod von Aiwanger"
-          ],
-          "omittedContext": "Es wird nicht näher darauf eingegangen, wie die programmatische Ausrichtung der Partei unter der neuen Doppelspitze aussehen soll.",
-          "framingNote": "Der Artikel fasst die personellen Veränderungen sachlich und direkt zusammen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Freie Wähler Bayern: Fabian Mehring und Sonja Rahm führen Freie Wähler als Doppelspitze",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/freie-waehler-bayern-fabian-mehring-sonja-rahm-hubert-aiwanger-gxe",
-          "publishedAt": "2026-12-19T17:35:11.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Fabian Mehring und Sonja Rahm führen die Freien Wähler als Doppelspitze",
-            "Die Wahl war nötig geworden nach dem plötzlichen Tod von Hubert Aiwanger",
-            "Die Entscheidung fiel am 19. Dezember 2026"
-          ],
-          "omittedContext": "Konkrete Hintergründe zum internen Abstimmungsprozess oder Gegenkandidaten werden nicht erwähnt.",
-          "framingNote": "Informatives Nachrichtenformat, das die Personalie klar in den Kontext des Todes von Aiwanger stellt."
+          "omittedContext": "Konkrete Details zur aktuellen Festnahme des islamistischen Gefährders in Berlin werden nicht genannt.",
+          "framingNote": "Der Beitrag fokussiert stark auf die kritische Bestandsaufarbeitung des staatlichen Handelns durch den Bundespräsidenten."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
-          "url": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3",
-          "publishedAt": "2026-12-19T17:54:00.000Z",
+          "title": "Breitscheidplatz Berlin: Politiker und Hinterbliebene gedenken Opfern des Anschlags",
+          "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43",
+          "publishedAt": "2026-12-19T21:01:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Die Freien Wähler stellen sich nach dem Tod von Hubert Aiwanger neu auf",
-            "Es wurde ein Führungsteam aus zwei Personen bestimmt",
-            "Dazu gehört unter anderem die Kommunalpolitikerin Sonja Rahm"
+            "Beim Anschlag im Jahr 2016 starben 13 Menschen.",
+            "Der zehnten Jahrestag wurde mit einer Gedenkveranstaltung begangen.",
+            "Die Gedenken fanden wenige Stunden nach der Festnahme eines islamistischen Gefährders statt."
           ],
-          "omittedContext": "Es fehlen tiefere Analysen darüber, wie stark die Partei bisher auf Aiwanger fixiert war und welche Herausforderungen auf die Nachfolge warten.",
-          "framingNote": "Der Artikel beschreibt die neue Vorsitzende anekdotisch und stellt sie als relativ unbekannte Politikerin vor."
+          "omittedContext": "Die genauen Umstände und Hintergründe der Festnahme des Gefährders werden nicht im Detail erläutert.",
+          "framingNote": "Der Artikel verknüpft das historische Gedenken unmittelbar mit der aktuellen Sicherheitslage und der jüngsten Festnahme."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Anschlag am Breitscheidplatz: Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
+          "url": "https://www.handelsblatt.com/politik/deutschland/anschlag-am-breitscheidplatz-zehn-jahre-nach-terroranschlag-berlin-gedenkt-der-opfer/100279155.html",
+          "publishedAt": "2026-12-19T20:10:12.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zehn Jahre nach dem Weihnachtsmarkt-Anschlag wird der Opfer gedacht.",
+            "Eine Hinterbliebene äußerte sich bei einer Andacht mit den Worten „Mein Glück entglitt“.",
+            "In Berlin herrscht nach der Festnahme eines Gefährders erhöhte Alarmbereitschaft."
+          ],
+          "omittedContext": "Tiefgreifende politische Analysen zu den Konsequenzen aus dem Attentat fehlen.",
+          "framingNote": "Der Text bedient sich einer emotionalen und betroffenen Tonalität durch Zitate von Hinterbliebenen."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+          "publishedAt": "2026-12-19T20:06:45.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "In Berlin wurde zehn Jahre nach dem Attentat am Breitscheidplatz gedacht und gemahnt.",
+            "Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+            "Redner fanden bei der Gedenkveranstaltung berührende Worte."
+          ],
+          "omittedContext": "Die genaue Opferzahl des damaligen Anschlags wird in dieser Meldung nicht explizit genannt.",
+          "framingNote": "Der Bericht konzentriert sich auf die menschliche und emotionale Komponente des Gedenkens sowie die Kritik an fehlender Hilfe."
         }
       ]
     },
     {
-      "id": "story_b6f3ae633b38",
-      "title": "Proteste gegen Lebenshaltungskosten in Frankreich",
-      "summary": "Frankreich wird von einer neuen Welle von Sozialprotesten gegen die hohen Lebenshaltungskosten erschüttert. Die Behörden reagierten mit einem Großaufgebot von rund 70.000 Polizisten zur Absicherung der Demonstrationen. Bis zum späten Nachmittag wurden landesweit bereits 370 Personen festgenommen.",
+      "id": "story_35944e7d14dc",
+      "title": "US-Geheimdienste vermuten russische Beteiligung an Explosion in serbischer Sprengstofffabrik",
+      "summary": "Nach einer verheerenden Explosion in einer serbischen Sprengstofffabrik, bei der zahlreiche Menschen ums Leben kamen, gehen US-Geheimdienste von einer russischen Beteiligung aus. Medienberichten zufolge wird der russische Militärgeheimdienst GRU hinter der Katastrophe vermutet. Bei dem Vorfall in Serbien starben insgesamt 16 Menschen.",
       "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 67,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
+      "latestPublishedAt": "2026-12-19T21:08:58.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Medienberichte - US-Geheimdienste vermuten nach Explosion in serbischer Sprengstofffabrik russische Beteiligung",
+          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-nach-explosion-in-serbischer-sprengstofffabrik-russische-beteiligung-100.html",
+          "publishedAt": "2026-12-19T21:08:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste vermuten nach Explosion in serbischer Sprengstofffabrik eine russische Beteiligung.",
+            "Die Erkenntnisse basieren auf Medienberichten."
+          ],
+          "omittedContext": "Es werden keine Angaben zur genauen Anzahl der Todesopfer oder den exakten technischen Hintergründen der Explosion gemacht.",
+          "framingNote": "Der Artikel hält sich sehr kurz und verweist rein auf geheimdienstliche Verdachts- und Medienberichte."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
+          "publishedAt": "2026-12-19T20:46:16.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste verdächtigen den russischen Geheimdienst nach Explosion in Serbien.",
+            "Bei dem Unglück starben 16 Menschen."
+          ],
+          "omittedContext": "Die Quelle nennt keine Details darüber, wie die Geheimdienste zu dieser Schlussfolgerung gelangt sein wollen.",
+          "framingNote": "Die Berichterstattung stellt den Verdacht als konkrete Spur dar und nennt direkt die Opferzahl."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "US-Geheimdienste vermuten russischen Geheimdienst hinter Explosion in Serbien",
+          "url": "https://www.welt.de/politik/article6b26dcb9b95cbfb855acc79e/serbien-us-geheimdienste-vermuten-laut-nyt-russischen-geheimdienst-hinter-explosion.html",
+          "publishedAt": "2026-12-19T19:59:49.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Die „New York Times“ berichtet über die Vermutungen der US-Geheimdienste.",
+            "Der russische Militärgeheimdienst GRU wird hinter der Explosion in Serbien vermutet.",
+            "Bei der Katastrophe starben vor einer Woche 16 Menschen."
+          ],
+          "omittedContext": "Reaktionen der serbischen Regierung oder offizielle Stellungnahmen aus Moskau zu diesen Vorwürfen fehlen.",
+          "framingNote": "Der Text beruft sich explizit auf US-Medienrecherchen und benennt den konkreten Geheimdienst (GRU)."
+        }
+      ]
+    },
+    {
+      "id": "story_6266bb0c2761",
+      "title": "Anhaltende Proteste und massive Polizeieinsätze in Frankreich",
+      "summary": "In Frankreich ist es im Rahmen eines landesweiten Protesttages erneut zu heftigen Demonstrationen gegen hohe Lebenshaltungskosten und soziale Ungleichheit gekommen. Trotz eines Großaufgebots von rund 70.000 Polizisten kam es in mehreren Städten zu gewaltsamen Ausschreitungen und dem Einsatz von Pyrotechnik. Die Behörden meldeten in diesem Zusammenhang Hunderte von Festnahmen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-19T21:08:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Großeinsatz der Polizei - 370 Festnahmen bei erneuten Protesten in Frankreich",
           "url": "https://www.deutschlandfunk.de/370-festnahmen-bei-erneuten-protesten-in-frankreich-100.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
+          "publishedAt": "2026-12-19T21:08:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Erneute Proteste in Frankreich gegen hohe Lebenshaltungskosten",
-            "Die Polizei verzeichnete 370 Festnahmen",
-            "Ein Großeinsatz der Sicherheitskräfte begleitete die Demonstrationen"
+            "Erneute Proteste in Frankreich gegen hohe Lebenshaltungskosten.",
+            "Die Polizei nahm 370 Menschen fest.",
+            "Es handelte sich um einen Großeinsatz."
           ],
-          "omittedContext": "Es fehlen Angaben zur genauen geografischen Verteilung der Proteste und zu eventuellen Verletzten auf Seiten der Demonstranten oder Polizisten.",
-          "framingNote": "Kurze, faktenorientierte Agenturmeldung über die Dimension der Polizeimaßnahmen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Paris - Proteste gegen hohe Lebenshaltungskosten in Frankreich - Großes Polizeiaufgebot",
-          "url": "https://www.deutschlandfunk.de/proteste-gegen-hohe-lebenshaltungskosten-in-frankreich-grosses-polizeiaufgebot-102.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Proteste gegen hohe Lebenshaltungskosten in Paris und anderen Teilen Frankreichs",
-            "Massives Polizeiaufgebot begleitete den Auftakt",
-            "Demonstrationen richten sich gegen wirtschaftliche Belastungen"
-          ],
-          "omittedContext": "Die genauen politischen Forderungen der Demonstranten jenseits der allgemeinen Lebenshaltungskosten werden nicht vertieft.",
-          "framingNote": "Fokussiert stark auf die Sicherheitslage und das massive polizeiliche Präsenz in der französischen Hauptstadt."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – wenige Demonstranten",
-          "url": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-wenige-demonstranten/100279166.html",
-          "publishedAt": "2026-12-19T17:50:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankreich sichert Proteste mit 70.000 Polizisten ab",
-            "Die landesweite Beteiligung blieb zunächst eher gering",
-            "Bis zum späten Nachmittag gab es 370 Festnahmen"
-          ],
-          "omittedContext": "Die sozioökonomischen Hintergründe der Protestierenden oder Reaktionen der Regierung werden nicht weiter beleuchtet.",
-          "framingNote": "Betont die Diskrepanz zwischen dem riesigen Polizeiaufgebot und der zunächst geringen Teilnehmerzahl."
-        }
-      ]
-    },
-    {
-      "id": "story_98a0b7ad057c",
-      "title": "Thomas Müller gewinnt Titel in der Major League Soccer",
-      "summary": "Der deutsche Fußballspieler Thomas Müller hat mit seinem Verein Vancouver Whitecaps das Finale der nordamerikanischen Major League Soccer gewonnen. Die kanadische Mannschaft setzte sich im Endspiel gegen die New England Revolution mit 1:0 durch. Für den früheren Bayern-Profi ist dies ein weiterer großer Karriereerfolg auf einem neuen Kontinent.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Fußball - Früherer Bayern-Spieler Thomas Müller gewinnt Meistertitel der nordamerikanischen Major League Soccer",
-          "url": "https://www.deutschlandfunk.de/frueherer-bayern-spieler-thomas-mueller-gewinnt-meistertitel-der-nordamerikanischen-major-league-soc-102.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Thomas Müller gewinnt mit den Vancouver Whitecaps die MLS-Meisterschaft",
-            "Das Endspiel gegen New England Revolution endete 1:0",
-            "Es ist Müllers erster Titel in der nordamerikanischen Liga"
-          ],
-          "omittedContext": "Es werden keine Details zum Spielverlauf oder zum Torschützen des Finales genannt.",
-          "framingNote": "Sportlicher Rückblick auf den Erfolg des bekannten deutschen Spielers in Nordamerika."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Thomas Müller sammelt weiter Meister-Titel",
-          "url": "https://www.zdfheute.de/sport/fussball-mls-vancouver-whitecaps-thomas-mueller-meister-100.html",
-          "publishedAt": "2026-12-19T18:18:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Thomas Müller holt mit den Vancouver Whitecaps den MLS-Titel",
-            "Das Finale gegen New England Revolution ging mit 1:0 aus",
-            "Das Spiel stand zur Halbzeit 0:0"
-          ],
-          "omittedContext": "Hintergrundinformationen zur Verpflichtung Müllers oder der Bedeutung des Sieges für den kanadischen Fußball fehlen.",
-          "framingNote": "Kurze Sporterfolgsmeldung mit den wichtigsten Spieldaten."
+          "omittedContext": "Es werden keine Details zu Verletzten oder den genauen Orten der schwersten Krawalle genannt.",
+          "framingNote": "Die Meldung ist eine kurze, faktenbasierte Zusammenfassung der polizeilichen Bilanz."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "\"Glaube, ich bekomme Probleme\": Thomas Müller zerlegt im Triumph die MLS",
-          "url": "https://www.n-tv.de/sport/fussball/Thomas-Mueller-zerlegt-im-Triumph-die-MLS-id31663058.html",
-          "publishedAt": "2026-12-19T17:47:00.000Z",
+          "title": "Massives Polizeiaufgebot: Hunderte Festnahmen bei neuen Protesten in Frankreich",
+          "url": "https://www.n-tv.de/panorama/Hunderte-Festnahmen-bei-neuen-Protesten-in-Frankreich-id31664378.html",
+          "publishedAt": "2026-12-19T20:52:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Thomas Müller gewinnt den Titel in der MLS mit den Vancouver Whitecaps",
-            "Müller äußert sich emotional nach dem Triumph",
-            "Er spielt seit zwei Jahren in Kanada"
+            "Schülerproteste begannen Mitte September und weiteten sich aus.",
+            "Zorn über hohe Lebenshaltungskosten dominiert die Kundgebungen.",
+            "Es kommt zu neuen Gewaltausbrüchen auf den Straßen und hunderten Festnahmen."
           ],
-          "omittedContext": "Taktische Analysen des Finales oder Aussagen des Gegners werden nicht thematisiert.",
-          "framingNote": "Emotional und auf die Person Müller fokussierte Berichterstattung mit direkten Zitaten des Spielers."
+          "omittedContext": "Konkrete Zahlen zum genauen Polizeiaufgebot fehlen in dieser Betrachtung.",
+          "framingNote": "Der Artikel beschreibt die Eskalation der Proteste aus einer chronologischen und gesellschaftskritischen Perspektive."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Erneut Gewalt bei Protesten in Frankreich – 70.000 Polizisten im Einsatz - Hunderte Festnahmen",
+          "url": "https://www.welt.de/vermischtes/article6b26e4938046f03a1d38dd55/frankreich-erneut-gewalt-bei-protesten-70-000-polizisten-im-einsatz-hunderte-festnahmen.html",
+          "publishedAt": "2026-12-19T20:22:15.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Zehntausende Menschen gingen an einem landesweiten Protesttag auf die Straße.",
+            "70.000 Polizisten waren im Einsatz.",
+            "Das Innenministerium meldet Hunderte Festnahmen sowie Gewalt und den Einsatz von Feuerwerk in zahlreichen Städten."
+          ],
+          "omittedContext": "Die Hintergründe der politischen Forderungen der Demonstranten werden nur oberflächlich angerissen.",
+          "framingNote": "Die Berichterstattung betont die massive staatliche Sicherheitsreaktion und das Ausmaß der Gewalt."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+          "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+          "publishedAt": "2026-12-19T20:11:20.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende demonstrierten gegen soziale Ungleichheit und hohe Preise.",
+            "Ein massives Polizeiaufgebot begleitete die Proteste.",
+            "Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen."
+          ],
+          "omittedContext": "Ausführliche Berichte über Sachschäden oder den Ablauf einzelner Zusammenstöße fehlen.",
+          "framingNote": "Der Beitrag stützt sich auf offizielle Angaben des Innenministers und hält einen sachlichen Nachrichtenton bei."
         }
       ]
     },
     {
-      "id": "story_ca627a22a4b9",
-      "title": "Luftangriffe und Spannungen im Jemen",
-      "summary": "Die von der Huthi-Miliz kontrollierte jemenitische Hauptstadt Sanaa ist erneut Ziel von Luftangriffen geworden, für die die Huthis Saudi-Arabien verantwortlich machen. Während Berichte über bis zu neun Todesopfer vorliegen, verschärft sich die humanitäre Lage durch die Belagerung der Stadt Taizz weiter. Die Konflikte belasten die Stabilität der Region und bedrohen auch den Welthandel.",
+      "id": "story_85b315df070f",
+      "title": "Proteste in Israel gegen die neue Regierung von Premier Eisenkot",
+      "summary": "In Israel haben erneut zehntausende Menschen gegen die neue Regierung unter Premierminister Eisenkot demonstriert. Die anhaltenden Kundgebungen der rechten Opposition und Anhängern von Ex-Regierungschef Netanjahu führen zu Spannungen im Land. Nach vorherigen Ausschreitungen hat die Polizei in Tel Aviv ihr Aufgebot deutlich verstärkt.",
       "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
+      "latestPublishedAt": "2026-12-19T21:08:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Jemen - Huthi berichten über neun Tote bei Luftangriffen Saudi-Arabiens",
-          "url": "https://www.deutschlandfunk.de/huthi-berichten-ueber-neun-tote-bei-luftangriffen-saudi-arabiens-102.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
+          "title": "Israel - Zehntausende demonstrieren erneut gegen neue Regierung von Premier Eisenkot",
+          "url": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-erneut-gegen-neue-regierung-von-premier-eisenkot-100.html",
+          "publishedAt": "2026-12-19T21:08:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Huthi-Miliz meldet neue Luftangriffe Saudi-Arabiens auf Sanaa",
-            "Es wird von neun Toten berichtet",
-            "Die Angriffe treffen die unter Huthi-Kontrolle stehende Hauptstadt"
+            "Zehntausende Menschen haben in Israel erneut gegen die neue Regierung demonstriert.",
+            "Premierminister ist Premier Eisenkot."
           ],
-          "omittedContext": "Es fehlen unabhängige Bestätigungen der Opferzahlen sowie Informationen über militärische Hintergründe der Angriffe.",
-          "framingNote": "Kurze, neutrale Agenturmeldung, die sich auf die Opferzahlen der Huthi-Miliz stützt."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Jemen - Huthi berichten über sieben Tote bei Luftangriffen auf Sanaa",
-          "url": "https://www.deutschlandfunk.de/huthi-berichten-ueber-sieben-tote-bei-luftangriffen-auf-sanaa-100.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Huthi-Miliz berichtet über Luftangriffe auf Sanaa",
-            "Die Angaben sprechen von sieben Todesopfern",
-            "Die Stadt steht unter Kontrolle der Huthis"
-          ],
-          "omittedContext": "Die Meldung nennt keine Details zu den Zielen der Angriffe oder Reaktionen der internationalen Gemeinschaft.",
-          "framingNote": "Kurzmeldung ohne tiefere Kontextualisierung des gesamten Jemen-Konflikts."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Jemen: Huthis belagern Tais – Hunderttausende eingeschlossen",
-          "url": "https://www.spiegel.de/ausland/jemen-huthis-belagern-tais-hunderttausende-eingeschlossen-a-8732b1df-4416-4976-8c01-c4b447105db8",
-          "publishedAt": "2026-12-19T17:42:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Huthi-Miliz belagert die jemenitische Metropole Taizz",
-            "Hunderttausende Menschen sind eingeschlossen",
-            "Die Miliz setzt Mörser, Granaten und Drohnen ein"
-          ],
-          "omittedContext": "Die Berichterstattung lässt konkrete diplomatische Lösungsansätze oder humanitäre Hilfsmaßnahmen unerwähnt.",
-          "framingNote": "Analytische und dramatische Schilderung der humanitären Katastrophe und der militärischen Taktiken der Huthis."
-        }
-      ]
-    },
-    {
-      "id": "story_589e35484e19",
-      "title": "Russische Angriffe auf Handelsschiffe im Schwarzen Meer",
-      "summary": "Rumänien hat Russland offiziell für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich gemacht. Die Zwischenfälle unterstreichen die anhaltenden Gefahren für die zivile Schifffahrt infolge des russischen Angriffskriegs gegen die Ukraine. Das Thema wirft erneut Fragen nach einer geschlossenen internationalen Reaktion auf hybride Bedrohungen auf.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T18:21:59.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Schwarzes Meer - Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich",
-          "url": "https://www.deutschlandfunk.de/rumaenien-macht-russland-fuer-drohnenangriffe-auf-handelsschiffe-verantwortlich-100.html",
-          "publishedAt": "2026-12-19T18:21:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Rumänien macht Russland für Drohnenangriffe verantwortlich",
-            "Betroffen sind drei Handelsschiffe im Schwarzen Meer",
-            "Die Angriffe gefährden die maritime Sicherheit"
-          ],
-          "omittedContext": "Es wird nicht im Detail auf den Zustand der betroffenen Schiffe oder mögliche verletzte Besatzungsmitglieder eingegangen.",
-          "framingNote": "Sachliche Wiedergabe der offiziellen Anschuldigungen seitens der rumänischen Regierung."
+          "omittedContext": "Gründe für die spezifische Frustration der Demonstranten oder Reaktionen der Regierung werden nicht genannt.",
+          "framingNote": "Sehr knappe, neutrale Agenturmeldung ohne vertiefenden Kontext."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Drohnen treffen drei Handelsschiffe im Schwarzen Meer",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-19T18:15:51.000Z",
+          "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
+          "url": "https://www.zeit.de/news/2026-12/19/rechte-opposition-protestiert-gegen-israelische-regierung",
+          "publishedAt": "2026-12-19T20:46:41.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Drohnen treffen drei Handelsschiffe im Schwarzen Meer",
-            "Rumänien beschuldigt Russland der Angriffe",
-            "Der ukrainische Ex-Armeechef Saluschnyj gibt seinen Posten in London auf"
+            "Rechte Opposition protestiert gegen die israelische Regierung.",
+            "Es handelt sich um eine anhaltende Welle von Demonstrationen im Zuge eines Machtwechsels."
           ],
-          "omittedContext": "Der Liveblog verknüpft mehrere unterschiedliche Nachrichten, wodurch der genaue Kontext der Schiffsangriffe vertieft werden müsste.",
-          "framingNote": "Einbindung des Vorfalls in einen breiteren Liveblog zum Ukraine-Krieg."
+          "omittedContext": "Details über Polizeieinsätze oder die genaue Zusammensetzung der Demonstrierenden fehlen.",
+          "framingNote": "Kurzer Kurznachrichteneintrag zur politischen Lage in Israel."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
+          "url": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-rechte-opposition-protestiert-gegen-israelische-regierung/100279182.html",
+          "publishedAt": "2026-12-19T20:46:41.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Anhänger von Ex-Regierungschef Netanjahu demonstrieren das zweite Wochenende in Folge.",
+            "Proteste richten sich gegen die neue israelische Regierung.",
+            "Die Polizei verstärkt nach Ausschreitungen ihr Aufgebot in Tel Aviv."
+          ],
+          "omittedContext": "Die genaue politische Plattform oder die Initiatoren der Proteste neben den Netanjahu-Anhängern werden nicht näher beleuchtet.",
+          "framingNote": "Der Artikel stellt die Kontinuität der Proteste und die Verschärfung der Sicherheitsmaßnahmen in den Vordergrund."
         }
       ]
     }
