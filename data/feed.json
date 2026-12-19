@@ -1,266 +1,639 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:28:50.481Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-19T12:31:09.140Z",
+  "storyCount": 10,
   "stories": [
     {
-      "id": "story_caf264c384bf",
-      "title": "Debatte um AfD-Verbotsprüfung und Umgang mit der Partei",
-      "summary": "Der Bundesrat hat eine Arbeitsgruppe zur Prüfung eines möglichen AfD-Parteiverbots initiiert, an der sich auch AfD-Politiker beteiligen wollen. Während einige Akteure die Wirksamkeit von Regierungsarbeit gegen den AfD-Aufstieg hinterfragen, fordern andere eine konsequente Abgrenzung. Politische Kommentatoren diskutieren derweil über Doppelstandards und die Herausforderungen der politischen Mitte im Umgang mit der Partei.",
+      "id": "story_1ac8cf4a4d0d",
+      "title": "Tödlicher Unfall zwischen ICE und Auto in Brandenburg",
+      "summary": "Bei einem Zusammenstoß zwischen einem ICE und einem Auto an einem Bahnübergang in Brandenburg kamen zwei Menschen ums Leben. Der Zugverkehr auf der betroffenen Strecke ist aufgrund des Unfalls und der laufenden Bergungsarbeiten beeinträchtigt. Im Zug selbst wurde nach Polizeiangaben niemand verletzt.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-19T12:24:12.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+          "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+          "publishedAt": "2026-12-19T12:24:12.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstoß zwischen ICE und Auto",
+            "Zwei Tote",
+            "Niemand im Zug verletzt",
+            "Strecke gesperrt"
+          ],
+          "omittedContext": "Genaue Unfallursache und Identität der Opfer sind noch unklar.",
+          "framingNote": "Sachliche Berichterstattung über den Unfallhergang."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Zug erfasst Auto: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.focus.de/panorama/welt/zug-erfasst-auto-zwei-tote-bei-ice-unfall-in-brandenburg_b94857f6-4dae-4964-893b-404ee061b4d4.html",
+          "publishedAt": "2026-12-19T12:20:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstoß ICE und Auto",
+            "Zwei Tote",
+            "Bergung dauert an"
+          ],
+          "omittedContext": "Keine Informationen zu den Auswirkungen auf den Fernverkehr.",
+          "framingNote": "Fokussiert auf die unmittelbaren Folgen des Unfalls."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Potsdam - Einschränkungen im Fernverkehr nach Zusammenstoß von ICE und Auto in Brandenburg mit zwei Toten",
+          "url": "https://www.deutschlandfunk.de/einschraenkungen-im-fernverkehr-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-mit-zwei-toten-100.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstoß ICE und Auto bei Potsdam",
+            "Zwei Tote",
+            "Einschränkungen im Fernverkehr"
+          ],
+          "omittedContext": "Details zum Unfallhergang fehlen.",
+          "framingNote": "Konzentriert sich auf die verkehrstechnischen Auswirkungen."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Verzögerungen bei Berlin: Nach ICE-Unfall gibt es Einschränkungen im Fernverkehr",
+          "url": "https://www.n-tv.de/panorama/Nach-ICE-Unfall-gibt-es-Einschraenkungen-im-Fernverkehr-id31663581.html",
+          "publishedAt": "2026-12-19T12:04:55.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Tödlicher ICE-Unfall",
+            "Verzögerungen auf Strecke nach Hannover",
+            "Bahnhöfe können nicht angefahren werden"
+          ],
+          "omittedContext": "Keine Angaben zur Anzahl der Opfer.",
+          "framingNote": "Betont die Störungen im Bahnverkehr."
+        }
+      ]
+    },
+    {
+      "id": "story_93c0ba5604e4",
+      "title": "Debatte um ein mögliches AfD-Verbotsverfahren",
+      "summary": "Nach dem Beschluss des Bundesrates zur Prüfung eines AfD-Verbots gibt es kontroverse Reaktionen aus der Politik. Während einige Politiker die Länder zum eigenständigen Handeln auffordern, lehnen andere die Einberufung einer entsprechenden Arbeitsgruppe ab. Parteienforscher und Historiker warnen zudem vor den politischen Auswirkungen eines solchen Schrittes.",
       "articleCount": 5,
-      "sourceCount": 3,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 20,
+      "rightPercent": 60,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T09:16:47.000Z",
+      "latestPublishedAt": "2026-12-19T12:16:09.000Z",
       "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Bundesrat: AfD-Verbotsprüfung: Linke fordert Reaktion der Länder",
-          "url": "https://www.zeit.de/news/2026-12/19/afd-verbotspruefung-linke-fordert-reaktion-der-laender",
-          "publishedAt": "2026-12-19T09:16:47.000Z",
+          "title": "AfD-Verbotsverfahren: Linken-Politikerin ruft Länder zu eigener Prüfung von AfD-Verbot auf",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-alexander-dobrindt-clara-buenger-csu-gxe",
+          "publishedAt": "2026-12-19T12:16:09.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-            "Linke fordert Reaktion der Länder"
+            "Linken-Fraktionschefin fordert Länder zum Handeln auf",
+            "Kritik an Dobrindt wegen Ablehnung der Prüfung"
           ],
-          "omittedContext": "Details zur Zusammensetzung der Arbeitsgruppe oder rechtliche Hürden eines Parteiverbots fehlen.",
-          "framingNote": "Sachlich-neutraler Hinweis auf die politische Forderung."
+          "omittedContext": "Die rechtlichen Hürden für ein Parteiverbot werden nicht erläutert.",
+          "framingNote": "Kritische Haltung gegenüber der Blockadehaltung von Dobrindt."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„In neun Bundesländern dann linke Regierungen“",
+          "url": "https://www.welt.de/politik/deutschland/article6b265fe4b95cbfb855acc019/afd-verbotsversuch-in-neun-bundeslaendern-dann-linke-regierungen.html",
+          "publishedAt": "2026-12-19T12:15:28.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Parteienforscher Decker rechnet Mehrheiten durch",
+            "Historiker Aly warnt vor Antisemitismus von links"
+          ],
+          "omittedContext": "Die konkreten Gründe für das Verbotsbegehren werden nicht genannt.",
+          "framingNote": "Analytische Perspektive auf die Risiken eines Verbots."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
           "url": "https://www.deutschlandfunk.de/siegmund-will-an-arbeitsgruppe-zur-pruefung-eines-afd-parteiverbots-teilnehmen-100.html",
-          "publishedAt": "2026-12-19T09:12:53.000Z",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sachsen-Anhalts Ministerpräsident Siegmund (AfD) will an Arbeitsgruppe teilnehmen",
+            "Siegmund (AfD) will an Arbeitsgruppe teilnehmen",
             "Siegmund hält Vorwürfe für entkräftbar"
           ],
-          "omittedContext": "Die rechtliche Grundlage für die Teilnahme eines betroffenen Parteivertreters an einem Verbotsprüfungsverfahren wird nicht erläutert.",
-          "framingNote": "Berichtet neutral über die Reaktion des betroffenen Politikers."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Brandenburgs Sozialminister - Wilke (SPD): Gute Regierungsarbeit allein reicht gegen AfD-\"Welle\" nicht mehr aus",
-          "url": "https://www.deutschlandfunk.de/wilke-spd-gute-regierungsarbeit-allein-reicht-gegen-afd-welle-nicht-mehr-aus-100.html",
-          "publishedAt": "2026-12-19T09:12:53.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Brandenburgs Sozialminister Wilke (SPD) sieht Regierungsarbeit als unzureichend gegen AfD-Erfolge an",
-            "AfD-Welle wird als größer als praktische Politik eingeschätzt"
-          ],
-          "omittedContext": "Konkrete alternative Strategien zur Bekämpfung des AfD-Aufstiegs werden nicht genannt.",
-          "framingNote": "Gibt die Einschätzung eines SPD-Politikers wieder."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "AfD-Verbotsverfahren: Länderchefs machen im Umgang mit der AfD Druck auf die Bundesregierung",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/arbeitsgruppe-afd-daniel-guenther-alexander-dobrindt-peter-tschentscher-gxe",
-          "publishedAt": "2026-12-19T08:43:54.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Länderchefs reagieren auf Kritik an Arbeitsgruppe",
-            "Schleswig-Holsteins Ministerpräsident Günther verweist auf das Grundgesetz"
-          ],
-          "omittedContext": "Die spezifische Kritik, auf die reagiert wird, bleibt vage.",
-          "framingNote": "Fokussiert auf die verfassungsrechtliche Argumentation der Länderchefs."
+          "omittedContext": "Die Position der anderen Parteien im Bundesrat fehlt.",
+          "framingNote": "Gibt die Sichtweise des betroffenen AfD-Politikers wieder."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Kommentar: Das große AfD-Dilemma der politischen Mitte",
-          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-grosse-afd-dilemma-der-politischen-mitte/100279034.html",
-          "publishedAt": "2026-12-19T08:22:30.000Z",
+          "title": "+++ Bundespolitik +++: Dobrindt will Bund-Länder-Kommission zum AfD-Verbotsverfahren offenbar nicht einberufen",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afdverbot-dobrindt-haelt-arbeitsgruppe-fuer-den-falschen-weg/100137034.html",
+          "publishedAt": "2026-12-19T12:08:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "AfD verzeichnet hohen Zuspruch",
-            "Parteien der Mitte stehen vor der Aufgabe, eine AfD-Regierung im Bund zu verhindern"
+            "Dobrindt will Bund-Länder-Kommission nicht einberufen"
           ],
-          "omittedContext": "Keine konkreten Lösungsansätze für die politische Mitte.",
-          "framingNote": "Analytisch-kommentierender Ton zur politischen Lage."
+          "omittedContext": "Der Kontext des Bundesratsbeschlusses wird nur kurz erwähnt.",
+          "framingNote": "Kurze, nachrichtliche Zusammenfassung im Ticker-Stil."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Deutschland Liveblog: Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-dobrindt-will-arbeitsgruppe-zu-afd-verbot-nicht-einberufen-faz-110093143.html",
+          "publishedAt": "2026-12-19T11:42:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Dobrindt will Arbeitsgruppe nicht einberufen",
+            "Hessens Ministerpräsident schließt Koalition mit AfD aus"
+          ],
+          "omittedContext": "Die rechtliche Grundlage für die Arbeitsgruppe bleibt unklar.",
+          "framingNote": "Zusammenfassender Liveblog-Stil."
         }
       ]
     },
     {
-      "id": "story_8d1c5b3ccfc1",
-      "title": "Tödlicher Unfall an Bahnübergang in Brandenburg",
-      "summary": "In Brandenburg kam es an einem Bahnübergang zu einer Kollision zwischen einem ICE und einem Auto. Bei dem Unfall verloren zwei Personen ihr Leben. Der betroffene Gleisabschnitt wurde infolge des Vorfalls gesperrt.",
-      "articleCount": 2,
-      "sourceCount": 2,
+      "id": "story_8c53a457c517",
+      "title": "Festnahme eines islamistischen Gefährders in Berlin",
+      "summary": "Die Berliner Polizei hat einen islamistischen Gefährder festgenommen, um einen möglicherweise geplanten Anschlag auf einen Weihnachtsmarkt zu verhindern. Der Mann soll trotz eines Betretungsverbots mehrere Weihnachtsmärkte ausgekundschaftet haben. Er befindet sich nun in Präventivhaft.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T09:12:53.000Z",
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-19T12:12:00.000Z",
       "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Berliner Islamist aus Sorge vor Weihnachtsmarkt-Anschlag festgenommen",
+          "url": "https://www.focus.de/panorama/welt/berliner-islamist-aus-sorge-vor-weihnachtsmarkt-anschlag-festgenommen_7b851285-998d-4d70-8d5f-a01ed2692d36.html",
+          "publishedAt": "2026-12-19T12:12:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Festnahme in Berlin",
+            "Verhinderung eines Anschlags auf Weihnachtsmarkt"
+          ],
+          "omittedContext": "Keine Details zum Hintergrund des Gefährders.",
+          "framingNote": "Fokussiert auf die Sicherheitsmaßnahme der Polizei."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
-          "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
-          "publishedAt": "2026-12-19T09:12:53.000Z",
+          "title": "Medienbericht - Berlin: Islamist aus Sorge vor Anschlag auf Weihnachtsmarkt festgenommen",
+          "url": "https://www.deutschlandfunk.de/berlin-islamist-aus-sorge-vor-anschlag-auf-weihnachtsmarkt-festgenommen-100.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Tote bei Zusammenstoß von ICE und Auto in Brandenburg"
+            "Festnahme eines islamistischen Gefährders in Berlin"
           ],
-          "omittedContext": "Genaue Unfallursache und Zeitpunkt des Vorfalls fehlen.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Keine Informationen zum geplanten Anschlagsziel.",
+          "framingNote": "Kurze Meldung basierend auf Medienberichten."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "ICE erfasst Auto: Tödlicher Unfall an Bahnübergang",
-          "url": "https://www.zdfheute.de/video/ice-unfall-brandenburg-bahnuebergang-video-100.html",
-          "publishedAt": "2026-12-19T08:54:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Mutmaßlicher IS-Anhänger festgenommen – Polizei befürchtete Anschlag auf Weihnachtsmarkt",
+          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b266a9a8046f03a1d38d618/berlin-mutmasslicher-is-anhaenger-festgenommen-polizei-befuerchtete-anschlag-auf-weihnachtsmarkt.html",
+          "publishedAt": "2026-12-19T11:59:58.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "ICE erfasste Auto an Bahnübergang",
-            "Zwei Pkw-Insassen verstorben",
-            "Keine Verletzten im Zug"
+            "Festnahme eines IS-Anhängers",
+            "Betretungsverbot für Weihnachtsmärkte missachtet",
+            "Ausspähen von Anschlagsorten vermutet"
           ],
-          "omittedContext": "Keine Informationen zur Sicherung des Bahnübergangs.",
-          "framingNote": "Sachliche Berichterstattung."
+          "omittedContext": "Keine Angaben zur Dauer der Überwachung.",
+          "framingNote": "Detaillierte Schilderung der polizeilichen Ermittlungen."
         }
       ]
     },
     {
-      "id": "story_3d6d50ba157b",
-      "title": "Angriffe auf Handelsschiffe im Schwarzen Meer",
-      "summary": "Im Schwarzen Meer wurden nach rumänischen Angaben drei Handelsschiffe von Drohnen attackiert. Rumänien macht Russland für die Vorfälle verantwortlich. Bei den Angriffen wird ein Kapitän vermisst.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
+      "id": "story_3e3987d50bb4",
+      "title": "Gedenken an den Anschlag auf den Breitscheidplatz",
+      "summary": "Anlässlich des zehnten Jahrestags des Terroranschlags auf den Berliner Weihnachtsmarkt am Breitscheidplatz erinnern Politiker an die Opfer. Der Anschlag, bei dem ein Attentäter mit einem Lkw in die Menge fuhr, hat tiefe Wunden hinterlassen. Die Sicherheitslage auf dem Platz bleibt auch Jahre später ein Thema öffentlicher Debatten.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
+      "centerPercent": 33,
       "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T09:12:53.000Z",
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-19T12:08:28.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Breitscheidplatz: Zehn Jahre nach Anschlag auf Weihnachtsmarkt",
+          "url": "https://www.zeit.de/video/2026-12/breitscheidplatz-zehn-jahre-nach-anschlag-auf-weihnachtsmarkt",
+          "publishedAt": "2026-12-19T12:08:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Anschlag am 19. Dezember 2016",
+            "Attentäter steuerte Lkw in Besuchermenge"
+          ],
+          "omittedContext": "Keine Informationen zum aktuellen Gedenken.",
+          "framingNote": "Historischer Rückblick."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst",
-          "url": "https://www.deutschlandfunk.de/drei-handelsschiffe-im-schwarzen-meer-von-drohnen-getroffen-kapitaen-vermisst-100.html",
-          "publishedAt": "2026-12-19T09:12:53.000Z",
+          "title": "10. Jahrestag - Merz: Terroranschlag auf dem Breitscheidplatz hat tiefe Wunden gerissen",
+          "url": "https://www.deutschlandfunk.de/merz-terroranschlag-auf-dem-breitscheidplatz-hat-tiefe-wunden-gerissen-100.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen",
-            "Kapitän vermisst",
-            "Rumänische Behörden berichten über Vorfall"
+            "10. Jahrestag des Anschlags",
+            "Bundeskanzler Merz erinnert an Opfer"
           ],
-          "omittedContext": "Keine Details zur Flagge der Schiffe oder deren Ladung.",
-          "framingNote": "Sachliche Meldung über Sicherheitsvorfälle."
+          "omittedContext": "Keine Details zum Ablauf der Gedenkveranstaltungen.",
+          "framingNote": "Fokussiert auf die offizielle politische Reaktion."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-          "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-          "publishedAt": "2026-12-19T08:27:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Sicherheit auf dem Breitscheidplatz: Das ewige Provisorium",
+          "url": "https://taz.de/Sicherheit-auf-dem-Breitscheidplatz/!6239328/",
+          "publishedAt": "2026-12-19T11:39:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Drei Schiffe vor rumänischer Küste attackiert",
-            "Rumänien macht Russland verantwortlich"
+            "Sicherheitsmaßnahmen: Stahlpoller, Betonklötze",
+            "Dauerhafte Lösung steht noch aus"
           ],
-          "omittedContext": "Keine Angaben zu den genauen Koordinaten oder dem Zeitpunkt des Angriffs.",
-          "framingNote": "Berichtet über die geopolitische Zuweisung der Verantwortung."
+          "omittedContext": "Keine Erwähnung der Opferzahlen.",
+          "framingNote": "Kritische Betrachtung der Sicherheitsinfrastruktur."
         }
       ]
     },
     {
-      "id": "story_35a3fec06d59",
-      "title": "US-Präsident Trump droht Südkorea mit Truppenabzug",
-      "summary": "US-Präsident Trump hat Südkorea mit dem Abzug von US-Soldaten gedroht, um Handelsvorteile zu erzielen und eine höhere finanzielle Beteiligung einzufordern. Zudem äußerte er die Absicht, sich mit dem nordkoreanischen Machthaber Kim Jong Un zu treffen. Die Drohung steht im Kontext einer Neubewertung des militärischen Bündnisses durch die US-Regierung.",
+      "id": "story_1ed40b6e94d9",
+      "title": "Absage von Dune-Premieren in China",
+      "summary": "In China wurden mehrere Vorpremieren des Films „Dune: Part Three“ abgesagt. Berichten zufolge steht dies im Zusammenhang mit dem Kostüm des Hauptdarstellers, das als Anspielung auf den Dalai Lama interpretiert wird. Der Filmstart ist offiziell für Ende Dezember geplant.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T12:12:30.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Science-Fiction-Trilogie: Kinos in China sagen Dune-Premieren wohl wegen Dalai-Lama-Anleihen ab",
+          "url": "https://www.zeit.de/feuilleton/film/2026-12/dune-part-three-premiere-china-absage-dalai-lama-gxe",
+          "publishedAt": "2026-12-19T12:12:30.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Absage von Premieren in China",
+            "Kostüm von Timothée Chalamet als Grund vermutet"
+          ],
+          "omittedContext": "Keine offizielle Stellungnahme der chinesischen Behörden.",
+          "framingNote": "Berichtet über die kulturelle Zensur in China."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Hollywood-Film - Mehrere Vorpremieren von \"Dune: Part Three\" in China abgesagt",
+          "url": "https://www.deutschlandfunk.de/mehrere-vorpremieren-von-dune-part-three-in-china-abgesagt-102.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Absage von Vorpremieren in China",
+            "Zusammenhang mit Äußerungen der Kostümbildnerin"
+          ],
+          "omittedContext": "Keine Details zur Art der Äußerungen.",
+          "framingNote": "Sachliche Meldung über die Absage."
+        }
+      ]
+    },
+    {
+      "id": "story_f89e5d5e45ab",
+      "title": "Beteiligung des Bundes am Rüstungskonzern KNDS",
+      "summary": "Der deutsche Staat steigt beim deutsch-französischen Panzerhersteller KNDS ein. Trotz dieser staatlichen Beteiligung hält das Unternehmen an seinen Plänen für einen Börsengang fest. Der Zeitpunkt für den Gang an die Börse soll von den Marktbedingungen abhängen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-19T12:08:10.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Rüstungsindustrie - Bund steigt bei Panzerhersteller KNDS ein",
+          "url": "https://www.deutschlandfunk.de/bund-steigt-bei-panzerhersteller-knds-ein-100.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bund steigt bei KNDS ein"
+          ],
+          "omittedContext": "Keine Details zur Höhe der Beteiligung oder den Zielen.",
+          "framingNote": "Kurze Nachricht über den Einstieg."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Verteidigung: Nach Einstieg des Bundes – Rüstungskonzern KNDS hält an Plänen zum Börsengang fest",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html",
+          "publishedAt": "2026-12-19T12:03:54.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "KNDS hält an Börsengang fest",
+            "Einstieg der KfW"
+          ],
+          "omittedContext": "Keine Informationen zu den Gründen für den Einstieg.",
+          "framingNote": "Wirtschaftsfokussierte Analyse der Unternehmensstrategie."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Business-Ticker: Hackerangriff trifft Aldi in Australien",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-aldi-in-australien-von-hackerangriff-betroffen-faz-200452404.html",
+          "publishedAt": "2026-12-19T11:32:12.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bund steigt mit 50 Prozent bei KNDS ein"
+          ],
+          "omittedContext": "Keine weiteren Details zum Börsengang.",
+          "framingNote": "Ticker-Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_2aca3119db54",
+      "title": "SPD-Führung: Unterstützung für Schwesig und Heil",
+      "summary": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil erhalten breite Unterstützung innerhalb ihrer Partei. Der mächtige Landesverband NRW hat sich einstimmig hinter das Duo gestellt. Beide Politiker haben sich zudem klar zur aktuellen Bundesregierung bekannt.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T08:59:28.000Z",
+      "latestPublishedAt": "2026-12-19T12:08:10.000Z",
       "articles": [
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "US-Präsident will Kim treffen: Trump droht Südkorea mit Abzug Tausender US-Soldaten",
-          "url": "https://www.n-tv.de/politik/Trump-droht-Suedkorea-mit-Abzug-Tausender-US-Soldaten-id31663136.html",
-          "publishedAt": "2026-12-19T08:59:28.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
+          "url": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-102.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Trump droht Südkorea mit Abzug von US-Soldaten",
-            "Trump will Kim Jong Un treffen"
+            "Schwesig und Heil bekennen sich zur Bundesregierung",
+            "Gemeinsame Pressekonferenz"
           ],
-          "omittedContext": "Reaktionen der südkoreanischen Regierung fehlen.",
-          "framingNote": "Fokussiert auf die Drohgebärden des US-Präsidenten."
+          "omittedContext": "Keine Erwähnung der parteiinternen Vorbehalte.",
+          "framingNote": "Betont die Geschlossenheit der SPD."
         },
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "US-Südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
-          "url": "https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/",
-          "publishedAt": "2026-12-19T08:58:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "SPD-Führung: NRW-SPD stellt sich einstimmig hinter Schwesig und Heil",
+          "url": "https://www.zeit.de/news/2026-12/19/nrw-spd-stellt-sich-einstimmig-hinter-schwesig-und-heil",
+          "publishedAt": "2026-12-19T12:05:23.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident will Handelsungleichgewicht mit Südkorea abbauen",
-            "Forderung nach mehr Geld für US-Truppen"
+            "NRW-SPD stellt sich einstimmig hinter Schwesig und Heil"
           ],
-          "omittedContext": "Die genauen wirtschaftlichen Forderungen werden nicht spezifiziert.",
-          "framingNote": "Betont den Handelsstreit als Ursache."
+          "omittedContext": "Keine Details zu den Hintergründen der Entscheidung.",
+          "framingNote": "Kurze Meldung über die parteiinterne Einigung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-          "url": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-          "publishedAt": "2026-12-19T08:34:00.000Z",
+          "title": "SPD-Führung: NRW-SPD stellt sich einstimmig hinter Schwesig und Heil",
+          "url": "https://www.handelsblatt.com/politik/deutschland/spd-fuehrung-nrw-spd-stellt-sich-einstimmig-hinter-schwesig-und-heil/100279147.html",
+          "publishedAt": "2026-12-19T12:05:23.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Trump droht Südkorea mit Truppenabzug",
-            "Trump plant Treffen mit Kim Jong Un"
+            "NRW-Landesverband unterstützt Schwesig und Heil",
+            "Vorbehalte gegen Heil überwunden"
           ],
-          "omittedContext": "Keine Einordnung der sicherheitspolitischen Folgen für die Region.",
-          "framingNote": "Kurze Zusammenfassung im Rahmen eines Newsblogs."
+          "omittedContext": "Keine Informationen zu den Inhalten der Zusammenarbeit.",
+          "framingNote": "Fokussiert auf die parteiinterne Dynamik."
+        }
+      ]
+    },
+    {
+      "id": "story_af7cfeb79490",
+      "title": "Reformpläne für Krankenkassen durch Gesundheitsminister Linnemann",
+      "summary": "Bundesgesundheitsminister Linnemann plant für 2027 eine umfassende Reform der Krankenkassen. Ziel ist eine stärkere Digitalisierung sowie eine datengetriebene Prävention. Die Reform könnte für einige Krankenkassen das Aus bedeuten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T12:08:10.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Gesundheitspolitik - Stärkere Digitalisierung und datengetriebene Prävention: Linnemann (CDU) will 2027 Krankenkassenreform durchsetzen",
+          "url": "https://www.deutschlandfunk.de/staerkere-digitalisierung-und-datengetriebene-praevention-linnemann-cdu-will-2027-krankenkassenrefor-100.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Linnemann plant Krankenkassenreform für 2027",
+            "Fokus auf Digitalisierung und Prävention"
+          ],
+          "omittedContext": "Keine Details zu den Auswirkungen auf die Versicherten.",
+          "framingNote": "Sachliche Ankündigung der Reform."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Weniger Krankenkassen und „Trimm-Dich-Programm“ – Linnemann plant 2027 Reform",
+          "url": "https://www.welt.de/politik/deutschland/article6b2657218046f03a1d38d4dc/gesundheitssystem-weniger-krankenkassen-und-trimm-dich-programm-linnemann-plant-2027-reform.html",
+          "publishedAt": "2026-12-19T11:37:05.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Reform könnte für viele Krankenkassen das Aus bedeuten",
+            "Fokus auf KI und Vorsorge"
+          ],
+          "omittedContext": "Keine Informationen zur Finanzierung der Reform.",
+          "framingNote": "Betont die drastischen Konsequenzen der Reformpläne."
+        }
+      ]
+    },
+    {
+      "id": "story_cace65ae5a02",
+      "title": "Erfolge der deutschen Handballerinnen bei der EM",
+      "summary": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft erreicht. Das Team tritt in Bestbesetzung gegen Frankreich an. Es ist das erste Mal seit 32 Jahren, dass Deutschland im Endspiel einer EM steht.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T12:10:00.000Z",
+      "articles": [
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Deutschland in Bestbesetzung ins Finale",
+          "url": "https://www.zdfheute.de/sport/handball-em-frauen-finale-bestbesetzung-dhb-100.html",
+          "publishedAt": "2026-12-19T12:10:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland im EM-Finale",
+            "Gegner ist Frankreich",
+            "Alle Spielerinnen fit"
+          ],
+          "omittedContext": "Keine Erwähnung des Halbfinalgegners.",
+          "framingNote": "Optimistische Berichterstattung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich",
+          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
+          "publishedAt": "2026-12-19T12:08:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sieg gegen Ungarn im Halbfinale",
+            "Erstes Finale seit 32 Jahren"
+          ],
+          "omittedContext": "Keine Informationen zum Gesundheitszustand des Teams.",
+          "framingNote": "Historischer Kontext des Erfolgs."
+        }
+      ]
+    },
+    {
+      "id": "story_1de75e21d462",
+      "title": "Jan Böhmermanns Abschied vom ZDF Magazin Royale",
+      "summary": "Mit der letzten Ausgabe des „ZDF Magazin Royale“ verabschiedet sich Jan Böhmermann aus der deutschen Fernsehlandschaft. Die Sendung löste erneut Diskussionen über die Grenzen der Satire aus. Kritiker werfen dem Moderator Hochmut vor, während er selbst seine Arbeit als notwendige Satire verteidigt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T12:05:17.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "ZDF Magazin Royale: Und noch mal Sorry an die Taliban",
+          "url": "https://www.zeit.de/feuilleton/2026-12/zdf-magazin-royal-jan-boehmermann-ende-kritik",
+          "publishedAt": "2026-12-19T12:05:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Letzte Sendung des ZDF Magazin Royale"
+          ],
+          "omittedContext": "Keine inhaltliche Analyse der letzten Sendung.",
+          "framingNote": "Würdigt die Bedeutung der Sendung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Jan Böhmermann verabschiedet sich in seiner Late-Night-Show: «Wer ich bin, verlangt keine Entschuldigung!»",
+          "url": "https://www.nzz.ch/feuilleton/jan-boehmermann-verabschiedet-sich-in-seiner-late-night-show-wer-ich-bin-verlangt-keine-entschuldigung-ld.10096575",
+          "publishedAt": "2026-12-19T11:40:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Letzte Sendung",
+            "Böhmermann verteidigt seinen Stil als Satire"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Inhalten der letzten Folge.",
+          "framingNote": "Kritische Auseinandersetzung mit dem Moderator."
         }
       ]
     }
