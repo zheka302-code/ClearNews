@@ -1,285 +1,266 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:32:23.344Z",
+  "generatedAt": "2026-12-19T09:28:50.481Z",
   "storyCount": 4,
   "stories": [
     {
-      "id": "story_bd856e310a0d",
-      "title": "Tödlicher Unfall an Bahnübergang in Brandenburg",
-      "summary": "Ein ICE ist in Brandenburg mit einem Auto kollidiert, wobei zwei Personen ums Leben kamen. Der Zugverkehr auf der betroffenen Strecke wurde infolge des Unfalls unterbrochen. Im ICE selbst wurde nach ersten Berichten niemand verletzt.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
+      "id": "story_caf264c384bf",
+      "title": "Debatte um AfD-Verbotsprüfung und Umgang mit der Partei",
+      "summary": "Der Bundesrat hat eine Arbeitsgruppe zur Prüfung eines möglichen AfD-Parteiverbots initiiert, an der sich auch AfD-Politiker beteiligen wollen. Während einige Akteure die Wirksamkeit von Regierungsarbeit gegen den AfD-Aufstieg hinterfragen, fordern andere eine konsequente Abgrenzung. Politische Kommentatoren diskutieren derweil über Doppelstandards und die Herausforderungen der politischen Mitte im Umgang mit der Partei.",
+      "articleCount": 5,
+      "sourceCount": 3,
+      "leftPercent": 40,
+      "centerPercent": 40,
+      "rightPercent": 20,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T06:23:57.000Z",
+      "latestPublishedAt": "2026-12-19T09:16:47.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundesrat: AfD-Verbotsprüfung: Linke fordert Reaktion der Länder",
+          "url": "https://www.zeit.de/news/2026-12/19/afd-verbotspruefung-linke-fordert-reaktion-der-laender",
+          "publishedAt": "2026-12-19T09:16:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+            "Linke fordert Reaktion der Länder"
+          ],
+          "omittedContext": "Details zur Zusammensetzung der Arbeitsgruppe oder rechtliche Hürden eines Parteiverbots fehlen.",
+          "framingNote": "Sachlich-neutraler Hinweis auf die politische Forderung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
+          "url": "https://www.deutschlandfunk.de/siegmund-will-an-arbeitsgruppe-zur-pruefung-eines-afd-parteiverbots-teilnehmen-100.html",
+          "publishedAt": "2026-12-19T09:12:53.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sachsen-Anhalts Ministerpräsident Siegmund (AfD) will an Arbeitsgruppe teilnehmen",
+            "Siegmund hält Vorwürfe für entkräftbar"
+          ],
+          "omittedContext": "Die rechtliche Grundlage für die Teilnahme eines betroffenen Parteivertreters an einem Verbotsprüfungsverfahren wird nicht erläutert.",
+          "framingNote": "Berichtet neutral über die Reaktion des betroffenen Politikers."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Brandenburgs Sozialminister - Wilke (SPD): Gute Regierungsarbeit allein reicht gegen AfD-\"Welle\" nicht mehr aus",
+          "url": "https://www.deutschlandfunk.de/wilke-spd-gute-regierungsarbeit-allein-reicht-gegen-afd-welle-nicht-mehr-aus-100.html",
+          "publishedAt": "2026-12-19T09:12:53.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Brandenburgs Sozialminister Wilke (SPD) sieht Regierungsarbeit als unzureichend gegen AfD-Erfolge an",
+            "AfD-Welle wird als größer als praktische Politik eingeschätzt"
+          ],
+          "omittedContext": "Konkrete alternative Strategien zur Bekämpfung des AfD-Aufstiegs werden nicht genannt.",
+          "framingNote": "Gibt die Einschätzung eines SPD-Politikers wieder."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsverfahren: Länderchefs machen im Umgang mit der AfD Druck auf die Bundesregierung",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/arbeitsgruppe-afd-daniel-guenther-alexander-dobrindt-peter-tschentscher-gxe",
+          "publishedAt": "2026-12-19T08:43:54.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Länderchefs reagieren auf Kritik an Arbeitsgruppe",
+            "Schleswig-Holsteins Ministerpräsident Günther verweist auf das Grundgesetz"
+          ],
+          "omittedContext": "Die spezifische Kritik, auf die reagiert wird, bleibt vage.",
+          "framingNote": "Fokussiert auf die verfassungsrechtliche Argumentation der Länderchefs."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Kommentar: Das große AfD-Dilemma der politischen Mitte",
+          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-grosse-afd-dilemma-der-politischen-mitte/100279034.html",
+          "publishedAt": "2026-12-19T08:22:30.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD verzeichnet hohen Zuspruch",
+            "Parteien der Mitte stehen vor der Aufgabe, eine AfD-Regierung im Bund zu verhindern"
+          ],
+          "omittedContext": "Keine konkreten Lösungsansätze für die politische Mitte.",
+          "framingNote": "Analytisch-kommentierender Ton zur politischen Lage."
+        }
+      ]
+    },
+    {
+      "id": "story_8d1c5b3ccfc1",
+      "title": "Tödlicher Unfall an Bahnübergang in Brandenburg",
+      "summary": "In Brandenburg kam es an einem Bahnübergang zu einer Kollision zwischen einem ICE und einem Auto. Bei dem Unfall verloren zwei Personen ihr Leben. Der betroffene Gleisabschnitt wurde infolge des Vorfalls gesperrt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T09:12:53.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
           "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
-          "publishedAt": "2026-12-19T06:23:57.000Z",
+          "publishedAt": "2026-12-19T09:12:53.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zusammenstoß von ICE und Auto in Brandenburg",
-            "Zwei Menschen starben bei dem Unfall"
+            "Zwei Tote bei Zusammenstoß von ICE und Auto in Brandenburg"
           ],
-          "omittedContext": "Genaue Unfallursache und der spezifische Ort des Bahnübergangs werden nicht genannt.",
-          "framingNote": "Sachliche, kurze Meldung ohne emotionale Ausschmückung."
+          "omittedContext": "Genaue Unfallursache und Zeitpunkt des Vorfalls fehlen.",
+          "framingNote": "Kurze, sachliche Meldung."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
-          "publishedAt": "2026-12-19T06:14:04.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "ICE erfasst Auto: Tödlicher Unfall an Bahnübergang",
+          "url": "https://www.zdfheute.de/video/ice-unfall-brandenburg-bahnuebergang-video-100.html",
+          "publishedAt": "2026-12-19T08:54:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwei Tote bei ICE-Unfall in Brandenburg",
-            "Niemand im Zug verletzt",
-            "Strecke bis auf Weiteres gesperrt"
-          ],
-          "omittedContext": "Keine Angaben zur Identität der Opfer oder zum Hergang der Kollision.",
-          "framingNote": "Fokus auf die verkehrstechnischen Auswirkungen und die Sicherheit der Zugpassagiere."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Zug erfasst Auto: Zwei Tote bei ICE-Unfall in Brandenburg",
-          "url": "https://www.focus.de/panorama/welt/zug-erfasst-auto-zwei-tote-bei-ice-unfall-in-brandenburg_b94857f6-4dae-4964-893b-404ee061b4d4.html",
-          "publishedAt": "2026-12-19T06:08:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
             "ICE erfasste Auto an Bahnübergang",
-            "Zwei Todesopfer"
+            "Zwei Pkw-Insassen verstorben",
+            "Keine Verletzten im Zug"
           ],
-          "omittedContext": "Keine Details zu den Umständen des Unfalls.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Tödlicher Unfall bei Potsdam: ICE rammt Auto an Bahnübergang - Ost-West-Achse betroffen",
-          "url": "https://www.zeit.de/news/2026-12/19/ende-offen-wichtige-zugstrecke-nach-ice-unfall-gesperrt",
-          "publishedAt": "2026-12-19T06:09:11.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tödlicher Unfall bei Potsdam",
-            "ICE rammte Auto",
-            "Ost-West-Achse betroffen"
-          ],
-          "omittedContext": "Keine weiteren Details zum Unfallhergang.",
-          "framingNote": "Kurzmeldung mit Fokus auf die Auswirkungen auf den Bahnverkehr."
+          "omittedContext": "Keine Informationen zur Sicherung des Bahnübergangs.",
+          "framingNote": "Sachliche Berichterstattung."
         }
       ]
     },
     {
-      "id": "story_16a139d75a8a",
-      "title": "Drohnenangriffe auf Handelsschiffe im Schwarzen Meer",
-      "summary": "Im Schwarzen Meer wurden drei Handelsschiffe von Drohnen angegriffen, wobei ein Kapitän als vermisst gemeldet wurde. Rumänische Behörden machen Russland für diese Attacken verantwortlich. Die Vorfälle ereigneten sich vor der rumänischen Küste.",
-      "articleCount": 3,
-      "sourceCount": 3,
+      "id": "story_3d6d50ba157b",
+      "title": "Angriffe auf Handelsschiffe im Schwarzen Meer",
+      "summary": "Im Schwarzen Meer wurden nach rumänischen Angaben drei Handelsschiffe von Drohnen attackiert. Rumänien macht Russland für die Vorfälle verantwortlich. Bei den Angriffen wird ein Kapitän vermisst.",
+      "articleCount": 2,
+      "sourceCount": 2,
       "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-19T06:23:57.000Z",
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T09:12:53.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst",
           "url": "https://www.deutschlandfunk.de/drei-handelsschiffe-im-schwarzen-meer-von-drohnen-getroffen-kapitaen-vermisst-100.html",
-          "publishedAt": "2026-12-19T06:23:57.000Z",
+          "publishedAt": "2026-12-19T09:12:53.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Drei Handelsschiffe von Drohnen getroffen",
+            "Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen",
             "Kapitän vermisst",
-            "Vorfall im Schwarzen Meer"
+            "Rumänische Behörden berichten über Vorfall"
           ],
-          "omittedContext": "Keine explizite Nennung des Verursachers durch die rumänischen Behörden in diesem Artikel.",
-          "framingNote": "Neutraler Bericht über den Vorfall."
+          "omittedContext": "Keine Details zur Flagge der Schiffe oder deren Ladung.",
+          "framingNote": "Sachliche Meldung über Sicherheitsvorfälle."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-          "url": "https://www.focus.de/politik/ausland/rumaenien-wirft-russland-drohnenangriffe-auf-handelsschiffe-vor_b68e9fe0-7cff-4432-93e4-4c93e1a1fd2a.html",
-          "publishedAt": "2026-12-19T06:22:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+          "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+          "publishedAt": "2026-12-19T08:27:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Drei Handelsschiffe vor rumänischer Küste angegriffen",
-            "Rumänisches Außenministerium macht Russland verantwortlich"
-          ],
-          "omittedContext": "Keine Informationen zum Verbleib der Besatzung.",
-          "framingNote": "Bericht mit klarer Benennung der mutmaßlichen Verantwortlichkeit."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-schroeder-verlaesst-aufsichtsrat-in-russland-wegen-sanktionen-faz-110683325.html",
-          "publishedAt": "2026-12-19T05:37:05.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Drei Handelsschiffe von Drohnen getroffen",
+            "Drei Schiffe vor rumänischer Küste attackiert",
             "Rumänien macht Russland verantwortlich"
           ],
-          "omittedContext": "Details zum vermissten Kapitän fehlen.",
-          "framingNote": "Zusammenfassender Liveblog-Stil."
+          "omittedContext": "Keine Angaben zu den genauen Koordinaten oder dem Zeitpunkt des Angriffs.",
+          "framingNote": "Berichtet über die geopolitische Zuweisung der Verantwortung."
         }
       ]
     },
     {
-      "id": "story_dc5ce5d9ac2e",
-      "title": "Thomas Müller gewinnt MLS-Titel mit Vancouver",
-      "summary": "Thomas Müller hat mit den Vancouver Whitecaps erstmals die Meisterschaft in der Major League Soccer (MLS) gewonnen. Für den 37-jährigen ehemaligen Bayern-Spieler ist es der 36. Titel seiner Profikarriere. Das Finale gegen New England endete mit einem 1:0-Sieg.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 0,
-      "rightPercent": 75,
+      "id": "story_35a3fec06d59",
+      "title": "US-Präsident Trump droht Südkorea mit Truppenabzug",
+      "summary": "US-Präsident Trump hat Südkorea mit dem Abzug von US-Soldaten gedroht, um Handelsvorteile zu erzielen und eine höhere finanzielle Beteiligung einzufordern. Zudem äußerte er die Absicht, sich mit dem nordkoreanischen Machthaber Kim Jong Un zu treffen. Die Drohung steht im Kontext einer Neubewertung des militärischen Bündnisses durch die US-Regierung.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T05:48:00.000Z",
+      "latestPublishedAt": "2026-12-19T08:59:28.000Z",
       "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Thomas Müller gewinnt mit Vancouver die MLS-Meisterschaft",
-          "url": "https://www.focus.de/sport/fussball/thomas-mueller-gewinnt-mit-vancouver-die-mls-meisterschaft_8462eea7-56f7-48b6-aa1c-5d248e4736a3.html",
-          "publishedAt": "2026-12-19T05:48:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Thomas Müller gewinnt MLS-Meisterschaft",
-            "Vancouver Whitecaps erstmals Meister"
-          ],
-          "omittedContext": "Keine Details zum Spielverlauf oder zum Ergebnis.",
-          "framingNote": "Sportnachricht mit Fokus auf Müllers Titelsammlung."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Major League Soccer: Müller und Vancouver gewinnen erstmals MLS-Titel",
-          "url": "https://www.faz.net/aktuell/sport/fussball/thomas-mueller-und-vancouver-whitecaps-gewinnen-erstmals-mls-titel-accg-201791067.html",
-          "publishedAt": "2026-12-19T05:32:58.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Whitecaps schlagen New England 1:0 im Finale",
-            "36. Titel für Thomas Müller"
-          ],
-          "omittedContext": "Keine Informationen zum Alter des Spielers.",
-          "framingNote": "Sachlicher Sportbericht."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Fußball: Müller und Vancouver gewinnen erstmals MLS-Titel",
-          "url": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-whitecaps-mls-fussball-2026-li.3598805",
-          "publishedAt": "2026-12-19T05:25:01.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Thomas Müller ist 37 Jahre alt",
-            "36. Titel seiner Karriere"
-          ],
-          "omittedContext": "Keine Details zum Spielverlauf.",
-          "framingNote": "Sportbericht mit Fokus auf die Karrierebilanz."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "36. Titel seiner Karriere – Thomas Müller gewinnt mit Vancouver den MLS Cup",
-          "url": "https://www.welt.de/sport/article6b260dd78046f03a1d38d0c1/bayern-legende-36-titel-seiner-karriere-thomas-mueller-gewinnt-mit-vancouver-den-mls-cup.html",
-          "publishedAt": "2026-12-19T05:12:38.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Vancouver gewinnt erstmals MLS",
-            "36. Titel für Thomas Müller"
-          ],
-          "omittedContext": "Keine Details zum Finalgegner oder Ergebnis.",
-          "framingNote": "Sportnachricht mit Fokus auf den historischen Erfolg."
-        }
-      ]
-    },
-    {
-      "id": "story_0295cdefa3da",
-      "title": "Kritik an Trinkgeld-Vorschlägen bei Kartenzahlung",
-      "summary": "In der Gastronomie stößt die Praxis, bei Kartenzahlungen auf dem Display Trinkgeld-Vorschläge (z. B. 5, 10 oder 15 Prozent) anzuzeigen, bei vielen Kunden auf Ablehnung. Die Methode wird als unangenehm empfunden. Die Mehrheit der Gäste bevorzugt offenbar andere Wege der Trinkgeldgabe.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T06:26:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Gastronomie: Trinkgeld-Vorschläge bei Kartenzahlungen unbeliebt",
-          "url": "https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b",
-          "publishedAt": "2026-12-19T06:26:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trinkgeld-Vorschläge bei Kartenzahlung unbeliebt",
-            "Vorschläge von 5, 10 oder 15 Prozent"
-          ],
-          "omittedContext": "Keine Erwähnung von Reaktionen der Gastronomen auf die Kritik.",
-          "framingNote": "Alltagsbeobachtung mit Fokus auf Kundenunmut."
-        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Fünf Prozent, zehn oder nichts?: Trinkgeld-Vorschläge sind bei Kartenzahlungen unbeliebt",
-          "url": "https://www.n-tv.de/wirtschaft/Trinkgeld-Vorschlaege-sind-bei-Kartenzahlungen-unbeliebt-id31662995.html",
-          "publishedAt": "2026-12-19T06:06:04.000Z",
+          "title": "US-Präsident will Kim treffen: Trump droht Südkorea mit Abzug Tausender US-Soldaten",
+          "url": "https://www.n-tv.de/politik/Trump-droht-Suedkorea-mit-Abzug-Tausender-US-Soldaten-id31663136.html",
+          "publishedAt": "2026-12-19T08:59:28.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Kunden werden bei Kartenzahlung zur Trinkgeld-Entscheidung aufgefordert",
-            "Vorschläge sind unbeliebt"
+            "Trump droht Südkorea mit Abzug von US-Soldaten",
+            "Trump will Kim Jong Un treffen"
           ],
-          "omittedContext": "Keine Hintergründe zur technischen Umsetzung.",
-          "framingNote": "Kurze, verbraucherorientierte Meldung."
+          "omittedContext": "Reaktionen der südkoreanischen Regierung fehlen.",
+          "framingNote": "Fokussiert auf die Drohgebärden des US-Präsidenten."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "US-Südkoreanischer Handelsstreit: Trump droht Südkorea mit Truppenabzug",
+          "url": "https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/",
+          "publishedAt": "2026-12-19T08:58:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Präsident will Handelsungleichgewicht mit Südkorea abbauen",
+            "Forderung nach mehr Geld für US-Truppen"
+          ],
+          "omittedContext": "Die genauen wirtschaftlichen Forderungen werden nicht spezifiziert.",
+          "framingNote": "Betont den Handelsstreit als Ursache."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
+          "url": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+          "publishedAt": "2026-12-19T08:34:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump droht Südkorea mit Truppenabzug",
+            "Trump plant Treffen mit Kim Jong Un"
+          ],
+          "omittedContext": "Keine Einordnung der sicherheitspolitischen Folgen für die Region.",
+          "framingNote": "Kurze Zusammenfassung im Rahmen eines Newsblogs."
         }
       ]
     }
