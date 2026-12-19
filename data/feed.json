@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:35:45.449Z",
-  "storyCount": 9,
+  "generatedAt": "2026-12-19T03:30:06.233Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_db9e292394f9",
-      "title": "Verurteilung von Luigi Mangione nach Mord an Versicherungsmanager",
-      "summary": "Ein New Yorker Gericht hat Luigi Mangione wegen des Mordes an dem Versicherungsmanager Brian Thompson zu einer Haftstrafe von über 35 Jahren verurteilt. Der 28-Jährige hatte die Tat aus dem Jahr 2024 gestanden. Die Tat hatte in den USA für großes Aufsehen gesorgt, da der Täter von einigen als Symbolfigur gegen das Krankenversicherungssystem stilisiert wurde.",
+      "id": "story_a4cc5c882e7c",
+      "title": "Urteil im Mordfall Brian Thompson",
+      "summary": "Ein New Yorker Bundesgericht hat Luigi Mangione wegen des Mordes an dem US-Versicherungsmanager Brian Thompson zu einer Haftstrafe von mehr als 35 Jahren verurteilt. Der 28-jährige Täter hatte die Tat gestanden, nachdem er 2024 durch die Schüsse auf den Manager international für Aufsehen gesorgt hatte. Während einige den Täter als Symbolfigur gegen das US-Gesundheitssystem stilisierten, ordnete das Gericht nun das Strafmaß von 425 Monaten an.",
       "articleCount": 12,
       "sourceCount": 11,
       "leftPercent": 25,
       "centerPercent": 33,
       "rightPercent": 42,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:30:46.000Z",
+      "latestPublishedAt": "2026-12-19T03:27:41.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "USA - Mord an Versicherungsmanager in New York: Täter Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
           "url": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt-100.html",
-          "publishedAt": "2026-12-19T00:30:46.000Z",
+          "publishedAt": "2026-12-19T03:27:41.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mord an Versicherungsmanager in New York",
             "Täter Luigi Mangione",
-            "Haftstrafe von mehr als 35 Jahren"
+            "Mord an Versicherungsmanager",
+            "Urteil: mehr als 35 Jahre Haft"
           ],
-          "omittedContext": "Der Artikel nennt nicht das Motiv oder die Hintergründe der Tat, die in anderen Quellen als Kritik am US-Gesundheitssystem beschrieben werden.",
+          "omittedContext": "Die Hintergründe der Tat und die gesellschaftliche Debatte um das US-Gesundheitssystem werden nicht näher beleuchtet.",
           "framingNote": "Sachlich-berichtend, Fokus auf das Strafmaß."
         },
         {
@@ -38,19 +38,18 @@
           "sourceName": "Tagesschau",
           "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
           "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-          "publishedAt": "2026-12-19T00:01:32.000Z",
+          "publishedAt": "2026-12-19T01:06:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Täter Luigi Mangione",
-            "28 Jahre alt",
-            "Haftstrafe von mehr als 35 Jahren",
-            "Tat geschah vor rund zwei Jahren"
+            "Täter 28 Jahre alt",
+            "Tatort Manhattan",
+            "Urteil: mehr als 35 Jahre Haft"
           ],
-          "omittedContext": "Keine Erwähnung der gesellschaftlichen Debatte um die Person des Täters.",
-          "framingNote": "Neutraler Nachrichtenstil."
+          "omittedContext": "Keine Erwähnung des Motivs oder der politischen Einordnung der Tat.",
+          "framingNote": "Neutraler Nachrichtenbericht."
         },
         {
           "sourceId": "zdfheute",
@@ -63,16 +62,17 @@
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-            "Täter hatte sich schuldig bekannt"
+            "Täter Luigi Mangione",
+            "Opfer: US-Versicherungschef",
+            "Urteil: mehr als 35 Jahre Haft"
           ],
-          "omittedContext": "Keine Details zum Opfer oder zum Tatzeitpunkt.",
-          "framingNote": "Kurze Meldung."
+          "omittedContext": "Keine Details zum Prozessverlauf oder zur Verteidigungsstrategie.",
+          "framingNote": "Kurze, faktenbasierte Meldung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Mord an Brian Thompson: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+          "title": "Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt",
           "url": "https://www.zeit.de/gesellschaft/2026-12/luigi-mangione-brian-thompson-unitedhealthcare-new-york",
           "publishedAt": "2026-12-18T22:46:39.000Z",
           "bias": "center_left",
@@ -80,11 +80,12 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Luigi Mangione erschoss Versicherungschef in Manhattan",
-            "Strafmaß über 35 Jahre"
+            "Tat vor zwei Jahren",
+            "Tatort Manhattan",
+            "Urteil: 35 Jahre Haft"
           ],
-          "omittedContext": "Keine Einordnung der Tat in den Kontext des US-Gesundheitssystems.",
-          "framingNote": "Neutraler Nachrichtenbericht."
+          "omittedContext": "Die genauen Umstände der Tat und die Rolle des Täters als Symbolfigur fehlen.",
+          "framingNote": "Sachlich, informativ."
         },
         {
           "sourceId": "handelsblatt",
@@ -97,12 +98,12 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
             "Opfer: Brian Thompson",
-            "Verurteilung wegen Stalkings"
+            "Urteil wegen Stalkings",
+            "Strafmaß: mehr als 35 Jahre"
           ],
-          "omittedContext": "Der Artikel nennt Stalking als Grund, während andere Quellen von Mord sprechen.",
-          "framingNote": "Fokus auf die juristische Einordnung."
+          "omittedContext": "Die rechtliche Einordnung, warum ein Mordfall primär als Stalking-Urteil gerahmt wird, bleibt unklar.",
+          "framingNote": "Fokus auf die Symbolik der Tat."
         },
         {
           "sourceId": "n-tv",
@@ -115,98 +116,12 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Luigi Mangione zu 35 Jahren Haft verurteilt",
-            "Tat ereignete sich 2024",
-            "Täter wurde von manchen als Held stilisiert"
+            "Tatjahr: 2024",
+            "Täter: Luigi Mangione",
+            "Urteil: 35 Jahre Haft"
           ],
-          "omittedContext": "Keine detaillierte Begründung des Urteils.",
-          "framingNote": "Berichtet über die gesellschaftliche Wahrnehmung des Täters."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-          "url": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
-          "publishedAt": "2026-12-18T21:36:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Luigi Mangione zu 425 Monaten Haft verurteilt",
-            "Opfer: Brian Thompson",
-            "Zweiter Prozess steht noch aus"
-          ],
-          "omittedContext": "Keine Erwähnung des Motivs.",
-          "framingNote": "Sachlich, juristisch präzise."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
-          "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html",
-          "publishedAt": "2026-12-18T21:31:29.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Tat im Dezember 2024",
-            "Opfer: Brian Thompson",
-            "Täter gestand vor Gericht"
-          ],
-          "omittedContext": "Keine Erwähnung der gesellschaftlichen Kontroverse.",
-          "framingNote": "Neutraler Bericht."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "US-Bundesgericht verurteilt Luigi Mangione zu einer Freiheitsstrafe von mehr als 35 Jahren",
-          "url": "https://www.nzz.ch/international/us-bundesgericht-verurteilt-luigi-mangione-zu-einer-freiheitsstrafe-von-mehr-als-35-jahren-ld.10096516",
-          "publishedAt": "2026-12-18T21:30:51.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mangione zu mehr als 35 Jahren Haft verurteilt",
-            "Täter als Kämpfer gegen Gesundheitssystem stilisiert"
-          ],
-          "omittedContext": "Keine Details zum genauen Tathergang.",
-          "framingNote": "Analytisch, ordnet den Täter in den gesellschaftlichen Kontext ein."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-          "url": "https://www.focus.de/panorama/us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione_88935da8-85b2-447a-a488-ddca6f8048b9.html",
-          "publishedAt": "2026-12-18T21:40:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-            "Gefängnisstrafe von 425 Monaten"
-          ],
-          "omittedContext": "Keine Hintergründe zum Opfer.",
-          "framingNote": "Kurze Nachricht."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Newsblog USA +++: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-          "url": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/29669594.html",
-          "publishedAt": "2026-12-18T21:37:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt"
-          ],
-          "omittedContext": "Keine weiteren Details im Newsblog.",
-          "framingNote": "Kurze Meldung in einem Newsblog."
+          "omittedContext": "Keine Erwähnung des zweiten noch ausstehenden Prozesses.",
+          "framingNote": "Betont die gesellschaftliche Empörung über die Tat."
         },
         {
           "sourceId": "sueddeutsche",
@@ -219,42 +134,291 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-            "Gefängnisstrafe von 425 Monaten"
+            "Strafmaß: 425 Monate",
+            "Täter: 28 Jahre alt",
+            "Täter bekannte sich schuldig"
           ],
-          "omittedContext": "Keine Erwähnung der gesellschaftlichen Debatte.",
-          "framingNote": "Neutraler Bericht."
+          "omittedContext": "Keine Erwähnung des Opfers beim Namen.",
+          "framingNote": "Juristisch präzise."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+          "url": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
+          "publishedAt": "2026-12-18T21:36:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Opfer: Brian Thompson",
+            "Strafmaß: 425 Monate",
+            "Zweiter Prozess steht noch aus"
+          ],
+          "omittedContext": "Keine Erwähnung der gesellschaftlichen Debatte um den Täter.",
+          "framingNote": "Sachlich, ergänzt wichtige Kontextinformation über ausstehende Verfahren."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
+          "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html",
+          "publishedAt": "2026-12-18T21:31:29.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Tatzeitpunkt: Dezember 2024",
+            "Opfer: Brian Thompson",
+            "Täter gestand Tat"
+          ],
+          "omittedContext": "Keine Details zur Haftdauer in Monaten.",
+          "framingNote": "Kurz und prägnant."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "US-Bundesgericht verurteilt Luigi Mangione zu einer Freiheitsstrafe von mehr als 35 Jahren",
+          "url": "https://www.nzz.ch/international/us-bundesgericht-verurteilt-luigi-mangione-zu-einer-freiheitsstrafe-von-mehr-als-35-jahren-ld.10096516",
+          "publishedAt": "2026-12-18T21:30:51.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Täter: Luigi Mangione",
+            "Strafmaß: mehr als 35 Jahre",
+            "Täter als Kämpfer gegen Gesundheitssystem stilisiert"
+          ],
+          "omittedContext": "Keine Erwähnung des genauen Tatdatums.",
+          "framingNote": "Analytisch, ordnet die Person Mangione ein."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
+          "url": "https://www.focus.de/panorama/us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione_88935da8-85b2-447a-a488-ddca6f8048b9.html",
+          "publishedAt": "2026-12-18T21:40:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Strafmaß: 425 Monate",
+            "Opfer: US-Versicherungschef",
+            "Urteil durch New Yorker Gericht"
+          ],
+          "omittedContext": "Keine Erwähnung des Täternamens im Text.",
+          "framingNote": "Kurze Agenturmeldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Newsblog USA +++: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/29669594.html",
+          "publishedAt": "2026-12-18T21:37:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Täter: Luigi Mangione",
+            "Strafmaß: mehr als 35 Jahre"
+          ],
+          "omittedContext": "Keine Details zum Tathergang.",
+          "framingNote": "Teil eines Newsblogs."
         }
       ]
     },
     {
-      "id": "story_4b67c6c2266a",
-      "title": "FC Bayern München gewinnt gegen Werder Bremen",
-      "summary": "Der FC Bayern München hat das Freitagsspiel der Fußball-Bundesliga gegen Werder Bremen mit 2:0 gewonnen. Nach einer Phase sportlicher Krisen gelang den Münchnern damit ein versöhnlicher Jahresabschluss. Die Tore erzielten Luis Díaz und Dayot Upamecano.",
-      "articleCount": 10,
-      "sourceCount": 9,
-      "leftPercent": 40,
-      "centerPercent": 30,
-      "rightPercent": 30,
+      "id": "story_e9861a86052a",
+      "title": "Tödlicher Unfall eines ICE in Brandenburg",
+      "summary": "In Brandenburg kam es zu einem schweren Zusammenstoß zwischen einem ICE und einem Auto an einem Bahnübergang. Bei dem Unfall starben beide Insassen des Pkw, während die rund 120 Reisenden im Zug unverletzt blieben. Die betroffene Bahnstrecke wurde infolge des Unfalls für den Verkehr gesperrt.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 14,
+      "centerPercent": 43,
+      "rightPercent": 43,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:30:46.000Z",
+      "latestPublishedAt": "2026-12-19T03:27:41.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0",
-          "url": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-106.html",
-          "publishedAt": "2026-12-19T00:30:46.000Z",
+          "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
+          "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
+          "publishedAt": "2026-12-19T03:27:41.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bayern München gegen Werder Bremen",
-            "Ergebnis 2:0"
+            "Ort: Brandenburg",
+            "Beteiligte: ICE und Auto",
+            "Zwei Tote"
           ],
-          "omittedContext": "Keine Details zum Spielverlauf oder den Torschützen.",
-          "framingNote": "Kurze Ergebnis-Meldung."
+          "omittedContext": "Keine Informationen zum Zustand der Zugpassagiere.",
+          "framingNote": "Kurze Sachmeldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+          "publishedAt": "2026-12-19T03:13:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: Brandenburg",
+            "Zwei Tote",
+            "Zugpassagiere unverletzt"
+          ],
+          "omittedContext": "Keine Erwähnung einer Entgleisung des Zuges.",
+          "framingNote": "Sachlich, informativ."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Deutsche Bahn: Zwei Menschen sterben bei ICE-Unfall nahe Potsdam",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/zwei-tote-bei-ice-unfall-in-brandenburg-accg-201790912.html",
+          "publishedAt": "2026-12-19T02:57:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: nahe Potsdam",
+            "Beteiligte: ICE und Auto",
+            "Zwei Tote"
+          ],
+          "omittedContext": "Keine Informationen zur Anzahl der Reisenden.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Zwei Personen sterben bei ICE-Unfall in Brandenburg",
+          "url": "https://www.nzz.ch/panorama/zwei-personen-sterben-bei-ice-unfall-in-brandenburg-ld.10097295",
+          "publishedAt": "2026-12-19T01:56:40.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: Brandenburg",
+            "Zwei Tote",
+            "Triebfahrzeug entgleist"
+          ],
+          "omittedContext": "Keine Erwähnung der Streckensperrung.",
+          "framingNote": "Fokus auf die technische Folge der Entgleisung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063",
+          "publishedAt": "2026-12-19T01:55:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: Brandenburg",
+            "Zwei Tote",
+            "120 Fahrgäste im Zug"
+          ],
+          "omittedContext": "Keine Erwähnung der Dauer der Streckensperrung.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Zwei Tote bei ICE-Unfall nahe Potsdam – wichtige Zugstrecke gesperrt",
+          "url": "https://www.welt.de/vermischtes/article6b25dd0627544939c2f0f062/deutsche-bahn-zwei-tote-bei-ice-unfall-nahe-potsdam-nach-zusammenstoss-mit-auto.html",
+          "publishedAt": "2026-12-19T01:29:55.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: nahe Potsdam",
+            "Triebfahrzeug entgleist",
+            "Zwei Tote"
+          ],
+          "omittedContext": "Keine Details zum genauen Unfallhergang am Bahnübergang.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Zug stößt mit Auto zusammen: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.n-tv.de/panorama/Zwei-Tote-bei-ICE-Unfall-in-Brandenburg-id31662788.html",
+          "publishedAt": "2026-12-19T00:51:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ort: Brandenburg",
+            "Zwei Tote",
+            "Strecke Berlin-Hannover betroffen"
+          ],
+          "omittedContext": "Keine Informationen zur Ursache des Unfalls.",
+          "framingNote": "Fokus auf die verkehrstechnischen Auswirkungen."
+        }
+      ]
+    },
+    {
+      "id": "story_09528f7289a2",
+      "title": "Sieg des FC Bayern München gegen Werder Bremen",
+      "summary": "Der FC Bayern München hat das Freitagsspiel der Fußball-Bundesliga gegen Werder Bremen mit 2:0 gewonnen. Dieser Sieg markiert einen versöhnlichen Jahresabschluss für die Münchner nach einer turbulenten Phase. Die Mannschaft bleibt damit in Schlagdistanz zur Tabellenspitze.",
+      "articleCount": 7,
+      "sourceCount": 5,
+      "leftPercent": 43,
+      "centerPercent": 43,
+      "rightPercent": 14,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-19T03:27:41.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0",
+          "url": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-114.html",
+          "publishedAt": "2026-12-19T03:27:41.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
+            "Wettbewerb: Fußball-Bundesliga"
+          ],
+          "omittedContext": "Keine Analyse der sportlichen Situation.",
+          "framingNote": "Kurze Ergebnismeldung."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Die Bayern sind schon wieder angriffslustig",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-sv-werder-bremen-100.html",
+          "publishedAt": "2026-12-19T01:45:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
+            "Jahresabschluss erfolgreich"
+          ],
+          "omittedContext": "Keine Details zum Spielverlauf.",
+          "framingNote": "Analytisch, ordnet den Sieg in den Saisonverlauf ein."
         },
         {
           "sourceId": "sueddeutsche",
@@ -267,12 +431,12 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Luis Díaz spielt wieder gut",
-            "Dayot Upamecano erfüllt Kapitänsrolle",
-            "Michael Olise sehnt Weihnachtspause herbei"
+            "Spieler: Luis Díaz",
+            "Spieler: Dayot Upamecano",
+            "Spieler: Michael Olise"
           ],
           "omittedContext": "Keine Erwähnung des Endergebnisses.",
-          "framingNote": "Sportanalytische Einzelkritik."
+          "framingNote": "Sportjournalistische Einzelkritik."
         },
         {
           "sourceId": "nzz",
@@ -285,12 +449,12 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Stürmer trifft erstmals seit zwei Monaten"
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
+            "Sieg nach zwei Pleiten"
           ],
-          "omittedContext": "Keine Nennung der Torschützen.",
-          "framingNote": "Sportbericht."
+          "omittedContext": "Keine Erwähnung der Torschützen.",
+          "framingNote": "Sportjournalistische Einordnung."
         },
         {
           "sourceId": "zeit",
@@ -303,12 +467,12 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
             "Sieg ohne Gegentor"
           ],
-          "omittedContext": "Keine Details zum Spielverlauf.",
-          "framingNote": "Kurzer Spielbericht."
+          "omittedContext": "Keine Analyse der sportlichen Krise.",
+          "framingNote": "Sachlicher Spielbericht."
         },
         {
           "sourceId": "zdfheute",
@@ -321,12 +485,12 @@
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Versöhnlicher Jahresabschluss"
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
+            "Jahresabschluss"
           ],
-          "omittedContext": "Keine Details zu den Torschützen.",
-          "framingNote": "Sportnachricht."
+          "omittedContext": "Keine Details zur Taktik.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "sueddeutsche",
@@ -339,98 +503,63 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Torschützen: Luis Díaz und Dayot Upamecano"
-          ],
-          "omittedContext": "Keine Erwähnung der vorangegangenen Krisenwochen im Detail.",
-          "framingNote": "Sportkommentar."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "2:0 gegen Bremen: Dem FC Bayern gelingt ein versöhnlicher Jahresabschluss",
-          "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/der-fc-bayern-muenchen-besiegt-werder-bremen-in-der-bundesliga-201723676.html",
-          "publishedAt": "2026-12-18T21:29:26.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Starke erste Halbzeit"
-          ],
-          "omittedContext": "Keine Nennung der Torschützen.",
-          "framingNote": "Sportbericht."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Fußball-Bundesliga: FC Bayern München beendet das Jahr mit Heimsieg gegen Werder Bremen",
-          "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-das-jahr-mit-heimsieg-gegen-werder-bremen-a-6c802711-2897-4c4f-8543-229f4afb25dc",
-          "publishedAt": "2026-12-18T21:23:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0"
-          ],
-          "omittedContext": "Keine Details zum Spielverlauf.",
-          "framingNote": "Sportnachricht."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Upamecano macht Sieg klar: FC Bayern schlägt Werder Bremen",
-          "url": "https://www.focus.de/sport/fussball/fc-bayern-werder-bremen-im-liveticker-bundesliga-am-freitag_74f42d99-4fdf-4d41-931a-aa9b2c545c30.html",
-          "publishedAt": "2026-12-18T21:23:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Torschützen: Luis Diaz und Dayot Upamecano"
+            "Ergebnis: 2:0",
+            "Gegner: Werder Bremen",
+            "Spieler: Luis Díaz"
           ],
           "omittedContext": "Keine Erwähnung der Tabellensituation.",
-          "framingNote": "Sportbericht."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Werder verschläft erste Hälfte: Schlimmste Befürchtungen im Keim erstickt: FC Bayern kann noch gewinnen",
-          "url": "https://www.n-tv.de/sport/fussball/Schlimmste-Befuerchtungen-im-Keim-erstickt-FC-Bayern-kann-noch-gewinnen-id31662646.html",
-          "publishedAt": "2026-12-18T21:22:52.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bayern München gewinnt gegen Werder Bremen",
-            "Ergebnis 2:0",
-            "Werder Bremen mit Pleitenserie"
-          ],
-          "omittedContext": "Keine Nennung der Torschützen.",
-          "framingNote": "Sportbericht mit Fokus auf Werders Krise."
+          "framingNote": "Kommentierend, wertet den Sieg als wichtig für die Stimmung."
         }
       ]
     },
     {
-      "id": "story_5de0876f5ffd",
-      "title": "Jan Böhmermann beendet das \"ZDF Magazin Royale\"",
-      "summary": "Der Moderator Jan Böhmermann hat die letzte Folge seiner Sendung \"ZDF Magazin Royale\" ausgestrahlt. Nach 187 Ausgaben verabschiedete er sich mit einer inszenierten Entschuldigungsgeste. Die Sendung wurde als Abrechnung mit dem aktuellen gesellschaftlichen Klima in Deutschland wahrgenommen.",
+      "id": "story_d3a53cb3f990",
+      "title": "Jan Böhmermann verabschiedet sich vom ZDF Magazin Royale",
+      "summary": "Jan Böhmermann hat sich mit der letzten Folge des „ZDF Magazin Royale“ vorerst vom Bildschirm verabschiedet. In der Sendung rechnete er mit Kritikern ab und deutete neue Projekte für das Jahr 2027 an. Die Sendung wurde als eine Mischung aus Entertainment und persönlicher Abrechnung wahrgenommen.",
       "articleCount": 4,
       "sourceCount": 4,
       "leftPercent": 25,
       "centerPercent": 25,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:20:10.000Z",
+      "latestPublishedAt": "2026-12-19T01:53:33.000Z",
       "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "ZDF: Böhmermann verabschiedet sich mit einer Endabrechnung",
+          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/jan-boehmermann-verabschiedet-sich-mit-einer-endabrechnung-accg-201790919.html",
+          "publishedAt": "2026-12-19T01:53:33.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Sendung: ZDF Magazin Royale",
+            "Letzte Folge",
+            "Ausblick auf 2027"
+          ],
+          "omittedContext": "Keine Erwähnung der inhaltlichen Schwerpunkte der Abrechnung.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Jan Böhmermann: Es ist nicht leicht, ein Komiker zu sein in Deutschland",
+          "url": "https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584",
+          "publishedAt": "2026-12-19T01:22:18.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sendung: ZDF Magazin Royale",
+            "Letzte Ausgabe",
+            "Böhmermann als Entertainer"
+          ],
+          "omittedContext": "Keine Erwähnung der Zukunftspläne.",
+          "framingNote": "Kritisch-würdigend."
+        },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
@@ -442,11 +571,12 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Jan Böhmermann beendet \"ZDF Magazin Royale\"",
-            "Letzte Sendung ausgestrahlt"
+            "Sendung: ZDF Magazin Royale",
+            "Letzte Sendung",
+            "Böhmermanns Entschuldigungs-Scherz"
           ],
-          "omittedContext": "Keine Erwähnung der Gesamtzahl der Folgen.",
-          "framingNote": "Kritisch-ironischer Kommentar."
+          "omittedContext": "Keine Erwähnung der Zukunftspläne.",
+          "framingNote": "Ironisch-kommentierend."
         },
         {
           "sourceId": "n-tv",
@@ -459,356 +589,79 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Jan Böhmermann beendet \"ZDF Magazin Royale\"",
-            "187 Ausgaben insgesamt"
+            "Sendung: ZDF Magazin Royale",
+            "187 Ausgaben",
+            "Letzte Folge"
           ],
-          "omittedContext": "Keine Details zur inhaltlichen Gestaltung der letzten Folge.",
-          "framingNote": "Sachlich-informativ."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Fernsehen: Böhmermann verabschiedet sich mit einer Endabrechnung",
-          "url": "https://www.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung",
-          "publishedAt": "2026-12-18T22:01:48.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Jan Böhmermann beendet \"ZDF Magazin Royale\""
-          ],
-          "omittedContext": "Keine inhaltlichen Details zur letzten Sendung.",
-          "framingNote": "Kurze Meldung."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "„Entschuldigung“, sagt Jan Böhmermann in letzter „ZDF Magazin Royale“-Folge",
-          "url": "https://www.focus.de/kultur/entschuldigung-sagt-jan-boehmermann-in-letzter-zdf-magazin-royale-folge_60c5d347-38f9-4801-b1f0-af98a54ebd50.html",
-          "publishedAt": "2026-12-18T20:39:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Jan Böhmermann beendet \"ZDF Magazin Royale\"",
-            "187. und letzte Ausgabe"
-          ],
-          "omittedContext": "Keine Erwähnung der Reaktionen des Publikums.",
-          "framingNote": "Analytisch, bewertet die Sendung als Abrechnung."
+          "omittedContext": "Keine Erwähnung der spezifischen Kritikpunkte.",
+          "framingNote": "Analytisch."
         }
       ]
     },
     {
-      "id": "story_2f7a48169e9e",
-      "title": "Handball-EM der Frauen: Deutschland im Finale gegen Frankreich",
-      "summary": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft erreicht, nachdem sie Ungarn besiegt haben. Im Endspiel treffen sie auf Frankreich, das sich gegen Norwegen durchsetzte. Es ist das erste Mal seit 32 Jahren, dass Deutschland im EM-Finale steht.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
+      "id": "story_075c87194666",
+      "title": "Donald Trump droht Südkorea und sucht Kontakt zu Nordkorea",
+      "summary": "US-Präsident Donald Trump hat Südkorea mit einem Abzug amerikanischer Truppen gedroht und gleichzeitig den Wunsch nach einem Treffen mit dem nordkoreanischen Machthaber Kim Jong-un geäußert. Trump begründete seine Drohung mit einem Handelsdefizit und den hohen Kosten der Militärpräsenz. Die Ankündigungen haben international für Aufmerksamkeit gesorgt.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 0,
+      "rightPercent": 80,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:30:46.000Z",
+      "latestPublishedAt": "2026-12-19T02:46:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich",
-          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
-          "publishedAt": "2026-12-19T00:30:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland besiegt Ungarn",
-            "Finale gegen Frankreich",
-            "Erstes EM-Finale seit 32 Jahren"
-          ],
-          "omittedContext": "Keine Details zum Spielverlauf.",
-          "framingNote": "Sportnachricht."
-        },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Handball-EM der Frauen 2026: Deutschland trifft im Finale auf Frankreich",
-          "url": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a",
-          "publishedAt": "2026-12-18T22:22:00.000Z",
+          "title": "Donald Trump hofft auf Treffen mit Nordkoreas Diktator und droht Südkorea",
+          "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08",
+          "publishedAt": "2026-12-19T02:46:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Frankreich besiegt Norwegen",
-            "Finale gegen Deutschland"
+            "Trump will Treffen mit Kim Jong Un",
+            "Drohung mit Truppenabzug aus Südkorea",
+            "Grund: Handelsdefizit"
           ],
-          "omittedContext": "Keine Erwähnung des deutschen Sieges gegen Ungarn.",
-          "framingNote": "Sportbericht."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Frankreich nach hartem Kampf im EM-Finale",
-          "url": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/em-2026-halbfinale-norwegen-frankreich-zusammenfassung-highlights-100",
-          "publishedAt": "2026-12-18T21:30:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankreich besiegt Norwegen",
-            "Finale gegen Deutschland"
-          ],
-          "omittedContext": "Keine Details zum deutschen Halbfinale.",
-          "framingNote": "Sportnachricht."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Handball-Frauen ziehen dank Defensiv-Gala ins EM-Finale ein",
-          "url": "https://www.focus.de/sport/handball/handball-em-im-liveticker-halbfinal-kracher-zwischen-deutschland-und-ungarn_aa7f1c7d-21b6-4adf-a02b-118ef9879e50.html",
-          "publishedAt": "2026-12-18T21:25:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland im EM-Finale",
-            "Erstes Finale seit 32 Jahren",
-            "Gegner: Frankreich"
-          ],
-          "omittedContext": "Keine Details zum Spiel gegen Ungarn.",
-          "framingNote": "Sportbericht."
-        }
-      ]
-    },
-    {
-      "id": "story_99680d7c4b0a",
-      "title": "Frankreich verabschiedet Haushalt 2027",
-      "summary": "Die französische Regierung unter Sébastien Lecornu hat den Staatshaushalt für 2027 erfolgreich durch das Parlament gebracht. Die Regierung überstand dabei mehrere Misstrauensvoten. Der Haushalt wurde unter anderem durch Zugeständnisse an das rechtspopulistische Rassemblement National ermöglicht.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:30:46.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-          "url": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
-          "publishedAt": "2026-12-19T00:30:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Staatshaushalt für 2027 beschlossen",
-            "Regierung übersteht Misstrauensvoten"
-          ],
-          "omittedContext": "Keine Erwähnung der politischen Unterstützung durch das Rassemblement National.",
-          "framingNote": "Sachlich."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung",
-          "publishedAt": "2026-12-18T23:33:31.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Haushalt 2027 durch Parlament gebracht",
-            "Unterstützung durch Rassemblement National"
-          ],
-          "omittedContext": "Keine Details zu den Misstrauensvoten.",
-          "framingNote": "Politische Analyse."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
-          "url": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569",
-          "publishedAt": "2026-12-18T22:17:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Regierung von Sébastien Lecornu",
-            "Haushalt 2027 verabschiedet",
-            "Zugeständnisse an Rechtspopulisten"
-          ],
-          "omittedContext": "Keine Details zur Anzahl der Misstrauensvoten.",
-          "framingNote": "Politikbericht."
+          "omittedContext": "Keine Erwähnung der Reaktion Südkoreas.",
+          "framingNote": "Kritisch-berichtend."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "Die französische Regierung übersteht weitere vier Misstrauensvoten",
-          "url": "https://www.nzz.ch/international/die-franzoesische-regierung-uebersteht-weitere-vier-misstrauensvoten-ld.10085880",
-          "publishedAt": "2026-12-18T21:23:40.000Z",
+          "title": "LIVE-TICKER - Die USA nach den Midterms: Trump droht Seoul mit Truppenabzug und plant treffen mit Pjongjang",
+          "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
+          "publishedAt": "2026-12-19T01:18:58.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Regierung übersteht vier Misstrauensvoten",
-            "Haushaltsplan 2027 angenommen"
+            "Trump droht Seoul",
+            "Planung Treffen mit Pjongjang"
           ],
-          "omittedContext": "Keine Erwähnung der politischen Hintergründe.",
-          "framingNote": "Kurze Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_72962c0aeb9c",
-      "title": "Debatte um AfD-Verbotsverfahren und Arbeitsgruppe",
-      "summary": "Es gibt politische Auseinandersetzungen über die Einberufung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots. Bundesinnenminister Dobrindt steht laut Berichten einem solchen Gremium kritisch gegenüber. Währenddessen fordern Politiker wie Hamburgs Erster Bürgermeister Tschentscher eine sorgfältige Vorbereitung eines möglichen Verbotsverfahrens.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T00:30:46.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
-          "url": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html",
-          "publishedAt": "2026-12-19T00:30:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Dobrindt gegen Arbeitsgruppe zu AfD-Verbotsantrag",
-            "Kanzleramt kündigt Beratungen an"
-          ],
-          "omittedContext": "Keine Erwähnung der Position des Bundesrates.",
-          "framingNote": "Berichtet über interne Regierungskreise."
+          "omittedContext": "Keine Details zu den Kosten der Militärpräsenz.",
+          "framingNote": "Liveticker-Stil."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-          "publishedAt": "2026-12-18T23:02:23.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat-Votum zur AfD",
-            "Tschentscher fordert gute Vorbereitung"
-          ],
-          "omittedContext": "Keine Details zur Arbeitsgruppe.",
-          "framingNote": "Politikbericht."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Prüfung von AfD-Verbot: \"Richtigen Zeitpunkt gibt es nie\"",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-thiele-arbeitsgruppe-100.html",
-          "publishedAt": "2026-12-18T21:08:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat votiert für Arbeitsgruppe",
-            "Staatsrechtler Alexander Thiele befürwortet Prüfung"
-          ],
-          "omittedContext": "Keine Erwähnung der Kritik von Dobrindt.",
-          "framingNote": "Experteninterview."
-        }
-      ]
-    },
-    {
-      "id": "story_fa8e50a0638b",
-      "title": "Kritik an Social-Media-Reichweite von AfD-Politiker Siegmund",
-      "summary": "EU-Abgeordnete fordern ein Einschreiten gegen die hohe Social-Media-Reichweite des AfD-Politikers Ulrich Siegmund. Sie sehen darin eine Gefahr für die Demokratie und befürchten Wahlmanipulation. Siegmund selbst kritisiert den Verfassungsschutzbericht über die AfD.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-19T00:15:54.000Z",
-      "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Soziale Medien: Abgeordnete – EU soll gegen Wahlmanipulation auf TikTok vorgehen",
-          "url": "https://www.handelsblatt.com/politik/international/soziale-medien-abgeordnete-eu-soll-gegen-wahlmanipulation-auf-tiktok-vorgehen/100279099.html",
-          "publishedAt": "2026-12-19T00:15:54.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: Trump droht Südkorea mit Truppenabzug",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kongress-ueberstimmt-trumps-epstein-veto-faz-19444916.html",
+          "publishedAt": "2026-12-19T01:10:10.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Ulrich Siegmund erreicht Millionenpublikum auf TikTok",
-            "EU-Abgeordnete sehen Wahlmanipulation"
+            "Trump droht Südkorea",
+            "Militärübung eingedampft"
           ],
-          "omittedContext": "Keine Details zur parteiübergreifenden Anfrage.",
-          "framingNote": "Kritische Berichterstattung."
+          "omittedContext": "Keine Erwähnung des Treffens mit Kim Jong Un.",
+          "framingNote": "Liveticker-Stil."
         },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Brüssel soll einschreiten\": EU-Abgeordnete wollen hohe Social Media Reichweite Siegmunds beschränken",
-          "url": "https://www.n-tv.de/politik/EU-Abgeordnete-wollen-hohe-Social-Media-Reichweite-Siegmunds-beschraenken-id31662665.html",
-          "publishedAt": "2026-12-18T23:11:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "14 EU-Abgeordnete fordern Einschreiten",
-            "Sorge vor Landtagswahl in NRW"
-          ],
-          "omittedContext": "Keine Details zur inhaltlichen Kritik an Siegmunds Videos.",
-          "framingNote": "Berichtet über die Sorgen der Parlamentarier."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Was Siegmund beim Verfassungsschutz-Bericht verschweigt",
-          "url": "https://www.zdfheute.de/politik/deutschland/faktencheck-siegmund-rede-bundesrat-100.html",
-          "publishedAt": "2026-12-18T20:08:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Siegmund kritisiert Verfassungsschutzbericht",
-            "ZDF-Bericht hinterfragt Siegmunds Aussagen"
-          ],
-          "omittedContext": "Keine Erwähnung der EU-Abgeordneten.",
-          "framingNote": "Faktencheck."
-        }
-      ]
-    },
-    {
-      "id": "story_5ff176a8e92a",
-      "title": "Trump droht Südkorea mit Truppenabzug",
-      "summary": "US-Präsident Donald Trump hat Südkorea mit dem Abzug amerikanischer Truppen gedroht. Er begründete dies mit einem Handelsdefizit und hohen Kosten für die Militärpräsenz. Zudem strebt Trump ein neues Treffen mit Nordkoreas Machthaber Kim Jong-un an.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T23:54:20.000Z",
-      "articles": [
         {
           "sourceId": "welt",
           "sourceName": "WELT",
@@ -820,27 +673,11 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump will Treffen mit Kim Jong-un",
-            "Trump droht mit Abzug aus Südkorea"
+            "Trump will Treffen mit Kim Jong Un",
+            "Drohung mit Truppenabzug"
           ],
-          "omittedContext": "Keine Details zum Handelsdefizit.",
-          "framingNote": "Kritisch."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "US-Militär: «Wir sind nicht dumm»: Trump droht Südkorea mit Truppenabzug",
-          "url": "https://www.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug",
-          "publishedAt": "2026-12-18T23:44:53.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump droht Südkorea mit Truppenabzug"
-          ],
-          "omittedContext": "Keine Details zum Treffen mit Kim Jong-un.",
-          "framingNote": "Kurze Meldung."
+          "omittedContext": "Keine Erwähnung der Handelsbilanz.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "handelsblatt",
@@ -853,59 +690,12 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Trump beklagt Handelsdefizit",
-            "Trump droht mit Truppenabzug"
+            "Ort: Florida",
+            "Drohung mit Truppenabzug",
+            "Grund: Handelsdefizit"
           ],
-          "omittedContext": "Keine Details zum Nordkorea-Treffen.",
-          "framingNote": "Wirtschafts- und Politikbericht."
-        }
-      ]
-    },
-    {
-      "id": "story_415d658a0ec0",
-      "title": "USA setzen weitere Firmen auf Sanktionsliste",
-      "summary": "Die USA haben 47 Unternehmen auf eine schwarze Liste gesetzt, um Exportbeschränkungen durchzusetzen. Hintergrund sind Sicherheitsinteressen und der Verdacht auf illegale Chip-Exporte nach China. Unter den betroffenen Firmen befindet sich eine Tochtergesellschaft von Megaspeed.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-18T21:15:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796",
-          "publishedAt": "2026-12-18T21:15:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "USA setzen 47 Firmen auf Sanktionsliste",
-            "Sicherheitsinteressen der USA"
-          ],
-          "omittedContext": "Keine Details zu den betroffenen Firmen.",
-          "framingNote": "Wirtschaftsbericht."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Megaspeed weiter im Visier: Nvidia-Skandal: USA setzen 47 Firmen auf schwarze Liste",
-          "url": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-USA-setzen-47-Firmen-auf-schwarze-Liste-id31662602.html",
-          "publishedAt": "2026-12-18T20:15:38.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "USA setzen 47 Firmen auf schwarze Liste",
-            "Exportbeschränkungen wegen Chip-Schmuggel"
-          ],
-          "omittedContext": "Keine Erwähnung der Sicherheitsinteressen.",
-          "framingNote": "Wirtschaftsnachricht."
+          "omittedContext": "Keine Erwähnung Nordkoreas.",
+          "framingNote": "Wirtschaftspolitisch fokussiert."
         }
       ]
     }
