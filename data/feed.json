@@ -1,183 +1,231 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T00:26:46.879Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-20T03:31:11.722Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_f182a8685eee",
-      "title": "Explosionen in serbischer Sprengstofffabrik",
-      "summary": "Nach einer verheerenden Explosionskatastrophe in einer serbischen Sprengstoff-Fabrik mit zahlreichen Todesopfern sehen US-Geheimdienste offenbar Russland in der Verantwortung. Medienberichten zufolge soll es sich um einen vom Kreml orchestrierten Sabotageakt handeln. Damit könnte eine neue Eskalationsstufe im Ukraine-Krieg erreicht sein.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
+      "id": "story_36d7ef7f3419",
+      "title": "Tödlicher ICE-Unfall bei Potsdam",
+      "summary": "Nach einem Zusammenstoß zwischen einem ICE und einem Auto an einem Bahnübergang bei Potsdam sind zwei Menschen verstorben. Der Zugverkehr auf der Strecke Berlin-Hannover war infolge des Unfalls beeinträchtigt. Inzwischen konnte ein Gleis für den Verkehr wieder freigegeben werden.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 17,
       "centerPercent": 33,
-      "rightPercent": 33,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T23:52:28.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
-          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-102.html",
-          "publishedAt": "2026-12-19T23:52:28.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Geheimdienste vermuten Russland hinter der Explosionskatastrophe",
-            "Es gab eine Explosion in einer serbischen Sprengstoff-Fabrik"
-          ],
-          "omittedContext": "Die genauen Hintergründe oder Beweise für die Verwicklung Russlands werden im Text nicht detailliert genannt.",
-          "framingNote": "Der Artikel stützt sich auf einen Medienbericht der 'New York Times' und transportiert die Verdächtigungen der Geheimdienste als Nachrichtenmeldung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Explosion in serbischer Sprengstofffabrik: Der amerikanische Geheimdienst beschuldigt offenbar Russland",
-          "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
-          "publishedAt": "2026-12-19T22:37:04.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die «New York Times» berichtet über den Verdacht der US-Geheimdienste",
-            "Es handelt sich laut Bericht um einen vom Kreml orchestrierten Sabotageakt"
-          ],
-          "omittedContext": "Konkrete Belege oder Details zur Identität der Opfer oder zum genauen Hergang in Serbien fehlen.",
-          "framingNote": "Die NZZ rahmt das Ereignis als mögliche neue Eskalationsstufe im Ukraine-Krieg und ordnet es geopolitisch ein."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
-          "publishedAt": "2026-12-19T21:38:19.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Geheimdienste verdächtigen den russischen Geheimdienst",
-            "Bei der Explosion in Serbien starben 16 Menschen"
-          ],
-          "omittedContext": "Reaktionen der serbischen oder russischen Regierung auf die Vorwürfe werden nicht erwähnt.",
-          "framingNote": "Die Zeit fasst den Vorfall knapp als international bedeutsames Ereignis mitrichtungsweisendem Verdacht zusammen."
-        }
-      ]
-    },
-    {
-      "id": "story_0e9306c0f976",
-      "title": "Melania Trump weist Spekulationen um Jeffrey Epstein zurück",
-      "summary": "Ein prominenter US-Republikaner hat unbelegte Vermutungen über die Hintergründe geschwärzter Epstein-Akten und eine mögliche Verbindung zu First Lady Melania Trump geäußert. Melania Trump wehrt sich entschieden gegen diese Spekulationen und bezeichnet sie als haltlose Lügen. Sie fordert eine Entschuldigung für die Unterstellungen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 0,
-      "rightPercent": 75,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T00:15:00.000Z",
+      "latestPublishedAt": "2026-12-20T03:27:00.000Z",
       "articles": [
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Melania Trump über Jeffrey Epstein: First Lady weist Spekulationen zurück",
-          "url": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733",
-          "publishedAt": "2026-12-20T00:15:00.000Z",
+          "title": "Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
+          "url": "https://www.spiegel.de/panorama/weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-ice-unfall-a-4e69b29b-7f2c-4226-b064-12ce83326c6f",
+          "publishedAt": "2026-12-20T03:27:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Ein prominenter Republikaner verbreitet Spekulationen über geschwärzte Epstein-Akten",
-            "First Lady Melania Trump wehrt sich gegen die Mutmaßungen"
+            "ICE kollidierte mit Auto an Bahnübergang bei Potsdam",
+            "Zwei Todesopfer",
+            "Ein Gleis der Ost-West-Verbindung wieder frei"
           ],
-          "omittedContext": "Welcher Republikaner die Spekulationen genau geäußert hat und wie Donald Trump dazu steht, wird nicht näher ausgeführt.",
-          "framingNote": "Der Spiegel beleuchtet den Vorfall kritisch im Kontext von Donald Trumps Umgang mit den Epstein-Akten."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Haltlose Lügen“ – Melania Trump wehrt sich gegen Spekulation zu Epstein",
-          "url": "https://www.welt.de/politik/ausland/article6b270747b95cbfb855acc988/sexualstraftaeter-haltlose-luegen-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein.html",
-          "publishedAt": "2026-12-19T22:53:23.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Melania Trump nennt die Spekulationen „haltlose Lügen“",
-            "Die First Lady fordert eine Entschuldigung"
-          ],
-          "omittedContext": "Die genauen Inhalte oder Namen der betroffenen geschwärzten Akten werden nicht genannt.",
-          "framingNote": "Die Welt fokussiert stark auf die seltene, emotionale öffentliche Äußerung der First Lady und deren Forderung nach Wiedergutmachung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
-          "url": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html",
-          "publishedAt": "2026-12-19T22:40:49.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Republikaner bringt Spekulationen über die Epstein-Akten und Donald Trump auf",
-            "Melania Trump wehrt sich gegen die Verbindung zu ihrer Person"
-          ],
-          "omittedContext": "Die konkreten Beweggründe des Abgeordneten für die Anschuldigung bleiben unklar.",
-          "framingNote": "Das Handelsblatt berichtet sachlich über den Schlagabtausch rund um die brisanten Akten."
+          "omittedContext": "Genaue Unfallursache und Zeitpunkt der vollständigen Streckenfreigabe bleiben unklar.",
+          "framingNote": "Sachlich-berichtend mit Fokus auf die verkehrstechnischen Auswirkungen."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
-          "url": "https://www.focus.de/politik/ausland/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein_1dcc218c-e9a7-442b-bff7-860ff1e9788c.html",
-          "publishedAt": "2026-12-19T22:34:00.000Z",
+          "title": "Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
+          "url": "https://www.focus.de/panorama/welt/weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-ice-unfall_3c9a92c8-8836-46c4-a35c-50ad3a60af3b.html",
+          "publishedAt": "2026-12-20T01:49:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "First Lady Melania Trump weist Spekulationen über Jeffrey Epstein zurück",
-            "Ein prominenter Republikaner hatte die Vermutungen geäußert"
+            "ICE-Unfall bei Potsdam",
+            "Zwei Menschen starben",
+            "Ein Gleis wieder befahrbar"
           ],
-          "omittedContext": "Es fehlen Details darüber, worauf sich die Spekulationen des Politikers konkret stützten.",
-          "framingNote": "Der Fokus liegt auf der Verteidigungshaltung der First Lady gegen politische Angriffe."
+          "omittedContext": "Keine Informationen zur Identität der Opfer oder zum Unfallhergang.",
+          "framingNote": "Kurz und sachlich, Fokus auf die aktuelle Verkehrslage."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Strecke Berlin-Hannover: Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
+          "url": "https://www.faz.net/aktuell/gesellschaft/nach-toedlichem-ice-unfall-weiter-verzoegerungen-zwischen-berlin-und-hannover-accg-201792283.html",
+          "publishedAt": "2026-12-20T01:42:50.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Unfall auf Strecke Berlin-Hannover",
+            "Ein Gleis wieder freigegeben",
+            "Zweite Gleisfreigabe offen"
+          ],
+          "omittedContext": "Keine Details zu den Opfern oder zum Unfallhergang.",
+          "framingNote": "Fokus auf die infrastrukturellen Folgen für Pendler."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Zug-Unglück in Brandenburg: Ein Gleis wieder frei",
+          "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html",
+          "publishedAt": "2026-12-20T00:49:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstoß ICE und Auto in Brandenburg",
+            "Zwei Tote",
+            "Ein Gleis wieder frei"
+          ],
+          "omittedContext": "Keine Angaben zu den Hintergründen des Unfalls.",
+          "framingNote": "Neutral und kurz."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Zwei Tote an Bahnübergang: Nach ICE-Unfall bei Potsdam ein Gleis wieder frei",
+          "url": "https://www.n-tv.de/panorama/Nach-ICE-Unfall-bei-Potsdam-ein-Gleis-wieder-frei-id31664507.html",
+          "publishedAt": "2026-12-19T23:40:29.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Tödlicher Bahnübergangs-Unfall",
+            "Strecke Berlin-Hannover zeitweise gesperrt",
+            "Gleis Richtung Berlin wieder befahrbar"
+          ],
+          "omittedContext": "Keine Informationen zur Gegenrichtung oder Unfallursache.",
+          "framingNote": "Fokus auf die Auswirkungen für Reisende."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Nach tödlichem ICE-Unfall: Ein Gleis wieder frei",
+          "url": "https://www.focus.de/panorama/welt/nach-toedlichem-ice-unfall-ein-gleis-wieder-frei_73ed38b6-f0cb-4c17-adba-a68474d3ac87.html",
+          "publishedAt": "2026-12-19T23:08:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "ICE-Unfall in der Nacht zu Samstag",
+            "Zwei Tote",
+            "Ein Gleis wieder frei"
+          ],
+          "omittedContext": "Keine Details zum Unfallhergang.",
+          "framingNote": "Sachlich."
         }
       ]
     },
     {
-      "id": "story_77d57e4c559b",
-      "title": "Proteste in Israel gegen neue Regierung von Premier Eisenkot",
-      "summary": "In Israel kommt es zu anhaltenden Massenprotesten gegen die neue Regierung unter Premierminister Gadi Eisenkot, der den langjährigen Regierungschef Benjamin Netanjahu abgelöst hat. Netanjahu selbst hat seine Anhänger zum Sturz der neuen Regierung mobilisiert. Bei den Demonstrationen in Tel Aviv kam es zu Ausschreitungen, woraufhin die Polizei ihr Aufgebot verstärkte.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 33,
-      "centerPercent": 17,
-      "rightPercent": 50,
+      "id": "story_d237a846843c",
+      "title": "Proteste gegen die neue israelische Regierung",
+      "summary": "In Tel Aviv kam es zu gewaltsamen Protesten gegen die neue Regierung unter Gadi Eisenkot. Der abgewählte Ministerpräsident Benjamin Netanjahu rief seine Anhänger zum Sturz der Regierung auf. Bei den Ausschreitungen wurden mehrere Polizisten verletzt und Demonstranten festgenommen.",
+      "articleCount": 10,
+      "sourceCount": 8,
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-19T23:52:28.000Z",
+      "latestPublishedAt": "2026-12-20T03:04:18.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Israel - Zehntausende demonstrieren erneut gegen neue Regierung von Premier Eisenkot",
-          "url": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-erneut-gegen-neue-regierung-von-premier-eisenkot-102.html",
-          "publishedAt": "2026-12-19T23:52:28.000Z",
+          "title": "Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt",
+          "url": "https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zehntausende demonstrieren gegen die neue Regierung von Premier Eisenkot",
-            "Die Proteste finden in Israel statt"
+            "Proteste gegen Eisenkot-Regierung",
+            "Ausschreitungen in Tel Aviv",
+            "Polizisten verletzt"
           ],
-          "omittedContext": "Die genauen politischen Hintergründe des Regierungswechsels werden nicht vertieft erläutert.",
-          "framingNote": "Der Deutschlandfunk bietet einen kurzen, neutralen Überblick über die anhaltenden Unruhen."
+          "omittedContext": "Hintergründe der Regierungsbildung und die Rolle Netanjahus werden nicht explizit genannt.",
+          "framingNote": "Neutraler Nachrichtenbericht."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+          "publishedAt": "2026-12-20T02:36:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweites Wochenende Proteste gegen neue Regierung",
+            "Anhänger von Netanjahu demonstrieren",
+            "Zusammenstöße mit Polizei"
+          ],
+          "omittedContext": "Keine Informationen zu den politischen Forderungen der Demonstranten über den Regierungssturz hinaus.",
+          "framingNote": "Sachlich-beschreibend."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
+          "url": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html",
+          "publishedAt": "2026-12-20T02:31:39.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende demonstrieren in Tel Aviv",
+            "Polizisten mit Steinen beworfen",
+            "Netanjahu ruft zu Protesten auf"
+          ],
+          "omittedContext": "Keine Details zur politischen Zusammensetzung der neuen Regierung.",
+          "framingNote": "Dramatisierend durch Erwähnung von Steinwürfen."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Rechte Opposition protestiert gegen israelische Regierung",
+          "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html",
+          "publishedAt": "2026-12-20T01:54:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Proteste gegen neue Regierung in Israel",
+            "Heftige Ausschreitungen in Tel Aviv",
+            "Verletzte und Festnahmen"
+          ],
+          "omittedContext": "Keine Einordnung der politischen Lage.",
+          "framingNote": "Kurz und sachlich."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Straßenschlachten in Tel Aviv: Netanjahu ruft Anhänger zum Sturz von Eisenkot auf",
+          "url": "https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html",
+          "publishedAt": "2026-12-20T00:54:08.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Netanjahu stachelt Anhänger gegen Eisenkot auf",
+            "Gewalttätige Demonstrationen in Tel Aviv",
+            "Polizei in Bedrängnis"
+          ],
+          "omittedContext": "Keine Informationen zu den Zielen der neuen Regierung.",
+          "framingNote": "Eher emotionalisierend durch Begriffe wie 'stachelt auf' und 'in Bedrängnis'."
         },
         {
           "sourceId": "zeit",
@@ -190,11 +238,12 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Tausende demonstrieren in Tel Aviv gegen die neue Regierung",
-            "Ehemaliger Ministerpräsident Benjamin Netanjahu ruft zum Sturz der Regierung auf"
+            "Netanjahu ruft zum Sturz der Regierung auf",
+            "Gewalt bei Protesten",
+            "Tausende demonstrieren in Tel Aviv"
           ],
-          "omittedContext": "Die Ursachen für die eskalierende Gewalt auf den Straßen werden nicht detailliert aufgeschlüsselt.",
-          "framingNote": "Die Zeit betont die Rolle Netanjahus bei der Mobilisierung der Proteste und die gewaltsamen Begleiterscheinungen."
+          "omittedContext": "Keine Details zu den Ursachen der Unruhen.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "handelsblatt",
@@ -207,11 +256,12 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Netanjahu mobilisiert Anhänger mit den Worten „Sie werden uns nicht zum Schweigen bringen“",
-            "Die Angst vor einem politischen Attentat wächst bei Eskalation der Gewalt"
+            "Netanjahu mobilisiert Anhänger",
+            "Eskalation der Gewalt auf Straßen",
+            "Angst vor politischem Attentat"
           ],
-          "omittedContext": "Der genaue Verlauf der Parlamentsmehrheiten für Eisenkots Minderheitsregierung wird ausgespart.",
-          "framingNote": "Das Handelsblatt dramatisiert die Situation durch den Verweis auf die wachsende Angst vor politischen Attentaten."
+          "omittedContext": "Keine Belege für die wachsende Angst vor Attentaten.",
+          "framingNote": "Alarmistisch."
         },
         {
           "sourceId": "welt",
@@ -224,11 +274,30 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Rechte Opposition protestiert in Tel Aviv gegen Gadi Eisenkots Regierung",
-            "Die Minderheitsregierung ist auf arabische Abgeordnete angewiesen"
+            "Proteste gegen Eisenkot-Regierung",
+            "Minderheitsregierung auf arabische Abgeordnete angewiesen",
+            "Mehr als 40 Polizisten verletzt"
           ],
-          "omittedContext": "Die Reaktionen der Koalitionspartner auf die Proteste werden nicht beleuchtet.",
-          "framingNote": "Die Welt hebt die parlamentarische Schwäche der neuen Regierung hervor und rahmt die Proteste als Kampf der rechten Opposition."
+          "omittedContext": "Keine Informationen zur Dauer der Proteste.",
+          "framingNote": "Sachlich-analytisch."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
+          "url": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-rechte-opposition-protestiert-gegen-israelische-regierung/100279182.html",
+          "publishedAt": "2026-12-19T21:54:21.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweites Wochenende Proteste",
+            "Behörden warnen vor Gewalt gegen Araber",
+            "Polizei verstärkt Aufgebot"
+          ],
+          "omittedContext": "Keine Details zur politischen Agenda der Regierung.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "spiegel",
@@ -241,28 +310,513 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Gadi Eisenkot hat Netanjahu vor gut einer Woche abgelöst",
-            "Behörden warnen vor Gewalt gegen Araber bei den Protesten"
+            "Tausende folgen Netanjahus Aufruf",
+            "Gegner der neuen Regierung auf der Straße",
+            "Warnung vor Gewalt gegen Araber"
           ],
-          "omittedContext": "Die Positionen der aktuellen Regierungskoalition zur Eindämmung der Gewalt fehlen im Text.",
-          "framingNote": "Der Spiegel fokussiert auf die Sicherheitswarnungen der Behörden im Zusammenhang mit den Demonstrationen."
+          "omittedContext": "Keine Informationen zur Reaktion der Regierung.",
+          "framingNote": "Sachlich."
+        }
+      ]
+    },
+    {
+      "id": "story_fa28b943f6b1",
+      "title": "Debatte um ein mögliches AfD-Verbotsverfahren",
+      "summary": "Politiker von Grünen und SPD fordern eine stärkere Zusammenarbeit zwischen Bund und Ländern bei der Prüfung eines AfD-Verbots. Während einige Bundesländer ein Prüfverfahren befürworten, äußert der Innenminister Bedenken. Parallel dazu plant die CDU in Sachsen-Anhalt eine Kommission zur Überprüfung ihres Umgangs mit der AfD.",
+      "articleCount": 10,
+      "sourceCount": 7,
+      "leftPercent": 40,
+      "centerPercent": 30,
+      "rightPercent": 30,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T03:04:18.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "AfD-Verbotsverfahren - Özdemir appelliert an Bund und Länder",
+          "url": "https://www.deutschlandfunk.de/oezdemir-appelliert-an-bund-und-laender-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Özdemir fordert Kompromissbereitschaft bei AfD-Verbotsprüfung",
+            "Länder sendeten Signal im Bundesrat"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Bedenken des Bundes.",
+          "framingNote": "Neutral."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Bundespolitik: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-li.3587609",
+          "publishedAt": "2026-12-20T02:26:51.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehrheit der Länder für Prüfung",
+            "Innenminister Dobrindt hat Bedenken",
+            "Özdemir fordert Kooperation"
+          ],
+          "omittedContext": "Keine Details zur rechtlichen Hürde eines Verbots.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "AfD-Verbotsverfahren: Cem Özdemir drängt auf Bund-Länder-Kooperation",
+          "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1",
+          "publishedAt": "2026-12-20T02:23:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwölf Länder für Prüfung",
+            "Dobrindt bremst",
+            "Özdemir vermittelt"
+          ],
+          "omittedContext": "Keine Details zu den Argumenten der Länder.",
+          "framingNote": "Analytisch."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Prüfung eines AfD-Verbots: SPD-Generalsekretär fordert Unterstützung vom Bund bei AfD-Prüfung",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt",
+          "publishedAt": "2026-12-20T01:22:01.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD-Generalsekretär fordert Arbeitsgruppe",
+            "Özdemir fordert Kompromisse"
+          ],
+          "omittedContext": "Keine Details zur Haltung der CDU.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„12 Länder haben ein klares Signal gesendet“ – Özdemir mit Appell in AfD-Verbotsdebatte",
+          "url": "https://www.welt.de/politik/deutschland/article6b271674b95cbfb855acc9de/debatte-um-afd-verbotsverfahren-12-laender-haben-ein-klares-signal-gesendet-appelliert-oezdemir.html",
+          "publishedAt": "2026-12-20T01:09:27.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Özdemir ruft zu Kompromissen auf",
+            "CDU Sachsen-Anhalt prüft Brandmauer"
+          ],
+          "omittedContext": "Keine Details zur inhaltlichen Ausrichtung der Kommission.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
+          "url": "https://www.focus.de/politik/afd-verbotsverfahren-oezdemir-appelliert-an-bund-und-laender_90332a51-3a25-411f-95d7-b09bc0f666fc.html",
+          "publishedAt": "2026-12-19T23:09:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Innenminister gegen Bund-Länder-Arbeitsgruppe",
+            "Debatte über Kompromiss"
+          ],
+          "omittedContext": "Keine Details zu den Argumenten der Befürworter.",
+          "framingNote": "Neutral."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach Wahlniederlage - CDU-Kommission in Sachsen-Anhalt soll ab Januar über Umgang mit AfD beraten",
+          "url": "https://www.deutschlandfunk.de/cdu-kommission-in-sachsen-anhalt-soll-ab-januar-ueber-umgang-mit-afd-beraten-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "CDU-Kommission in Sachsen-Anhalt ab Januar",
+            "Thema: Umgang mit AfD"
+          ],
+          "omittedContext": "Keine Informationen zur Zusammensetzung der Kommission.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Sachsen-Anhalt: CDU-Kommission in Sachsen-Anhalt berät ab Januar über Umgang mit AfD",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-sachsen-anhalt-afd-holger-stahlknecht-kommission",
+          "publishedAt": "2026-12-20T02:50:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kommission soll Kurs gegenüber AfD ausloten",
+            "Leiter kritisiert Brandmauer"
+          ],
+          "omittedContext": "Keine Informationen zu den Zielen der CDU-Landesführung.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Nicht zwischen Rot-Rot-Grün und AfD erstarren“ – CDU in Sachsen-Anhalt will Brandmauer prüfen",
+          "url": "https://www.welt.de/politik/deutschland/article6b2726eeb95cbfb855acca23/brandmauer-cdu-kommission-in-sachsen-anhalt-soll-umgang-mit-afd-pruefen.html",
+          "publishedAt": "2026-12-20T01:10:20.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD-geführte Landesregierung in Sachsen-Anhalt",
+            "CDU prüft Brandmauer"
+          ],
+          "omittedContext": "Keine Details zur Regierungsbildung.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Debatte zu neuem Umgang mit AfD: Magdeburger CDU-Kommission prüft Alternativen zur Brandmauer",
+          "url": "https://www.n-tv.de/politik/Magdeburger-CDU-Kommission-prueft-Alternativen-zur-Brandmauer-id31664475.html",
+          "publishedAt": "2026-12-19T23:05:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "CDU-Fraktion plant strategische Neuorientierung",
+            "Holger Stahlknecht kündigt Kommission an"
+          ],
+          "omittedContext": "Keine Details zur aktuellen politischen Lage in Sachsen-Anhalt.",
+          "framingNote": "Sachlich."
+        }
+      ]
+    },
+    {
+      "id": "story_32a67e0e4db5",
+      "title": "US-Geheimdienste vermuten Russland hinter Explosionen in Serbien",
+      "summary": "US-Geheimdienste machen laut Medienberichten den russischen Militärgeheimdienst GRU für die Explosionen in einer serbischen Sprengstofffabrik verantwortlich. Bei dem Vorfall kamen 16 Menschen ums Leben, über 1.700 wurden verletzt. Dies wird als mögliche neue Eskalationsstufe im Ukraine-Konflikt gewertet.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T03:04:18.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
+          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste vermuten Russland hinter Explosionen",
+            "16 Todesopfer",
+            "GRU verantwortlich"
+          ],
+          "omittedContext": "Keine Details zur Reaktion der serbischen Regierung.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+          "publishedAt": "2026-12-20T01:08:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "16 Tote, über 1.700 Verletzte",
+            "US-Geheimdienste machen Russland verantwortlich"
+          ],
+          "omittedContext": "Keine Details zu den Beweisen der Geheimdienste.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "Randale gegen Eisenkot: Rechte Opposition protestiert gegen Israels neue Regierung",
-          "url": "https://www.nzz.ch/international/randale-gegen-eisenkot-rechte-opposition-protestiert-gegen-israelische-regierung-ld.10097736",
-          "publishedAt": "2026-12-19T21:21:34.000Z",
+          "title": "Explosion in serbischer Sprengstofffabrik: Der amerikanische Geheimdienst beschuldigt offenbar Russland",
+          "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
+          "publishedAt": "2026-12-19T22:37:04.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Anhänger von Ex-Regierungschef Netanyahu demonstrieren das zweite Wochenende in Folge",
-            "Die Polizei in Tel Aviv verstärkt nach Ausschreitungen ihr Aufgebot"
+            "Sabotageakt durch Kreml vermutet",
+            "Eskalationsstufe im Ukraine-Krieg"
           ],
-          "omittedContext": "Hintergründe zu den spezifischen Vorwürfen der Demonstranten gegen die Regierung werden kaum genannt.",
-          "framingNote": "Die NZZ beschreibt die Proteste als organisierte Oppositionsbewegung mit steigendem polizeilichem Handlungsbedarf."
+          "omittedContext": "Keine Details zur Quelle der Informationen.",
+          "framingNote": "Analytisch."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Explosionen in Sprengstofffabrik: US-Geheimdienste verdächtigen wohl Russland nach Explosion in Serbien",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstoffwerk-prva-iskra-russland-gru",
+          "publishedAt": "2026-12-19T21:38:19.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste sehen russischen Geheimdienst in der Verantwortung",
+            "16 Tote"
+          ],
+          "omittedContext": "Keine Details zu den Auswirkungen auf die diplomatischen Beziehungen.",
+          "framingNote": "Sachlich."
+        }
+      ]
+    },
+    {
+      "id": "story_97c74e484e9b",
+      "title": "Melania Trump wehrt sich gegen Epstein-Spekulationen",
+      "summary": "First Lady Melania Trump hat sich öffentlich gegen Spekulationen eines republikanischen Abgeordneten gewehrt, der sie mit noch nicht veröffentlichten Epstein-Akten in Verbindung brachte. Sie bezeichnete die Vorwürfe als haltlose Lügen und forderte eine Entschuldigung. Die Debatte dreht sich um die Forderung nach Offenlegung der Akten durch die US-Regierung.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 14,
+      "centerPercent": 43,
+      "rightPercent": 43,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T03:04:18.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Epstein-Skandal - First Lady Melania Trump wehrt sich gegen Spekulation",
+          "url": "https://www.deutschlandfunk.de/first-lady-melania-trump-wehrt-sich-gegen-spekulation-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Melania Trump wehrt sich gegen Spekulation",
+            "Epstein-Skandal"
+          ],
+          "omittedContext": "Keine Details zu den Inhalten der Spekulationen.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Steht etwas über sie in Akten?: Melania Trump wehrt sich gegen Epstein-Spekulationen",
+          "url": "https://www.n-tv.de/politik/Melania-Trump-wehrt-sich-gegen-Epstein-Spekulationen-id31664561.html",
+          "publishedAt": "2026-12-20T02:10:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Abgeordneter Massie will Epstein-Akten veröffentlichen",
+            "Melania Trump reagiert verärgert"
+          ],
+          "omittedContext": "Keine Details zur Reaktion des Weißen Hauses.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+          "url": "https://www.zdfheute.de/politik/ausland/melania-trump-spekulation-epstein-100.html",
+          "publishedAt": "2026-12-20T01:39:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Melania Trump fordert Entschuldigung",
+            "Spekulationen über Epstein-Akten"
+          ],
+          "omittedContext": "Keine Details zum Abgeordneten.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Melania Trump über Jeffrey Epstein: First Lady weist Spekulationen zurück",
+          "url": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733",
+          "publishedAt": "2026-12-20T00:15:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Republikaner verbreitet unbelegte Vermutungen",
+            "Melania Trump wehrt sich"
+          ],
+          "omittedContext": "Keine Details zu den Inhalten der Akten.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Haltlose Lügen“ – Melania Trump wehrt sich gegen Spekulation zu Epstein",
+          "url": "https://www.welt.de/politik/ausland/article6b270747b95cbfb855acc988/sexualstraftaeter-haltlose-luegen-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein.html",
+          "publishedAt": "2026-12-19T22:53:23.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Melania Trump nennt Vorwürfe haltlose Lügen",
+            "Forderung nach Entschuldigung"
+          ],
+          "omittedContext": "Keine Details zur politischen Motivation des Abgeordneten.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
+          "url": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html",
+          "publishedAt": "2026-12-19T22:40:49.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Spekulationen über Epstein-Akten",
+            "First Lady wehrt sich"
+          ],
+          "omittedContext": "Keine Details zu den Hintergründen der Akten.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+          "url": "https://www.focus.de/politik/ausland/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein_1dcc218c-e9a7-442b-bff7-860ff1e9788c.html",
+          "publishedAt": "2026-12-19T22:34:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Spekulationen über Epstein-Akten",
+            "First Lady wehrt sich"
+          ],
+          "omittedContext": "Keine Details zu den Inhalten.",
+          "framingNote": "Sachlich."
+        }
+      ]
+    },
+    {
+      "id": "story_2b2e6b7666d5",
+      "title": "JD Vance auf konservativer Jugendkonferenz ausgebuht",
+      "summary": "US-Vizepräsident JD Vance wurde bei einem Auftritt auf der konservativen Jugendkonferenz 'AmericaFest' von Teilnehmern ausgebuht. Er musste seine Rede mehrfach unterbrechen. Der Vorfall wird als Zeichen für Spannungen innerhalb der republikanischen Partei gewertet.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 0,
+      "centerPercent": 20,
+      "rightPercent": 80,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-20T03:20:00.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: Buh-Rufe für JD Vance auf konservativer Jugendkonferenz",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-buh-rufe-fuer-jd-vance-auf-konservativer-jugendkonferenz-faz-19444916.html",
+          "publishedAt": "2026-12-20T03:20:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Buh-Rufe für JD Vance",
+            "Konservative Jugendkonferenz"
+          ],
+          "omittedContext": "Keine Details zu den Gründen der Buh-Rufe.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wahlniederlage - US-Vizepräsident Vance kritisiert Establishment seiner Partei",
+          "url": "https://www.deutschlandfunk.de/us-vizepraesident-vance-kritisiert-establishment-seiner-partei-102.html",
+          "publishedAt": "2026-12-20T03:04:18.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vance kritisiert Establishment seiner Partei",
+            "Niederlage bei Zwischenwahlen"
+          ],
+          "omittedContext": "Keine Details zum Auftritt auf der Konferenz.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Warum bewegst Du Deinen Arsch nicht hierher?“ – J.D. Vance auf Jugendkonferenz ausgebuht",
+          "url": "https://www.welt.de/politik/ausland/article6b272f9ab95cbfb855acca46/us-vizepraesident-warum-bewegst-du-deinen-arsch-nicht-hierher-j-d-vance-auf-jugendkonferenz-ausgebuht.html",
+          "publishedAt": "2026-12-20T01:38:39.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Vance auf AmericaFest ausgebuht",
+            "Rede mehrfach unterbrochen"
+          ],
+          "omittedContext": "Keine Details zu den inhaltlichen Differenzen.",
+          "framingNote": "Dramatisierend."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "JD Vance auf konservativer Jugendkonferenz ausgebuht",
+          "url": "https://www.focus.de/politik/ausland/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht_39425641-055f-4fdd-b409-5edfcfe2e9af.html",
+          "publishedAt": "2026-12-19T23:50:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Auftritt von JD Vance verlief anders als erwartet",
+            "Konservative Jugendkonferenz"
+          ],
+          "omittedContext": "Keine Details zu den Gründen.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Protest gegen Trump-Regierung: JD Vance auf konservativer Jugendkonferenz ausgebuht",
+          "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html",
+          "publishedAt": "2026-12-19T23:41:10.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vance auf Jugendkonferenz ausgebuht",
+            "Turning Point USA"
+          ],
+          "omittedContext": "Keine Details zu den Gründen.",
+          "framingNote": "Sachlich."
         }
       ]
     }
