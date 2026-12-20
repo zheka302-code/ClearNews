@@ -1,227 +1,355 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T06:35:24.880Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-20T09:27:30.190Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_d257c49434b2",
-      "title": "Explosion in serbischer Sprengstofffabrik",
-      "summary": "Nach einer verheerenden Explosionskatastrophe in einer serbischen Sprengstofffabrik mit 16 Todesopfern vermuten US-Geheimdienste Kreise des russischen Militärgeheimdienstes GRU hinter dem Vorfall. Laut Medienberichten berufen sich diese Einschätzungen auf US-Regierungsvertreter und Geheimdienstkreise. Die serbischen Behörden haben sich bislang jedoch noch nicht öffentlich zur genauen Ursache der Explosionen geäußert.",
+      "id": "story_ff4d3bc8eb97",
+      "title": "Angriffe auf die Krim-Brücke",
+      "summary": "Russische Behörden melden erneut einen Angriff der Ukraine auf die Krim-Brücke. Die Brücke gilt als strategisch wichtige Verkehrsverbindung und Prestigeprojekt. Zuvor war bereits im November ein Teil der Infrastruktur beschädigt worden.",
       "articleCount": 3,
       "sourceCount": 3,
-      "leftPercent": 34,
+      "leftPercent": 67,
       "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T06:28:57.000Z",
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-20T09:21:00.000Z",
       "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke",
+          "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a",
+          "publishedAt": "2026-12-20T09:21:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland berichtet von einem neuen Angriff auf die Krimbrücke",
+            "Ein Teil der Brücke stürzte bereits im November ein"
+          ],
+          "omittedContext": "Es fehlen Details zum genauen Zeitpunkt und zur Art der verwendeten Waffen bei diesem spezifischen Angriff.",
+          "framingNote": "Der Artikel rahmt die Brücke als 'Putins Prestigeprojekt' und betont die strategische Bedeutung der verbliebenen Verbindung."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
-          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-102.html",
-          "publishedAt": "2026-12-20T06:28:57.000Z",
+          "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
+          "url": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-104.html",
+          "publishedAt": "2026-12-20T08:58:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Explosionen in einer Sprengstofffabrik in Serbien forderten 16 Todesopfer",
-            "US-Geheimdienste vermuten Russland beziehungsweise den GRU hinter der Katastrophe",
-            "Bericht stützt sich auf Kreise und US-Regierungsvertreter"
+            "Ukraine greift laut russischen Behörden erneut die Krim-Brücke an"
           ],
-          "omittedContext": "Es fehlen Aussagen serbischer Behörden zur offiziellen Untersuchung des Vorfalls.",
-          "framingNote": "Der Artikel rahmt den Vorfall klar als geopolitischen Sabotageakt unter Berufung auf westliche Geheimdienstkreise."
+          "omittedContext": "Es werden keine Informationen über das Ausmaß der Schäden oder die Reaktion der ukrainischen Seite gegeben.",
+          "framingNote": "Neutraler, rein informativer Bericht basierend auf russischen Behördenangaben."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Explosion in Sprengstofffabrik: Steckt Russland hinter der Explosion in Serbien?",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-explosionen-sprengstofffabrik-russland-medienbericht-geheimdienst",
-          "publishedAt": "2026-12-20T06:23:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "+++ Nachrichten im Ukraine-Krieg +++: Geheimdienste sehen Russland hinter Explosion in Serbien",
+          "url": "https://taz.de/-Nachrichten-im-UkraineKrieg-/!6239985/",
+          "publishedAt": "2026-12-20T08:38:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Explosionen ereigneten sich in einer Sprengstofffabrik in Barič, Serbien",
-            "US-Geheimdienste sehen laut New York Times russische Sabotage als Ursache",
-            "Hintergrund des Vorfalls wird international untersucht"
+            "Ukraine attackiert erneut die Krim-Brücke"
           ],
-          "omittedContext": "Reaktionen der serbischen Regierung oder des Herstellers vor Ort werden nicht detailliert beleuchtet.",
-          "framingNote": "Der Artikel stellt die Frage nach der russischen Täterschaft in den Vordergrund und ordnet den Vorfall in den Kontext internationaler Spannungen ein."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
-          "url": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html",
-          "publishedAt": "2026-12-20T05:21:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Serbische Behörden äußern sich bisher nicht zur Brandursache",
-            "US-Geheimdienste vermuten Moskau hinter der Explosion",
-            "Bericht beruft sich auf Recherchen der New York Times"
-          ],
-          "omittedContext": "Nähere Details zur Identität der Opfer oder zum genauen Hergang der Explosion in der Fabrik fehlen.",
-          "framingNote": "Die Quelle konzentriert sich stark auf das behördliche Schweigen vor Ort im Kontrast zu den US-Geheimdiensterkenntnissen."
+          "omittedContext": "Der Artikel fasst das Ereignis nur kurz zusammen, ohne Details zu den Folgen zu liefern.",
+          "framingNote": "Kurze Zusammenfassung im Rahmen eines Ticker-Formats."
         }
       ]
     },
     {
-      "id": "story_b3a5c3514f55",
-      "title": "Streit um mögliches AfD-Verbotsverfahren",
-      "summary": "Das vom Bundesrat beschlossene Vorgehen zur Prüfung eines Verbots der AfD sorgt für anhaltenden politischen Streit innerhalb der Koalition sowie zwischen Bund und Ländern. Während Politiker wie Bundes-Minister Cem Özdemir und Vertreter der SPD auf Einigkeit und Kooperation drängen, bremst Bundesinnenminister Dobrindt bei der Einsetzung einer entsprechenden Arbeitsgruppe. Gleichzeitig debattieren CDU-Gremien in Sachsen-Anhalt über den künftigen Umgang mit der Partei.",
+      "id": "story_90ea7b909c0c",
+      "title": "Pläne für Ticketschranken an deutschen Bahnhöfen",
+      "summary": "Bundesverkehrsminister Bilger plant, Ticketschranken an deutschen Bahnhöfen zu testen. Das Modell soll den Zugang zu Bahnsteigen auf Reisende mit gültigem Ticket beschränken. Das Vorbild für dieses Vorhaben sind Systeme in Ländern wie Frankreich oder Großbritannien.",
       "articleCount": 4,
       "sourceCount": 4,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-20T06:28:57.000Z",
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-20T08:58:52.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nach Bundesrat-Entscheidung - AfD-Verbotsverfahren: Özdemir (Grüne) appelliert an Bund und Länder",
-          "url": "https://www.deutschlandfunk.de/afd-verbotsverfahren-oezdemir-gruene-appelliert-an-bund-und-laender-100.html",
-          "publishedAt": "2026-12-20T06:28:57.000Z",
+          "title": "Fernverkehr - Bundesverkehrsminister Bilger will Ticketschranken an deutsche Bahnhöfen testen",
+          "url": "https://www.deutschlandfunk.de/bundesverkehrsminister-bilger-will-ticketschranken-an-deutsche-bahnhoefen-testen-100.html",
+          "publishedAt": "2026-12-20T08:58:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Baden-Württembergs Ministerpräsident Özdemir fordert Kompromissbereitschaft beim AfD-Verbotsverfahren",
-            "Aussage gegenüber der Bild am Sonntag getätigt",
-            "Verweist auf ein klares Signal der Länder im Bundesrat"
+            "Bundesverkehrsminister Bilger will Ticketschranken an deutschen Bahnhöfen testen"
           ],
-          "omittedContext": "Die genauen rechtlichen Hürden für ein Verbotsverfahren vor dem Bundesverfassungsgericht werden nicht erläutert.",
-          "framingNote": "Der Artikel rahmt das Thema als dringenden Appell zur politischen Einigung zwischen den Regierungsebenen."
+          "omittedContext": "Es wird nicht erläutert, welche Bahnhöfe für die Tests in Frage kommen oder wie die Finanzierung aussieht.",
+          "framingNote": "Sachliche Meldung über eine politische Absichtserklärung."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Zwölf Länder gegen Dobrindt: AfD-Verbotsprüfung sorgt für Streit in der Koalition",
-          "url": "https://www.n-tv.de/politik/AfD-Verbotspruefung-sorgt-fuer-Streit-in-der-Koalition-id31664737.html",
-          "publishedAt": "2026-12-20T06:25:47.000Z",
+          "title": "Neuerung an Bahnhöfen: Verkehrsminister Bilger will Ticketschranken testen",
+          "url": "https://www.n-tv.de/politik/Verkehrsminister-Bilger-will-Ticketschranken-testen-id31664922.html",
+          "publishedAt": "2026-12-20T08:50:19.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Zwölf Bundesländer machen Tempo bei der Verbotsprüfung",
-            "Innenminister Dobrindt bremst bei der Einrichtung einer Arbeitsgruppe",
-            "SPD pocht auf den Beschluss, Union warnt vor Geheimnisverrat"
+            "Verkehrsminister Bilger will Ticketschranken testen",
+            "Vorbild sind Systeme in Frankreich"
           ],
-          "omittedContext": "Die inhaltlichen Belege oder konkreten Verbotsgründe gegen die AfD werden im Text nicht genannt.",
-          "framingNote": "Die Quelle betont den parteiinternen und koalitionären Konflikt und stellt die gegensätzlichen Positionen scharf gegenüber."
+          "omittedContext": "Es fehlt eine Diskussion über die praktische Umsetzbarkeit in großen, offenen Bahnhofsgebäuden.",
+          "framingNote": "Der Artikel stellt die Frage nach dem Ende des freien Zugangs in den Fokus."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-          "publishedAt": "2026-12-20T04:40:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen",
+          "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609",
+          "publishedAt": "2026-12-20T08:27:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Bundesrat stimmte für Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-            "Innenminister Dobrindt bremst das Vorhaben aus",
-            "Ministerpräsident Özdemir hält Konflikt für lösbar"
+            "Verkehrsminister Bilger will Ticketschranken testen",
+            "Frankreich und Großbritannien nutzen bereits solche Systeme"
           ],
-          "omittedContext": "Es wird nicht detailliert erklärt, welche konkreten Schritte als Nächstes rechtlich eingeleitet werden können.",
-          "framingNote": "Sachlich-berichtende Darstellung des politischen Streits zwischen Bund und Ländern."
+          "omittedContext": "Es wird nicht auf mögliche Kritik von Fahrgastverbänden eingegangen.",
+          "framingNote": "Neutraler Bericht über die geplante Neuerung im Fernverkehr."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt-faz-110093143.html",
-          "publishedAt": "2026-12-20T05:04:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bahnverkehr: Bilger plant Test von Ticketschranken an deutschen Bahnhöfen",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/ticketschranken-bahnhoefe-steffen-bilger-cdu-deutsche-bahn-gxe",
+          "publishedAt": "2026-12-20T08:21:41.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "SPD-Generalsekretär Klüssendorf dringt auf Prüfung des AfD-Verbotsverfahrens",
-            "Dobrindt will Arbeitsgruppe vorerst nicht einberufen",
-            "Bundestags- und Landesentwicklungen im Liveblog zusammengefasst"
+            "Bundesverkehrsminister Bilger plant Test von Ticketschranken"
           ],
-          "omittedContext": "Der genaue Zeitplan für die Umsetzung der geforderten Maßnahmen bleibt unklar.",
-          "framingNote": "Liveblog-Format, das aktuelle Statements und Reaktionen in kurzer, tickerartiger Form aneinanderreiht."
+          "omittedContext": "Es fehlen Informationen zum zeitlichen Rahmen der geplanten Tests.",
+          "framingNote": "Kurze, sachliche Zusammenfassung der Nachrichtenlage."
         }
       ]
     },
     {
-      "id": "story_3ee4847f354a",
-      "title": "Tesla plant Werkserweiterung und neue Jobs in Grünheide",
-      "summary": "Der US-amerikanische Elektroautobauer Tesla treibt seine Pläne für den Standort Grünheide in Brandenburg vor Ort massiv voran. Für den kommenden Ausbau zur Produktion des Cybercars sind eine neue Produktionshalle mit Milliardeninvestitionen und die Schaffung Tausender neuer Arbeitsplätze vorgesehen. Die Vorbereitungen für das Vorhaben laufen bereits auf Hochtouren.",
+      "id": "story_838cb824c62b",
+      "title": "Kritik der Trumpf-Chefin an der Bundesregierung",
+      "summary": "Nicola Leibinger-Kammüller, Chefin des Laserspezialisten Trumpf, äußert scharfe Kritik an der deutschen Bundesregierung. Sie bemängelt den Umgang der Koalitionspartner untereinander und sieht den Wirtschaftsstandort Deutschland in Gefahr. Insbesondere die SPD wird von ihr als Problem identifiziert.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
+      "centerPercent": 33,
+      "rightPercent": 67,
       "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-20T05:50:00.000Z",
+      "latestPublishedAt": "2026-12-20T09:15:18.000Z",
       "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-          "url": "https://www.focus.de/panorama/welt/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau_4a20fe05-7152-4fd5-9b37-d97afd3cc55f.html",
-          "publishedAt": "2026-12-20T05:50:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Tesla plant Tausende neue Mitarbeiter für den Werksausbau",
-            "Vorbereitungen für Cybercab-Produktion starten",
-            "Arbeiten umfassen unter anderem das Setzen von 20.000 Pfählen"
-          ],
-          "omittedContext": "Umweltschutzrechtliche Auflagen oder eventuelle Bürgerproteste in der Region werden nicht erwähnt.",
-          "framingNote": "Wirtschafts- und wachstumsorientierte Rahmung der Expansionspläne des Autobauers."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Tesla will Tausende neue Mitarbeiter für den Ausbau in Grünheide einstellen",
-          "url": "https://www.welt.de/wirtschaft/article6b2761ef8046f03a1d38e080/cybercab-produktion-tesla-will-tausende-neue-mitarbeiter-fuer-ausbau-in-gruenheide-einstellen.html",
-          "publishedAt": "2026-12-20T05:31:16.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Tesla investiert rund drei Milliarden Euro in neue Produktionshalle in Grünheide",
-            "Start der Cybercab-Produktion für 2029 geplant",
-            "Es sollen Tausende zusätzliche Stellen geschaffen werden"
-          ],
-          "omittedContext": "Mögliche Verzögerungen durch Genehmigungsverfahren werden nicht näher ausgeführt.",
-          "framingNote": "Fokus auf die konkreten Investitionssummen und den Zeitplan der Fabrikerweiterung."
-        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Mega-Investition: Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-          "url": "https://www.handelsblatt.com/politik/deutschland/mega-investition-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau/100279213.html",
-          "publishedAt": "2026-12-20T05:00:11.000Z",
+          "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
+          "publishedAt": "2026-12-20T09:15:18.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Tesla plant Werksausbau für die Cybercab-Produktion im Jahr 2027 vorzubereiten",
-            "Tausende neue Arbeitsplätze sollen entstehen",
-            "Großes Investitionsprojekt in der Gigafactory"
+            "Nicola Leibinger-Kammüller kritisiert die Bundesregierung",
+            "Kritik richtet sich vor allem an die SPD"
           ],
-          "omittedContext": "Konkrete Zahlen zu den Gesamtinvestitionskosten außerhalb der Vorbereitungen fehlen teilweise.",
-          "framingNote": "Betonung der Dimensionen des Projekts und der Bedeutung für den Arbeitsmarkt."
+          "omittedContext": "Es werden keine konkreten wirtschaftspolitischen Maßnahmen genannt, die Leibinger-Kammüller stattdessen fordert.",
+          "framingNote": "Wirtschaftsorientierte Berichterstattung über die Sorgen der Industrie."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Standort Deutschland in Gefahr: Trumpf-Chefin kritisiert Bundesregierung scharf",
+          "url": "https://www.n-tv.de/wirtschaft/Trumpf-Chefin-kritisiert-Bundesregierung-scharf-id31664890.html",
+          "publishedAt": "2026-12-20T09:09:10.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Trumpf-Chefin Leibinger-Kammüller kritisiert Bundesregierung scharf",
+            "Sie sieht den Wirtschaftsstandort Deutschland gefährdet"
+          ],
+          "omittedContext": "Es fehlt eine Einordnung, ob andere Wirtschaftsführer diese Ansicht teilen.",
+          "framingNote": "Fokussiert auf die scharfe Rhetorik der Unternehmerin."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Business-Ticker: Trumpf-Chefin Leibinger: Die SPD ist wirklich ein großes Problem",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trumpf-chefin-leibinger-die-spd-ist-wirklich-ein-grosses-problem-faz-200452404.html",
+          "publishedAt": "2026-12-20T08:31:13.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Leibinger-Kammüller bezeichnet die SPD als 'großes Problem'"
+          ],
+          "omittedContext": "Der Kontext der gesamten Kritik wird hier nur verkürzt wiedergegeben.",
+          "framingNote": "Kurze Notiz in einem Business-Ticker."
+        }
+      ]
+    },
+    {
+      "id": "story_d6df3825addb",
+      "title": "Cyberangriffe auf australische Institutionen",
+      "summary": "Australien meldet eine Häufung von Cyberangriffen auf staatliche und private Einrichtungen. Zuletzt war das Innenministerium Ziel einer Attacke. Zuvor waren bereits Unternehmen wie Aldi und Woolworth betroffen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T08:58:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
+          "url": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html",
+          "publishedAt": "2026-12-20T08:58:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Australisches Innenministerium Ziel eines Hackerangriffs"
+          ],
+          "omittedContext": "Es fehlen Informationen über die Urheber oder das Ausmaß des Datenabflusses.",
+          "framingNote": "Kurze, sachliche Meldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Neue Welle von Cyberangriffen in Australien",
+          "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+          "publishedAt": "2026-12-20T08:17:01.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Cyberangriffe auf Aldi und Woolworth in Australien",
+            "Innenministerium ebenfalls betroffen"
+          ],
+          "omittedContext": "Es wird nicht erklärt, welche Sicherheitsvorkehrungen die Regierung nun plant.",
+          "framingNote": "Bericht über eine wachsende Bedrohungslage."
+        }
+      ]
+    },
+    {
+      "id": "story_ac3f020f7ab3",
+      "title": "Tesla plant Ausbau in Grünheide",
+      "summary": "Tesla plant für den Ausbau seines Werks in Grünheide die Einstellung tausender neuer Mitarbeiter. Ziel ist unter anderem die Vorbereitung auf die Produktion des 'Cybercab'. Ein offizieller Bauantrag steht jedoch noch aus.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T08:37:04.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-plant-in-gruenheide-mit-tausenden-neuen-mitarbeitern-accg-201792680.html",
+          "publishedAt": "2026-12-20T08:37:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
+            "Ausbau zur Cybercab-Produktion geplant"
+          ],
+          "omittedContext": "Es fehlen Details zum Zeitplan der Umsetzung.",
+          "framingNote": "Wirtschaftsnachricht mit Fokus auf die Expansionspläne."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Automobilindustrie: Tesla will Tausende neue Mitarbeiter für Werksausbau einstellen",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
+          "publishedAt": "2026-12-20T08:30:54.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tesla will 'substanzielle vierstellige Anzahl' neuer Jobs schaffen",
+            "Bauantrag steht noch aus"
+          ],
+          "omittedContext": "Es wird nicht auf die ökologischen oder lokalen Bedenken eingegangen, die den Ausbau in der Vergangenheit begleiteten.",
+          "framingNote": "Sachliche Zusammenfassung der Unternehmenspläne."
+        }
+      ]
+    },
+    {
+      "id": "story_f6affebc3868",
+      "title": "Explosion in serbischer Sprengstoff-Fabrik",
+      "summary": "US-Geheimdienste vermuten Russland hinter einer Explosionskatastrophe in einer serbischen Sprengstoff-Fabrik. Bei dem Vorfall in Baric kamen 16 Menschen ums Leben. Die offizielle Ursache ist bisher nicht geklärt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T08:58:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
+          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-114.html",
+          "publishedAt": "2026-12-20T08:58:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
+            "GRU soll verantwortlich sein"
+          ],
+          "omittedContext": "Es fehlen Beweise oder Stellungnahmen der russischen oder serbischen Regierung.",
+          "framingNote": "Bericht stützt sich auf Geheimdienstkreise und Medienberichte."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Explosion in Rüstungsfabrik: US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
+          "url": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-bericht-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
+          "publishedAt": "2026-12-20T08:30:31.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "16 Tote bei Explosion in Rüstungsfabrik in Serbien",
+            "Medienbericht bringt Russland ins Spiel"
+          ],
+          "omittedContext": "Es wird nicht erläutert, wie die US-Geheimdienste zu dieser Einschätzung gelangen.",
+          "framingNote": "Bericht über eine unklare Ursache mit geopolitischen Implikationen."
         }
       ]
     }
