@@ -1,409 +1,640 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T18:38:27.410Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-20T21:35:27.688Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_e9014bf866ed",
-      "title": "Diskussion über ein mögliches AfD-Verbot",
-      "summary": "Die Debatte um ein mögliches Verbot der AfD hält an, wobei unterschiedliche politische Akteure und Kommentatoren verschiedene Ansätze verfolgen. Während einige Stimmen die Notwendigkeit eines Verbots betonen, mahnen andere zur Vorsicht und verweisen auf rechtsstaatliche Alternativen. Zudem gibt es Bestrebungen innerhalb der CDU, den künftigen Umgang mit der Partei auf Landesebene neu zu bewerten.",
-      "articleCount": 4,
-      "sourceCount": 3,
+      "id": "story_8101a4795998",
+      "title": "Wahl der Sportler des Jahres 2026 in Baden-Baden",
+      "summary": "Alexander Zverev, Emma Aicher und die deutschen Hockey-Männer sind bei der traditionsreichen Gala in Baden-Baden als Deutschlands Sportler des Jahres 2026 ausgezeichnet worden. Tennisstar Zverev und Skirennläuferin Aicher holten sich die Einzel-Titel, während die Hockey-Auswahl als Mannschaft geehrt wurde. Die Veranstaltung brachte in den Top-Kategorien einige Überraschungen und emotionale Momente mit sich.",
+      "articleCount": 8,
+      "sourceCount": 7,
       "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
+      "centerPercent": 38,
+      "rightPercent": 37,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:35:00.000Z",
+      "latestPublishedAt": "2026-12-20T21:27:04.000Z",
       "articles": [
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
-          "url": "https://taz.de/Diskussion-ueber-AfD-Verbot/!6235474/",
-          "publishedAt": "2026-12-20T18:35:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Gala in Baden-Baden: Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
+          "url": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
+          "publishedAt": "2026-12-20T21:27:04.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen."
+            "Alexander Zverev ist Sportler des Jahres",
+            "Emma Aicher ist Sportlerin des Jahres",
+            "Hockey-Männer sind Team des Jahres"
           ],
-          "omittedContext": "Die rechtlichen Hürden für ein Parteiverbot in Deutschland werden nicht erläutert.",
-          "framingNote": "Die taz nimmt eine befürwortende Haltung zum Verbot ein und kritisiert die Blockadehaltung der CSU."
+          "omittedContext": "Der Artikel enthält kaum Fließtext und lässt Details zur Konkurrenz oder den genau errichten Punktzahlen aus.",
+          "framingNote": "Sehr kurz und rein faktenorientiert gehalten."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
-          "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Zverev, Hockey-Männer und Emma Aicher ausgezeichnet",
+          "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-100.html",
+          "publishedAt": "2026-12-20T21:09:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Bundesrat hat die Prüfung der Chancen eines AfD-Verbotsverfahrens beschlossen.",
-            "Länder und Bund ringen um das weitere Vorgehen."
+            "Alexander Zverev ist Sportler des Jahres",
+            "Die Hockey-Weltmeister sind das Team des Jahres",
+            "Emma Aicher wurde als Sportlerin des Jahres ausgezeichnet"
           ],
-          "omittedContext": "Die konkreten rechtlichen Voraussetzungen für ein solches Verfahren werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk berichtet neutral über den politischen Prozess."
+          "omittedContext": "Hintergründe zur Entstehung der Wahl oder genaue Stimmanteile fehlen.",
+          "framingNote": "Neutraler und kompakter Bericht des öffentlich-rechtlichen Senders."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - CDU-Kommission soll ab Januar über Umgang mit AfD beraten",
-          "url": "https://www.deutschlandfunk.de/cdu-kommission-soll-ab-januar-ueber-umgang-mit-afd-beraten-100.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
+          "url": "https://www.focus.de/sport/zverev-aicher-und-hockey-maenner-sind-sportler-des-jahres_77557fc1-0a6d-4dff-a4f3-96d553d75e9b.html",
+          "publishedAt": "2026-12-20T21:04:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Eine Kommission der CDU in Sachsen-Anhalt soll ab Januar über den Umgang mit der AfD beraten.",
-            "Der ehemalige Landesinnenminister Stahlknecht leitet die Kommission."
+            "Alexander Zverev, Emma Aicher und die Hockey-Männer sind Sportler des Jahres 2026",
+            "Die Ehrung fand in Baden-Baden statt"
           ],
-          "omittedContext": "Es wird nicht erklärt, warum die CDU Sachsen-Anhalt diesen Schritt gerade jetzt vollzieht.",
-          "framingNote": "Der Deutschlandfunk berichtet sachlich über parteiinterne Strategieberatungen."
+          "omittedContext": "Reaktionen der Sportler oder der Verlauf der Gala werden nicht näher beleuchtet.",
+          "framingNote": "Übersichtlich und direkt auf die Preisträger fokussiert."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Die AfD verbieten?: Freiheit und Zuversicht statt Angst und Verbot",
-          "url": "https://www.faz.net/aktuell/politik/inland/umgang-mit-der-afd-mit-zuversicht-fuer-den-rechtsstaat-201793393.html",
-          "publishedAt": "2026-12-20T17:47:40.000Z",
+          "title": "Tennis-Star und Ski-ASs: Zverev und Aicher sind Sportler des Jahres",
+          "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-und-emma-aicher-sind-deutschlands-sportler-des-jahres-201794315.html",
+          "publishedAt": "2026-12-20T21:03:41.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Ein Parteiverbot wird als keine Standardmaßnahme eingestuft.",
-            "Der Rechtsstaat bietet Alternativen zur Bekämpfung von Verfassungsfeinden."
+            "Alexander Zverev und Emma Aicher sind Sportler des Jahres",
+            "Die deutsche Hockey-Auswahl ist Mannschaft des Jahres"
           ],
-          "omittedContext": "Die spezifischen Gefahren, die von der AfD ausgehen könnten, werden nicht detailliert.",
-          "framingNote": "Die FAZ argumentiert skeptisch gegenüber einem Verbot und betont rechtsstaatliche Prinzipien."
-        }
-      ]
-    },
-    {
-      "id": "story_d0aae174af20",
-      "title": "Angriffe auf die Krim-Brücke",
-      "summary": "Russische Behörden melden erneut massive Angriffe auf die Krim-Brücke durch ukrainische Streitkräfte. Dabei sollen hunderte Drohnen und Raketen zum Einsatz gekommen sein. Infolge der Angriffe wurde der Zugverkehr auf der Brücke eingestellt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:26:54.000Z",
-      "articles": [
+          "omittedContext": "Der sportliche Weg im gesamten Jahr 2026 von Aicher und Zverev wird nur oberflächlich angerissen.",
+          "framingNote": "Betont die sportliche Leistung als Krönung des Jahres."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
-          "url": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-110.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
+          "title": "Ehrung - Ski-Rennläuferin Emma Aicher ist Sportlerin des Jahres",
+          "url": "https://www.deutschlandfunk.de/ski-rennlaeuferin-emma-aicher-ist-sportlerin-des-jahres-102.html",
+          "publishedAt": "2026-12-20T21:02:56.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Ukraine greift erneut Krim-Brücke an.",
-            "Mehr als 200 Drohnen und Raketen wurden eingesetzt.",
-            "Zugverkehr wurde eingestellt."
+            "Emma Aicher ist zu Deutschlands Sportlerin des Jahres 2026 gekürt worden"
           ],
-          "omittedContext": "Die strategische Bedeutung der Brücke für den aktuellen Kriegsverlauf wird nicht vertieft.",
-          "framingNote": "Der Deutschlandfunk berichtet neutral basierend auf russischen Angaben."
+          "omittedContext": "Es wird kaum auf andere Preisträger eingegangen, der Fokus liegt rein auf Aicher.",
+          "framingNote": "Kurze, sachliche Kurzmeldung."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-          "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-          "publishedAt": "2026-12-20T17:56:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Der Weltranglistenerste ist Sportler des Jahres – Überraschungen in den Top 3",
+          "url": "https://www.welt.de/sport/article6b21472bf68742fe093f065f/der-weltranglistenerste-ist-sportler-des-jahres-ueberraschungen-in-den-top-3.html",
+          "publishedAt": "2026-12-20T21:01:29.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Krim-Brücke ist ein Prestige-Projekt von Wladimir Putin.",
-            "Russische Angaben sprechen von 200 Drohnen und Raketen."
+            "Die Ehrung in Baden-Baden findet zum 80. Mal statt",
+            "Ein Team verteidigte seinen WM-Titel erfolgreich"
           ],
-          "omittedContext": "Es fehlen Informationen über mögliche Schäden an der Brückenstruktur.",
-          "framingNote": "Die Tagesschau ordnet die Brücke als Prestige-Objekt ein."
-        }
-      ]
-    },
-    {
-      "id": "story_80d28781c0a8",
-      "title": "Explosion in serbischer Munitionsfabrik",
-      "summary": "Eine Explosion in einer Munitionsfabrik nahe Belgrad sorgt für internationale Aufmerksamkeit. US-Geheimdienste vermuten eine russische Sabotageaktion hinter dem Vorfall. Die serbische Regierung steht unter Druck, sich in dieser angespannten Lage zu positionieren.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:32:00.000Z",
-      "articles": [
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
-          "url": "https://taz.de/Explosion-in-serbischer-Munitionsfabrik/!6240060/",
-          "publishedAt": "2026-12-20T18:32:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff auf Rüstungsunternehmen nahe Belgrad.",
-            "Serbien befindet sich in einem Machtwechsel."
-          ],
-          "omittedContext": "Die Beweislage für die Urheberschaft wird nicht im Detail erläutert.",
-          "framingNote": "Die taz rahmt das Ereignis in den Kontext der geopolitischen Instabilität Serbiens."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
-          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-114.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Geheimdienste vermuten Russland hinter der Explosion.",
-            "Der russische Militärgeheimdienst GRU soll verantwortlich sein.",
-            "Bericht basiert auf Informationen der New York Times."
-          ],
-          "omittedContext": "Die Reaktion der serbischen Regierung auf diese Vorwürfe fehlt.",
-          "framingNote": "Der Deutschlandfunk zitiert US-Geheimdienstkreise und die New York Times."
-        }
-      ]
-    },
-    {
-      "id": "story_313b9513b068",
-      "title": "Gedenken an den Anschlag auf den Magdeburger Weihnachtsmarkt",
-      "summary": "In Magdeburg wurde der Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren gedacht. Bei der Gedenkfeier in der Johanniskirche waren Vertreter der Stadt und des Landes anwesend. Die Hinterbliebenen äußerten dabei Forderungen an den Staat.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:26:54.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Magdeburg - Gedenken an Opfer des Weihnachtsmarkt-Anschlags 2024",
-          "url": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gedenken an den Anschlag vor zwei Jahren.",
-            "Gedenkgottesdienst in der Johanniskirche.",
-            "Teilnahme von Ministerpräsident Siegmund und Oberbürgermeisterin Borris."
-          ],
-          "omittedContext": "Die spezifischen Forderungen der Hinterbliebenen werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk berichtet sachlich über die Gedenkveranstaltung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags",
-          "url": "https://www.spiegel.de/panorama/magdeburg-gedenkt-der-opfer-des-weihnachtsmarkt-anschlags-a-fa3b93e2-f089-43fa-a231-a502bb0eafab",
-          "publishedAt": "2026-12-20T18:20:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Sechs Menschen starben bei dem Anschlag.",
-            "Täter raste mit einem Auto über den Markt."
-          ],
-          "omittedContext": "Die Hintergründe des Täters werden nicht weiter ausgeführt.",
-          "framingNote": "Der Spiegel fokussiert auf die Forderungen der Hinterbliebenen."
-        }
-      ]
-    },
-    {
-      "id": "story_bc786210bf0a",
-      "title": "Sicherheitsmängel bei der Sparkasse Gelsenkirchen",
-      "summary": "Ein Gutachten wirft der Sparkasse Gelsenkirchen gravierende Sicherheitsmängel nach einem Einbruch vor. Die Überwachungstechnik soll seit Jahrzehnten nicht modernisiert worden sein. Die Bank steht aufgrund dieser Vorwürfe in der Kritik.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:26:54.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Medienbericht - Gutachter erheben nach Einbruch Vorwürfe gegen Sparkasse Gelsenkirchen",
-          "url": "https://www.deutschlandfunk.de/gutachter-erheben-nach-einbruch-vorwuerfe-gegen-sparkasse-gelsenkirchen-100.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gutachten attestiert gravierende Sicherheitsmängel.",
-            "Quelle: VdS Schadenverhütung."
-          ],
-          "omittedContext": "Die Reaktion der Sparkasse auf das Gutachten fehlt.",
-          "framingNote": "Der Deutschlandfunk berichtet neutral über die Vorwürfe."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
-          "url": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-          "publishedAt": "2026-12-20T17:53:27.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Einbruch ereignete sich im Dezember 2025.",
-            "Überwachung war seit 1998 unverändert."
-          ],
-          "omittedContext": "Details zum Ausmaß des Einbruchs werden nicht genannt.",
-          "framingNote": "Das Handelsblatt berichtet faktenorientiert über die technischen Mängel."
-        }
-      ]
-    },
-    {
-      "id": "story_5724bbf2ef5b",
-      "title": "Union Berlin in der Krise",
-      "summary": "Der 1. FC Union Berlin steckt nach einer deutlichen Niederlage gegen die TSG Hoffenheim tief in der Krise. Der Verein befindet sich auf einem Abstiegsplatz und wartet seit langem auf einen Sieg. Die sportliche Situation wird als desolat beschrieben.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:30:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Union desolat in die Weihnachtspause: 1:5 gegen Hoffenheim",
-          "url": "https://www.focus.de/sport/fussball/union-desolat-in-die-weihnachtspause-1-5-gegen-hoffenheim_0db5fd37-b8f3-44cc-95ed-b162a4b4700c.html",
-          "publishedAt": "2026-12-20T18:30:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Union Berlin verlor 1:5 gegen Hoffenheim.",
-            "Größte Abstiegssorgen seit Bundesliga-Aufstieg."
-          ],
-          "omittedContext": "Die Gründe für die sportliche Talfahrt werden nicht analysiert.",
-          "framingNote": "Focus beschreibt die Situation als desolat."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Fußball-Bundesliga: Union desolat in die Weihnachtspause: 1:5 gegen Hoffenheim",
-          "url": "https://www.zeit.de/news/2026-12/20/union-desolat-in-die-weihnachtspause-1-5-gegen-hoffenheim",
-          "publishedAt": "2026-12-20T18:23:19.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Niederlage gegen Hoffenheim mit 1:5."
-          ],
-          "omittedContext": "Keine weiteren Details zur sportlichen Lage.",
-          "framingNote": "ZEIT Online berichtet kurz und knapp über das Ergebnis."
+          "omittedContext": "Namen werden im Teaser/Summary-Stil angedeutet, aber Details werden vorausgesetzt.",
+          "framingNote": "Etwas reißerischerer Einstieg mit Fokus auf Überraschungen und den 'bitteren Abend für manchen Olympiasieger'."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Niederlagenserie geht weiter: Klatsche gegen Hoffenheim: Bei Union brennt der Tannenbaum",
-          "url": "https://www.n-tv.de/sport/Klatsche-gegen-Hoffenheim-Bei-Union-brennt-der-Tannenbaum-id31666059.html",
-          "publishedAt": "2026-12-20T18:23:03.000Z",
+          "title": "Traditionsreiche Wahl: Tennis-Star Zverev und Ski-Ass Aicher sind Deutschlands Sportler des Jahres",
+          "url": "https://www.n-tv.de/sport/Tennis-Star-Zverev-und-Ski-Ass-Aicher-sind-Deutschlands-Sportler-des-Jahres-id31666267.html",
+          "publishedAt": "2026-12-20T20:53:44.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "14. Spieltag ohne Befreiungsschlag.",
-            "Niederlagenserie verlängert."
+            "Alexander Zverev ist zweifacher Grand-Slam-Sieger",
+            "Die Dominanz der Basketballer bei der Mannschaftswahl ist beendet"
           ],
-          "omittedContext": "Die Trainerfrage wird nicht explizit thematisiert.",
-          "framingNote": "n-tv verwendet eine metaphorische Sprache („brennt der Tannenbaum“)."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Fußball-Bundesliga - Freiburg gewinnt gegen Stuttgart - Union Berlin verliert gegen Hoffenheim",
-          "url": "https://www.deutschlandfunk.de/freiburg-gewinnt-gegen-stuttgart-union-berlin-verliert-gegen-hoffenheim-100.html",
-          "publishedAt": "2026-12-20T18:26:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Union Berlin verliert 1:5 gegen Hoffenheim.",
-            "Union bleibt auf einem direkten Abstiegsplatz."
-          ],
-          "omittedContext": "Keine weiteren Details.",
-          "framingNote": "Der Deutschlandfunk berichtet sachlich über das Spielergebnis."
-        }
-      ]
-    },
-    {
-      "id": "story_8d4590b03f74",
-      "title": "ICE-Unfall bei Potsdam",
-      "summary": "Nach einem tödlichen Zusammenstoß eines ICE mit einem Auto bei Potsdam sind umfangreiche Reparaturarbeiten an der Strecke erforderlich. Die Deutsche Bahn rechnet mit einer Dauer von mehreren Tagen. Etwa 1.000 Schwellen müssen ausgetauscht werden.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T18:33:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Berghütte auf 1844 Metern mit 289 Schlafplätzen sucht dringend Pächter – Frist läuft ab",
-          "url": "https://www.focus.de/finanzen/karriere/berghuette-auf-1844-metern-mit-289-schlafplaetzen-sucht-dringend-paechter-frist-laeuft-ab_9c60ea46-c4fe-4801-aa3f-68041052b7e1.html",
-          "publishedAt": "2026-12-20T18:33:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Reparaturarbeiten an der Unfallstelle nötig."
-          ],
-          "omittedContext": "Keine Details zum Unfallhergang oder zur Dauer der Reparatur.",
-          "framingNote": "Der Deutschlandfunk berichtet kurz über die notwendigen Arbeiten."
+          "omittedContext": "Konkrete Platzierungen hinter den Siegern werden nicht im Detail aufgelistet.",
+          "framingNote": "Ordnet die Ergebnisse historisch in den Kontext vorheriger Jahre ein."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "ICE-Unfall bei Potsdam: Bahn rechnet nach ICE-Unfall mit Reparaturen über mehrere Tage",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe",
-          "publishedAt": "2026-12-20T18:09:28.000Z",
+          "title": "Gala in Baden-Baden: Ski-Ass Aicher zur Sportlerin des Jahres gekürt",
+          "url": "https://www.zeit.de/news/2026-12/20/ski-ass-aicher-zur-sportlerin-des-jahres-gekuert",
+          "publishedAt": "2026-12-20T19:58:33.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Etwa 1.000 Schwellen müssen erneuert werden.",
-            "Reparaturen sollen mehrere Tage dauern."
+            "Emma Aicher wurde zur Sportlerin des Jahres gekürt",
+            "Die Gala fand in Baden-Baden statt"
           ],
-          "omittedContext": "Die Auswirkungen auf den Fernverkehr werden nicht detailliert beschrieben.",
-          "framingNote": "ZEIT Online berichtet sachlich über den Umfang der Reparaturen."
+          "omittedContext": "Fast kein Fließtext vorhanden, liefert nur die reine Headline-Information.",
+          "framingNote": "Rein informativer Kurzeintrag."
+        }
+      ]
+    },
+    {
+      "id": "story_e8f04614b288",
+      "title": "Handball-Europameisterschaft der Frauen: Frankreich gewinnt Titel gegen Deutschland",
+      "summary": "Die deutschen Handballerinnen haben bei der Europameisterschaft in Kattowitz das Finale gegen Frankreich mit 18:28 verloren und den ersten EM-Titel verpasst. Für das DHB-Team war es im Turnierverlauf die erste Niederlage nach zuvor acht siegreichen Spielen. Unterdessen sorgte auch das Spiel um Platz drei zwischen Norwegen und einem Gegner für Unmut und Proteste.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-20T21:02:56.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
+          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-100.html",
+          "publishedAt": "2026-12-20T21:02:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland verlor das EM-Finale gegen Frankreich mit 18:28",
+            "Das Endspiel fand in Kattowitz statt",
+            "Es war die erste deutsche Niederlage im Turnier nach acht Siegen"
+          ],
+          "omittedContext": "Der genaue Spielverlauf oder taktische Gründe für die deutliche Niederlage werden nicht analysiert.",
+          "framingNote": "Sachlich und fokussiert auf das sportliche Ergebnis des Finals."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Handball-EM der Frauen: DHB-Team erlebt Finale zum Vergessen und kann trotzdem stolz sein",
+          "url": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-dhb-team-erlebt-finale-zum-vergessen-und-kann-trotzdem-stolz-sein-a-163d3e63-85e2-42df-a64a-92460d300767",
+          "publishedAt": "2026-12-20T20:13:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Das DHB-Team erlebte eine Phase von zwölf Minuten ohne Tor",
+            "Das Turnier wird trotz der Finalniederlage als sportlicher Erfolg gewertet"
+          ],
+          "omittedContext": "Details zur Turnierstruktur vor dem Finale fehlen.",
+          "framingNote": "Tröstender und analysierender Blick auf die Leistung der deutschen Mannschaft."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Sind alle geschockt\": \"Unglaublich\": Norwegen wütet nach EM-Bronze-Spiel - und legt Protest ein",
+          "url": "https://www.n-tv.de/sport/handball/Unglaublich-Norwegen-wuetet-nach-EM-Bronze-Spiel-und-legt-Protest-ein-id31666183.html",
+          "publishedAt": "2026-12-20T19:40:36.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Frankreich gewinnt das Turnier",
+            "Norwegen legt nach dem Spiel um Platz 3 offiziell Protest ein"
+          ],
+          "omittedContext": "Der genaue Grund für den norwegischen Protest wird im kurzen Text nicht vollständig ausgeführt.",
+          "framingNote": "Emphatisch und auf den Eklat beim Bronzespiel fokussiert."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Handball-Europameisterschaft: Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
+          "url": "https://www.zeit.de/sport/2026-12/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich",
+          "publishedAt": "2026-12-20T19:24:34.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland verliert das Finale gegen Frankreich",
+            "Ungarn sicherte sich Bronze gegen Norwegen"
+          ],
+          "omittedContext": "Die Hintergründe des Protests von Norwegen werden hier nicht erwähnt.",
+          "framingNote": "Kompakter Überblick über den Medaillenausgang des Turniers."
+        }
+      ]
+    },
+    {
+      "id": "story_b6e28cece6b1",
+      "title": "Fußball-Bundesliga: Schalke feiert spätes Heimsieg-Ende gegen Gladbach",
+      "summary": "Der FC Schalke 04 hat im Kellerduell der Fußball-Bundesliga gegen Borussia Mönchengladbach einen späten 2:1-Sieg eingefahren und den ersten Heimsieg der Saison gefeiert. Zuvor hatten die Schalker Fans über 500 Minuten auf ein Heimtor warten müssen, ehe Hee-Chan Hwang den Bann brach und Mertcan Ayhan in der Nachspielzeit den Siegtreffer erzielte. Durch diesen Erfolg rücken die Knappen näher an die Nicht-Abstiegsplätze heran, während Gladbach weiter taumelt.",
+      "articleCount": 8,
+      "sourceCount": 7,
+      "leftPercent": 38,
+      "centerPercent": 37,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T21:08:59.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundesliga, 14. Spieltag – Sonntag: Schalke siegt gegen Gladbach, Stuttgart unterliegt Freiburg",
+          "url": "https://www.zeit.de/sport/2026-12/bundesliga-14-spieltag-freiburg-vfb-stuttgart-union-berlin-tsg-hoffenheim-schalke-04-borussia-moenchengladbach-gxe",
+          "publishedAt": "2026-12-20T21:08:59.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke siegt gegen Gladbach",
+            "Freiburg schlägt Stuttgart",
+            "Hoffenheim gewinnt deutlich gegen Union Berlin"
+          ],
+          "omittedContext": "Tore und spielentscheidende Szenen werden im Kurzzusammenhang kaum beleuchtet.",
+          "framingNote": "Sammelbericht über mehrere Bundesliga-Partien des Spieltags."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Fußball-Bundesliga - Schalke gewinnt Kellerduell gegen Mönchengladbach - Freiburg besiegt Stuttgart - Union Berlin verliert gegen Hoffenheim",
+          "url": "https://www.deutschlandfunk.de/schalke-gewinnt-kellerduell-gegen-moenchengladbach-freiburg-besiegt-stuttgart-union-berlin-verliert--102.html",
+          "publishedAt": "2026-12-20T21:02:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke 04 gewinnt mit 2:1 gegen Mönchengladbach",
+            "Das entscheidende Tor fiel mit der letzten Aktion",
+            "Union Berlin verliert gegen Hoffenheim mit 1:5, Freiburg schlägt Stuttgart 2:1"
+          ],
+          "omittedContext": "Tabelle und genaue Spielverläufe über die genannten Kernfakten hinaus fehlen.",
+          "framingNote": "Klassischer, chronikalischer Ergebnisbericht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Fußball-Bundesliga: Schalke jubelt im Abstiegskracher gegen Gladbach spät",
+          "url": "https://www.zeit.de/news/2026-12/20/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet",
+          "publishedAt": "2026-12-20T20:58:34.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke gewinnt das Abstiegskracher-Spiel spät gegen Gladbach"
+          ],
+          "omittedContext": "Kein Fließtext vorhanden, reine Kurzmeldung.",
+          "framingNote": "Minimalistischer Nachrichtenticker-Eintrag."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Fußball-Bundesliga: Schalke 04 schießt bei spätem Sieg gegen Gladbach erste Heim-Tore",
+          "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-schiesst-bei-spaetem-sieg-gegen-gladbach-erste-heim-tore-a-6d3a5706-89bb-4127-af14-f3b0a5cef3f2",
+          "publishedAt": "2026-12-20T20:51:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke wartete 569 Minuten auf das erste Saisontor in der Veltins-Arena",
+            "Hee-Chan Hwang erzielte das erste Heimtor",
+            "Mertcan Ayhan traf in der Nachspielzeit"
+          ],
+          "omittedContext": "Die restlichen Partien des Spieltags werden ausgeblendet.",
+          "framingNote": "Fokussiert sich emotional auf den gebrochenen Heimfluch der Schalker."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Schalke 04 feiert ersten Heimsieg gegen Gladbach",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-schalke-04-borussia-moenchengladbach-spielbericht-100.html",
+          "publishedAt": "2026-12-20T20:51:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke feiert den ersten Heimsieg im siebten Anlauf",
+            "Gegner war das Schlusslicht Mönchengladbach"
+          ],
+          "omittedContext": "Torschützen und genaue Spielminuten der Tore werden nicht genannt.",
+          "framingNote": "Freudiger Ton bezogen auf die sportliche Wende bei Schalke."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "2:1 gegen Gladbach: Spätes Tor bringt Schalke ersten Heimsieg",
+          "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-schalke-04-gewinnt-westduell-mertcan-ayhan-trifft-in-der-nachspielzeit-201723731.html",
+          "publishedAt": "2026-12-20T20:34:50.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke gewinnt 2:1 gegen Gladbach",
+            "Mertcan Ayhan trifft mit der letzten Aktion des Spiels"
+          ],
+          "omittedContext": "Die sportliche Krise der gesamten Saison bei beiden Vereinen wird nur angedeutet.",
+          "framingNote": "Sachlicher Spielbericht mit Fokus auf das dramatische Ende."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "FC Schalke 04 - Gladbach im Liveticker: S04 feiert 1. Heimtor",
+          "url": "https://www.focus.de/sport/fussball/fc-schalke-04-gladbach-im-liveticker-kellerduell-in-bundesliga_06de771a-9201-4a40-b441-68b81585e26a.html",
+          "publishedAt": "2026-12-20T20:30:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Borussia Mönchengladbach verliert das Westduell gegen Schalke",
+            "Schalke feiert erstes Heimtor"
+          ],
+          "omittedContext": "Der Liveticker-Charakter bietet keine tiefgreifende historische Nachbetrachtung.",
+          "framingNote": "Fokussiert auf die Enttäuschung auf Gladbacher Seite ('taumelt dem Abstieg entgegen')."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Erlösung gegen Gladbach: Schalke bricht Heimfluch und jubelt spät im Kellerduell",
+          "url": "https://www.n-tv.de/sport/fussball/Schalke-bricht-Heimfluch-und-jubelt-spaet-im-Kellerduell-id31666186.html",
+          "publishedAt": "2026-12-20T20:26:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke bricht Heimtorfluch gegen Gladbach",
+            "Später Siegtreffer im Kellerduell"
+          ],
+          "omittedContext": "Auswirkungen auf die restliche Tabelle bleiben ungenannt.",
+          "framingNote": "Dramaturgisch aufgeladene Berichterstattung über den Abstiegskampf."
+        }
+      ]
+    },
+    {
+      "id": "story_63f1cb2e71c2",
+      "title": "Alphabet legt ersten EU-Steuerbericht vor: Geringe Abgaben außerhalb Irlands",
+      "summary": "Google-Mutterkonzern Alphabet hat im Rahmen eines neuen EU-Steuerberichts offengelegt, im Jahr 2025 in der Europäischen Union außerhalb Irlands lediglich 362 Millionen Dollar an Ertragsteuern gezahlt zu haben. Obwohl der Konzern in Europa Umsätze in Höhe von rund 100 Milliarden Dollar erwirtschaftete, fließt der Großteil der Steuern nach Irland. Kritiker werfen dem Technologiegiganten deshalb eine systematische Gewinnverschiebung vor.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T21:20:24.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Business-Ticker: Google-Mutter Alphabet zahlt in Europa außerhalb Irlands kaum Steuern",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-google-mutter-alphabet-zahlt-in-europa-ausserhalb-irlands-kaum-steuern-faz-200452404.html",
+          "publishedAt": "2026-12-20T21:20:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet zahlt in Europa außerhalb Irlands kaum Steuern",
+            "Zahlen stammen aus dem ersten öffentlichen länderspezifischen EU-Steuerbericht"
+          ],
+          "omittedContext": "Genaue Summen werden in dieser Kurzmeldung nicht genannt.",
+          "framingNote": "Kurzer Business-Ticker-Eintrag ohne tiefere Einordnung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
+          "url": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-100.html",
+          "publishedAt": "2026-12-20T21:02:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet zahlte 2025 in der EU außerhalb Irlands 362 Millionen Dollar an Ertragsteuern",
+            "Bericht ist der erste seiner Art"
+          ],
+          "omittedContext": "Die Gesamtumsätze des Konzerns im selben Zeitraum werden nicht erwähnt.",
+          "framingNote": "Sachliche, neutrale Wiedergabe der offiziellen Zahlen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Alphabet: Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+          "url": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html",
+          "publishedAt": "2026-12-20T20:56:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet legt erstmals offen, wo Steuern in der EU gezahlt werden",
+            "Der Großteil fließt nach Irland, im Rest der EU sind es 362 Millionen Dollar",
+            "Kritiker sprechen von Gewinnverschiebung"
+          ],
+          "omittedContext": "Reaktionen von Alphabet auf die Vorwürfe werden nicht detailliert aufgeführt.",
+          "framingNote": "Kritischer Wirtschaftsjournalismus, der die Diskrepanz zwischen Umsatz und Steuerzahlungen betont."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Google-Mutter Alphabet zahlt kaum Steuern in Europa",
+          "url": "https://www.spiegel.de/netzwelt/google-mutter-alphabet-zahlt-kaum-steuern-in-europa-a-9f3919f6-9a7e-44d0-a42b-a8c0aafa9d4c",
+          "publishedAt": "2026-12-20T20:34:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet erwirtschaftete 2025 rund 100 Milliarden Dollar Erlös in Europa",
+            "Ertragssteuern fallen deutlich niedriger aus als bei dieser Summe erwartet"
+          ],
+          "omittedContext": "Genaue Details zur Verteilung auf die einzelnen Länder abseits von Irland fehlen.",
+          "framingNote": "Betont die auffällige Lücke zwischen den Milliarden-Erlösen und den niedrigen Steuerzahlungen."
+        }
+      ]
+    },
+    {
+      "id": "story_e248a7607ee4",
+      "title": "Gabriel Clemens scheidet nach Darts-Drama gegen Beau Greaves aus",
+      "summary": "Gabriel Clemens ist bei der Darts-WM nach einer 2:0-Satzführung überraschend ausgeschieden. Der als „German Giant“ bekannte deutsche Spieler wurde von der weltbesten Darts-Spielerin Beau Greaves im Ally Pally noch gedreht und besiegt. Greaves zeigte ein furioses Comeback, dem Clemens in der Folge nichts mehr entgegensetzen konnte.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T21:32:21.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Clemens verliert gegen Greaves: Nach Traumstart: \"German Giant\" wird von der besten Spielerin der Welt überrollt",
+          "url": "https://www.n-tv.de/sport/darts/Nach-Traumstart-German-Giant-wird-von-der-besten-Spielerin-der-Welt-ueberrollt-id31666270.html",
+          "publishedAt": "2026-12-20T21:32:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Gabriel Clemens verliert bei der Darts-WM gegen Beau Greaves",
+            "Beau Greaves gilt als beste Spielerin, die je Darts gespielt hat",
+            "Clemens verspielt eine Führung"
+          ],
+          "omittedContext": "Der exakte Verlauf der Sätze nach der Führung wird nicht detailliert geschildert.",
+          "framingNote": "Dramatisch und anerkennend gegenüber der Leistung der Gegnerin formuliert."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Dramatisches Aus gegen die beste Frau – Deutscher wird nach Führung plötzlich überrollt",
+          "url": "https://www.welt.de/sport/darts/article6b2844c88046f03a1d38f224/darts-wm-gabriel-clemens-erlebt-nach-komfortabler-fuehrung-einen-albtraum.html",
+          "publishedAt": "2026-12-20T21:30:31.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Gabriel Clemens gewinnt die ersten beiden Sätze gegen Beau Greaves",
+            "Greaves dreht die Partie im Anschluss und Clemens kann nicht mehr mithalten"
+          ],
+          "omittedContext": "Statistiken wie Average oder Doppelquoten werden nicht genannt.",
+          "framingNote": "Betont den plötzlichen Umschwung im Match und die Stärke der Kontrahentin."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Highlight im «Ally Pally»: Clemens scheitert bei der Darts-WM an Greaves",
+          "url": "https://www.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves",
+          "publishedAt": "2026-12-20T21:10:20.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gabriel Clemens scheidet bei der Darts-WM aus",
+            "Das Turnier findet im Ally Pally statt"
+          ],
+          "omittedContext": "Kein Fließtext vorhanden.",
+          "framingNote": "Kompakter Sportticker-Eintrag."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Darts-Drama! Gabriel „Gaga“ Clemens nach 2:0-Führung gegen Greaves raus",
+          "url": "https://www.focus.de/sport/gabriel-clemens-greaves-im-liveticker-kniffliges-match-fuer-gaga-bei-darts-wm_4cecae0b-dc08-41ec-b72a-66158ff5bcde.html",
+          "publishedAt": "2026-12-20T21:02:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Gabriel Clemens scheidet nach 2:0-Führung aus",
+            "Beau Greaves gelingt ein furioses Comeback"
+          ],
+          "omittedContext": "Ausführliche Analyse der WM-Chancen von Clemens fehlt.",
+          "framingNote": "Typischer Darts-Liveticker- und Nachberichts-Stil mit Fokus auf das Drama."
+        }
+      ]
+    },
+    {
+      "id": "story_cf7804e10146",
+      "title": "Brandanschlag auf Geschäft mit israelischen Produkten nahe Stuttgart",
+      "summary": "Unbekannte haben in Korntal-Münchingen bei Ludwigsburg einen Brandsatz in ein Geschäft geworfen, das Gegenstände aus Israel verkauft, wodurch ein Schaufenster zerstört wurde. Der Staatsschutz hat die Ermittlungen aufgenommen und prüft unter anderem den Verdacht eines versuchten Mordes sowie einen extremistischen Hintergrund. Verantwortliche sprechen von einer nur knapp entgangenen Katastrophe.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-20T20:08:00.000Z",
+      "articles": [
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Brandanschlag auf Israel-Laden? Staatsschutz ermittelt",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/israel-laden-stuttgart-angriff-ermittlung-100.html",
+          "publishedAt": "2026-12-20T20:08:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Laden mit israelischen Produkten bei Stuttgart wurde Ziel eines Angriffs",
+            "Ein brennender Gegenstand zerstörte das Schaufenster",
+            "Staatsschutz ermittelt wegen vermuteten gezielten Anschlags"
+          ],
+          "omittedContext": "Hinweise auf Täter oder Festnahmen werden in diesem Artikel noch nicht genannt.",
+          "framingNote": "Sachlicher Bericht des öffentlich-rechtlichen Regionalangebots."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Extremismusverdacht: Angriff auf Israelladen - «Katastrophe entgangen»",
+          "url": "https://www.zeit.de/news/2026-12/20/angriff-auf-israelladen-katastrophe-entgangen",
+          "publishedAt": "2026-12-20T19:55:55.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Angriff auf Israelladen unter Extremismusverdacht",
+            "Zitat: 'Katastrophe entgangen'"
+          ],
+          "omittedContext": "Kein eigenständiger Fließtext, dient als Kurzübersicht.",
+          "framingNote": "Minimalistisch, greift ein einzelnes dramatisches Zitat auf."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Extremismusverdacht: Angriff auf Israelladen - „Katastrophe entgangen“",
+          "url": "https://www.handelsblatt.com/politik/deutschland/extremismusverdacht-angriff-auf-israelladen-katastrophe-entgangen/100279296.html",
+          "publishedAt": "2026-12-20T19:55:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittlungen des Staatsschutzes unter anderem wegen versuchten Mordes",
+            "Tatort ist ein Geschäft in der Nähe von Stuttgart"
+          ],
+          "omittedContext": "Hintergründe zu den Hintermännern oder polizeilichen Spuren fehlen.",
+          "framingNote": "Kombiniert schockierende Details mit juristischer Einordnung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Korntal-Münchingen: Offenbar Anschlag auf Israelladen bei Ludwigsburg",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/korntal-muenchingen-brandanschlag-israelladen-shalom-al-israel-gxe",
+          "publishedAt": "2026-12-20T19:51:49.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vorfall ereignete sich in Korntal-Münchingen bei Ludwigsburg",
+            "Unbekannte warfen einen Brandsatz in den Laden"
+          ],
+          "omittedContext": "Angaben zu Verletzten oder exakten Sachschäden in Euro fehlen.",
+          "framingNote": "Lokaler Nachrichtenstil, der die Dringlichkeit und den potenziellen Tatvorwurf hervorhebt."
         }
       ]
     }
