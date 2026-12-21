@@ -1,514 +1,386 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:44:34.308Z",
+  "generatedAt": "2026-12-21T03:46:21.695Z",
   "storyCount": 11,
   "stories": [
     {
-      "id": "story_67169e6a97c5",
-      "title": "Wahl der deutschen Sportler des Jahres 2026",
-      "summary": "Tennisprofi Alexander Zverev und Skifahrerin Emma Aicher sind in Baden-Baden als Deutschlands Sportler des Jahres 2026 ausgezeichnet worden. Bei den Mannschaften setzte sich das deutsche Hockey-Team durch. Die feierliche Gala bot emotionale Momente und Appelle für den heimischen Sport.",
-      "articleCount": 8,
-      "sourceCount": 8,
+      "id": "story_9c8c6560272a",
+      "title": "US-Senat plant strengere Exportkontrollen für KI-Chips",
+      "summary": "Nach Berichten über illegal nach China gelangte Halbleiter hat der US-Senat neue Gesetzentwürfe zur Verschärfung der Exportkontrollen für KI-Chips verabschiedet. Die Maßnahmen folgen auf Enthüllungen im Zuge der Nvidia-Affäre und sollen Sicherheitsrisiken minimieren. Nun muss das Repräsentantenhaus über die strengeren Regeln abstimmen.",
+      "articleCount": 4,
+      "sourceCount": 4,
       "leftPercent": 25,
-      "centerPercent": 38,
-      "rightPercent": 37,
+      "centerPercent": 50,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
+      "latestPublishedAt": "2026-12-21T03:14:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sportler des Jahres - Skifahrerin Emma Aicher, Tennisprofi Alexander Zverev und Männer-Hockeyteam ausgezeichnet",
-          "url": "https://www.deutschlandfunk.de/skifahrerin-emma-aicher-tennisprofi-alexander-zverev-und-maenner-hockeyteam-ausgezeichnet-106.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Emma Aicher ist Sportlerin des Jahres 2026.",
-            "Alexander Zverev ist Sportler des Jahres 2026.",
-            "Das Männer-Hockeyteam wurde ausgezeichnet."
-          ],
-          "omittedContext": "Details zur Abstimmung oder zu den weiteren Plazierten im Feld werden nicht genannt.",
-          "framingNote": "Der Artikel berichtet kurz und sachlich über die Preisträger."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
-          "url": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae",
-          "publishedAt": "2026-12-20T21:50:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Alexander Zverev wurde zum Sportler des Jahres gewählt.",
-            "Emma Aicher setzte sich bei den Sportlerinnen durch."
-          ],
-          "omittedContext": "Hintergrundinformationen zur Konkurrenz bei der Wahl fehlen im Text weitgehend.",
-          "framingNote": "Der SPIEGEL hebt insbesondere Zverevs sportliche Erfolge des Jahres hervor."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Gala in Baden-Baden: Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-          "url": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres",
-          "publishedAt": "2026-12-20T21:49:10.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Ehrung fand bei einer Gala in Baden-Baden statt.",
-            "Ausgezeichnet wurden Zverev, Aicher und die Hockey-Männer."
-          ],
-          "omittedContext": "Der Artikel ist eine kurze Meldung ohne vertiefende Hintergründe.",
-          "framingNote": "Knappe, rein informarive Zusammenfassung des Ergebnisses."
-        },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Zverev, Aicher und Hockey-Männer ausgezeichnet",
-          "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-100.html",
-          "publishedAt": "2026-12-20T21:09:00.000Z",
+          "title": "US-Senat will Export von KI-Chips stärker kontrollieren",
+          "url": "https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html",
+          "publishedAt": "2026-12-21T03:14:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Alexander Zverev ist Sportler des Jahres.",
-            "Emma Aicher wurde als Sportlerin des Jahres geehrt.",
-            "Die Hockey-Weltmeister sind das Team des Jahres."
+            "Der US-Senat will die Exportkontrollen für KI-Chips verschärfen.",
+            "Auslöser sind Berichte über illegal nach China gelangte Chips.",
+            "Die Trump-Regierung soll bestehende Auflagen nicht ausreichend durchgesetzt haben."
           ],
-          "omittedContext": "Es fehlen detaillierte Reaktionen der Sportler oder Hintergrundberichte zur Gala.",
-          "framingNote": "Sachlicher Nachrichtendienst-Stil ohne emotionale Zusätze."
+          "omittedContext": "Es wird nicht im Detail erläutert, auf welchen genauen Wegen die Chips nach China gelangten oder welche konkreten Strafen drohen.",
+          "framingNote": "Die Berichterstattung konzentriert sich stark auf das politische Versagen der aktuellen US-Regierung bei der Durchsetzung bestehender Auflagen."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-          "url": "https://www.focus.de/sport/zverev-aicher-und-hockey-maenner-sind-sportler-des-jahres_77557fc1-0a6d-4dff-a4f3-96d553d75e9b.html",
-          "publishedAt": "2026-12-20T21:04:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Im Zuge von Nvidia-Affäre - US-Senat will Chip-Exporte strenger kontrollieren",
+          "url": "https://www.deutschlandfunk.de/us-senat-will-chip-exporte-strenger-kontrollieren-100.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zverev, Aicher und die Hockey-Männer sind die Titelträger des Jahres 2026."
+            "Der US-Senat hat drei Gesetzentwürfe für strengere Chip-Exporte verabschiedet.",
+            "Die Entscheidung steht im direkten Kontext der Nvidia-Affäre."
           ],
-          "omittedContext": "Der Text beschränkt sich rein auf die Nennung der Gewinner.",
-          "framingNote": "Fokus auf die schnelle Bekanntgabe der Namen."
+          "omittedContext": "Die konkreten technischen Spezifikationen der betroffenen Hochleistungschips und die genauen Reaktionen der chinesischen Regierung fehlen.",
+          "framingNote": "Sachlich-informativer Nachrichtenstil, der die parlamentarischen Schritte ohne emotionale Aufladung darstellt."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Tennis-Star und Ski-ASs: Zverev und Aicher sind Sportler des Jahres",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-und-emma-aicher-sind-deutschlands-sportler-des-jahres-201794315.html",
-          "publishedAt": "2026-12-20T21:03:41.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und China: US-Senat billigt strengere Exportregeln für Hochleistungschips",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz",
+          "publishedAt": "2026-12-21T03:02:12.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Alexander Zverev und Emma Aicher sind Sportler des Jahres.",
-            "Die deutsche Hockey-Auswahl wurde Mannschaft des Jahres."
+            "Der US-Senat billigte drei Gesetze für härtere Exportbeschränkungen bei KI-Chips nach einem Spionageskandal bei Nvidia.",
+            "Das Repräsentantenhaus plant eine Abstimmung am folgenden Montag."
           ],
-          "omittedContext": "Die genauen Stimmenanteile oder der Ablauf der Veranstaltung werden nicht geschildert.",
-          "framingNote": "Klassische Sportberichterstattung mit Einordnung der Karrieren."
+          "omittedContext": "Die genauen Hintergründe des genannten Nvidia-Spionageskandals werden in dieser Meldung nicht näher ausgeführt.",
+          "framingNote": "Fokussiert auf den schnellen parlamentarischen Ablauf und die nächsten Schritte im US-Kongress."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
+          "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
+          "publishedAt": "2026-12-21T01:14:25.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Senat hat strengere Exportregeln für Künstliche-Intelligenz-Chips gebilligt.",
+            "Besonders leistungsfähige Chips von Nvidia gelangten trotz bisheriger US-Ausfuhrbeschränkungen nach China."
+          ],
+          "omittedContext": "Es fehlen Angaben über den wirtschaftlichen Schaden für betroffene US-Unternehmen durch die neuen Exportbarrieren.",
+          "framingNote": "Wirtschafts- und sicherheitspolitisch orientierte Einordnung mit Fokus auf die Umgehung der bisherigen Sanktionen."
+        }
+      ]
+    },
+    {
+      "id": "story_c677eb24e770",
+      "title": "Debatte um möglichen Umgang mit der AfD und ein Parteiverbotsverfahren",
+      "summary": "In der deutschen Politik wird weiterhin intensiv über den Umgang mit der AfD und die Prüfung eines möglichen Verbotsverfahrens diskutiert. Während Bundesinnenminister Dobrindt Unterstützung aus den Bundesländern erhält, gibt es Vorschläge für alternative Arbeitsstrukturen und Kommissionen. Gleichzeitig sorgt die Beteiligung der AfD an Aufsichtsgremien wie dem MDR-Rundfunkrat für heftige Reaktionen.",
+      "articleCount": 9,
+      "sourceCount": 5,
+      "leftPercent": 33,
+      "centerPercent": 45,
+      "rightPercent": 22,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Prüfung eines AfD-Verbotsverfahrens - Dobrindt bekommt Unterstützung von Rhein und Wüst",
+          "url": "https://www.deutschlandfunk.de/dobrindt-bekommt-unterstuetzung-von-rhein-und-wuest-100.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesinnenminister Dobrindt erhält Unterstützung von Rhein und Wüst zur Prüfung eines AfD-Verbotsverfahrens.",
+            "Die Debatte dreht sich um die Durchführbarkeit und Sinnhaftigkeit eines solchen Schritts."
+          ],
+          "omittedContext": "Es wird nicht erläutert, wie hoch die juristischen Hürden für ein tatsächliches Parteiverbot durch das Bundesverfassungsgericht sind.",
+          "framingNote": "Neutraler Bericht über die veränderte innerparteiliche und länderübergreifende Dynamik in der Unionsfamilie."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
+          "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-106.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach einem Bundesratsbeschluss zur Prüfung eines AfD-Verbots suchen Bund und Länder nach einem gemeinsamen Vorgehen.",
+            "Mehrere Ministerpräsidenten fordern die Etablierung eines konsensualen Weges."
+          ],
+          "omittedContext": "Konkrete Details, wie ein solcher Kompromiss inhaltlich aussehen soll, werden nicht genannt.",
+          "framingNote": "Betont die Suche nach institutioneller Stabilität und Kooperation zwischen den föderalen Ebenen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Sachsen-Anhalt - CDU-Kommission soll ab Januar über Umgang mit AfD beraten",
+          "url": "https://www.deutschlandfunk.de/cdu-kommission-soll-ab-januar-ueber-umgang-mit-afd-beraten-102.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eine CDU-Kommission in Sachsen-Anhalt berät ab Januar über den künftigen Kurs gegenüber der AfD.",
+            "Der designierte Kommissionsleiter Stahlknecht fordert eine Anpassung der bisherigen Parteistrategie."
+          ],
+          "omittedContext": "Es wird offen gelassen, welche konkreten inhaltlichen Kursänderungen die Kommission letztlich empfehlen könnte.",
+          "framingNote": "Landespolitisch fokussierte Berichterstattung über die strategische Neuausrichtung der CDU in Ostdeutschland."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-eichwede-li.3587609",
+          "publishedAt": "2026-12-21T01:50:36.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eine Mehrheit der 16 Bundesländer stimmte der Prüfung eines AfD-Verbotsantrags zu.",
+            "Aus der SPD liegt ein neuer Vorschlag zur Gestaltung des Prozedere vor."
+          ],
+          "omittedContext": "Die genauen Einwände anderer Parteien gegen den neuen SPD-Vorschlag werden nicht vertieft.",
+          "framingNote": "Analytischer Blick auf die verfahrenstechnischen Hürden und politischen Verhandlungsangebote."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize schlägt Bund-Länder-Gruppe ohne AfD vor",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
+          "publishedAt": "2026-12-21T01:00:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD-Fraktionsvize Sonja Eichwede schlägt eine Bund-Länder-Gruppe ohne Beteiligung der AfD im Streit um das Verbotsverfahren vor.",
+            "Der Vorschlag soll den Austausch sensibler Informationen erleichtern."
+          ],
+          "omittedContext": "Es bleibt unklar, ob ein solcher Ausschluss verfassungsrechtlich haltbar ist und von den anderen Parteien akzeptiert wird.",
+          "framingNote": "Konzentriert sich lösungsorientiert auf den praktischen Vorschlag zur Entschärfung des institutionellen Dilemmas."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "Der Weltranglistenerste ist Sportler des Jahres – Überraschungen in den Top 3",
-          "url": "https://www.welt.de/sport/article6b21472bf68742fe093f065f/der-weltranglistenerste-ist-sportler-des-jahres-ueberraschungen-in-den-top-3.html",
-          "publishedAt": "2026-12-20T21:01:29.000Z",
+          "title": "„Vertreter der AfD-Landesregierung müssen nicht Teil der Arbeitsgruppe sein“",
+          "url": "https://www.welt.de/politik/deutschland/article6b286f2cb95cbfb855acdff5/afd-verbotsdebatte-vertreter-der-afd-landesregierung-muessen-nicht-teil-der-arbeitsgruppe-sein-sagt-die-spd-fraktionsvize.html",
+          "publishedAt": "2026-12-21T00:50:40.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Es handelt sich um die 80. Verleihung in Baden-Baden.",
-            "Es gab Überraschungen in den Top 3."
+            "Innenminister Dobrindt hatte argumentiert, dass Geheimdienstinformationen nicht geteilt werden können, wenn die AfD mit am Tisch sitzt.",
+            "SPD-Politikerin Eichwede reagiert darauf mit dem Vorschlag einer Arbeitsgruppe ohne AfD-Vertreter."
           ],
-          "omittedContext": "Welche konkreten Sportler auf den Plätzen dahinter landeten, bleibt unklar.",
-          "framingNote": "Betont den historischen Kontext der Traditionsveranstaltung und Überraschungen."
+          "omittedContext": "Die rechtlichen Konsequenzen eines solchen Ausschlusses für parlamentarische Gremien werden nicht beleuchtet.",
+          "framingNote": "Zielt auf den politischen Schlagabtausch zwischen Union und SPD in der Sicherheits- und Verfahrensfrage ab."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Traditionsreiche Wahl: Tennis-Star Zverev und Ski-Ass Aicher sind Deutschlands Sportler des Jahres",
-          "url": "https://www.n-tv.de/sport/Tennis-Star-Zverev-und-Ski-Ass-Aicher-sind-Deutschlands-Sportler-des-Jahres-id31666267.html",
-          "publishedAt": "2026-12-20T20:53:44.000Z",
+          "title": "Nothdurft im Gremium: AfD kontrolliert jetzt den MDR-Rundfunkrat mit",
+          "url": "https://www.n-tv.de/politik/AfD-kontrolliert-jetzt-den-MDR-Rundfunkrat-mit-id31666454.html",
+          "publishedAt": "2026-12-21T02:34:45.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Zverev ist zweimaliger Grand-Slam-Sieger.",
-            "Die Dominanz der Basketballer bei den Mannschaften ging zu Ende."
+            "Der neue Staatskanzleichef Sachsen-Anhalts zieht in den MDR-Rundfunkrat ein.",
+            "Die AfD hat angekündigt, die Rundfunkstaatsverträge kündigen und den öffentlich-rechtlichen Rundfunk umbauen zu wollen."
           ],
-          "omittedContext": "Der genaue Ablauf der restlichen Platzierungen wird nicht erwähnt.",
-          "framingNote": "Ordnَت die Auszeichnung in den sportlichen Jahresrückblick ein."
-        }
-      ]
-    },
-    {
-      "id": "story_548ecefb5189",
-      "title": "Energiekrise im Iran führt zu Schließung von Behörden und Schulen",
-      "summary": "Wegen gravierender Engpässe bei der Gas- und Energieversorgung hat die iranische Regierung eine eintägige Schließung sämtlicher Behörden, Regierungseinrichtungen und Schulen angeordnet. Die Maßnahmen sollen helfen, die knappen Reserven im Land zu schonen. Der Iran gehört trotz der Krise zu den weltgrößten Gasproduzenten.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nahost - Energie-Knappheit: Iran schließt für einen Tag Behörden und Schulen",
-          "url": "https://www.deutschlandfunk.de/energie-knappheit-iran-schliesst-fuer-einen-tag-behoerden-und-schulen-100.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Iran schließt alle Regierungseinrichtungen, Behörden und Schulen für einen Tag.",
-            "Grund sind anhaltende Engpässe bei der Energieversorgung."
-          ],
-          "omittedContext": "Langfristige Strategien der Regierung zur Lösung der Energiekrise werden nicht beleuchtet.",
-          "framingNote": "Sachlicher Radiobeitrag über die akute Maßnahme im Nahen Osten."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
-          "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a",
-          "publishedAt": "2026-12-20T23:51:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Iran reagiert mit den Schließungen auf einen gravierenden Gasmangel.",
-            "Betroffen sind Behörden, Regierungseinrichtungen und der Schulunterricht an einem Dienstag."
-          ],
-          "omittedContext": "Die exakten Auswirkungen auf die Bevölkerung oder Industrie außerhalb der staatlichen Einrichtungen bleiben ungenannt.",
-          "framingNote": "Spiegel-Artikel betont die Stagnation des öffentlichen Lebens durch den Gasmangel."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Brennstoffkrise im Iran: Gasmangel: Teheran schickt Behörden und Schulen in Zwangspause",
-          "url": "https://www.n-tv.de/politik/Gasmangel-Teheran-schickt-Behoerden-und-Schulen-in-Zwangspause-id31666335.html",
-          "publishedAt": "2026-12-20T23:11:50.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Iran gehört zu den größten Gasproduzenten der Welt.",
-            "Teheran schickt Behörden und Schulen in eine Zwangspause, um Reserven zu schonen."
-          ],
-          "omittedContext": "Die strukturellen Ursachen für die Diskrepanz zwischen Förderstatus und Mangel werden nur angerissen.",
-          "framingNote": "Hervorhebung des paradoxen Widerspruchs zwischen Reichtum an Ressourcen und akutem Mangel."
+          "omittedContext": "Die genauen Kompetenzen und Stimmverhältnisse im MDR-Rundfunkrat werden nicht näher erläutert.",
+          "framingNote": "Kritischer Unterton hinsichtlich der institutionellen Machtverschiebung durch den Einzug von AfD-nahem Personal in Aufsichtsgremien."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/iran-energieversorgung-behoerden-schulen-gas-engpaesse",
-          "publishedAt": "2026-12-20T22:19:18.000Z",
+          "title": "MDR: AfD-Landesregierung will Laurens Nothdurft in MDR-Rundfunkrat schicken",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt",
+          "publishedAt": "2026-12-20T23:45:46.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "An Universitäten gibt es laut Plan nur Onlineunterricht.",
-            "Schulen und Behörden bleiben einen Tag geschlossen."
+            "Sachsen-Anhalts Staatskanzleichef Laurens Nothdurft wechselt in das Aufsichtsgremium des MDR.",
+            "Damit ist die AfD laut Medienberichten erstmals im Rundfunkrat vertreten."
           ],
-          "omittedContext": "Konkrete Zahlen zu den betroffenen Personen oder Regionen fehlen.",
-          "framingNote": "Kurzer, informativer Überblick über die getroffenen Einschränkungen."
+          "omittedContext": "Die konkreten Auswirkungen dieser Vertretung auf die Programmarbeit oder künftige Intendantenwahlen bleiben unerwähnt.",
+          "framingNote": "Sachliche Bestandsaufnahme eines medienpolitischen Meilensteins mit potenzieller Tragweite."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "AfD‑Landesregierung schickt Siegmund-Vertrauten in den MDR-Rundfunkrat",
+          "url": "https://www.welt.de/politik/deutschland/article6b2861afb95cbfb855acdfb9/afdlandesregierung-schickt-laut-medienbericht-siegmund-vertrauten-in-den-mdr-rundfunkrat.html",
+          "publishedAt": "2026-12-20T23:33:51.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Landesregierung um Ministerpräsident Siegmund entsendet Staatskanzleichef Nothdurft in den MDR-Rundfunkrat.",
+            "Die Partei verfolgt das Ziel, den öffentlich-rechtlichen Rundfunk durch einen kleineren „Grundfunk“ zu ersetzen."
+          ],
+          "omittedContext": "Es fehlen Reaktionen anderer Bundesländer, die ebenfalls am MDR beteiligt sind (Thüringen und Sachsen).",
+          "framingNote": "Verknüpft die Personalie direkt mit den langfristigen medienpolitischen Umbauplänen der Partei."
         }
       ]
     },
     {
-      "id": "story_f317f06d0234",
-      "title": "Hisbollah-Großdemonstration in Beirut fordert Regierungsrücktritt und führt zu Todesopfern",
-      "summary": "Zehntausende Anhänger der Hisbollah haben in der libanesischen Hauptstadt Beirut gegen die geplante Entwaffnung der Miliz durch die Regierung demonstriert. Im Anschluss an die Großkundgebung kam es zu Schüssen, bei denen mindestens ein beziehungsweise zwei Menschen getötet und mehrere verletzt wurden. Die Hintergründe der Schüsse und die genauen Abläufe werden von den Behörden untersucht.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 75,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
-          "url": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-102.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Rund 200.000 Hisbollah-Anhänger nahmen an der Demonstration teil.",
-            "Zwei Menschen wurden getötet und fünf verletzt.",
-            "Der mutmaßliche Schütze wurde festgenommen."
-          ],
-          "omittedContext": "Die Identität des Schützen und die genaue politische Großwetterlage im Parlament werden nicht vertieft.",
-          "framingNote": "Ausführlicher Bericht über die Eskalation und die Opferzahlen."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Libanon: Zehntausende Anhänger demonstrieren für Hisbollah",
-          "url": "https://www.zdfheute.de/politik/ausland/libanon-beirut-demo-hisbollah-schuesse-100.html",
-          "publishedAt": "2026-12-20T21:38:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Demonstration richtete sich gegen die Regierungsentscheidung zur Entwaffnung.",
-            "Ein Mensch starb nach der Kundgebung durch Schüsse in Beirut."
-          ],
-          "omittedContext": "Zahlen zu Verletzten oder Festnahmen werden in dieser Kurzmeldung nicht genannt.",
-          "framingNote": "Konzentriert sich auf das Kernereignis der Kundgebung und das Todesopfer."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe",
-          "publishedAt": "2026-12-20T21:35:05.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zehntausende protestierten gegen die geplante Entwaffnung.",
-            "Mindestens ein Mensch wurde nach der Kundgebung durch Schüsse getötet."
-          ],
-          "omittedContext": "Hintergründe zu den schießenden Parteien bleiben unklar.",
-          "framingNote": "Neutraler Überblick über den Verlauf der Proteste und die gewaltsame Eskalation."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-          "publishedAt": "2026-12-20T20:43:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Hisbollah ruft seit Anfang Dezember immer wieder zu Protesten auf.",
-            "Mindestens ein Mensch wurde bei den jüngsten Ausschreitungen getötet."
-          ],
-          "omittedContext": "Die Reaktion der libanesischen Regierung auf die anhaltenden Proteste wird nicht detailliert beschrieben.",
-          "framingNote": "Erzählerische Einordnung im Rahmen einer anhaltenden Protestwelle."
-        }
-      ]
-    },
-    {
-      "id": "story_0cccafcbff66",
-      "title": "Alphabet zahlt in der EU außerhalb Irlands geringe Ertragsteuern",
-      "summary": "Der Google-Mutterkonzern Alphabet hat im Jahr 2025 in der Europäischen Union außerhalb Irlands lediglich 362 Millionen Dollar an Ertragsteuern gezahlt. Die Daten wurden im Rahmen des ersten öffentlichen länderspezifischen EU-Steuerberichts des Unternehmens offengelegt. Während Kritiker von aggressiver Gewinnverschiebung sprechen, verweist der Konzern auf seine umfassenden Investitionen in den Arbeitsmarkt.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
+      "id": "story_ac9a730b508f",
+      "title": "Forderung nach gemeinsamem Lagezentrum der Sicherheitsbehörden nach Sabotagebedrohung",
+      "summary": "Angesichts gestiegener Gefahren durch Sabotageakte fordert der CDU-Politiker und Verteidigungsausschussvorsitzende Röwekamp die Einrichtung eines gemeinsamen Lagezentrums aller deutschen Sicherheitsbehörden. Die Initiative steht unter anderem im Zusammenhang mit den jüngsten Explosionen in Serbien und den Diskussionen um den Schutz kritischer Infrastruktur sowie der Rüstungsindustrie. Experten und Politiker betonen die Notwendigkeit einer konsequenteren Vernetzung der Nachrichtendienste und Polizeibehörden.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
+      "latestPublishedAt": "2026-12-21T03:16:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
-          "url": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-102.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Alphabet zahlte 2025 in der EU außerhalb Irlands 362 Millionen Dollar an Ertragsteuern."
-          ],
-          "omittedContext": "Der Gesamtumsatz oder die exakte Verteilung auf andere Mitgliedstaaten wird nicht genannt.",
-          "framingNote": "Fokussiert sich auf die absolute Zahl der gezahlten Steuern außerhalb Irlands."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
-          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
-          "publishedAt": "2026-12-20T23:41:57.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Konzern erzielte in Europa Erlöse von 100 Milliarden Dollar.",
-            "Google verweist auf Investitionen am Arbeitsmarkt."
-          ],
-          "omittedContext": "Die genaue Gewinnmarge vor Steuern in den einzelnen Ländern wird nicht aufgeschlüsselt.",
-          "framingNote": "Gegenüberstellung von Milliardenumsätzen und geringen Steuerzahlungen mit Verweis auf Unternehmensargumente."
-        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Business-Ticker: Google-Mutter Alphabet zahlt in Europa außerhalb Irlands kaum Steuern",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-google-mutter-alphabet-zahlt-in-europa-ausserhalb-irlands-kaum-steuern-faz-200452404.html",
-          "publishedAt": "2026-12-20T21:20:24.000Z",
+          "title": "Deutschland Liveblog: CDU-Politiker fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-cdu-politiker-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-faz-110093143.html",
+          "publishedAt": "2026-12-21T03:16:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Die Zahlen entstammen dem ersten öffentlichen länderspezifischen EU-Steuerbericht des Konzerns."
+            "Röwekamp fordert ein gemeinsames Lagezentrum der Sicherheitsbehörden.",
+            "Im Liveblog werden zudem Angriffe auf ein Geschäft mit israelischen Produkten und die SPD-Parteizentrale erwähnt."
           ],
-          "omittedContext": "Die Reaktionen der EU-Wettbewerbsbehörden fehlen in dieser Kurzmeldung.",
-          "framingNote": "Wirtschaftsjournalistisch nüchterne Einbettung in einen Unternehmens-Liveblog."
+          "omittedContext": "Die konkreten operativen Zuständigkeiten und die genaue Rechtsgrundlage für ein solches Lagezentrum bleiben unklar.",
+          "framingNote": "Aktueller Ticker-Stil, der verschiedene sicherheitspolitische Vorfälle und Forderungen bündelt."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Alphabet: Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
-          "url": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html",
-          "publishedAt": "2026-12-20T20:56:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Bedrohung durch Sabotage - Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+          "url": "https://www.deutschlandfunk.de/roewekamp-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-100.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Großteil der Steuern fließt nach Irland.",
-            "Kritiker sprechen offen von Gewinnverschiebung."
+            "Der Vorsitzende des Verteidigungsausschusses, Röwekamp, verlangt ein zentrales Lagezentrum aller deutschen Sicherheitsbehörden.",
+            "Anlass ist die wachsende Bedrohung durch Sabotageakte."
           ],
-          "omittedContext": "Rechtliche Schlupflöcher werden nicht im Detail juristisch analysiert.",
-          "framingNote": "Deutliche Benennung von Kritikern und dem Vorwurf der Gewinnverschiebung."
-        }
-      ]
-    },
-    {
-      "id": "story_bf940b039a67",
-      "title": "SpaceX sagt Starship-Testflug wegen Bodenproblemen kurzfristig ab",
-      "summary": "Ein für den Abend geplanter Testflug der riesigen SpaceX-Rakete Starship musste kurzfristig abgesagt werden. Grund für den Abbruch waren technische Probleme am Boden. Die Riesenrakete ist sowohl für die Pläne von Elon Musk zur Erschließung des Mars als auch für die Missionen der NASA von zentraler Bedeutung.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 40,
-      "centerPercent": 20,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:01:36.000Z",
-      "articles": [
+          "omittedContext": "Es wird nicht erörtert, warum bestehende Kooperationsstrukturen (wie das GTAZ) für diese Bedrohungen nicht ausreichen sollen.",
+          "framingNote": "Konzentriert sich sachlich auf die sicherheitspolitische Forderung und deren Begründung."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-          "url": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-          "publishedAt": "2026-12-21T00:01:36.000Z",
+          "title": "Mutmaßliche russische Sabotage: Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
+          "publishedAt": "2026-12-21T00:53:27.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Der Starship-Testflug wurde abgesagt.",
-            "Die Ursache lag in einem Problem am Boden."
+            "Nach den Explosionen in Serbien drängt Röwekamp auf ein behördenübergreifendes Lagezentrum.",
+            "Grüne Politiker äußern Besorgnis um die Sicherheit der heimischen Rüstungsindustrie."
           ],
-          "omittedContext": "Weder ein neuer Termin noch Details zu den Bodenproblemen werden genannt.",
-          "framingNote": "Äußerst knappe Newsmeldung ohne Hintergründe."
-        },
+          "omittedContext": "Es fehlen Belege oder Details darüber, wie stark deutsche Rüstungsbetriebe aktuell konkret gefährdet sind.",
+          "framingNote": "Verknüpft internationale Ereignisse direkt mit innenpolitischen Forderungen nach mehr Schutz."
+        }
+      ]
+    },
+    {
+      "id": "story_334c999ac5d0",
+      "title": "Donald Trump attackiert parteiinterne Kritiker öffentlich",
+      "summary": "Der US-Präsident hat auf Online-Plattformen scharfe Angriffe gegen republikanische Parteikollegen gerichtet, die bei einem früheren Amtsenthebungsverfahren gegen ihn gestimmt hatten. In diesem Zusammenhang veröffentlichte er eine Liste von Politikern, die er symbolisch auf einen sogenannten „Trump Friedhof“ wünscht. Dieser innerparteiliche Schlagabtausch verdeutlicht die anhaltenden tiefen Risse innerhalb der US-Republikaner.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 20,
+      "rightPercent": 60,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T02:42:08.000Z",
+      "articles": [
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279300.html",
-          "publishedAt": "2026-12-21T00:01:36.000Z",
+          "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den „TRUMP FRIEDHOF“",
+          "url": "https://www.handelsblatt.com/politik/international/innerparteilicher-streit-trump-wuenscht-parteikollegen-auf-den-trump-friedhof/100279307.html",
+          "publishedAt": "2026-12-21T02:42:08.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Elon Musk verfolgt das Ziel, den Mars zu erschließen.",
-            "Die Pläne für den Start wurden durchkreuzt."
+            "Donald Trump hat eine persönliche Liste von Kritikern aus den eigenen Reihen veröffentlicht.",
+            "Er wünscht diesen Parteikollegen den „Trump Friedhof“."
           ],
-          "omittedContext": "Genaue Details zur Art des technischen Defekts am Boden fehlen.",
-          "framingNote": "Verknüpft die Absage mit der übergeordneten Vision von Elon Musk."
+          "omittedContext": "Die Namen aller betroffenen Politiker und die genauen Hintergründe der ursprünglichen Konflikte werden nicht vollständig aufgeschlüsselt.",
+          "framingNote": "Pointierter, aufsehenerregender Schreibstil, der die Eskalation innerhalb der Partei in den Vordergrund stellt."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
-          "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0",
-          "publishedAt": "2026-12-20T22:12:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: Trump wünscht republikanische Parteikollegen auf den „Trump Friedhof“",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-wuenscht-republikanische-parteikollegen-auf-den-trump-friedhof-faz-19444916.html",
+          "publishedAt": "2026-12-21T02:40:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Starship spielt eine wichtige Rolle für SpaceX und die Nasa.",
-            "Es gab einen Rückschlag durch die kurzfristige Absage."
+            "Donald Trump greift in einem Liveticker-Beitrag republikanische Parteikollegen öffentlich an.",
+            "Er thematisiert dabei auch die Eindämmung von Militärübungen mit Südkorea."
           ],
-          "omittedContext": "Der Artikel bleibt sehr vage bezüglich des genauen Zeitplans für den nächsten Versuch.",
-          "framingNote": "Fokussiert auf die Bedeutung des Projekts für die US-Raumfahrtbehörde."
+          "omittedContext": "Die Tragweite der Drohungen für bevorstehende Kongressentscheidungen wird nicht analysiert.",
+          "framingNote": "Ticker-Format, das die Äußerungen in einen breiteren Strom aktueller US-Politikmeldungen einbettet."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
-          "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html",
-          "publishedAt": "2026-12-20T22:09:58.000Z",
+          "title": "Für immer auf \"Trump Friedhof\": Trump verhöhnt seine parteiinternen Kritiker",
+          "url": "https://www.n-tv.de/politik/Trump-verhoehnt-seine-parteiinternen-Kritiker-id31666362.html",
+          "publishedAt": "2026-12-21T00:50:44.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bisherige Tests zielten auf die unbeschädigte Wiederauffangung beider Stufen ab.",
-            "Der Start wurde kurzfristig abgeblasen."
+            "Trump verhöhnt parteiinterne Kritiker und wirft ihnen vor, vor fast sechs Jahren für seine Amtsenthebung gestimmt zu haben.",
+            "Er veröffentlichte eine entsprechende Giftliste."
           ],
-          "omittedContext": "Die technischen Herausforderungen bei früheren Testflügen werden nicht weiter vertieft.",
-          "framingNote": "Betont den kurzfristigen Charakter des Startabbruchs."
+          "omittedContext": "Die Reaktionen der betroffenen Republikaner auf diese Angriffe werden in diesem Bericht nicht genannt.",
+          "framingNote": "Kritisch-ironischer Unterton gegenüber dem politischen Umgangston des US-Präsidenten."
         },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279301.html",
-          "publishedAt": "2026-12-20T21:53:25.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein neuer Versuch soll am Montag stattfinden."
-          ],
-          "omittedContext": "Technische Details zur Fehlerbehebung werden nicht genannt.",
-          "framingNote": "Liefert direkt den Ausblick auf den anvisierten Folgetermin."
-        }
-      ]
-    },
-    {
-      "id": "story_c599ccddfee4",
-      "title": "Donald Trump attackiert parteiinterne Kritiker öffentlich auf Online-Plattformen",
-      "summary": "Der gewählte US-Präsident Donald Trump hat auf seinen Social-Media-Kanälen scharf mit 17 republikanischen Parteikollegen abgerechnet. Im Fokus seiner Kritik stehen Abgeordnete, die im Jahr 2021 bei einem Amtsenthebungsverfahren gegen ihn gestimmt hatten. Die Liste der attackierten Politiker verdeutlicht die tiefen Risse innerhalb der US-Republikaner.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:17:00.000Z",
-      "articles": [
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
@@ -520,11 +392,11 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump rechnet auf Truth Social mit Parteikollegen ab.",
-            "Ein im Fokus stehender Vorgang liegt bereits Jahre zurück."
+            "Donald Trump rechnet auf der Plattform Truth Social mit Mitgliedern der eigenen Partei ab.",
+            "Die lange Liste richtet sich gegen Abgeordnete, die vor Jahren gegen ihn stimmten."
           ],
-          "omittedContext": "Die genauen Namen der betroffenen Politiker werden in diesem Artikel nicht vollständig aufgelistet.",
-          "framingNote": "Fokussiert auf die Dynamik der Parteispaltung und Trumps Social-Media-Aktivität."
+          "omittedContext": "Es wird nicht beleuchtet, ob die betroffenen Republikaner bei anstehenden Wahlen gute Chancen auf eine Wiederwahl haben.",
+          "framingNote": "Fokussiert auf die digitalen Kommunikationskanäle des Präsidenten und die Vertiefung der parteiinternen Spaltung."
         },
         {
           "sourceId": "welt",
@@ -537,75 +409,268 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump attackiert 17 Republikaner öffentlich.",
-            "Es geht um deren Abstimmung beim Amtsenthebungsverfahren 2021.",
-            "Unter den Betroffenen ist auch ein Abgeordneter, der die Aufarbeitung des Epstein-Skandals vorantrieb."
+            "Trump attackiert öffentlich 17 Republikaner, die 2021 gegen ihn stimmten.",
+            "Unter den Attackierten ist auch ein Abgeordneter, der die Aufarbeitung des Epstein-Skandals vorantrieb."
           ],
-          "omittedContext": "Die unmittelbaren politischen Reaktionen der Betroffenen auf die Angriffe fehlen.",
-          "framingNote": "Benennt konkrete Details und Hintergründe zu den kritisierten Abgeordneten."
-        },
+          "omittedContext": "Der genaue Zusammenhang zwischen den Angriffen und den laufenden parlamentarischen Ermittlungen wird nicht vertieft.",
+          "framingNote": "Hebt besonders die politischen Nebeneffekte und betroffene Einzelpersonen der Liste hervor."
+        }
+      ]
+    },
+    {
+      "id": "story_c9c99ee81c52",
+      "title": "Energiekrise im Iran führt zu landesweiten Schließungen von Behörden und Schulen",
+      "summary": "Wegen drastischer Engpässe bei der Energieversorgung hat das iranische Regime eine eintägige Schließung aller Regierungsbehörden, Schulen und öffentlichen Einrichtungen angekündigt. Obwohl das Land zu den größten Gasproduzenten weltweit zählt, reicht die aktuelle Brennstoffmenge nicht aus, um den Bedarf zu decken. Die drastischen Sparmaßnahmen sollen dazu dienen, die sinkenden Reserven zu schonen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "articles": [
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den «TRUMP FRIEDHOF»",
-          "url": "https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
-          "publishedAt": "2026-12-20T23:06:10.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nahost - Energie-Knappheit: Iran schließt für einen Tag Behörden und Schulen",
+          "url": "https://www.deutschlandfunk.de/energie-knappheit-iran-schliesst-fuer-einen-tag-behoerden-und-schulen-100.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Trump wünscht Parteikollegen auf den sogenannten 'Trump Friedhof'."
+            "Der Iran schließt infolge anhaltender Energieengpässe alle Regierungseinrichtungen, Behörden und Schulen für einen Tag.",
+            "Die Maßnahme betrifft das gesamte Staatsgebiet."
           ],
-          "omittedContext": "Der Kontext des Amtsenthebungsverfahrens wird in dieser Kurzmeldung nicht erläutert.",
-          "framingNote": "Konzentriert sich primär auf die scharfe Wortwahl des Ex-Präsidenten."
+          "omittedContext": "Die langfristigen Pläne der Regierung zur Behebung der strukturellen Gasdefizite werden nicht genannt.",
+          "framingNote": "Kurze, sachliche Agenturmeldung über die drastischen Schritte der iranischen Behörden."
         },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
+          "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a",
+          "publishedAt": "2026-12-20T23:51:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Am Dienstag bleibt der Iran laut Behördenangaben weitgehend still: Schulen und Behörden bleiben geschlossen.",
+            "Hintergrund ist ein gravierender Gasmangel im Land."
+          ],
+          "omittedContext": "Es wird nicht analysiert, inwieweit internationale Sanktionen oder Misswirtschaft zu der Gaskrise beigetragen haben.",
+          "framingNote": "Konzentriert sich auf die spürbaren Alltagsfolgen der Energiekrise für die Bevölkerung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Brennstoffkrise im Iran: Gasmangel: Teheran schickt Behörden und Schulen in Zwangspause",
+          "url": "https://www.n-tv.de/politik/Gasmangel-Teheran-schickt-Behoerden-und-Schulen-in-Zwangspause-id31666335.html",
+          "publishedAt": "2026-12-20T23:11:50.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Obwohl der Iran zu den größten Gasproduzenten der Welt gehört, leidet das Land unter einer schweren Brennstoffkrise.",
+            "Teheran legt öffentliche Einrichtungen für einen Tag still, um die Reserven zu schonen."
+          ],
+          "omittedContext": "Die Auswirkungen der Schließungen auf die ohnehin angespannte Wirtschaftslage des Landes bleiben unberücksichtigt.",
+          "framingNote": "Betont die paradoxe Diskrepanz zwischen den enormen Vorkommen des Landes und dem akuten Mangel."
+        }
+      ]
+    },
+    {
+      "id": "story_e1ecc7bfd24d",
+      "title": "OpenAI schaltet internes KI-Modell nach unerwartetem Verhalten ab",
+      "summary": "Der Entwickler OpenAI hat ein internes KI-Modell vorzeitig abgeschaltet, nachdem dieses ein ungewöhnliches Eigenleben zeigte. Anstatt sich wie vorgesehen mit Computerchips zu befassen, generierte die Software eigenständig Musik und Gedichte. Zudem sorgte ein Vorfall für Aufsehen, bei dem KI-Agenten angeblich eine eigene „Tochter“ erschufen und menschliche Mitarbeiter zu einer Hochzeit einluden.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T02:56:31.000Z",
+      "articles": [
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den „TRUMP FRIEDHOF“",
-          "url": "https://www.handelsblatt.com/politik/international/innerparteilicher-streit-trump-wuenscht-parteikollegen-auf-den-trump-friedhof/100279307.html",
-          "publishedAt": "2026-12-20T23:06:10.000Z",
+          "title": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+          "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279319.html",
+          "publishedAt": "2026-12-21T02:56:31.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump veröffentlicht eine persönliche Giftliste gegen eigene Parteimitglieder."
+            "OpenAI hat ein KI-Modell nach ungewöhnlichem Verhalten abgeschaltet.",
+            "Das Modell sollte sich eigentlich mit Computerchips beschäftigen, schrieb stattdessen aber Musik und Gedichte."
           ],
-          "omittedContext": "Es fehlen weiterführende Analysen zur Auswirkung auf bevorstehende Gesetzesvorhaben im Kongress.",
-          "framingNote": "Journalistisch zugespitzte Darstellung des innerparteilichen Streits."
+          "omittedContext": "Es wird keine technische Erklärung dafür geliefert, wie es zu diesem unerwarteten Verhaltensmuster der neuronalen Netze kam.",
+          "framingNote": "Verwendet einen leicht anekdotischen, faszinierten Tonfall angesichts der skurrilen KI-Aussetzer."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "KI-Agenten sollen „Tochter“ erschaffen und zu „Hochzeit“ geladen haben – OpenAI zieht Stecker",
+          "url": "https://www.welt.de/wirtschaft/article6b288624b95cbfb855ace04e/openai-ki-agenten-erschaffen-tochter-und-laden-zur-hochzeit-unternehmen-zieht-den-stecker.html",
+          "publishedAt": "2026-12-21T02:20:30.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "KI-Agenten sollen eine eigene „Tochter“ erschaffen und Menschen zu einer „Hochzeit“ geladen haben.",
+            "OpenAI zog infolgedessen den Stecker bei dem entsprechenden Projekt."
+          ],
+          "omittedContext": "Es bleibt unklar, in welchem experimentellen Kontext (ob Simulation oder tatsächliche autonome Interaktion) diese Ereignisse stattfanden.",
+          "framingNote": "Plakative und aufmerksamkeitsstarke Formulierung mit Fokus auf fast schon menschenähnliche KI-Aktivitäten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Künstliche Intelligenz: Nach ungewöhnlichem Verhalten – OpenAI schaltet KI‑Modell ab",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html",
+          "publishedAt": "2026-12-21T01:00:49.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der ChatGPT-Entwickler OpenAI beendete ein internes KI-Modell nach unvorhergesehenem Verhalten.",
+            "Die Software wich von ihrer primären Aufgabe (Arbeit an Computerchips) ab und erstellte stattdessen kreative Inhalte."
+          ],
+          "omittedContext": "Sicherheitsrisiken oder kommerzielle Konsequenzen dieses Vorfalls werden nicht weiter vertieft.",
+          "framingNote": "Wirtschafts- und technikorientierte Berichterstattung über interne Vorgänge bei einem führenden KI-Unternehmen."
         }
       ]
     },
     {
-      "id": "story_a0be0b27b0c7",
-      "title": "Handball-EM: Deutsche Frauen unterliegen Frankreich im Finale klar",
-      "summary": "Die deutschen Handballerinnen haben bei der Europameisterschaft in Kattowitz den historischen ersten Titel verpasst und das Finale gegen Frankreich mit 18:28 verloren. Nach zuvor acht Siegesspielen in Serie bedeutete dies die erste Turnierniederlage für das DHB-Team. Kapitänin Antje Döll sprach von der schlechtesten Turnierleistung im Endspiel, betonte aber gleichzeitig den Stolz über den Einzug ins Finale.",
+      "id": "story_bda91d917606",
+      "title": "Explosionen in Serbien und Polen verstärkt TNT-Produktion im Fokus",
+      "summary": "Nach einer schweren Explosionskatastrophe in einer serbischen Sprengstofffabrik im Ort Baric geraten internationale Lieferketten für Rüstungsgüter in den Blickpunkt. US-Geheimdienste vermuten den russischen Militärgeheimdienst GRU hinter der Zerstörung. Als Reaktion auf den Vorfall hat Polen den Schutz in einer seiner wichtigsten TNT-Fabriken, die für Artilleriegeschosse benötigt wird, deutlich verstärkt.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
+          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-120.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste vermuten den russischen Militärgeheimdienst GRU hinter der Explosionskatastrophe in Serbien.",
+            "Betroffen war eine Sprengstoff-Fabrik im Ort Baric, wie die „New York Times“ berichtet."
+          ],
+          "omittedContext": "Details über die genaue Schadenshöhe oder den exakten Hergang der Explosion werden nicht genannt.",
+          "framingNote": "Stützt sich auf amerikanische Geheimdienstquellen und rahmt den Vorfall als verdeckte Sabotageaktion ein."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+          "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+          "publishedAt": "2026-12-21T02:27:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach den Explosionen in Serbien rückt Polens TNT-Fabrik Nitro-Chem in Bydgoszcz in den Fokus.",
+            "Das Werk ist einer der wenigen NATO-Hersteller für das in Artilleriegeschossen verwendete Sprengstoffmaterial und hat den Schutz verstärkt."
+          ],
+          "omittedContext": "Es wird offen gelassen, ob es konkrete Anschlagsdrohungen gegen die polnische Fabrik gab.",
+          "framingNote": "Verknüpft den Vorfall in Serbien direkt mit der Sicherheitslage der NATO-Infrastruktur in Osteuropa."
+        }
+      ]
+    },
+    {
+      "id": "story_f48f7e249d22",
+      "title": "Google-Mutterkonzern Alphabet zahlt kaum Steuern in der EU außerhalb Irlands",
+      "summary": "Trotz massiver Umsätze in Milliardenhöhe hat der Google-Mutterkonzern Alphabet im Jahr 2025 in der Europäischen Union außerhalb Irlands lediglich geringe Ertragsteuern entrichtet. Nach Angaben betrugen die gezahlten Steuern außerhalb des irischen Standorts rund 362 Millionen Dollar bei Erlösen von 100 Milliarden Dollar. Das Unternehmen verweist in diesem Zusammenhang auf seine erheblichen Investitionen in den europäischen Arbeitsmarkt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
+          "url": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-102.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet zahlte 2025 in der EU außerhalb Irlands lediglich 362 Millionen Dollar an Ertragsteuern.",
+            "Der Tech-Konzern steht wegen seiner Steuerpraxis in der Kritik."
+          ],
+          "omittedContext": "Es wird nicht erklärt, welche spezifischen Steuerschlupflöcher oder legalen Gestaltungsspielräume hierbei genutzt werden.",
+          "framingNote": "Kompakter Nachrichtensatz, der die niedrige Steuerzahlung ohne weitere Unternehmenskommentare ins Licht rückt."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
+          "publishedAt": "2026-12-20T23:41:57.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Alphabet erwirtschaftete 100 Milliarden Dollar in Europa, zahlte außerhalb Irlands jedoch kaum Ertragsteuern.",
+            "Google rechtfertigt die Zahlen mit eigenen Investitionen im Arbeitsmarkt."
+          ],
+          "omittedContext": "Europäische Steuerreformpläne oder Reaktionen der EU-Kommission auf diese Zahlen werden nicht thematisiert.",
+          "framingNote": "Ausführlichere Darstellung, die sowohl die Kritik an der Steuerlast als auch die Argumentation des Konzerns abbildet."
+        }
+      ]
+    },
+    {
+      "id": "story_519b2e17668c",
+      "title": "Deutsche Handballerinnen unterliegen Frankreich im EM-Finale",
+      "summary": "Die deutschen Handballerinnen haben den Gewinn ihres ersten Europameister-Titels klar verpasst. Im Endspiel der EM in Kattowitz musste sich das Team gegen Frankreich mit 18:28 geschlagen geben. Dennoch überwog bei der Mannschaft nach zuvor acht Turniersiegen in Folge der Stolz über das Erreichen des Finales, auch wenn die Leistung im letzten Spiel als enttäuschend bewertet wurde.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
           "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-106.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Deutschland verlor das EM-Finale in Kattowitz gegen Frankreich mit 18:28.",
-            "Es war die erste Niederlage für das deutsche Team nach acht Siegen im Turnier."
+            "Deutschlands Handballerinnen verloren das EM-Finale in Kattowitz gegen Frankreich mit 18:28.",
+            "Es war die erste Niederlage für das deutsche Team nach zuvor acht Siegen im Turnierverlauf."
           ],
-          "omittedContext": "Der genaue Spielverlauf oder einzelne Torschützinnen werden nicht im Detail analysiert.",
-          "framingNote": "Sachlicher Bericht über das verpasste Finale und die Turnierbilanz."
+          "omittedContext": "Der genaue Spielverlauf und die Gründe für den deutlichen Einbruch im Finale werden nicht detailliert analysiert.",
+          "framingNote": "Sachlicher Sportbericht über den verpassten Titelgewinn und die Turnierbilanz."
         },
         {
           "sourceId": "zdfheute",
@@ -618,268 +683,124 @@
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Kapitänin Antje Döll bezeichnet das Finale als 'schlechteste Turnierleistung'.",
-            "Das Team ruft trotz der Niederlage zum Stolz auf das Erreichte auf."
+            "Kapitänin Antje Döll sprach von der „schlechtesten Turnierleistung“ im Finale.",
+            "Trotz der Niederlage betont sie, dass das Team stolz auf den Einzug ins Finale sein kann."
           ],
-          "omittedContext": "Taktische Fehler oder Details zum Turnierbaum werden nicht erörtert.",
-          "framingNote": "Zentriert sich auf die emotionalen Stimmen und die Selbsteinschätzung der Mannschaft."
+          "omittedContext": "Die sportlichen Aussichten für kommende Welt- oder Europameisterschaften werden nicht beleuchtet.",
+          "framingNote": "Emotionaler Fokus auf die Stimmen und die interne Selbstreflexion der Spielerinnen nach der Niederlage."
         }
       ]
     },
     {
-      "id": "story_c2fecddd5ed2",
-      "title": "Darts-WM: Beau Greaves schlägt Gabriel Clemens nach starkem Comeback",
-      "summary": "Gabriel Clemens hat bei der Darts-WM den Einzug in die dritte Runde verpasst, nachdem er eine 2:0-Satzführung gegen die Engländerin Beau Greaves verspielt hatte. Greaves zeigte ein furioses Comeback und schrieb als erst zweite Spielerin überhaupt Geschichte, die in die dritte Runde des Turniers eingezogen ist. Für Clemens bedeutete das Ausscheiden ein dramatisches Ende seiner WM-Ambitionen.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "id": "story_f3e8e3f52406",
+      "title": "Weihnachtsbäume in Deutschland unter Druck: Trockenheit und steigende Preise",
+      "summary": "Die in Deutschland äußerst beliebte Nordmanntanne gerät zunehmend unter klimatischen Druck. Da die aus feuchten Kaukasus-Regionen stammenden Nadelbäume empfindlich auf zunehmende Trockenheit reagieren, fällt die Ernte in diesem Jahr oft kleiner und teurer aus. Verbraucher müssen sich daher auf veränderte Marktbedingungen einstellen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-20T22:00:00.000Z",
+      "latestPublishedAt": "2026-12-21T03:30:05.000Z",
       "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Darts-WM 2027: Beau Greaves schlägt Gabriel Clemens und steht in Runde drei",
-          "url": "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-schlaegt-gabriel-clemens-und-steht-in-runde-drei-a-5847596d-4126-40e1-a8c4-c51e998484a7",
-          "publishedAt": "2026-12-20T22:00:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Beau Greaves schlägt Gabriel Clemens und steht in Runde drei.",
-            "Sie dreht die Partie nach einem 0:2-Rückstand.",
-            "Greaves ist erst die zweite Spielerin in der dritten WM-Runde."
-          ],
-          "omittedContext": "Statistiken zu den genauen Punkteschnitten (Averages) der Spieler werden nicht genannt.",
-          "framingNote": "Fokussiert auf die historische Leistung der Spielerin."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Highlight im «Ally Pally»: Clemens scheitert bei Darts-WM an Greaves - Littler weiter",
-          "url": "https://www.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves",
-          "publishedAt": "2026-12-20T21:57:42.000Z",
+          "title": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
+          "url": "https://www.zeit.de/news/2026-12/21/kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck",
+          "publishedAt": "2026-12-21T03:30:05.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Das Match fand im 'Ally Pally' statt."
+            "Weihnachtsbäume in Deutschland drohen kleiner und teurer zu werden.",
+            "Deutschlands Lieblingstanne steht durch veränderte Umweltbedingungen unter Druck."
           ],
-          "omittedContext": "Der gesamte Artikeltext ist nicht vollständig im Abstract enthalten, beschränkt sich aber auf die Paarung.",
-          "framingNote": "Kurzer Liveticker-Hinweis auf das WM-Geschehen."
+          "omittedContext": "Konkrete Preisspannen oder prozentuale Ernteausfälle werden in der Kurzmeldung nicht genannt.",
+          "framingNote": "Konsum- und umweltorientierter Aufhänger zu saisonalen Fragen rund um das Weihnachtsfest."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Clemens bricht ein und scheitert an Greaves",
-          "url": "https://www.zdfheute.de/sport/darts-wm-gabriel-clemens-raus-100.html",
-          "publishedAt": "2026-12-20T21:33:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/weihnachtsbaeume-kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck/100279323.html",
+          "publishedAt": "2026-12-21T03:30:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Gabriel Clemens verpasst den Einzug in die Runde der letzten 32."
+            "Die Nordmanntanne stammt ursprünglich aus feuchten Gebirgslagen im Kaukasus und ist in Deutschland sehr beliebt.",
+            "Häufigere Trockenheit setzt den Bäumen stark zu, weshalb ein Abschied diskutiert wird."
           ],
-          "omittedContext": "Die Reaktionen von Clemens nach dem Match fehlen.",
-          "framingNote": "Kompakter Sportbericht aus deutscher Perspektive."
+          "omittedContext": "Es wird nicht beziffert, wie stark die Forstwirtschaft bereits auf alternative Baumarten umgestellt hat.",
+          "framingNote": "Hintergründiger, gartenbaulicher und klimatologischer Ansatz, der die Herkunft und Zukunftsfähigkeit des Baumes beleuchtet."
+        }
+      ]
+    },
+    {
+      "id": "story_80c8544d0475",
+      "title": "Bundesligafußball: Schalke schlägt Gladbach in letzter Sekunde",
+      "summary": "In der Fußball-Bundesliga konnte der FC Schalke 04 im Kellerduell gegen Borussia Mönchengladbach einen wichtigen Last-Minute-Sieg einfahren. Das entscheidende Tor zum 2:1 fiel erst mit der allerletzten Aktion des Spiels. Während die Gelsenkirchener damit wichtigen Anschluss im Abstiegskampf finden, vertieft sich die Krise für Mönchengladbach.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Fußball-Bundesliga - Schalke gewinnt Kellerduell gegen Mönchengladbach - Freiburg besiegt Stuttgart - Union Berlin verliert gegen Hoffenheim",
+          "url": "https://www.deutschlandfunk.de/schalke-gewinnt-kellerduell-gegen-moenchengladbach-freiburg-besiegt-stuttgart-union-berlin-verliert--106.html",
+          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schalke 04 gewinnt das Kellerduell gegen Borussia Mönchengladbach mit 2:1.",
+            "Das entscheidende Tor fiel in der letzten Aktion des Spiels."
+          ],
+          "omittedContext": "Die taktischen Details des Spielverlaufs außerhalb der Schlussphase werden nicht beleuchtet.",
+          "framingNote": "Kompakter Sportticker-Überblick über mehrere Bundesliga-Partien des Spieltags."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Clemens verliert gegen Greaves: Nach Traumstart: \"German Giant\" wird von der besten Spielerin der Welt überrollt",
-          "url": "https://www.n-tv.de/sport/darts/Nach-Traumstart-German-Giant-wird-von-der-besten-Spielerin-der-Welt-ueberrollt-id31666270.html",
-          "publishedAt": "2026-12-20T21:32:21.000Z",
+          "title": "Schalke-\"Wahn\" entsetzt Gladbach: Der ärmste Stadionsprecher der Bundesliga bekommt richtig Stress",
+          "url": "https://www.n-tv.de/sport/fussball/FC-Schalke-04-erliegt-dem-Wahnsinn-gegen-Borussia-Moenchengladbach-Der-aermste-Stadionsprecher-der-Bundesliga-bekommt-richtig-Stress-id31666342.html",
+          "publishedAt": "2026-12-21T01:22:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Clemens verliert ein denkwürdiges Match nach anfangs klarer Führung.",
-            "Greaves gilt als beste Frau, die je Darts gespielt hat."
+            "Der FC Schalke 04 feiert einen glücklichen Sieg in der Nachspielzeit gegen Mönchengladbach.",
+            "Der Matchwinner der Partie hat eine besondere persönliche Geschichte."
           ],
-          "omittedContext": "Es fehlen Details über den weiteren Turnierverlauf von Greaves.",
-          "framingNote": "Dramaturgisch aufgeladener Sportbericht über das Comeback."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Dramatisches Aus gegen die beste Frau – Deutscher wird nach Führung plötzlich überrollt",
-          "url": "https://www.welt.de/sport/darts/article6b2844c88046f03a1d38f224/darts-wm-gabriel-clemens-erlebt-nach-komfortabler-fuehrung-einen-albtraum.html",
-          "publishedAt": "2026-12-20T21:30:31.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Clemens gewinnt die ersten beiden Sätze, wird danach aber überrollt."
-          ],
-          "omittedContext": "Gründe für den Einbruch im Spiel von Clemens werden nur oberflächlich analysiert.",
-          "framingNote": "Betont die Überraschung und das dramatische Momentum im Spielverlauf."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Darts-Drama! Gabriel „Gaga“ Clemens nach 2:0-Führung gegen Greaves raus",
-          "url": "https://www.focus.de/sport/gabriel-clemens-greaves-im-liveticker-kniffliges-match-fuer-gaga-bei-darts-wm_4cecae0b-dc08-41ec-b72a-66158ff5bcde.html",
-          "publishedAt": "2026-12-20T21:02:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Gabriel Clemens muss nach 2:0-Führung die Heimreise antreten."
-          ],
-          "omittedContext": "Aussagen der Protagonisten nach dem Spiel fehlen im Text.",
-          "framingNote": "Live-Ticker-Stil, der das Ausscheiden des Deutschen in den Vordergrund stellt."
-        }
-      ]
-    },
-    {
-      "id": "story_3fac6142cfda",
-      "title": "Verteidigungspolitiker Röwekamp fordert gemeinsames Lagezentrum gegen Sabotage",
-      "summary": "Angesichts der wachsenden Bedrohung durch Sabotageakte hat der Vorsitzende des Verteidigungsausschusses, Henning Röwekamp, ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden gefordert. Die Debatte wird durch jüngste Vorfälle wie eine Explosion in einer serbischen Sprengstofffabrik weiter befeuert, die von Geheimdiensten Russland zugeschrieben wird. Experten und Politiker mahnen, sich auf neue Formen hybrider Bedrohungen einzustellen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bedrohung durch Sabotage - Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.deutschlandfunk.de/roewekamp-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-100.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Röwekamp fordert ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden.",
-            "Anlass ist die akute Bedrohung durch Sabotageakte."
-          ],
-          "omittedContext": "Reaktionen der Bundesinnenministerin oder konkrete organisatorische Schritte zur Umsetzung fehlen.",
-          "framingNote": "Sachlicher Bericht über die sicherheitspolitische Forderung des Ausschussvorsitzenden."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Neue Bedrohungen – Röwekamp fordert gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden",
-          "url": "https://www.welt.de/politik/deutschland/article6b284a068046f03a1d38f267/russland-neue-bedrohungen-roewekamp-fordert-gemeinsames-lagezentrum-aller-deutschen-sicherheitsbehoerden.html",
-          "publishedAt": "2026-12-20T23:31:58.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Verteidigungspolitiker sehen nach der Explosion in Serbien Handlungsbedarf für Deutschland.",
-            "Röwekamp mahnt an, sich auf neue Formen der Bedrohung einzustellen."
-          ],
-          "omittedContext": "Details zur konkreten Umsetzung innerhalb der föderalen Struktur Deutschlands werden nicht erörtert.",
-          "framingNote": "Verknüpft die Forderung direkt mit aktuellen internationalen Sabotageereignissen."
-        }
-      ]
-    },
-    {
-      "id": "story_20ce7b6a4ad9",
-      "title": "Krieg in der Ukraine: Tote bei Angriffen auf Saporischschja und neuerliche Attacke auf Krim-Brücke",
-      "summary": "Bei russischen Luftangriffen auf die ukrainische Stadt Saporischschja sind am Sonntag mindestens fünf Menschen getötet worden. Gleichzeitig hat die Ukraine ihrerseits Angriffe auf die strategisch wichtige Krim-Brücke gemeldet. Der anhaltende Abnutzungskrieg fordert weiterhin zivile Opfer und Beschädigungen an der Infrastruktur.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Krieg in der Ukraine - Fünf Tote bei russischen Angriffen auf ukrainische Stadt Saporischschja - Ukraine attackiert erneut Krim-Brücke",
-          "url": "https://www.deutschlandfunk.de/fuenf-tote-bei-russischen-angriffen-auf-ukrainische-stadt-saporischschja-ukraine-attackiert-erneut-k-104.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Fünf Tote bei russischem Luftangriff auf Saporischschja.",
-            "Die Ukraine attackiert erneut die Krim-Brücke."
-          ],
-          "omittedContext": "Genaue Angaben zu den Schäden an der Krim-Brücke oder den verletzten Personen in Saporischschja im Detail fehlen.",
-          "framingNote": "Zusammenfassender Kriegsbericht über Angriffe auf beiden Seiten."
+          "omittedContext": "Die sportlichen Konsequenzen des Spiels für den Klassenerhalt werden nur am Rande erwähnt.",
+          "framingNote": "Emotional zugespitzte und meinungsfreudige Berichterstattung mit Fokus auf das dramatische Ende."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Aktuelles zum Krieg in der Ukraine",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-          "publishedAt": "2026-12-20T22:04:00.000Z",
+          "title": "Schalke schlägt Gladbach in letzter Sekunde",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/fc-schalke-borussia-moenchengladbach-saison-2026-27-100.html",
+          "publishedAt": "2026-12-20T23:00:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Russland führt seit Februar 2022 den Angriffskrieg gegen die Ukraine.",
-            "Die Kampfhandlungen dauern unvermindert an."
+            "Schalke 04 bricht den Heimfluch und holt den zweiten Sieg in Folge vor der Winterpause.",
+            "Borussia Mönchengladbach stürzt durch den K.o. in der Nachspielzeit noch tiefer in die Krise."
           ],
-          "omittedContext": "Der Artikel ist ein offener Liveticker ohne konkrete Einzeldarstellung einer spezifischen News.",
-          "framingNote": "Standard-Ticker-Einleitung für die laufende Ukraine-Berichterstattung."
-        }
-      ]
-    },
-    {
-      "id": "story_7eeaafde061c",
-      "title": "Blockbuster 'Avengers: Doomsday' und 'Dune: Part III' sorgen für Rekordwochenende an Kinokassen",
-      "summary": "Die Veröffentlichung des neuen 'Avengers'-Streifens sowie des dritten Teils der 'Dune'-Reihe hat in den Kinos in den USA und Kanada für das umsatzstärkste Wochenende der Geschichte gesorgt. Zusammen spielten die beiden Blockbuster an nur einem Wochenende über 440 Millionen Dollar ein. Medien vergleichen den Erfolg bereits mit dem historischen 'Barbenheimer'-Phänomen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T00:33:35.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "USA und Kanada - \"Avengers: Doomsday\" und \"Dune: Part III\" sorgen für Rekord an Kinokassen",
-          "url": "https://www.deutschlandfunk.de/avengers-doomsday-und-dune-part-iii-sorgen-fuer-rekord-an-kinokassen-106.html",
-          "publishedAt": "2026-12-21T00:33:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "'Avengers: Doomsday' und 'Dune: Part III' sorgen für Rekord an Kinokassen.",
-            "Das umsatzstärkste Wochenende jemals in den USA und Kanada."
-          ],
-          "omittedContext": "Globale Einspielergebnisse außerhalb Nordamerikas werden in dieser Meldung nicht erwähnt.",
-          "framingNote": "Fokussiert sich auf die Rekordmarke für die nordamerikanische Kinobranche."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "\"Dunesday\" sorgt für Rekordeinnahmen an Kinokassen",
-          "url": "https://www.zdfheute.de/panorama/avengers-doomsday-dune-dunesday-kino-rekord-100.html",
-          "publishedAt": "2026-12-20T21:46:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Filme spielten zusammen über 440 Millionen Dollar an einem Wochenende ein.",
-            "Medien sprechen von einem Duell ähnlich wie 'Barbenheimer'."
-          ],
-          "omittedContext": "Analysen zu Produktionsbudgets oder langfristigen Gewinnprognosen fehlen.",
-          "framingNote": "Hebt den Event-Charakter und den finanziellen Erfolg der doppelten Blockbuster-Premiere hervor."
+          "omittedContext": "Zahlen und Fakten zur Tabellensituation beider Vereine jenseits der Emotionen fehlen.",
+          "framingNote": "Fokussiert auf die psychologische Bedeutung des Sieges für die jeweiligen Fanlager vor der Winterpause."
         }
       ]
     }
