@@ -1,348 +1,282 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T07:00:16.418Z",
+  "generatedAt": "2026-12-21T09:48:46.490Z",
   "storyCount": 4,
   "stories": [
     {
-      "id": "story_34f18d366500",
-      "title": "Debatte über ein mögliches AfD-Verbotsverfahren",
-      "summary": "Nach dem Beschluss des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens gibt es innerhalb der Union und zwischen den Bundesländern unterschiedliche Auffassungen über das weitere Vorgehen. Während einige Ministerpräsidenten einen gemeinsamen Weg suchen, lehnt Bundesinnenminister Dobrindt das Vorhaben ab, erhält dabei jedoch Unterstützung von Hessens Regierungschef Rhein. Parallel dazu sorgt die Entsendung des ehemaligen HDJ-Mitglieds Laurens Nothdurft durch die AfD-Landesregierung in Sachsen-Anhalt in den MDR-Rundfunkrat für politische Kontroversen.",
-      "articleCount": 7,
-      "sourceCount": 6,
-      "leftPercent": 14,
-      "centerPercent": 14,
-      "rightPercent": 72,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Prüfung eines AfD-Verbotsverfahrens - Mehrere Länder drängen auf Kompromiss, Unterstützung für Dobrindt aus der Union",
-          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html",
-          "publishedAt": "2026-12-21T06:52:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat beschloss Prüfung eines AfD-Verbotsverfahrens",
-            "Bundesinnenminister Dobrindt erhält Unterstützung aus den Ländern",
-            "Mehrere Ministerpräsidenten fordern gemeinsamen Weg"
-          ],
-          "omittedContext": "Die konkreten rechtlichen Hürden für ein Parteiverbot nach dem Grundgesetz werden nicht erläutert.",
-          "framingNote": "Sachlich-berichtend, fokussiert auf den politischen Prozess zwischen Bund und Ländern."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize legt neuen Vorschlag vor",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02",
-          "publishedAt": "2026-12-21T06:43:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD-Fraktionsvize Eichwede legt neuen Vorschlag vor",
-            "Zwei Wege zur AfD-Verbotsprüfung werden diskutiert"
-          ],
-          "omittedContext": "Die Details des neuen Vorschlags von Eichwede bleiben vage.",
-          "framingNote": "Fokussiert auf parlamentarische Strategien und parteiinterne Vorschläge."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: AfD-Regierung entsendet Laurens Nothdurft in den Rundfunkrat",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-regierung-entsendet-laurens-nothdurft-in-den-rundfunkrat-faz-110093143.html",
-          "publishedAt": "2026-12-21T06:37:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "AfD-Regierung entsendet Laurens Nothdurft in den Rundfunkrat",
-            "Nothdurft war Mitglied der verbotenen HDJ"
-          ],
-          "omittedContext": "Die rechtlichen Befugnisse der Landesregierung bei der Entsendung in den Rundfunkrat werden nicht weiter ausgeführt.",
-          "framingNote": "Liveblog-Stil, kombiniert verschiedene aktuelle Meldungen zur AfD-Regierung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Bundespolitik +++: AfD-Landesregierung entsendet Nothdurft in MDR-Rundfunkrat",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afd-entsendet-nothdurft-in-mdr-rundfunkrat/100137034.html",
-          "publishedAt": "2026-12-21T06:33:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "AfD-Landesregierung entsendet Nothdurft in MDR-Rundfunkrat",
-            "Wüst wirbt für Kompromiss bei Verbotsprüfung"
-          ],
-          "omittedContext": "Der Kontext der MDR-Rundfunkrat-Struktur fehlt.",
-          "framingNote": "Kurz-News-Stil, aggregiert mehrere politische Meldungen."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Streit um AfD-Verbot – Hessens Ministerpräsident Rhein schlägt sich auf Dobrindts Seite",
-          "url": "https://www.welt.de/politik/deutschland/article6b286f2cb95cbfb855acdff5/streit-um-afd-verbot-hessens-ministerpraesident-rhein-schlaegt-sich-auf-dobrindts-seite.html",
-          "publishedAt": "2026-12-21T06:19:00.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Hessens Ministerpräsident Rhein unterstützt Dobrindt",
-            "Zwölf Länder fordern Arbeitsgruppe zum AfD-Verbot"
-          ],
-          "omittedContext": "Die Gründe für die Ablehnung durch Dobrindt werden nur oberflächlich benannt.",
-          "framingNote": "Politisch-analytisch, betont die Spaltung innerhalb der Union."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-          "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-01/100279152.html",
-          "publishedAt": "2026-12-21T06:08:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Dobrindt bremst bei AfD-Verbotsprüfung",
-            "Sachsen-Anhalt lockert Extremismusprüfungen"
-          ],
-          "omittedContext": "Die Art der gelockerten Extremismusprüfungen wird nicht spezifiziert.",
-          "framingNote": "Kritisch gegenüber der AfD-Regierung in Sachsen-Anhalt."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "AfD entsendet Ex-Neonazi Nothdurft in MDR-Rundfunkrat",
-          "url": "https://www.focus.de/politik/deutschland/afd-entsendet-ex-neonazi-nothdurft-in-mdr-rundfunkrat_c2aecd74-c58b-4766-b3c6-f9a34cbff3d9.html",
-          "publishedAt": "2026-12-21T06:09:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Laurens Nothdurft in MDR-Rundfunkrat entsandt",
-            "Nothdurft ist ehemaliges Mitglied einer verbotenen rechtsextremen Organisation"
-          ],
-          "omittedContext": "Die Reaktionen des MDR auf die Entsendung fehlen.",
-          "framingNote": "Faktenorientiert, hebt die rechtsextreme Vergangenheit des Politikers hervor."
-        }
-      ]
-    },
-    {
-      "id": "story_cf4e52fb4ebc",
-      "title": "Tod des US-Sängers Frankie Valli",
-      "summary": "Der US-amerikanische Sänger Frankie Valli, bekannt als Leadsänger der Band „The Four Seasons“, ist im Alter von 92 Jahren verstorben. Er prägte mit seiner unverwechselbaren Stimme Hits wie „Big Girls Don't Cry“ und „December '63 (Oh What a Night)“. Medien weltweit würdigen sein musikalisches Erbe.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "\"Can't Take My Eyes Off You\" - US-Sänger Frankie Valli gestorben",
-          "url": "https://www.deutschlandfunk.de/us-saenger-frankie-valli-gestorben-104.html",
-          "publishedAt": "2026-12-21T06:52:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankie Valli ist gestorben"
-          ],
-          "omittedContext": "Keine Angaben zum Alter oder zur Karriere.",
-          "framingNote": "Kurze Trauermeldung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Frankie Valli: Sänger der »Four Seasons« ist tot",
-          "url": "https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7",
-          "publishedAt": "2026-12-21T06:14:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankie Valli ist tot",
-            "Bekannt durch Hits wie 'Big Girls Don't Cry'"
-          ],
-          "omittedContext": "Das Alter wird nicht genannt.",
-          "framingNote": "Würdigend, fokussiert auf die musikalische Bedeutung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "MELDUNGEN KULTUR - «Four Seasons»-Sänger Frankie Valli mit 92 Jahren gestorben",
-          "url": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027",
-          "publishedAt": "2026-12-21T06:09:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankie Valli mit 92 Jahren gestorben"
-          ],
-          "omittedContext": "Keine weiteren Details zur Person.",
-          "framingNote": "Kurze Meldung im Feuilleton-Kontext."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Sänger der „Four Seasons“: Frankie Valli mit 92 gestorben",
-          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/saenger-der-four-seasons-frankie-valli-mit-92-gestorben-accg-201794732.html",
-          "publishedAt": "2026-12-21T06:09:15.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankie Valli mit 92 Jahren gestorben"
-          ],
-          "omittedContext": "Keine Angaben zu Todesursache oder Ort.",
-          "framingNote": "Sachlich-informativ."
-        }
-      ]
-    },
-    {
-      "id": "story_9cb3a4725bab",
-      "title": "Debatte über die Gasversorgung und Energiepreise",
-      "summary": "Die Bundesnetzagentur schätzt die Gasversorgung für den Winter als ausreichend ein, warnt jedoch vor hohen Preisen aufgrund der Blockade der Straße von Hormus. Während die Politik über Entlastungen diskutiert, fordern Branchenvertreter und Opposition ein entschlosseneres Handeln der Regierung. Die hohen Energiekosten belasten weiterhin Haushalte und Unternehmen.",
-      "articleCount": 4,
+      "id": "story_0d03c52ed0d5",
+      "title": "Vereitelter Sabotageakt in Polen",
+      "summary": "Der polnische Geheimdienst hat zwei bis vier Verdächtige festgenommen, die im Auftrag Russlands einen Anschlag in Polen geplant haben sollen. Laut Berichten zielte das Vorhaben auf ein Lagerhaus nahe Danzig ab. Die Ereignisse werden im Kontext der anhaltenden Spannungen durch den russischen Krieg in Europa eingeordnet.",
+      "articleCount": 3,
       "sourceCount": 3,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
+      "latestPublishedAt": "2026-12-21T09:44:05.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Gut 45 Prozent - Bundesnetzagentur-Präsident Müller hält Füllstand deutscher Gas-Speicher für ausreichend",
-          "url": "https://www.deutschlandfunk.de/bundesnetzagentur-praesident-mueller-haelt-fuellstand-deutscher-gas-speicher-fuer-ausreichend-100.html",
-          "publishedAt": "2026-12-21T06:52:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gas-Speicher zu 45 Prozent gefüllt",
-            "Bundesnetzagentur hält Versorgung für ausreichend",
-            "Hohe Preise durch Blockade der Straße von Hormus"
-          ],
-          "omittedContext": "Die Auswirkungen der Blockade auf die globale Lieferkette werden nicht detailliert.",
-          "framingNote": "Informierend, zitiert den Präsidenten der Bundesnetzagentur."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Teures Heizen: Netzagentur wegen Gasversorgung «nicht in Sorge»",
-          "url": "https://www.zeit.de/news/2026-12/21/netzagentur-wegen-gasversorgung-nicht-in-sorge",
-          "publishedAt": "2026-12-21T06:33:08.000Z",
+          "title": "Russlands Krieg in Europa: Polen nimmt mutmaßliche russische Agenten fest",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/polen-geheimdienst-russland-agenten-festnahme-gxe",
+          "publishedAt": "2026-12-21T09:44:05.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Netzagentur nicht in Sorge wegen Gasversorgung"
+            "Polnischer Geheimdienst hat zwei Verdächtige festgenommen",
+            "Verdächtige sollen im Auftrag Russlands einen Anschlag geplant haben"
           ],
-          "omittedContext": "Keine Details zu Preisen oder Speicherständen.",
-          "framingNote": "Kurze Schlagzeile."
+          "omittedContext": "Die genaue Art des geplanten Anschlags oder der Ort wird nicht spezifiziert.",
+          "framingNote": "Fokussiert auf die sicherheitspolitische Bedrohung durch Russland."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Teures Heizen: Netzagentur wegen Gasversorgung „nicht in Sorge“",
-          "url": "https://www.handelsblatt.com/politik/deutschland/teures-heizen-netzagentur-wegen-gasversorgung-nicht-in-sorge/100279345.html",
-          "publishedAt": "2026-12-21T06:33:08.000Z",
+          "title": "Sabotage: Polnischer Geheimdienst vereitelt mutmaßlich russischen Anschlag",
+          "url": "https://www.handelsblatt.com/politik/international/sabotage-polnischer-geheimdienst-vereitelt-mutmasslich-russischen-anschlag/100279385.html",
+          "publishedAt": "2026-12-21T09:43:32.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Netzagentur nicht in Sorge wegen Gasversorgung",
-            "Gas weltweit verfügbar, aber teuer"
+            "Russischer Militärgeheimdienst GRU soll hinter dem Plan stecken",
+            "Geplanter Brandanschlag auf Lagerhaus nahe Danzig",
+            "Vier Verdächtige wurden festgenommen"
           ],
-          "omittedContext": "Die Rolle der Politik bei der Preisgestaltung bleibt unklar.",
-          "framingNote": "Wirtschaftsorientiert, fokussiert auf die Belastung für Haushalte."
+          "omittedContext": "Keine Informationen über die Beweislage oder die Identität der Festgenommenen.",
+          "framingNote": "Sachliche Berichterstattung über den konkreten Vorfall."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Versorgungssicherheit: Union fordert Finanzminister Klingbeil zum Handeln auf: Könnte Uniper Gas-Krise verhindern?",
-          "url": "https://www.handelsblatt.com/politik/deutschland/energie-cdu-fordert-klingbeil-zum-handeln-gegen-gas-krise-auf/100278508.html",
-          "publishedAt": "2026-12-21T06:11:00.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Polen fasst zwei mutmaßliche russische Agenten",
+          "url": "https://www.focus.de/politik/ausland/polen-fasst-zwei-mutmassliche-russische-agenten_f5e8b844-673f-46a2-bcf1-1ddc0260458d.html",
+          "publishedAt": "2026-12-21T09:00:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Union fordert Finanzminister Klingbeil zum Handeln auf",
-            "Wirtschaftsministerin Reiche in der Kritik"
+            "Polnischer Geheimdienst nahm zwei mutmaßliche Agenten fest",
+            "Geplanter Brandanschlag in Danzig"
           ],
-          "omittedContext": "Die konkreten Forderungen an Klingbeil werden nicht präzisiert.",
-          "framingNote": "Politisch-kritisch, fokussiert auf Regierungsverantwortung."
+          "omittedContext": "Keine Details zur Herkunft oder zum Hintergrund der Agenten.",
+          "framingNote": "Kurze, nachrichtliche Zusammenfassung."
         }
       ]
     },
     {
-      "id": "story_d2e3bd2a81fa",
-      "title": "Kritik an der deutschen Netzinfrastruktur",
-      "summary": "Die Chefin des Bundesverbands WindEnergie, Bärbel Heidebroek, hat die deutsche Netzinfrastruktur scharf kritisiert und als „die dümmsten Netze“ bezeichnet. Sie wirft Wirtschaftsministerin Reiche vor, den Ausbau der Stromnetze nicht ausreichend voranzutreiben. Die Branche fordert eine schnellere Modernisierung, um die Energiewende zu ermöglichen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
+      "id": "story_7a460ea699e1",
+      "title": "Telekom plant KI-Rechenzentrum in Schweinfurt",
+      "summary": "Die Deutsche Telekom plant den Bau eines großen KI-Rechenzentrums, einer sogenannten „KI-Gigafactory“, in Schweinfurt. Das Projekt soll auf dem Gelände einer ehemaligen US-Kaserne entstehen und 2027 in eine erste Ausbaustufe gehen. Details zu den Kosten und der eingesetzten Technik sind bisher noch offen.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 0,
       "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T06:50:00.000Z",
+      "rightPercent": 100,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-21T09:32:22.000Z",
       "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b",
-          "publishedAt": "2026-12-21T06:50:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Bärbel Heidebroek kritisiert deutsche Netze",
-            "Ausbau der Stromnetze hält nicht Schritt"
-          ],
-          "omittedContext": "Die technischen Details der Netzproblematik fehlen.",
-          "framingNote": "Kritisch, fokussiert auf die Frustration der Branche."
-        },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "„Ganz Europa lacht über Deutschland, weil wir wirklich die dümmsten Netze haben“",
-          "url": "https://www.welt.de/wirtschaft/article6b28c2828046f03a1d38f560/windkraft-ganz-europa-lacht-ueber-deutschland-weil-wir-wirklich-die-duemmsten-netze-haben.html",
-          "publishedAt": "2026-12-21T06:33:35.000Z",
+          "title": "Telekom will KI-„Gigafactory“ in Bayern bauen – erste Ausbaustufe soll schon 2027 in Betrieb gehen",
+          "url": "https://www.welt.de/wirtschaft/article6b28eda68046f03a1d38f8bd/bayern-telekom-will-ki-gigafactory-in-schweinfurt-bauen.html",
+          "publishedAt": "2026-12-21T09:32:22.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Bärbel Heidebroek erhebt Vorwürfe gegen Wirtschaftsministerin Reiche",
-            "Stromnetze könnten mehr Energie transportieren"
+            "Telekom plant KI-Rechenzentrum in Schweinfurt",
+            "Standort ist eine frühere US-Kaserne",
+            "Erste Ausbaustufe für 2027 geplant"
           ],
-          "omittedContext": "Die Reaktion des Wirtschaftsministeriums wird nicht erwähnt.",
-          "framingNote": "Provokant, zitiert die scharfe Kritik der Verbandschefin."
+          "omittedContext": "Keine Angaben zum Investitionsvolumen.",
+          "framingNote": "Wirtschaftsorientierte Berichterstattung über technologische Infrastruktur."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
+          "url": "https://www.handelsblatt.com/technik/ki/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279378.html",
+          "publishedAt": "2026-12-21T09:20:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Telekom verkündet Vorhaben für KI-Rechenzentrum",
+            "Bedarf an Hochleistungs-Rechenzentren steigt"
+          ],
+          "omittedContext": "Der spezifische Standort Schweinfurt wird in diesem Artikel nicht genannt.",
+          "framingNote": "Fokussiert auf den allgemeinen Bedarf an KI-Infrastruktur."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Telekom will KI-„Gigafactory“ in Ex-US-Kaserne bauen",
+          "url": "https://www.focus.de/finanzen/telekom-will-ki-gigafactory-in-ex-us-kaserne-bauen_2a6edf96-2787-4eb2-938e-31b0ddb63993.html",
+          "publishedAt": "2026-12-21T09:08:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Telekom plant KI-Gigafactory in Schweinfurt",
+            "Standort ist ehemalige US-Kaserne"
+          ],
+          "omittedContext": "Keine Informationen zum Zeitplan.",
+          "framingNote": "Kurze Meldung mit Fokus auf den Standort."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
+          "url": "https://www.handelsblatt.com/technik/it-internet/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279379.html",
+          "publishedAt": "2026-12-21T09:06:06.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Telekom plant KI-Rechenzentrum in Bayern"
+          ],
+          "omittedContext": "Keine Details zum genauen Ort oder Zeitplan.",
+          "framingNote": "Wirtschaftsnachricht."
+        }
+      ]
+    },
+    {
+      "id": "story_0893a68eb112",
+      "title": "Debatte über AfD-Verbotsverfahren",
+      "summary": "Nach dem Beschluss des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens wird über das weitere Vorgehen gerungen. Während einige Länder auf einen Kompromiss drängen, gibt es parteiübergreifende Diskussionen über die Sinnhaftigkeit und Durchführung. Bundesinnenminister Dobrindt erhält dabei Unterstützung aus den Ländern.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T09:30:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Ulrich Reitz: Der Bundesrat schiebt das AfD-Verbot auf die lange Bank",
+          "url": "https://www.focus.de/politik/deutschland/ulrich-reitz-der-bundesrat-schiebt-das-afd-verbot-auf-die-lange-bank_b12a34b9-d6a8-44e8-bdc7-e2065089413e.html",
+          "publishedAt": "2026-12-21T09:30:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Länder-Mehrheit setzt Arbeitsgruppe ein",
+            "CDU ist in der Frage gespalten"
+          ],
+          "omittedContext": "Keine Details zum Zeitplan der Arbeitsgruppe.",
+          "framingNote": "Kommentierend und kritisch gegenüber der politischen Verzögerung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "SPD-Fraktionsvize schlägt Arbeitsgruppe ohne AfD vor",
+          "url": "https://www.focus.de/politik/deutschland/spd-fraktionsvize-schlaegt-arbeitsgruppe-ohne-afd-vor_fd033895-6689-4c40-bdd0-90a2ada4f37d.html",
+          "publishedAt": "2026-12-21T09:27:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Sonja Eichwede schlägt Kompromiss für Arbeitsgruppe vor"
+          ],
+          "omittedContext": "Keine Erläuterung, wie der Kompromiss genau aussieht.",
+          "framingNote": "Sachliche politische Berichterstattung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Prüfung eines AfD-Verbotsverfahrens - Mehrere Länder drängen auf Kompromiss, Unterstützung für Dobrindt aus der Union",
+          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html",
+          "publishedAt": "2026-12-21T08:52:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat beschloss Prüfung eines Verbotsverfahrens",
+            "Dobrindt erhält Unterstützung aus den Ländern"
+          ],
+          "omittedContext": "Keine Details zu den Inhalten der Arbeitsgruppe.",
+          "framingNote": "Neutrale politische Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_cfe62d8d2b8f",
+      "title": "Handball-EM der Frauen: Finale und Nachwirkungen",
+      "summary": "Die deutsche Frauen-Handballnationalmannschaft unterlag im EM-Finale gegen Frankreich mit 18:28. Trotz der Niederlage stießen die TV-Quoten auf großes Interesse, wobei 5,5 Millionen Zuschauer das Spiel verfolgten. Die sportliche Bilanz und die wirtschaftliche Situation der Spielerinnen werden in der Nachbetrachtung thematisiert.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
+      "centerPercent": 33,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-21T09:42:00.000Z",
+      "articles": [
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Handball-EM der Frauen: Im Finale ging gar nichts",
+          "url": "https://taz.de/Handball-EM-der-Frauen/!6240144/",
+          "publishedAt": "2026-12-21T09:42:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland verliert Finale gegen Frankreich mit 18:28",
+            "Schwacher Auftritt der deutschen Mannschaft"
+          ],
+          "omittedContext": "Keine Informationen zu den TV-Quoten.",
+          "framingNote": "Sportkritisch."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Handball-EM - TV-Quote: 5,5 Millionen sehen Finale zwischen Frankreich und Deutschland",
+          "url": "https://www.spiegel.de/sport/handball/handball-em-tv-quote-5-5-millionen-sehen-finale-zwischen-frankreich-und-deutschland-a-1413d87f-7884-45da-be66-0e67abb20f6c",
+          "publishedAt": "2026-12-21T09:36:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "5,5 Millionen Zuschauer sahen das Finale",
+            "Deutschland verlor gegen Frankreich"
+          ],
+          "omittedContext": "Keine Analyse des sportlichen Spielverlaufs.",
+          "framingNote": "Medien- und quotenorientiert."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Trister Alltag wartet auf die Silber-Heldinnen",
+          "url": "https://www.zdfheute.de/sport/handball-em-frauen-deutschland-dhb-bilanz-ausblick-100.html",
+          "publishedAt": "2026-12-21T09:06:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutsche Handballerinnen gewannen Silber",
+            "Nur wenige Spielerinnen können vom Sport leben"
+          ],
+          "omittedContext": "Keine Details zum Finalspiel selbst.",
+          "framingNote": "Sozialkritisch mit Fokus auf die Sportlerinnen."
         }
       ]
     }
