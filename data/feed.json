@@ -1,282 +1,487 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T09:48:46.490Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-21T12:44:49.265Z",
+  "storyCount": 8,
   "stories": [
     {
-      "id": "story_0d03c52ed0d5",
-      "title": "Vereitelter Sabotageakt in Polen",
-      "summary": "Der polnische Geheimdienst hat zwei bis vier Verdächtige festgenommen, die im Auftrag Russlands einen Anschlag in Polen geplant haben sollen. Laut Berichten zielte das Vorhaben auf ein Lagerhaus nahe Danzig ab. Die Ereignisse werden im Kontext der anhaltenden Spannungen durch den russischen Krieg in Europa eingeordnet.",
+      "id": "story_168af2112646",
+      "title": "Debatte um ein mögliches AfD-Verbotsverfahren",
+      "summary": "Die Diskussion über ein mögliches Verbot der AfD spaltet die politische Landschaft und führt zu Uneinigkeit innerhalb der Union. Während einige Politiker die Einrichtung einer Bund-Länder-Arbeitsgruppe fordern, schlägt Innenminister Dobrindt alternative Wege vor. Die Bundesregierung plant derweil Beratungen über das weitere Vorgehen.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:37:57.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Streit über AfD-Prüfung: Schwesig kritisiert Dobrindt nach Vorstoß über die Medien",
+          "url": "https://www.n-tv.de/politik/Schwesig-kritisiert-Dobrindt-nach-Vorstoss-ueber-die-Medien-id31667716.html",
+          "publishedAt": "2026-12-21T12:37:57.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Länder wollen eine Bund-Länder-Arbeitsgruppe einrichten",
+            "Bundesinnenminister schlägt anderen Weg vor",
+            "Schwesig kritisiert Dobrindt"
+          ],
+          "omittedContext": "Die genauen rechtlichen Hürden für ein Parteiverbot werden nicht detailliert erläutert.",
+          "framingNote": "Fokussiert auf die politische Auseinandersetzung und persönliche Kritik zwischen Akteuren."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Nach Bundesratsbeschluss: AfD-Verbot: Union ringt um gemeinsame Prüfung",
+          "url": "https://www.zeit.de/news/2026-12/21/afd-verbot-union-ringt-um-gemeinsame-pruefung",
+          "publishedAt": "2026-12-21T12:19:48.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Union ringt um gemeinsame Prüfung"
+          ],
+          "omittedContext": "Keine Informationen zu den spezifischen Argumenten der verschiedenen Unions-Flügel.",
+          "framingNote": "Kurze, sachliche Zusammenfassung der Uneinigkeit."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Nach Bundesratsbeschluss: AfD-Verbot: Union ringt um gemeinsame Prüfung",
+          "url": "https://www.handelsblatt.com/politik/deutschland/nach-bundesratsbeschluss-afd-verbot-union-ringt-um-gemeinsame-pruefung/100279455.html",
+          "publishedAt": "2026-12-21T12:19:48.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Graben verläuft quer durch die Union",
+            "Frage nach Verfassungsfeindlichkeit der Partei"
+          ],
+          "omittedContext": "Konkrete rechtliche Schritte oder Zeitpläne fehlen.",
+          "framingNote": "Analytisch orientiert an der internen Zerrissenheit der Union."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Deutschland Liveblog: Poseck für Richtergremium zur Prüfung eines AfD-Verbots",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-poseck-lobt-dobrindts-idee-faz-110093143.html",
+          "publishedAt": "2026-12-21T12:07:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Hessens Innenminister Poseck lobt Dobrindts Idee",
+            "AfD-Politiker war Mitglied der verbotenen HDJ"
+          ],
+          "omittedContext": "Die Hintergründe zur HDJ-Mitgliedschaft werden nur kurz angerissen.",
+          "framingNote": "Liveblog-Stil mit Fokus auf aktuelle Entwicklungen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsprüfung: Bundesregierung kündigt Beratungen über AfD-Arbeitsgruppe an",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-friedrich-merz-alexander-dobrindt-gxe",
+          "publishedAt": "2026-12-21T11:51:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung kündigt Beratungen an",
+            "Regierungssprecher bestätigt geplante Gespräche"
+          ],
+          "omittedContext": "Keine Details zum Zeitrahmen der Beratungen.",
+          "framingNote": "Neutral und abwartend formuliert."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
+          "publishedAt": "2026-12-21T11:40:50.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD bringt Kompromisslösung ins Gespräch",
+            "Dobrindt lehnt Bund-Länder-Arbeitsgruppe ab"
+          ],
+          "omittedContext": "Details zur Kompromisslösung bleiben vage.",
+          "framingNote": "Fokussiert auf die Vermittlungsbemühungen der SPD."
+        }
+      ]
+    },
+    {
+      "id": "story_9c9160103ca2",
+      "title": "Angriffe auf die Krim-Brücke und Auswirkungen auf den Zugverkehr",
+      "summary": "Nach ukrainischen Angriffen auf die Krim-Brücke ist der Zugverkehr nur eingeschränkt möglich, was die Versorgung der Halbinsel erschwert. Russland hält sich zum genauen Ausmaß der Schäden bedeckt, während Reisende auf Fähren ausweichen müssen. Experten sehen darin eine strategische Schwäche Moskaus.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:26:40.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+          "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+          "publishedAt": "2026-12-21T12:26:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erste Züge fahren wieder",
+            "Versorgung der Krim wird schwieriger"
+          ],
+          "omittedContext": "Keine Angaben zum genauen Zeitpunkt des Angriffs.",
+          "framingNote": "Berichtend mit Fokus auf die logistischen Folgen."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Krieg in der Ukraine: Zugverkehr auf der Krim-Brücke weiterhin eingeschränkt",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521",
+          "publishedAt": "2026-12-21T11:50:52.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zugverkehr weiterhin eingeschränkt",
+            "Reisende müssen auf Fähren ausweichen"
+          ],
+          "omittedContext": "Keine Details zur Art der Schäden an der Brücke.",
+          "framingNote": "Sachlich und informativ."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Krim-Brücke ist offenbar stärker beschädigt als angenommen",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-krim-bruecke-ist-offenbar-staerker-beschaedigt-als-angenommen-faz-110683325.html",
+          "publishedAt": "2026-12-21T11:27:29.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Krim-Brücke stärker beschädigt als angenommen",
+            "General Freuding sieht strategische Schwäche Moskaus"
+          ],
+          "omittedContext": "Keine Bestätigung der Schäden durch offizielle russische Stellen.",
+          "framingNote": "Militärstrategisch eingeordnet."
+        }
+      ]
+    },
+    {
+      "id": "story_eb34c55d24bb",
+      "title": "Festnahme des serbischen Ex-Ministerpräsidenten Miloš Vučević",
+      "summary": "Der ehemalige serbische Ministerpräsident Miloš Vučević wurde wegen Korruptionsvorwürfen festgenommen. Die Ermittlungen konzentrieren sich auf Amtsmissbrauch, Geldwäsche und Steuerhinterziehung im Zusammenhang mit städtischen Budgets in Novi Sad. Der Vorfall ereignet sich nur zwei Monate nach einem Machtwechsel im Land.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 33,
       "centerPercent": 0,
       "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T09:44:05.000Z",
+      "latestPublishedAt": "2026-12-21T12:18:24.000Z",
       "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Serbien: Polizei nimmt Ex-Regierungschef Vucevic wegen Korruption fest",
+          "url": "https://www.handelsblatt.com/politik/international/serbien-polizei-nimmt-ex-regierungschef-vucevic-wegen-korruption-fest/100279451.html",
+          "publishedAt": "2026-12-21T12:18:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Festnahme wegen Korruption",
+            "Vorwurf: Millionen Dinar für Land ohne Straßenbau",
+            "Durchsuchung der Wohnung"
+          ],
+          "omittedContext": "Keine Details zum politischen Kontext des Machtwechsels.",
+          "framingNote": "Fokussiert auf die strafrechtlichen Vorwürfe."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Serbien: Ex-Ministerpräsident Miloš Vučević festgenommen. Die Ermittler werfen ihm Korruption und Amtsmissbrauch in Novi Sad vor",
+          "url": "https://www.focus.de/politik/ausland/serbien-ex-ministerpraesident-milos-vucevic-festgenommen-die-ermittler-werfen-ihm-korruption-und-amtsmissbrauch-in-novi-sad-vor_fbbad41e-42bc-469d-93c5-b96175f1dec4.html",
+          "publishedAt": "2026-12-21T11:58:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittlung wegen Amtsmissbrauchs, Geldwäsche und Steuerhinterziehung"
+          ],
+          "omittedContext": "Keine Informationen zum aktuellen Status der Ermittlungen.",
+          "framingNote": "Sachlich-berichtend."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Russlands Krieg in Europa: Polen nimmt mutmaßliche russische Agenten fest",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/polen-geheimdienst-russland-agenten-festnahme-gxe",
-          "publishedAt": "2026-12-21T09:44:05.000Z",
+          "title": "Miloš Vučević: Serbischer Ex-Ministerpräsident unter Korruptionsverdacht festgenommen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/milos-vucevic-korruption-festnahme-novi-sad-gxe",
+          "publishedAt": "2026-12-21T11:33:58.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Polnischer Geheimdienst hat zwei Verdächtige festgenommen",
-            "Verdächtige sollen im Auftrag Russlands einen Anschlag geplant haben"
+            "Vorwurf der illegalen Verwendung des Budgets der Stadt Novi Sad"
           ],
-          "omittedContext": "Die genaue Art des geplanten Anschlags oder der Ort wird nicht spezifiziert.",
-          "framingNote": "Fokussiert auf die sicherheitspolitische Bedrohung durch Russland."
-        },
+          "omittedContext": "Keine Angaben zu möglichen Mitbeschuldigten.",
+          "framingNote": "Kurz und prägnant."
+        }
+      ]
+    },
+    {
+      "id": "story_b666b2eb020f",
+      "title": "EZB-Warnung vor Cyber-Bedrohungen und Bargeld-Empfehlung",
+      "summary": "Angesichts einer Verdopplung von Cyberangriffen auf Banken im Vergleich zum Vorjahr empfiehlt die EZB Verbrauchern, eine Bargeld-Reserve für Notfälle vorzuhalten. Die Aufseher betonen die Notwendigkeit der Vorbereitung auf Phasen, in denen Banken nicht handlungsfähig sind. Deutschland gilt in diesem Kontext als vergleichsweise gut gerüstet.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:42:00.000Z",
+      "articles": [
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Sabotage: Polnischer Geheimdienst vereitelt mutmaßlich russischen Anschlag",
-          "url": "https://www.handelsblatt.com/politik/international/sabotage-polnischer-geheimdienst-vereitelt-mutmasslich-russischen-anschlag/100279385.html",
-          "publishedAt": "2026-12-21T09:43:32.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Gestiegene Cyber-Bedrohung: EZB-Aufseherin empfiehlt Verbrauchern Bargeld-Reserve für Notfälle",
+          "url": "https://www.n-tv.de/wirtschaft/EZB-Aufseherin-empfiehlt-Verbrauchern-Bargeld-Reserve-fuer-Notfaelle-id31668210.html",
+          "publishedAt": "2026-12-21T12:42:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Russischer Militärgeheimdienst GRU soll hinter dem Plan stecken",
-            "Geplanter Brandanschlag auf Lagerhaus nahe Danzig",
-            "Vier Verdächtige wurden festgenommen"
+            "Cyberattacken auf Banken haben sich verdoppelt",
+            "EZB rät zu Bargeld-Reserve"
           ],
-          "omittedContext": "Keine Informationen über die Beweislage oder die Identität der Festgenommenen.",
-          "framingNote": "Sachliche Berichterstattung über den konkreten Vorfall."
+          "omittedContext": "Keine Details zu den spezifischen Sicherheitslücken der Banken.",
+          "framingNote": "Warnt vor den Folgen der Digitalisierung im Finanzsektor."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Polen fasst zwei mutmaßliche russische Agenten",
-          "url": "https://www.focus.de/politik/ausland/polen-fasst-zwei-mutmassliche-russische-agenten_f5e8b844-673f-46a2-bcf1-1ddc0260458d.html",
-          "publishedAt": "2026-12-21T09:00:00.000Z",
+          "title": "EZB-Aufseherin: „Menschen sollten genug Bares zuhause haben“",
+          "url": "https://www.focus.de/finanzen/news/ezb-aufseherin-menschen-sollten-genug-bares-zuhause-haben_7e1abc8f-4080-4824-a1c3-623e42ebe96d.html",
+          "publishedAt": "2026-12-21T11:28:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Polnischer Geheimdienst nahm zwei mutmaßliche Agenten fest",
-            "Geplanter Brandanschlag in Danzig"
+            "EZB-Aufseherin empfiehlt Bargeld für den Notfall"
           ],
-          "omittedContext": "Keine Details zur Herkunft oder zum Hintergrund der Agenten.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung."
+          "omittedContext": "Keine Erwähnung der Cyber-Statistik.",
+          "framingNote": "Fokussiert auf die Handlungsempfehlung für Verbraucher."
         }
       ]
     },
     {
-      "id": "story_7a460ea699e1",
-      "title": "Telekom plant KI-Rechenzentrum in Schweinfurt",
-      "summary": "Die Deutsche Telekom plant den Bau eines großen KI-Rechenzentrums, einer sogenannten „KI-Gigafactory“, in Schweinfurt. Das Projekt soll auf dem Gelände einer ehemaligen US-Kaserne entstehen und 2027 in eine erste Ausbaustufe gehen. Details zu den Kosten und der eingesetzten Technik sind bisher noch offen.",
-      "articleCount": 4,
-      "sourceCount": 3,
+      "id": "story_1b6e88b59a9e",
+      "title": "Erhöhung des Unterhalts durch die neue Düsseldorfer Tabelle",
+      "summary": "Ab dem 1. Januar 2027 tritt eine neue Düsseldorfer Tabelle in Kraft, die den Mindestunterhalt für Trennungskinder erhöht. Gleichzeitig wird der Selbstbehalt für Unterhaltspflichtige angepasst. Die Tabelle dient als bundesweite Orientierungshilfe für Unterhaltsberechnungen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:31:47.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Düsseldorfer Tabelle: Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",
+          "url": "https://www.zeit.de/news/2026-12/21/neue-duesseldorfer-tabelle-mehr-geld-fuer-trennungskinder",
+          "publishedAt": "2026-12-21T12:31:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr Geld für Trennungskinder"
+          ],
+          "omittedContext": "Keine Details zu den Beträgen oder dem Selbstbehalt.",
+          "framingNote": "Sehr kurz gehalten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Düsseldorfer Tabelle: Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",
+          "url": "https://www.handelsblatt.com/politik/deutschland/duesseldorfer-tabelle-neue-duesseldorfer-tabelle-mehr-geld-fuer-trennungskinder/100279467.html",
+          "publishedAt": "2026-12-21T12:31:47.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Inkrafttreten am 1. Januar 2027",
+            "Erhöhung des Mindestunterhalts und des Selbstbehalts"
+          ],
+          "omittedContext": "Keine Informationen zur Berechnungsgrundlage.",
+          "framingNote": "Sachlich und informativ."
+        }
+      ]
+    },
+    {
+      "id": "story_8f77629c4120",
+      "title": "Razzia gegen Jugendlichen wegen Darknet-Drogenmarktplatz",
+      "summary": "Die Frankfurter Generalstaatsanwaltschaft und das BKA ermitteln gegen einen Jugendlichen aus Nordrhein-Westfalen, der mithilfe von Künstlicher Intelligenz eine Handelsplattform für Drogen im Darknet entwickelt haben soll. Nach einer Razzia an zwei Orten wurden Ermittlungen wegen des Betriebs der Plattform aufgenommen. Der Jugendliche soll die Seite zwischenzeitlich geschlossen haben.",
+      "articleCount": 2,
+      "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 0,
       "rightPercent": 100,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-21T09:32:22.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Telekom will KI-„Gigafactory“ in Bayern bauen – erste Ausbaustufe soll schon 2027 in Betrieb gehen",
-          "url": "https://www.welt.de/wirtschaft/article6b28eda68046f03a1d38f8bd/bayern-telekom-will-ki-gigafactory-in-schweinfurt-bauen.html",
-          "publishedAt": "2026-12-21T09:32:22.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Telekom plant KI-Rechenzentrum in Schweinfurt",
-            "Standort ist eine frühere US-Kaserne",
-            "Erste Ausbaustufe für 2027 geplant"
-          ],
-          "omittedContext": "Keine Angaben zum Investitionsvolumen.",
-          "framingNote": "Wirtschaftsorientierte Berichterstattung über technologische Infrastruktur."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
-          "url": "https://www.handelsblatt.com/technik/ki/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279378.html",
-          "publishedAt": "2026-12-21T09:20:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Telekom verkündet Vorhaben für KI-Rechenzentrum",
-            "Bedarf an Hochleistungs-Rechenzentren steigt"
-          ],
-          "omittedContext": "Der spezifische Standort Schweinfurt wird in diesem Artikel nicht genannt.",
-          "framingNote": "Fokussiert auf den allgemeinen Bedarf an KI-Infrastruktur."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Telekom will KI-„Gigafactory“ in Ex-US-Kaserne bauen",
-          "url": "https://www.focus.de/finanzen/telekom-will-ki-gigafactory-in-ex-us-kaserne-bauen_2a6edf96-2787-4eb2-938e-31b0ddb63993.html",
-          "publishedAt": "2026-12-21T09:08:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Telekom plant KI-Gigafactory in Schweinfurt",
-            "Standort ist ehemalige US-Kaserne"
-          ],
-          "omittedContext": "Keine Informationen zum Zeitplan.",
-          "framingNote": "Kurze Meldung mit Fokus auf den Standort."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
-          "url": "https://www.handelsblatt.com/technik/it-internet/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279379.html",
-          "publishedAt": "2026-12-21T09:06:06.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Telekom plant KI-Rechenzentrum in Bayern"
-          ],
-          "omittedContext": "Keine Details zum genauen Ort oder Zeitplan.",
-          "framingNote": "Wirtschaftsnachricht."
-        }
-      ]
-    },
-    {
-      "id": "story_0893a68eb112",
-      "title": "Debatte über AfD-Verbotsverfahren",
-      "summary": "Nach dem Beschluss des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens wird über das weitere Vorgehen gerungen. Während einige Länder auf einen Kompromiss drängen, gibt es parteiübergreifende Diskussionen über die Sinnhaftigkeit und Durchführung. Bundesinnenminister Dobrindt erhält dabei Unterstützung aus den Ländern.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T09:30:00.000Z",
+      "latestPublishedAt": "2026-12-21T11:28:14.000Z",
       "articles": [
         {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Razzia in NRW: Jugendlicher soll Darknet-Plattform mit KI entwickelt haben",
+          "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/darknet-marktplatz-mit-ki-entwickelt-bka-ermittelt-gegen-jugendlichen-aus-nrw-accg-201795263.html",
+          "publishedAt": "2026-12-21T11:28:14.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittlungen durch Generalstaatsanwaltschaft und BKA",
+            "Jugendlicher aus NRW beschuldigt"
+          ],
+          "omittedContext": "Keine Details zur Art der verwendeten KI.",
+          "framingNote": "Fokussiert auf die juristische Verfolgung."
+        },
+        {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Ulrich Reitz: Der Bundesrat schiebt das AfD-Verbot auf die lange Bank",
-          "url": "https://www.focus.de/politik/deutschland/ulrich-reitz-der-bundesrat-schiebt-das-afd-verbot-auf-die-lange-bank_b12a34b9-d6a8-44e8-bdc7-e2065089413e.html",
-          "publishedAt": "2026-12-21T09:30:00.000Z",
+          "title": "Drogen-Shop, „Exit Scam“: Razzia bei Jugendlichem in NRW",
+          "url": "https://www.focus.de/panorama/welt/drogen-shop-exit-scam-razzia-bei-jugendlichem-in-nrw_1332a96c-3176-46ea-ac69-cad8b6912387.html",
+          "publishedAt": "2026-12-21T11:25:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Länder-Mehrheit setzt Arbeitsgruppe ein",
-            "CDU ist in der Frage gespalten"
+            "Razzia an zwei Orten",
+            "Plattform wurde geschlossen"
           ],
-          "omittedContext": "Keine Details zum Zeitplan der Arbeitsgruppe.",
-          "framingNote": "Kommentierend und kritisch gegenüber der politischen Verzögerung."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "SPD-Fraktionsvize schlägt Arbeitsgruppe ohne AfD vor",
-          "url": "https://www.focus.de/politik/deutschland/spd-fraktionsvize-schlaegt-arbeitsgruppe-ohne-afd-vor_fd033895-6689-4c40-bdd0-90a2ada4f37d.html",
-          "publishedAt": "2026-12-21T09:27:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Sonja Eichwede schlägt Kompromiss für Arbeitsgruppe vor"
-          ],
-          "omittedContext": "Keine Erläuterung, wie der Kompromiss genau aussieht.",
-          "framingNote": "Sachliche politische Berichterstattung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Prüfung eines AfD-Verbotsverfahrens - Mehrere Länder drängen auf Kompromiss, Unterstützung für Dobrindt aus der Union",
-          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html",
-          "publishedAt": "2026-12-21T08:52:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat beschloss Prüfung eines Verbotsverfahrens",
-            "Dobrindt erhält Unterstützung aus den Ländern"
-          ],
-          "omittedContext": "Keine Details zu den Inhalten der Arbeitsgruppe.",
-          "framingNote": "Neutrale politische Berichterstattung."
+          "omittedContext": "Keine Angaben zum Alter des Jugendlichen.",
+          "framingNote": "Berichtet über den polizeilichen Zugriff."
         }
       ]
     },
     {
-      "id": "story_cfe62d8d2b8f",
-      "title": "Handball-EM der Frauen: Finale und Nachwirkungen",
-      "summary": "Die deutsche Frauen-Handballnationalmannschaft unterlag im EM-Finale gegen Frankreich mit 18:28. Trotz der Niederlage stießen die TV-Quoten auf großes Interesse, wobei 5,5 Millionen Zuschauer das Spiel verfolgten. Die sportliche Bilanz und die wirtschaftliche Situation der Spielerinnen werden in der Nachbetrachtung thematisiert.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 67,
-      "centerPercent": 33,
+      "id": "story_0704db720a8b",
+      "title": "Rücktritt von Walerij Saluschnyj als Botschafter",
+      "summary": "Der ehemalige ukrainische Militärchef Walerij Saluschnyj ist von seinem Posten als Botschafter in London zurückgetreten. Sein Rücktritt löst Spekulationen über eine mögliche Präsidentschaftskandidatur aus. Saluschnyj war nach seiner Entlassung als Armeechef im Jahr 2024 in den diplomatischen Dienst gewechselt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
       "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-21T09:42:00.000Z",
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:20:02.000Z",
       "articles": [
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Handball-EM der Frauen: Im Finale ging gar nichts",
-          "url": "https://taz.de/Handball-EM-der-Frauen/!6240144/",
-          "publishedAt": "2026-12-21T09:42:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Walerij Saluschnyj: Ukrainischer Ex-Militärchef Saluschnyj verlässt Botschafterposten",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/walerij-saluschnyj-botschafter-ruecktritt-london-wolodymyr-selenskyj-gxe",
+          "publishedAt": "2026-12-21T12:20:02.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Deutschland verliert Finale gegen Frankreich mit 18:28",
-            "Schwacher Auftritt der deutschen Mannschaft"
+            "Rücktritt als Botschafter in London",
+            "Spekulationen um Präsidentschaftskandidatur"
           ],
-          "omittedContext": "Keine Informationen zu den TV-Quoten.",
-          "framingNote": "Sportkritisch."
+          "omittedContext": "Keine Stellungnahme von Saluschnyj selbst.",
+          "framingNote": "Fokussiert auf die politischen Implikationen."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Handball-EM - TV-Quote: 5,5 Millionen sehen Finale zwischen Frankreich und Deutschland",
-          "url": "https://www.spiegel.de/sport/handball/handball-em-tv-quote-5-5-millionen-sehen-finale-zwischen-frankreich-und-deutschland-a-1413d87f-7884-45da-be66-0e67abb20f6c",
-          "publishedAt": "2026-12-21T09:36:00.000Z",
+          "title": "Ukraine: Walerij Saluschnyj reicht Rücktritt als Botschafter in London ein",
+          "url": "https://www.spiegel.de/ausland/ukraine-walerij-saluschnyj-reicht-ruecktritt-als-botschafter-in-london-ein-a-d546707a-1b05-48bb-8e58-7b6de19bc598",
+          "publishedAt": "2026-12-21T12:10:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "5,5 Millionen Zuschauer sahen das Finale",
-            "Deutschland verlor gegen Frankreich"
+            "Saluschnyj war zuvor Armeechef"
           ],
-          "omittedContext": "Keine Analyse des sportlichen Spielverlaufs.",
-          "framingNote": "Medien- und quotenorientiert."
-        },
+          "omittedContext": "Keine Informationen zu einem Nachfolger.",
+          "framingNote": "Sachlich-berichtend."
+        }
+      ]
+    },
+    {
+      "id": "story_4a4cfc01f5c0",
+      "title": "Tödlicher ICE-Unfall bei Potsdam",
+      "summary": "Bei einem Zusammenstoß eines ICE mit einem Auto an einem Bahnübergang in Brandenburg kamen zwei Menschen im Alter von 20 und 24 Jahren ums Leben. Die Polizei ermittelt zu den Hintergründen des Unfalls, die derzeit noch unklar sind. Die Bergungsarbeiten dauerten an.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T12:31:22.000Z",
+      "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Trister Alltag wartet auf die Silber-Heldinnen",
-          "url": "https://www.zdfheute.de/sport/handball-em-frauen-deutschland-dhb-bilanz-ausblick-100.html",
-          "publishedAt": "2026-12-21T09:06:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Nahe Potsdam: Tödlich Verletzte bei ICE-Unfall waren 20 und 24 Jahre alt",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/toedlich-verletzte-bei-ice-unfall-waren-20-und-24-jahre-alt-accg-201796145.html",
+          "publishedAt": "2026-12-21T12:31:22.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Deutsche Handballerinnen gewannen Silber",
-            "Nur wenige Spielerinnen können vom Sport leben"
+            "Tote waren 20 und 24 Jahre alt",
+            "Hintergründe unklar"
           ],
-          "omittedContext": "Keine Details zum Finalspiel selbst.",
-          "framingNote": "Sozialkritisch mit Fokus auf die Sportlerinnen."
+          "omittedContext": "Keine Informationen zur Ursache des Unfalls am Bahnübergang.",
+          "framingNote": "Fokussiert auf die Identität der Opfer."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Zug erfasst Auto: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.focus.de/panorama/welt/zug-erfasst-auto-zwei-tote-bei-ice-unfall-in-brandenburg_b94857f6-4dae-4964-893b-404ee061b4d4.html",
+          "publishedAt": "2026-12-21T11:39:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Zusammenstoß an Bahnübergang",
+            "Bergung dauerte an"
+          ],
+          "omittedContext": "Keine Erwähnung der Identität der Opfer.",
+          "framingNote": "Kurzer Unfallbericht."
         }
       ]
     }
