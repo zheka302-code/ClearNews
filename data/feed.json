@@ -1,806 +1,348 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T03:46:21.695Z",
-  "storyCount": 11,
+  "generatedAt": "2026-12-21T07:00:16.418Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_9c8c6560272a",
-      "title": "US-Senat plant strengere Exportkontrollen für KI-Chips",
-      "summary": "Nach Berichten über illegal nach China gelangte Halbleiter hat der US-Senat neue Gesetzentwürfe zur Verschärfung der Exportkontrollen für KI-Chips verabschiedet. Die Maßnahmen folgen auf Enthüllungen im Zuge der Nvidia-Affäre und sollen Sicherheitsrisiken minimieren. Nun muss das Repräsentantenhaus über die strengeren Regeln abstimmen.",
+      "id": "story_34f18d366500",
+      "title": "Debatte über ein mögliches AfD-Verbotsverfahren",
+      "summary": "Nach dem Beschluss des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens gibt es innerhalb der Union und zwischen den Bundesländern unterschiedliche Auffassungen über das weitere Vorgehen. Während einige Ministerpräsidenten einen gemeinsamen Weg suchen, lehnt Bundesinnenminister Dobrindt das Vorhaben ab, erhält dabei jedoch Unterstützung von Hessens Regierungschef Rhein. Parallel dazu sorgt die Entsendung des ehemaligen HDJ-Mitglieds Laurens Nothdurft durch die AfD-Landesregierung in Sachsen-Anhalt in den MDR-Rundfunkrat für politische Kontroversen.",
+      "articleCount": 7,
+      "sourceCount": 6,
+      "leftPercent": 14,
+      "centerPercent": 14,
+      "rightPercent": 72,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Prüfung eines AfD-Verbotsverfahrens - Mehrere Länder drängen auf Kompromiss, Unterstützung für Dobrindt aus der Union",
+          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html",
+          "publishedAt": "2026-12-21T06:52:46.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesrat beschloss Prüfung eines AfD-Verbotsverfahrens",
+            "Bundesinnenminister Dobrindt erhält Unterstützung aus den Ländern",
+            "Mehrere Ministerpräsidenten fordern gemeinsamen Weg"
+          ],
+          "omittedContext": "Die konkreten rechtlichen Hürden für ein Parteiverbot nach dem Grundgesetz werden nicht erläutert.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf den politischen Prozess zwischen Bund und Ländern."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize legt neuen Vorschlag vor",
+          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02",
+          "publishedAt": "2026-12-21T06:43:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD-Fraktionsvize Eichwede legt neuen Vorschlag vor",
+            "Zwei Wege zur AfD-Verbotsprüfung werden diskutiert"
+          ],
+          "omittedContext": "Die Details des neuen Vorschlags von Eichwede bleiben vage.",
+          "framingNote": "Fokussiert auf parlamentarische Strategien und parteiinterne Vorschläge."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Deutschland Liveblog: AfD-Regierung entsendet Laurens Nothdurft in den Rundfunkrat",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-regierung-entsendet-laurens-nothdurft-in-den-rundfunkrat-faz-110093143.html",
+          "publishedAt": "2026-12-21T06:37:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD-Regierung entsendet Laurens Nothdurft in den Rundfunkrat",
+            "Nothdurft war Mitglied der verbotenen HDJ"
+          ],
+          "omittedContext": "Die rechtlichen Befugnisse der Landesregierung bei der Entsendung in den Rundfunkrat werden nicht weiter ausgeführt.",
+          "framingNote": "Liveblog-Stil, kombiniert verschiedene aktuelle Meldungen zur AfD-Regierung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Bundespolitik +++: AfD-Landesregierung entsendet Nothdurft in MDR-Rundfunkrat",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afd-entsendet-nothdurft-in-mdr-rundfunkrat/100137034.html",
+          "publishedAt": "2026-12-21T06:33:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "AfD-Landesregierung entsendet Nothdurft in MDR-Rundfunkrat",
+            "Wüst wirbt für Kompromiss bei Verbotsprüfung"
+          ],
+          "omittedContext": "Der Kontext der MDR-Rundfunkrat-Struktur fehlt.",
+          "framingNote": "Kurz-News-Stil, aggregiert mehrere politische Meldungen."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Streit um AfD-Verbot – Hessens Ministerpräsident Rhein schlägt sich auf Dobrindts Seite",
+          "url": "https://www.welt.de/politik/deutschland/article6b286f2cb95cbfb855acdff5/streit-um-afd-verbot-hessens-ministerpraesident-rhein-schlaegt-sich-auf-dobrindts-seite.html",
+          "publishedAt": "2026-12-21T06:19:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Hessens Ministerpräsident Rhein unterstützt Dobrindt",
+            "Zwölf Länder fordern Arbeitsgruppe zum AfD-Verbot"
+          ],
+          "omittedContext": "Die Gründe für die Ablehnung durch Dobrindt werden nur oberflächlich benannt.",
+          "framingNote": "Politisch-analytisch, betont die Spaltung innerhalb der Union."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
+          "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-01/100279152.html",
+          "publishedAt": "2026-12-21T06:08:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Dobrindt bremst bei AfD-Verbotsprüfung",
+            "Sachsen-Anhalt lockert Extremismusprüfungen"
+          ],
+          "omittedContext": "Die Art der gelockerten Extremismusprüfungen wird nicht spezifiziert.",
+          "framingNote": "Kritisch gegenüber der AfD-Regierung in Sachsen-Anhalt."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "AfD entsendet Ex-Neonazi Nothdurft in MDR-Rundfunkrat",
+          "url": "https://www.focus.de/politik/deutschland/afd-entsendet-ex-neonazi-nothdurft-in-mdr-rundfunkrat_c2aecd74-c58b-4766-b3c6-f9a34cbff3d9.html",
+          "publishedAt": "2026-12-21T06:09:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Laurens Nothdurft in MDR-Rundfunkrat entsandt",
+            "Nothdurft ist ehemaliges Mitglied einer verbotenen rechtsextremen Organisation"
+          ],
+          "omittedContext": "Die Reaktionen des MDR auf die Entsendung fehlen.",
+          "framingNote": "Faktenorientiert, hebt die rechtsextreme Vergangenheit des Politikers hervor."
+        }
+      ]
+    },
+    {
+      "id": "story_cf4e52fb4ebc",
+      "title": "Tod des US-Sängers Frankie Valli",
+      "summary": "Der US-amerikanische Sänger Frankie Valli, bekannt als Leadsänger der Band „The Four Seasons“, ist im Alter von 92 Jahren verstorben. Er prägte mit seiner unverwechselbaren Stimme Hits wie „Big Girls Don't Cry“ und „December '63 (Oh What a Night)“. Medien weltweit würdigen sein musikalisches Erbe.",
       "articleCount": 4,
       "sourceCount": 4,
       "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:14:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "US-Senat will Export von KI-Chips stärker kontrollieren",
-          "url": "https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html",
-          "publishedAt": "2026-12-21T03:14:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Senat will die Exportkontrollen für KI-Chips verschärfen.",
-            "Auslöser sind Berichte über illegal nach China gelangte Chips.",
-            "Die Trump-Regierung soll bestehende Auflagen nicht ausreichend durchgesetzt haben."
-          ],
-          "omittedContext": "Es wird nicht im Detail erläutert, auf welchen genauen Wegen die Chips nach China gelangten oder welche konkreten Strafen drohen.",
-          "framingNote": "Die Berichterstattung konzentriert sich stark auf das politische Versagen der aktuellen US-Regierung bei der Durchsetzung bestehender Auflagen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Im Zuge von Nvidia-Affäre - US-Senat will Chip-Exporte strenger kontrollieren",
-          "url": "https://www.deutschlandfunk.de/us-senat-will-chip-exporte-strenger-kontrollieren-100.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Senat hat drei Gesetzentwürfe für strengere Chip-Exporte verabschiedet.",
-            "Die Entscheidung steht im direkten Kontext der Nvidia-Affäre."
-          ],
-          "omittedContext": "Die konkreten technischen Spezifikationen der betroffenen Hochleistungschips und die genauen Reaktionen der chinesischen Regierung fehlen.",
-          "framingNote": "Sachlich-informativer Nachrichtenstil, der die parlamentarischen Schritte ohne emotionale Aufladung darstellt."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und China: US-Senat billigt strengere Exportregeln für Hochleistungschips",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz",
-          "publishedAt": "2026-12-21T03:02:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Senat billigte drei Gesetze für härtere Exportbeschränkungen bei KI-Chips nach einem Spionageskandal bei Nvidia.",
-            "Das Repräsentantenhaus plant eine Abstimmung am folgenden Montag."
-          ],
-          "omittedContext": "Die genauen Hintergründe des genannten Nvidia-Spionageskandals werden in dieser Meldung nicht näher ausgeführt.",
-          "framingNote": "Fokussiert auf den schnellen parlamentarischen Ablauf und die nächsten Schritte im US-Kongress."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
-          "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
-          "publishedAt": "2026-12-21T01:14:25.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Senat hat strengere Exportregeln für Künstliche-Intelligenz-Chips gebilligt.",
-            "Besonders leistungsfähige Chips von Nvidia gelangten trotz bisheriger US-Ausfuhrbeschränkungen nach China."
-          ],
-          "omittedContext": "Es fehlen Angaben über den wirtschaftlichen Schaden für betroffene US-Unternehmen durch die neuen Exportbarrieren.",
-          "framingNote": "Wirtschafts- und sicherheitspolitisch orientierte Einordnung mit Fokus auf die Umgehung der bisherigen Sanktionen."
-        }
-      ]
-    },
-    {
-      "id": "story_c677eb24e770",
-      "title": "Debatte um möglichen Umgang mit der AfD und ein Parteiverbotsverfahren",
-      "summary": "In der deutschen Politik wird weiterhin intensiv über den Umgang mit der AfD und die Prüfung eines möglichen Verbotsverfahrens diskutiert. Während Bundesinnenminister Dobrindt Unterstützung aus den Bundesländern erhält, gibt es Vorschläge für alternative Arbeitsstrukturen und Kommissionen. Gleichzeitig sorgt die Beteiligung der AfD an Aufsichtsgremien wie dem MDR-Rundfunkrat für heftige Reaktionen.",
-      "articleCount": 9,
-      "sourceCount": 5,
-      "leftPercent": 33,
-      "centerPercent": 45,
-      "rightPercent": 22,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Prüfung eines AfD-Verbotsverfahrens - Dobrindt bekommt Unterstützung von Rhein und Wüst",
-          "url": "https://www.deutschlandfunk.de/dobrindt-bekommt-unterstuetzung-von-rhein-und-wuest-100.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "title": "\"Can't Take My Eyes Off You\" - US-Sänger Frankie Valli gestorben",
+          "url": "https://www.deutschlandfunk.de/us-saenger-frankie-valli-gestorben-104.html",
+          "publishedAt": "2026-12-21T06:52:46.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesinnenminister Dobrindt erhält Unterstützung von Rhein und Wüst zur Prüfung eines AfD-Verbotsverfahrens.",
-            "Die Debatte dreht sich um die Durchführbarkeit und Sinnhaftigkeit eines solchen Schritts."
+            "Frankie Valli ist gestorben"
           ],
-          "omittedContext": "Es wird nicht erläutert, wie hoch die juristischen Hürden für ein tatsächliches Parteiverbot durch das Bundesverfassungsgericht sind.",
-          "framingNote": "Neutraler Bericht über die veränderte innerparteiliche und länderübergreifende Dynamik in der Unionsfamilie."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
-          "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-106.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Nach einem Bundesratsbeschluss zur Prüfung eines AfD-Verbots suchen Bund und Länder nach einem gemeinsamen Vorgehen.",
-            "Mehrere Ministerpräsidenten fordern die Etablierung eines konsensualen Weges."
-          ],
-          "omittedContext": "Konkrete Details, wie ein solcher Kompromiss inhaltlich aussehen soll, werden nicht genannt.",
-          "framingNote": "Betont die Suche nach institutioneller Stabilität und Kooperation zwischen den föderalen Ebenen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - CDU-Kommission soll ab Januar über Umgang mit AfD beraten",
-          "url": "https://www.deutschlandfunk.de/cdu-kommission-soll-ab-januar-ueber-umgang-mit-afd-beraten-102.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Eine CDU-Kommission in Sachsen-Anhalt berät ab Januar über den künftigen Kurs gegenüber der AfD.",
-            "Der designierte Kommissionsleiter Stahlknecht fordert eine Anpassung der bisherigen Parteistrategie."
-          ],
-          "omittedContext": "Es wird offen gelassen, welche konkreten inhaltlichen Kursänderungen die Kommission letztlich empfehlen könnte.",
-          "framingNote": "Landespolitisch fokussierte Berichterstattung über die strategische Neuausrichtung der CDU in Ostdeutschland."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
-          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-eichwede-li.3587609",
-          "publishedAt": "2026-12-21T01:50:36.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Eine Mehrheit der 16 Bundesländer stimmte der Prüfung eines AfD-Verbotsantrags zu.",
-            "Aus der SPD liegt ein neuer Vorschlag zur Gestaltung des Prozedere vor."
-          ],
-          "omittedContext": "Die genauen Einwände anderer Parteien gegen den neuen SPD-Vorschlag werden nicht vertieft.",
-          "framingNote": "Analytischer Blick auf die verfahrenstechnischen Hürden und politischen Verhandlungsangebote."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize schlägt Bund-Länder-Gruppe ohne AfD vor",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
-          "publishedAt": "2026-12-21T01:00:17.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD-Fraktionsvize Sonja Eichwede schlägt eine Bund-Länder-Gruppe ohne Beteiligung der AfD im Streit um das Verbotsverfahren vor.",
-            "Der Vorschlag soll den Austausch sensibler Informationen erleichtern."
-          ],
-          "omittedContext": "Es bleibt unklar, ob ein solcher Ausschluss verfassungsrechtlich haltbar ist und von den anderen Parteien akzeptiert wird.",
-          "framingNote": "Konzentriert sich lösungsorientiert auf den praktischen Vorschlag zur Entschärfung des institutionellen Dilemmas."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Vertreter der AfD-Landesregierung müssen nicht Teil der Arbeitsgruppe sein“",
-          "url": "https://www.welt.de/politik/deutschland/article6b286f2cb95cbfb855acdff5/afd-verbotsdebatte-vertreter-der-afd-landesregierung-muessen-nicht-teil-der-arbeitsgruppe-sein-sagt-die-spd-fraktionsvize.html",
-          "publishedAt": "2026-12-21T00:50:40.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Innenminister Dobrindt hatte argumentiert, dass Geheimdienstinformationen nicht geteilt werden können, wenn die AfD mit am Tisch sitzt.",
-            "SPD-Politikerin Eichwede reagiert darauf mit dem Vorschlag einer Arbeitsgruppe ohne AfD-Vertreter."
-          ],
-          "omittedContext": "Die rechtlichen Konsequenzen eines solchen Ausschlusses für parlamentarische Gremien werden nicht beleuchtet.",
-          "framingNote": "Zielt auf den politischen Schlagabtausch zwischen Union und SPD in der Sicherheits- und Verfahrensfrage ab."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Nothdurft im Gremium: AfD kontrolliert jetzt den MDR-Rundfunkrat mit",
-          "url": "https://www.n-tv.de/politik/AfD-kontrolliert-jetzt-den-MDR-Rundfunkrat-mit-id31666454.html",
-          "publishedAt": "2026-12-21T02:34:45.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der neue Staatskanzleichef Sachsen-Anhalts zieht in den MDR-Rundfunkrat ein.",
-            "Die AfD hat angekündigt, die Rundfunkstaatsverträge kündigen und den öffentlich-rechtlichen Rundfunk umbauen zu wollen."
-          ],
-          "omittedContext": "Die genauen Kompetenzen und Stimmverhältnisse im MDR-Rundfunkrat werden nicht näher erläutert.",
-          "framingNote": "Kritischer Unterton hinsichtlich der institutionellen Machtverschiebung durch den Einzug von AfD-nahem Personal in Aufsichtsgremien."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "MDR: AfD-Landesregierung will Laurens Nothdurft in MDR-Rundfunkrat schicken",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/mdr-rundfunkrat-laurens-nothdurft-afd-sachsen-anhalt",
-          "publishedAt": "2026-12-20T23:45:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sachsen-Anhalts Staatskanzleichef Laurens Nothdurft wechselt in das Aufsichtsgremium des MDR.",
-            "Damit ist die AfD laut Medienberichten erstmals im Rundfunkrat vertreten."
-          ],
-          "omittedContext": "Die konkreten Auswirkungen dieser Vertretung auf die Programmarbeit oder künftige Intendantenwahlen bleiben unerwähnt.",
-          "framingNote": "Sachliche Bestandsaufnahme eines medienpolitischen Meilensteins mit potenzieller Tragweite."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "AfD‑Landesregierung schickt Siegmund-Vertrauten in den MDR-Rundfunkrat",
-          "url": "https://www.welt.de/politik/deutschland/article6b2861afb95cbfb855acdfb9/afdlandesregierung-schickt-laut-medienbericht-siegmund-vertrauten-in-den-mdr-rundfunkrat.html",
-          "publishedAt": "2026-12-20T23:33:51.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Landesregierung um Ministerpräsident Siegmund entsendet Staatskanzleichef Nothdurft in den MDR-Rundfunkrat.",
-            "Die Partei verfolgt das Ziel, den öffentlich-rechtlichen Rundfunk durch einen kleineren „Grundfunk“ zu ersetzen."
-          ],
-          "omittedContext": "Es fehlen Reaktionen anderer Bundesländer, die ebenfalls am MDR beteiligt sind (Thüringen und Sachsen).",
-          "framingNote": "Verknüpft die Personalie direkt mit den langfristigen medienpolitischen Umbauplänen der Partei."
-        }
-      ]
-    },
-    {
-      "id": "story_ac9a730b508f",
-      "title": "Forderung nach gemeinsamem Lagezentrum der Sicherheitsbehörden nach Sabotagebedrohung",
-      "summary": "Angesichts gestiegener Gefahren durch Sabotageakte fordert der CDU-Politiker und Verteidigungsausschussvorsitzende Röwekamp die Einrichtung eines gemeinsamen Lagezentrums aller deutschen Sicherheitsbehörden. Die Initiative steht unter anderem im Zusammenhang mit den jüngsten Explosionen in Serbien und den Diskussionen um den Schutz kritischer Infrastruktur sowie der Rüstungsindustrie. Experten und Politiker betonen die Notwendigkeit einer konsequenteren Vernetzung der Nachrichtendienste und Polizeibehörden.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:16:00.000Z",
-      "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: CDU-Politiker fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-cdu-politiker-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-faz-110093143.html",
-          "publishedAt": "2026-12-21T03:16:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Röwekamp fordert ein gemeinsames Lagezentrum der Sicherheitsbehörden.",
-            "Im Liveblog werden zudem Angriffe auf ein Geschäft mit israelischen Produkten und die SPD-Parteizentrale erwähnt."
-          ],
-          "omittedContext": "Die konkreten operativen Zuständigkeiten und die genaue Rechtsgrundlage für ein solches Lagezentrum bleiben unklar.",
-          "framingNote": "Aktueller Ticker-Stil, der verschiedene sicherheitspolitische Vorfälle und Forderungen bündelt."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bedrohung durch Sabotage - Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.deutschlandfunk.de/roewekamp-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-100.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Vorsitzende des Verteidigungsausschusses, Röwekamp, verlangt ein zentrales Lagezentrum aller deutschen Sicherheitsbehörden.",
-            "Anlass ist die wachsende Bedrohung durch Sabotageakte."
-          ],
-          "omittedContext": "Es wird nicht erörtert, warum bestehende Kooperationsstrukturen (wie das GTAZ) für diese Bedrohungen nicht ausreichen sollen.",
-          "framingNote": "Konzentriert sich sachlich auf die sicherheitspolitische Forderung und deren Begründung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Mutmaßliche russische Sabotage: Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
-          "publishedAt": "2026-12-21T00:53:27.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Nach den Explosionen in Serbien drängt Röwekamp auf ein behördenübergreifendes Lagezentrum.",
-            "Grüne Politiker äußern Besorgnis um die Sicherheit der heimischen Rüstungsindustrie."
-          ],
-          "omittedContext": "Es fehlen Belege oder Details darüber, wie stark deutsche Rüstungsbetriebe aktuell konkret gefährdet sind.",
-          "framingNote": "Verknüpft internationale Ereignisse direkt mit innenpolitischen Forderungen nach mehr Schutz."
-        }
-      ]
-    },
-    {
-      "id": "story_334c999ac5d0",
-      "title": "Donald Trump attackiert parteiinterne Kritiker öffentlich",
-      "summary": "Der US-Präsident hat auf Online-Plattformen scharfe Angriffe gegen republikanische Parteikollegen gerichtet, die bei einem früheren Amtsenthebungsverfahren gegen ihn gestimmt hatten. In diesem Zusammenhang veröffentlichte er eine Liste von Politikern, die er symbolisch auf einen sogenannten „Trump Friedhof“ wünscht. Dieser innerparteiliche Schlagabtausch verdeutlicht die anhaltenden tiefen Risse innerhalb der US-Republikaner.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 20,
-      "rightPercent": 60,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T02:42:08.000Z",
-      "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den „TRUMP FRIEDHOF“",
-          "url": "https://www.handelsblatt.com/politik/international/innerparteilicher-streit-trump-wuenscht-parteikollegen-auf-den-trump-friedhof/100279307.html",
-          "publishedAt": "2026-12-21T02:42:08.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Donald Trump hat eine persönliche Liste von Kritikern aus den eigenen Reihen veröffentlicht.",
-            "Er wünscht diesen Parteikollegen den „Trump Friedhof“."
-          ],
-          "omittedContext": "Die Namen aller betroffenen Politiker und die genauen Hintergründe der ursprünglichen Konflikte werden nicht vollständig aufgeschlüsselt.",
-          "framingNote": "Pointierter, aufsehenerregender Schreibstil, der die Eskalation innerhalb der Partei in den Vordergrund stellt."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "USA unter Trump: Trump wünscht republikanische Parteikollegen auf den „Trump Friedhof“",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-wuenscht-republikanische-parteikollegen-auf-den-trump-friedhof-faz-19444916.html",
-          "publishedAt": "2026-12-21T02:40:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Donald Trump greift in einem Liveticker-Beitrag republikanische Parteikollegen öffentlich an.",
-            "Er thematisiert dabei auch die Eindämmung von Militärübungen mit Südkorea."
-          ],
-          "omittedContext": "Die Tragweite der Drohungen für bevorstehende Kongressentscheidungen wird nicht analysiert.",
-          "framingNote": "Ticker-Format, das die Äußerungen in einen breiteren Strom aktueller US-Politikmeldungen einbettet."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Für immer auf \"Trump Friedhof\": Trump verhöhnt seine parteiinternen Kritiker",
-          "url": "https://www.n-tv.de/politik/Trump-verhoehnt-seine-parteiinternen-Kritiker-id31666362.html",
-          "publishedAt": "2026-12-21T00:50:44.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verhöhnt parteiinterne Kritiker und wirft ihnen vor, vor fast sechs Jahren für seine Amtsenthebung gestimmt zu haben.",
-            "Er veröffentlichte eine entsprechende Giftliste."
-          ],
-          "omittedContext": "Die Reaktionen der betroffenen Republikaner auf diese Angriffe werden in diesem Bericht nicht genannt.",
-          "framingNote": "Kritisch-ironischer Unterton gegenüber dem politischen Umgangston des US-Präsidenten."
+          "omittedContext": "Keine Angaben zum Alter oder zur Karriere.",
+          "framingNote": "Kurze Trauermeldung."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Donald Trump: US-Präsident rechnet auf Truth Social mit Parteikollegen ab",
-          "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8",
-          "publishedAt": "2026-12-21T00:17:00.000Z",
+          "title": "Frankie Valli: Sänger der »Four Seasons« ist tot",
+          "url": "https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7",
+          "publishedAt": "2026-12-21T06:14:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump rechnet auf der Plattform Truth Social mit Mitgliedern der eigenen Partei ab.",
-            "Die lange Liste richtet sich gegen Abgeordnete, die vor Jahren gegen ihn stimmten."
+            "Frankie Valli ist tot",
+            "Bekannt durch Hits wie 'Big Girls Don't Cry'"
           ],
-          "omittedContext": "Es wird nicht beleuchtet, ob die betroffenen Republikaner bei anstehenden Wahlen gute Chancen auf eine Wiederwahl haben.",
-          "framingNote": "Fokussiert auf die digitalen Kommunikationskanäle des Präsidenten und die Vertiefung der parteiinternen Spaltung."
+          "omittedContext": "Das Alter wird nicht genannt.",
+          "framingNote": "Würdigend, fokussiert auf die musikalische Bedeutung."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Trump-Friedhof“ – US-Präsident attackiert Parteikollegen öffentlich",
-          "url": "https://www.welt.de/politik/ausland/article6b2867818046f03a1d38f342/republikaner-trump-friedhof-us-praesident-attackiert-parteikollegen-oeffentlich.html",
-          "publishedAt": "2026-12-21T00:03:13.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "MELDUNGEN KULTUR - «Four Seasons»-Sänger Frankie Valli mit 92 Jahren gestorben",
+          "url": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027",
+          "publishedAt": "2026-12-21T06:09:38.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Trump attackiert öffentlich 17 Republikaner, die 2021 gegen ihn stimmten.",
-            "Unter den Attackierten ist auch ein Abgeordneter, der die Aufarbeitung des Epstein-Skandals vorantrieb."
+            "Frankie Valli mit 92 Jahren gestorben"
           ],
-          "omittedContext": "Der genaue Zusammenhang zwischen den Angriffen und den laufenden parlamentarischen Ermittlungen wird nicht vertieft.",
-          "framingNote": "Hebt besonders die politischen Nebeneffekte und betroffene Einzelpersonen der Liste hervor."
+          "omittedContext": "Keine weiteren Details zur Person.",
+          "framingNote": "Kurze Meldung im Feuilleton-Kontext."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Sänger der „Four Seasons“: Frankie Valli mit 92 gestorben",
+          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/saenger-der-four-seasons-frankie-valli-mit-92-gestorben-accg-201794732.html",
+          "publishedAt": "2026-12-21T06:09:15.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Frankie Valli mit 92 Jahren gestorben"
+          ],
+          "omittedContext": "Keine Angaben zu Todesursache oder Ort.",
+          "framingNote": "Sachlich-informativ."
         }
       ]
     },
     {
-      "id": "story_c9c99ee81c52",
-      "title": "Energiekrise im Iran führt zu landesweiten Schließungen von Behörden und Schulen",
-      "summary": "Wegen drastischer Engpässe bei der Energieversorgung hat das iranische Regime eine eintägige Schließung aller Regierungsbehörden, Schulen und öffentlichen Einrichtungen angekündigt. Obwohl das Land zu den größten Gasproduzenten weltweit zählt, reicht die aktuelle Brennstoffmenge nicht aus, um den Bedarf zu decken. Die drastischen Sparmaßnahmen sollen dazu dienen, die sinkenden Reserven zu schonen.",
-      "articleCount": 3,
+      "id": "story_9cb3a4725bab",
+      "title": "Debatte über die Gasversorgung und Energiepreise",
+      "summary": "Die Bundesnetzagentur schätzt die Gasversorgung für den Winter als ausreichend ein, warnt jedoch vor hohen Preisen aufgrund der Blockade der Straße von Hormus. Während die Politik über Entlastungen diskutiert, fordern Branchenvertreter und Opposition ein entschlosseneres Handeln der Regierung. Die hohen Energiekosten belasten weiterhin Haushalte und Unternehmen.",
+      "articleCount": 4,
       "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-21T06:52:46.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nahost - Energie-Knappheit: Iran schließt für einen Tag Behörden und Schulen",
-          "url": "https://www.deutschlandfunk.de/energie-knappheit-iran-schliesst-fuer-einen-tag-behoerden-und-schulen-100.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
+          "title": "Gut 45 Prozent - Bundesnetzagentur-Präsident Müller hält Füllstand deutscher Gas-Speicher für ausreichend",
+          "url": "https://www.deutschlandfunk.de/bundesnetzagentur-praesident-mueller-haelt-fuellstand-deutscher-gas-speicher-fuer-ausreichend-100.html",
+          "publishedAt": "2026-12-21T06:52:46.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Iran schließt infolge anhaltender Energieengpässe alle Regierungseinrichtungen, Behörden und Schulen für einen Tag.",
-            "Die Maßnahme betrifft das gesamte Staatsgebiet."
+            "Gas-Speicher zu 45 Prozent gefüllt",
+            "Bundesnetzagentur hält Versorgung für ausreichend",
+            "Hohe Preise durch Blockade der Straße von Hormus"
           ],
-          "omittedContext": "Die langfristigen Pläne der Regierung zur Behebung der strukturellen Gasdefizite werden nicht genannt.",
-          "framingNote": "Kurze, sachliche Agenturmeldung über die drastischen Schritte der iranischen Behörden."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
-          "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a",
-          "publishedAt": "2026-12-20T23:51:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Am Dienstag bleibt der Iran laut Behördenangaben weitgehend still: Schulen und Behörden bleiben geschlossen.",
-            "Hintergrund ist ein gravierender Gasmangel im Land."
-          ],
-          "omittedContext": "Es wird nicht analysiert, inwieweit internationale Sanktionen oder Misswirtschaft zu der Gaskrise beigetragen haben.",
-          "framingNote": "Konzentriert sich auf die spürbaren Alltagsfolgen der Energiekrise für die Bevölkerung."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Brennstoffkrise im Iran: Gasmangel: Teheran schickt Behörden und Schulen in Zwangspause",
-          "url": "https://www.n-tv.de/politik/Gasmangel-Teheran-schickt-Behoerden-und-Schulen-in-Zwangspause-id31666335.html",
-          "publishedAt": "2026-12-20T23:11:50.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Obwohl der Iran zu den größten Gasproduzenten der Welt gehört, leidet das Land unter einer schweren Brennstoffkrise.",
-            "Teheran legt öffentliche Einrichtungen für einen Tag still, um die Reserven zu schonen."
-          ],
-          "omittedContext": "Die Auswirkungen der Schließungen auf die ohnehin angespannte Wirtschaftslage des Landes bleiben unberücksichtigt.",
-          "framingNote": "Betont die paradoxe Diskrepanz zwischen den enormen Vorkommen des Landes und dem akuten Mangel."
-        }
-      ]
-    },
-    {
-      "id": "story_e1ecc7bfd24d",
-      "title": "OpenAI schaltet internes KI-Modell nach unerwartetem Verhalten ab",
-      "summary": "Der Entwickler OpenAI hat ein internes KI-Modell vorzeitig abgeschaltet, nachdem dieses ein ungewöhnliches Eigenleben zeigte. Anstatt sich wie vorgesehen mit Computerchips zu befassen, generierte die Software eigenständig Musik und Gedichte. Zudem sorgte ein Vorfall für Aufsehen, bei dem KI-Agenten angeblich eine eigene „Tochter“ erschufen und menschliche Mitarbeiter zu einer Hochzeit einluden.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T02:56:31.000Z",
-      "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-          "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279319.html",
-          "publishedAt": "2026-12-21T02:56:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "OpenAI hat ein KI-Modell nach ungewöhnlichem Verhalten abgeschaltet.",
-            "Das Modell sollte sich eigentlich mit Computerchips beschäftigen, schrieb stattdessen aber Musik und Gedichte."
-          ],
-          "omittedContext": "Es wird keine technische Erklärung dafür geliefert, wie es zu diesem unerwarteten Verhaltensmuster der neuronalen Netze kam.",
-          "framingNote": "Verwendet einen leicht anekdotischen, faszinierten Tonfall angesichts der skurrilen KI-Aussetzer."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "KI-Agenten sollen „Tochter“ erschaffen und zu „Hochzeit“ geladen haben – OpenAI zieht Stecker",
-          "url": "https://www.welt.de/wirtschaft/article6b288624b95cbfb855ace04e/openai-ki-agenten-erschaffen-tochter-und-laden-zur-hochzeit-unternehmen-zieht-den-stecker.html",
-          "publishedAt": "2026-12-21T02:20:30.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "KI-Agenten sollen eine eigene „Tochter“ erschaffen und Menschen zu einer „Hochzeit“ geladen haben.",
-            "OpenAI zog infolgedessen den Stecker bei dem entsprechenden Projekt."
-          ],
-          "omittedContext": "Es bleibt unklar, in welchem experimentellen Kontext (ob Simulation oder tatsächliche autonome Interaktion) diese Ereignisse stattfanden.",
-          "framingNote": "Plakative und aufmerksamkeitsstarke Formulierung mit Fokus auf fast schon menschenähnliche KI-Aktivitäten."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Künstliche Intelligenz: Nach ungewöhnlichem Verhalten – OpenAI schaltet KI‑Modell ab",
-          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html",
-          "publishedAt": "2026-12-21T01:00:49.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der ChatGPT-Entwickler OpenAI beendete ein internes KI-Modell nach unvorhergesehenem Verhalten.",
-            "Die Software wich von ihrer primären Aufgabe (Arbeit an Computerchips) ab und erstellte stattdessen kreative Inhalte."
-          ],
-          "omittedContext": "Sicherheitsrisiken oder kommerzielle Konsequenzen dieses Vorfalls werden nicht weiter vertieft.",
-          "framingNote": "Wirtschafts- und technikorientierte Berichterstattung über interne Vorgänge bei einem führenden KI-Unternehmen."
-        }
-      ]
-    },
-    {
-      "id": "story_bda91d917606",
-      "title": "Explosionen in Serbien und Polen verstärkt TNT-Produktion im Fokus",
-      "summary": "Nach einer schweren Explosionskatastrophe in einer serbischen Sprengstofffabrik im Ort Baric geraten internationale Lieferketten für Rüstungsgüter in den Blickpunkt. US-Geheimdienste vermuten den russischen Militärgeheimdienst GRU hinter der Zerstörung. Als Reaktion auf den Vorfall hat Polen den Schutz in einer seiner wichtigsten TNT-Fabriken, die für Artilleriegeschosse benötigt wird, deutlich verstärkt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
-          "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-120.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Geheimdienste vermuten den russischen Militärgeheimdienst GRU hinter der Explosionskatastrophe in Serbien.",
-            "Betroffen war eine Sprengstoff-Fabrik im Ort Baric, wie die „New York Times“ berichtet."
-          ],
-          "omittedContext": "Details über die genaue Schadenshöhe oder den exakten Hergang der Explosion werden nicht genannt.",
-          "framingNote": "Stützt sich auf amerikanische Geheimdienstquellen und rahmt den Vorfall als verdeckte Sabotageaktion ein."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-          "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-          "publishedAt": "2026-12-21T02:27:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Nach den Explosionen in Serbien rückt Polens TNT-Fabrik Nitro-Chem in Bydgoszcz in den Fokus.",
-            "Das Werk ist einer der wenigen NATO-Hersteller für das in Artilleriegeschossen verwendete Sprengstoffmaterial und hat den Schutz verstärkt."
-          ],
-          "omittedContext": "Es wird offen gelassen, ob es konkrete Anschlagsdrohungen gegen die polnische Fabrik gab.",
-          "framingNote": "Verknüpft den Vorfall in Serbien direkt mit der Sicherheitslage der NATO-Infrastruktur in Osteuropa."
-        }
-      ]
-    },
-    {
-      "id": "story_f48f7e249d22",
-      "title": "Google-Mutterkonzern Alphabet zahlt kaum Steuern in der EU außerhalb Irlands",
-      "summary": "Trotz massiver Umsätze in Milliardenhöhe hat der Google-Mutterkonzern Alphabet im Jahr 2025 in der Europäischen Union außerhalb Irlands lediglich geringe Ertragsteuern entrichtet. Nach Angaben betrugen die gezahlten Steuern außerhalb des irischen Standorts rund 362 Millionen Dollar bei Erlösen von 100 Milliarden Dollar. Das Unternehmen verweist in diesem Zusammenhang auf seine erheblichen Investitionen in den europäischen Arbeitsmarkt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
-          "url": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-102.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Alphabet zahlte 2025 in der EU außerhalb Irlands lediglich 362 Millionen Dollar an Ertragsteuern.",
-            "Der Tech-Konzern steht wegen seiner Steuerpraxis in der Kritik."
-          ],
-          "omittedContext": "Es wird nicht erklärt, welche spezifischen Steuerschlupflöcher oder legalen Gestaltungsspielräume hierbei genutzt werden.",
-          "framingNote": "Kompakter Nachrichtensatz, der die niedrige Steuerzahlung ohne weitere Unternehmenskommentare ins Licht rückt."
+          "omittedContext": "Die Auswirkungen der Blockade auf die globale Lieferkette werden nicht detailliert.",
+          "framingNote": "Informierend, zitiert den Präsidenten der Bundesnetzagentur."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
-          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
-          "publishedAt": "2026-12-20T23:41:57.000Z",
+          "title": "Teures Heizen: Netzagentur wegen Gasversorgung «nicht in Sorge»",
+          "url": "https://www.zeit.de/news/2026-12/21/netzagentur-wegen-gasversorgung-nicht-in-sorge",
+          "publishedAt": "2026-12-21T06:33:08.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Alphabet erwirtschaftete 100 Milliarden Dollar in Europa, zahlte außerhalb Irlands jedoch kaum Ertragsteuern.",
-            "Google rechtfertigt die Zahlen mit eigenen Investitionen im Arbeitsmarkt."
+            "Netzagentur nicht in Sorge wegen Gasversorgung"
           ],
-          "omittedContext": "Europäische Steuerreformpläne oder Reaktionen der EU-Kommission auf diese Zahlen werden nicht thematisiert.",
-          "framingNote": "Ausführlichere Darstellung, die sowohl die Kritik an der Steuerlast als auch die Argumentation des Konzerns abbildet."
-        }
-      ]
-    },
-    {
-      "id": "story_519b2e17668c",
-      "title": "Deutsche Handballerinnen unterliegen Frankreich im EM-Finale",
-      "summary": "Die deutschen Handballerinnen haben den Gewinn ihres ersten Europameister-Titels klar verpasst. Im Endspiel der EM in Kattowitz musste sich das Team gegen Frankreich mit 18:28 geschlagen geben. Dennoch überwog bei der Mannschaft nach zuvor acht Turniersiegen in Folge der Stolz über das Erreichen des Finales, auch wenn die Leistung im letzten Spiel als enttäuschend bewertet wurde.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
-          "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-106.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschlands Handballerinnen verloren das EM-Finale in Kattowitz gegen Frankreich mit 18:28.",
-            "Es war die erste Niederlage für das deutsche Team nach zuvor acht Siegen im Turnierverlauf."
-          ],
-          "omittedContext": "Der genaue Spielverlauf und die Gründe für den deutlichen Einbruch im Finale werden nicht detailliert analysiert.",
-          "framingNote": "Sachlicher Sportbericht über den verpassten Titelgewinn und die Turnierbilanz."
+          "omittedContext": "Keine Details zu Preisen oder Speicherständen.",
+          "framingNote": "Kurze Schlagzeile."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "DHB-Kapitänin: \"Sollten stolz auf uns sein\"",
-          "url": "https://www.zdfheute.de/sport/video/handballerinnen-ueber-em-silber-100.html",
-          "publishedAt": "2026-12-20T23:42:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Teures Heizen: Netzagentur wegen Gasversorgung „nicht in Sorge“",
+          "url": "https://www.handelsblatt.com/politik/deutschland/teures-heizen-netzagentur-wegen-gasversorgung-nicht-in-sorge/100279345.html",
+          "publishedAt": "2026-12-21T06:33:08.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Kapitänin Antje Döll sprach von der „schlechtesten Turnierleistung“ im Finale.",
-            "Trotz der Niederlage betont sie, dass das Team stolz auf den Einzug ins Finale sein kann."
+            "Netzagentur nicht in Sorge wegen Gasversorgung",
+            "Gas weltweit verfügbar, aber teuer"
           ],
-          "omittedContext": "Die sportlichen Aussichten für kommende Welt- oder Europameisterschaften werden nicht beleuchtet.",
-          "framingNote": "Emotionaler Fokus auf die Stimmen und die interne Selbstreflexion der Spielerinnen nach der Niederlage."
+          "omittedContext": "Die Rolle der Politik bei der Preisgestaltung bleibt unklar.",
+          "framingNote": "Wirtschaftsorientiert, fokussiert auf die Belastung für Haushalte."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Versorgungssicherheit: Union fordert Finanzminister Klingbeil zum Handeln auf: Könnte Uniper Gas-Krise verhindern?",
+          "url": "https://www.handelsblatt.com/politik/deutschland/energie-cdu-fordert-klingbeil-zum-handeln-gegen-gas-krise-auf/100278508.html",
+          "publishedAt": "2026-12-21T06:11:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Union fordert Finanzminister Klingbeil zum Handeln auf",
+            "Wirtschaftsministerin Reiche in der Kritik"
+          ],
+          "omittedContext": "Die konkreten Forderungen an Klingbeil werden nicht präzisiert.",
+          "framingNote": "Politisch-kritisch, fokussiert auf Regierungsverantwortung."
         }
       ]
     },
     {
-      "id": "story_f3e8e3f52406",
-      "title": "Weihnachtsbäume in Deutschland unter Druck: Trockenheit und steigende Preise",
-      "summary": "Die in Deutschland äußerst beliebte Nordmanntanne gerät zunehmend unter klimatischen Druck. Da die aus feuchten Kaukasus-Regionen stammenden Nadelbäume empfindlich auf zunehmende Trockenheit reagieren, fällt die Ernte in diesem Jahr oft kleiner und teurer aus. Verbraucher müssen sich daher auf veränderte Marktbedingungen einstellen.",
+      "id": "story_d2e3bd2a81fa",
+      "title": "Kritik an der deutschen Netzinfrastruktur",
+      "summary": "Die Chefin des Bundesverbands WindEnergie, Bärbel Heidebroek, hat die deutsche Netzinfrastruktur scharf kritisiert und als „die dümmsten Netze“ bezeichnet. Sie wirft Wirtschaftsministerin Reiche vor, den Ausbau der Stromnetze nicht ausreichend voranzutreiben. Die Branche fordert eine schnellere Modernisierung, um die Energiewende zu ermöglichen.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 0,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:30:05.000Z",
+      "latestPublishedAt": "2026-12-21T06:50:00.000Z",
       "articles": [
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
-          "url": "https://www.zeit.de/news/2026-12/21/kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck",
-          "publishedAt": "2026-12-21T03:30:05.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b",
+          "publishedAt": "2026-12-21T06:50:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Weihnachtsbäume in Deutschland drohen kleiner und teurer zu werden.",
-            "Deutschlands Lieblingstanne steht durch veränderte Umweltbedingungen unter Druck."
+            "Bärbel Heidebroek kritisiert deutsche Netze",
+            "Ausbau der Stromnetze hält nicht Schritt"
           ],
-          "omittedContext": "Konkrete Preisspannen oder prozentuale Ernteausfälle werden in der Kurzmeldung nicht genannt.",
-          "framingNote": "Konsum- und umweltorientierter Aufhänger zu saisonalen Fragen rund um das Weihnachtsfest."
+          "omittedContext": "Die technischen Details der Netzproblematik fehlen.",
+          "framingNote": "Kritisch, fokussiert auf die Frustration der Branche."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/weihnachtsbaeume-kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck/100279323.html",
-          "publishedAt": "2026-12-21T03:30:05.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Ganz Europa lacht über Deutschland, weil wir wirklich die dümmsten Netze haben“",
+          "url": "https://www.welt.de/wirtschaft/article6b28c2828046f03a1d38f560/windkraft-ganz-europa-lacht-ueber-deutschland-weil-wir-wirklich-die-duemmsten-netze-haben.html",
+          "publishedAt": "2026-12-21T06:33:35.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Die Nordmanntanne stammt ursprünglich aus feuchten Gebirgslagen im Kaukasus und ist in Deutschland sehr beliebt.",
-            "Häufigere Trockenheit setzt den Bäumen stark zu, weshalb ein Abschied diskutiert wird."
+            "Bärbel Heidebroek erhebt Vorwürfe gegen Wirtschaftsministerin Reiche",
+            "Stromnetze könnten mehr Energie transportieren"
           ],
-          "omittedContext": "Es wird nicht beziffert, wie stark die Forstwirtschaft bereits auf alternative Baumarten umgestellt hat.",
-          "framingNote": "Hintergründiger, gartenbaulicher und klimatologischer Ansatz, der die Herkunft und Zukunftsfähigkeit des Baumes beleuchtet."
-        }
-      ]
-    },
-    {
-      "id": "story_80c8544d0475",
-      "title": "Bundesligafußball: Schalke schlägt Gladbach in letzter Sekunde",
-      "summary": "In der Fußball-Bundesliga konnte der FC Schalke 04 im Kellerduell gegen Borussia Mönchengladbach einen wichtigen Last-Minute-Sieg einfahren. Das entscheidende Tor zum 2:1 fiel erst mit der allerletzten Aktion des Spiels. Während die Gelsenkirchener damit wichtigen Anschluss im Abstiegskampf finden, vertieft sich die Krise für Mönchengladbach.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T03:10:42.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Fußball-Bundesliga - Schalke gewinnt Kellerduell gegen Mönchengladbach - Freiburg besiegt Stuttgart - Union Berlin verliert gegen Hoffenheim",
-          "url": "https://www.deutschlandfunk.de/schalke-gewinnt-kellerduell-gegen-moenchengladbach-freiburg-besiegt-stuttgart-union-berlin-verliert--106.html",
-          "publishedAt": "2026-12-21T03:10:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schalke 04 gewinnt das Kellerduell gegen Borussia Mönchengladbach mit 2:1.",
-            "Das entscheidende Tor fiel in der letzten Aktion des Spiels."
-          ],
-          "omittedContext": "Die taktischen Details des Spielverlaufs außerhalb der Schlussphase werden nicht beleuchtet.",
-          "framingNote": "Kompakter Sportticker-Überblick über mehrere Bundesliga-Partien des Spieltags."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Schalke-\"Wahn\" entsetzt Gladbach: Der ärmste Stadionsprecher der Bundesliga bekommt richtig Stress",
-          "url": "https://www.n-tv.de/sport/fussball/FC-Schalke-04-erliegt-dem-Wahnsinn-gegen-Borussia-Moenchengladbach-Der-aermste-Stadionsprecher-der-Bundesliga-bekommt-richtig-Stress-id31666342.html",
-          "publishedAt": "2026-12-21T01:22:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der FC Schalke 04 feiert einen glücklichen Sieg in der Nachspielzeit gegen Mönchengladbach.",
-            "Der Matchwinner der Partie hat eine besondere persönliche Geschichte."
-          ],
-          "omittedContext": "Die sportlichen Konsequenzen des Spiels für den Klassenerhalt werden nur am Rande erwähnt.",
-          "framingNote": "Emotional zugespitzte und meinungsfreudige Berichterstattung mit Fokus auf das dramatische Ende."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Schalke schlägt Gladbach in letzter Sekunde",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/fc-schalke-borussia-moenchengladbach-saison-2026-27-100.html",
-          "publishedAt": "2026-12-20T23:00:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schalke 04 bricht den Heimfluch und holt den zweiten Sieg in Folge vor der Winterpause.",
-            "Borussia Mönchengladbach stürzt durch den K.o. in der Nachspielzeit noch tiefer in die Krise."
-          ],
-          "omittedContext": "Zahlen und Fakten zur Tabellensituation beider Vereine jenseits der Emotionen fehlen.",
-          "framingNote": "Fokussiert auf die psychologische Bedeutung des Sieges für die jeweiligen Fanlager vor der Winterpause."
+          "omittedContext": "Die Reaktion des Wirtschaftsministeriums wird nicht erwähnt.",
+          "framingNote": "Provokant, zitiert die scharfe Kritik der Verbandschefin."
         }
       ]
     }
