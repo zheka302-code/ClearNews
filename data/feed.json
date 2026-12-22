@@ -1,800 +1,371 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T03:41:15.049Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-22T06:47:12.562Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_0df1c39e58f1",
-      "title": "Debatte um AfD-Verbotsverfahren",
-      "summary": "Bundeskanzler Merz lehnt die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab. Während die Länder eine gemeinsame Prüfung anstreben, verweist der Kanzler auf die Eigenverantwortung der Länder bei einem Verbotsantrag. Die designierte SPD-Chefin Schwesig fordert unterdessen Gespräche zwischen Bund und Ländern, um den Streit beizulegen.",
-      "articleCount": 8,
-      "sourceCount": 6,
-      "leftPercent": 13,
-      "centerPercent": 37,
-      "rightPercent": 50,
+      "id": "story_dc6d074b7756",
+      "title": "US-Kongress verschärft Exportkontrollen für Computerchips",
+      "summary": "Der US-Kongress hat neue Gesetze zur Verschärfung von Chip-Exporten nach China gebilligt, insbesondere um den Zugang zu fortschrittlichsten Halbleitern zu erschweren. Unternehmen wie Nvidia sollen künftig verdächtige Umleitungen von Lieferungen sofort melden. Die neuen Vorschriften stoßen international, unter anderem in der EU, auf Kritik.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:20:54.000Z",
+      "latestPublishedAt": "2026-12-22T06:42:13.000Z",
       "articles": [
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Verbotsdebatte: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-          "url": "https://www.faz.net/aktuell/politik/inland/merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage-accg-201797807.html",
-          "publishedAt": "2026-12-22T03:20:54.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+          "publishedAt": "2026-12-22T06:42:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD ab",
-            "Mehrheit der Ministerpräsidenten befürwortet Prüfung"
+            "Der US-Kongress hat über Gesetze zur Verschärfung von Chip-Exportkontrollen abgestimmt.",
+            "Insbesondere der Zugang Chinas zu fortschrittlichsten Computerchips soll erschwert werden.",
+            "Die Abstimmung steht im Zusammenhang mit dem Nvidia-Skandal."
           ],
-          "omittedContext": "Die rechtlichen Hürden für ein Parteiverbot nach dem Grundgesetz werden nicht erläutert.",
-          "framingNote": "Fokussiert auf den Konflikt zwischen Kanzler und Ministerpräsidenten."
+          "omittedContext": "Es wird nicht im Detail erläutert, worin der genaue Nvidia-Skandal besteht oder welche konkreten Ausnahmeregelungen die Gesetze enthalten.",
+          "framingNote": "Die Tagesschau berichtet sachlich und ordnet die Maßnahme geopolitisch sowie in den Kontext des Nvidia-Skandals ein."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
+          "url": "https://www.zeit.de/news/2026-12/22/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china",
+          "publishedAt": "2026-12-22T06:21:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Kongress hat ein Gesetzespaket zur Erschwerung von Chiplieferungen nach China verabschiedet."
+          ],
+          "omittedContext": "Der Artikel ist eine kurze Kurzmeldung und lässt jegliche Hintergründe zur internationalen Reaktion und den genauen Gesetzestext aus.",
+          "framingNote": "Die Quelle beschränkt sich auf eine extrem knappe Faktenwiedergabe ohne narrative Ausschmückung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-          "url": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
-          "publishedAt": "2026-12-22T03:20:47.000Z",
+          "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
+          "url": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279596.html",
+          "publishedAt": "2026-12-22T06:21:28.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Merz blockt Vorschlag zur Arbeitsgruppe ab",
-            "Streit um AfD-Verbotsantrag"
+            "Der US-Kongress greift bei Chip-Lieferungen nach China durch.",
+            "Die Kontroverse um Nvidia-Chef Jensen Huang rückte das Thema in den Fokus."
           ],
-          "omittedContext": "Keine Erwähnung der Argumente der Länder für die Arbeitsgruppe.",
-          "framingNote": "Sachlich-berichtend, betont die Blockadehaltung des Kanzlers."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Wird es nicht geben\": Merz stemmt sich gegen Bund-Länder-Arbeitsgruppe zur AfD",
-          "url": "https://www.n-tv.de/politik/Merz-stemmt-sich-gegen-Bund-Laender-Arbeitsgruppe-zur-AfD-id31670245.html",
-          "publishedAt": "2026-12-22T03:07:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz lehnt Arbeitsgruppe ab",
-            "Merz stellt sich gegen CDU-Ministerpräsidenten"
-          ],
-          "omittedContext": "Die genaue Zusammensetzung der Arbeitsgruppe bleibt unklar.",
-          "framingNote": "Betont die politische Isolation des Kanzlers in dieser Frage."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Parteien - Bundeskanzler Merz erteilt Absage an Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
-          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-erteilt-absage-an-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-102.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz äußert sich im Podcast 'Machtwechsel'",
-            "Bund wird keine Arbeitsgruppe einrichten"
-          ],
-          "omittedContext": "Keine Einordnung der rechtlichen Voraussetzungen für ein Parteiverbot.",
-          "framingNote": "Neutral, zitiert die direkte Aussage des Kanzlers."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens",
-          "url": "https://www.deutschlandfunk.de/weiter-keine-einigung-ueber-gremium-zur-pruefung-eines-afd-verbotsverfahrens-118.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Regierungssprecher Meyer bestätigt Wunsch der Länder",
-            "Bundesregierung will Ansätze prüfen"
-          ],
-          "omittedContext": "Keine Erwähnung der expliziten Absage durch Merz.",
-          "framingNote": "Betont die Suche nach einem Konsens innerhalb der Regierung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Streit um AfD-Verbot: Streit um AfD-Verbotsprüfung: Schwesig für Konsens mit Bund",
-          "url": "https://www.handelsblatt.com/politik/deutschland/streit-um-afd-verbot-streit-um-afd-verbotspruefung-schwesig-fuer-konsens-mit-bund/100279595.html",
-          "publishedAt": "2026-12-22T02:47:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig fordert Konsensgespräche",
-            "Schwesig will Streit beenden"
-          ],
-          "omittedContext": "Die Position der anderen Parteien zur Rolle von Schwesig fehlt.",
-          "framingNote": "Fokussiert auf die Vermittlungsrolle der designierten SPD-Chefin."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Manuela Schwesig fordert Bund-Länder-Gespräche über AfD-Verbots-Prüfung",
-          "url": "https://www.spiegel.de/politik/manuela-schwesig-fordert-bund-laender-gespraeche-ueber-afd-verbots-pruefung-a-30520579-4acb-4329-b0e6-948772b66164",
-          "publishedAt": "2026-12-22T01:04:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwesig möchte Meinungsverschiedenheiten geräuscharm lösen",
-            "Bund und Länder sind verhakt"
-          ],
-          "omittedContext": "Keine Details zu den bisherigen Gesprächen zwischen Bund und Ländern.",
-          "framingNote": "Neutral, beschreibt den Wunsch nach Deeskalation."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Gemeinsame Lösung“ – Schwesig fordert Gespräche mit Bundesregierung über AfD-Verbotsverfahren",
-          "url": "https://www.welt.de/politik/deutschland/article6b29b421369371d2290f119b/mv-ministerpraesidentin-gemeinsame-loesung-schwesig-fordert-gespraeche-mit-bundesregierung-ueber-afd-verbotsverfahren.html",
-          "publishedAt": "2026-12-21T23:28:33.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwölf Länder für Prüfung eines Verbotsverfahrens",
-            "Bundesinnenminister Dobrindt skeptisch"
-          ],
-          "omittedContext": "Die Rolle des Bundesverfassungsgerichts bei einem Verbotsantrag wird nicht erwähnt.",
-          "framingNote": "Sachlich, ordnet die Positionen der Akteure ein."
-        }
-      ]
-    },
-    {
-      "id": "story_eb322d23a33e",
-      "title": "US-Exportkontrollen für KI-Chips nach China",
-      "summary": "Der US-Kongress hat neue Gesetze verabschiedet, die den Export von leistungsstarken KI-Chips nach China einschränken. Die Regelungen zielen darauf ab, den technologischen Fortschritt Chinas im Bereich Künstliche Intelligenz zu bremsen. Die Maßnahmen stoßen international auf Kritik, da sie auch europäische Unternehmen betreffen können.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 50,
-      "centerPercent": 33,
-      "rightPercent": 17,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:04:38.000Z",
-      "articles": [
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-jensen-huang-nvidia-china-ki-kuenstliche-intelligenz-kongress-senat-repraesentantenhaus-chips-li.3593852",
-          "publishedAt": "2026-12-22T03:04:38.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Kongress beschließt drei neue Gesetze",
-            "Einschränkung für KI-Chips nach China"
-          ],
-          "omittedContext": "Keine Details zu den betroffenen europäischen Zulieferern.",
-          "framingNote": "Fokussiert auf die Auswirkungen auf europäische Firmen."
+          "omittedContext": "Die wirtschaftlichen und technologischen Folgen für europäische und amerikanische Halbleiterunternehmen werden nicht vertieft.",
+          "framingNote": "Das Handelsblatt fokussiert sich stark auf die wirtschaftliche Komponente und die Rolle des Nvidia-Chefs."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
           "url": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Repräsentantenhaus billigt Exportverschärfung",
-            "Nvidia muss Umleitungen melden"
+            "Sowohl der US-Senat als auch das Repräsentantenhaus haben Gesetze zur Verschärfung der Chip-Exporte nach China gebilligt.",
+            "Nvidia und ähnliche Unternehmen müssen den Verdacht illegaler Umleitungen sofort melden.",
+            "In Europa werden die Neuregelungen kritisch gesehen."
           ],
-          "omittedContext": "Keine Erwähnung der Reaktion der chinesischen Regierung.",
-          "framingNote": "Sachlich, betont die internationale Kritik."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Gesetz trifft auch EU-Firmen: US-Kongress beschließt verschärfte Chipexporte nach China",
-          "url": "https://www.n-tv.de/wirtschaft/US-Kongress-beschliesst-verschaerfte-Chipexporte-nach-China-id31670063.html",
-          "publishedAt": "2026-12-22T00:54:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Kongress billigt Exportvorschriften",
-            "Folgen für EU-Unternehmen"
-          ],
-          "omittedContext": "Keine Erwähnung des Nvidia-Skandals als Auslöser.",
-          "framingNote": "Betont die wirtschaftlichen Folgen für die EU."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA: US-Kongress bewilligt einstimmig Kontrollen für Chipexporte nach China",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-ki-chips-usa-kongress-repraesentantenhaus-nvidia-china-match-act",
-          "publishedAt": "2026-12-22T00:25:18.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Einstimmige Bewilligung durch US-Kongress",
-            "Betroffenheit deutscher und niederländischer Firmen"
-          ],
-          "omittedContext": "Keine Details zu den technischen Spezifikationen der betroffenen Chips.",
-          "framingNote": "Neutral, hebt die Einigkeit der US-Parteien hervor."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
-          "url": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
-          "publishedAt": "2026-12-22T00:23:57.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Washington will China von KI-Chips abschneiden",
-            "Betrifft ASML und Zeiss"
-          ],
-          "omittedContext": "Keine Erwähnung der diplomatischen Spannungen zwischen USA und China.",
-          "framingNote": "Wirtschaftsorientiert, nennt spezifische betroffene Unternehmen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Nvidia-Skandal: US-Kongress erschwert Export von KI-Chips",
-          "url": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80",
-          "publishedAt": "2026-12-21T23:47:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "USA wollen illegale Ausfuhr verhindern",
-            "China protestiert"
-          ],
-          "omittedContext": "Keine Erwähnung der spezifischen Gesetzesinhalte.",
-          "framingNote": "Fokussiert auf die internationale Reaktion."
+          "omittedContext": "Es bleibt offen, welche konkreten Gegenmaßnahmen die Europäische Union oder China als Reaktion planen.",
+          "framingNote": "Der Deutschlandfunk bietet einen kompakten Überblick über die parlamentarischen Schritte in den USA und die europäische Kritik."
         }
       ]
     },
     {
-      "id": "story_51bd034faae8",
-      "title": "Übergangslösung an der UN-Spitze",
-      "summary": "Der UN-Sicherheitsrat hat sich auf Catherine Pollard als kommissarische Generalsekretärin geeinigt. Die Diplomatin aus Guyana soll die Vereinten Nationen für zwei Monate führen, da keine Einigung auf eine langfristige Nachfolge für António Guterres erzielt werden konnte. Die Entscheidung markiert das erste Mal, dass eine Frau die UN leitet.",
-      "articleCount": 7,
-      "sourceCount": 6,
-      "leftPercent": 43,
-      "centerPercent": 29,
-      "rightPercent": 28,
+      "id": "story_b9574f9a1d72",
+      "title": "Debatte um ein mögliches Verbot der AfD in Deutschland",
+      "summary": "In der deutschen Politik wird weiterhin kontrovers über die Prüfung eines AfD-Verbotsverfahrens diskutiert. Bundeskanzler Merz erteilte einer gemeinsamen Bund-Länder-Arbeitsgruppe eine Absage, betonte jedoch, dass dem Bundesrat der Weg für einen eigenen Antrag freistehe. Währenddessen gibt es unterschiedliche Stimmen aus der Regierung, von Landespolitikern und ehemaligen Verfassungsrichtern zu den Erfolgsaussichten und der Sinnhaftigkeit eines solchen Vorgehens.",
+      "articleCount": 4,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:01:00.000Z",
+      "latestPublishedAt": "2026-12-22T06:14:03.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Parteien - Bundeskanzler Merz erteilt Absage an Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
+          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-erteilt-absage-an-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-102.html",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundeskanzler Merz hat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens abgelehnt.",
+            "Merz äußerte sich dazu im Podcast 'Machtwechsel'.",
+            "Dem Bundesrat steht es laut Merz frei, eigenständig einen Verbotsantrag zu stellen."
+          ],
+          "omittedContext": "Die konkreten Argumente und Gegenstimmen der Bundesländer, die eine solche Arbeitsgruppe gefordert hatten, werden nicht näher beleuchtet.",
+          "framingNote": "Der Deutschlandfunk zitiert direkt die Äußerungen des Kanzlers und dokumentiert die offizielle Absage."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens",
+          "url": "https://www.deutschlandfunk.de/weiter-keine-einigung-ueber-gremium-zur-pruefung-eines-afd-verbotsverfahrens-118.html",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Es gibt weiterhin keine Einigung über ein Gremium zur Prüfung eines AfD-Verbotsverfahrens.",
+            "Regierungssprecher Meyer erklärte, man wolle zunächst alle Ansätze prüfen.",
+            "Bundeskanzler Merz strebt eine für die gesamte Regierung tragfähige Lösung an."
+          ],
+          "omittedContext": "Die rechtlichen Hürden und Details eines möglichen Verbotsverfahrens vor dem Bundesverfassungsgericht werden in dieser Meldung nicht ausgeführt.",
+          "framingNote": "Die Berichterstattung ist neutral, verwaltungsorientiert und gibt die Haltung der Bundesregierung wieder."
+        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Hängepartie um Amt: Krise der UN? Was eine Generalsekretärin auf Zeit bedeutet",
-          "url": "https://www.handelsblatt.com/politik/international/haengepartie-um-amt-krise-der-un-was-eine-generalsekretaerin-auf-zeit-bedeutet/100279603.html",
-          "publishedAt": "2026-12-22T03:01:00.000Z",
+          "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
+          "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-02/100279152.html",
+          "publishedAt": "2026-12-22T06:14:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Sicherheitsrat einigt sich auf Übergangslösung",
-            "Personalstreit nicht beigelegt"
+            "Bundesinnenminister Dobrindt stößt mit Vorbehalten gegen ein Verbotsverfahren auf Kritik.",
+            "In Sachsen-Anhalt lockert die AfD derweil die Extremismusprüfungen.",
+            "Die Diskussion spaltet die Parteienlandschaft."
           ],
-          "omittedContext": "Keine Erwähnung von Catherine Pollard als Person.",
-          "framingNote": "Analytisch, betont die Krise der UN."
+          "omittedContext": "Die genauen rechtlichen Mechanismen der Lockerungen in Sachsen-Anhalt bleiben oberflächlich.",
+          "framingNote": "Das Handelsblatt verbindet bundespolitische Zurückhaltung mit konkreten landespolitischen Fakten aus Sachsen-Anhalt."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Verbotsdebatte: „Es wäre eine Illusion“: Ehemalige Bundesverfassungsrichter sehen AfD-Vorprüfung kritisch",
+          "url": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-ex-bundesverfassungsrichter-sehen-afd-vorpruefung-kritisch/100279524.html",
+          "publishedAt": "2026-12-22T05:49:26.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ehemalige Bundesverfassungsrichter stehen der politischen Vorprüfung eines AfD-Verbots skeptisch gegenüber.",
+            "Die Kritiker werten das Vorhaben als Illusion.",
+            "Die Politik streitet intensiv über die Erfolgsaussichten."
+          ],
+          "omittedContext": "Die genaue juristische Argumentation der ehemaligen Verfassungsrichter im Detail wird nur verkürzt dargestellt.",
+          "framingNote": "Das Handelsblatt beleuchtet die verfassungsrechtliche Meta-Ebene durch Expertenkritik."
+        }
+      ]
+    },
+    {
+      "id": "story_a300dc11d9e3",
+      "title": "Verstärkte russische Militärflüge in die Exklave Kaliningrad",
+      "summary": "Russland hat seine militärische Präsenz und die Zahl der Transportflüge in die Exklave Kaliningrad deutlich erhöht. Auswertungen von Flugdaten zeigen, dass im Dezember mindestens 24 große Militärflugzeuge zwischen dem russischen Festland und Kaliningrad im Einsatz waren. Kremlchef Wladimir Putin treibt damit offenkundig die strategische Stärkung der Region voran.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T06:33:55.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Russland steigert Zahl der Militärflüge nach Kaliningrad – riesige Transportmaschinen im Einsatz",
+          "url": "https://www.welt.de/politik/ausland/article6b2a0ede9418357c2b2fc244/russland-steigert-militaerfluege-nach-kaliningrad-riesige-transportmaschinen-im-einsatz.html",
+          "publishedAt": "2026-12-22T06:33:55.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland steigert die Zahl der Militärflüge nach Kaliningrad.",
+            "Im Dezember wurden mindestens 24 Flüge großer Transportmaschinen zwischen Kaliningrad und dem Festland registriert.",
+            "Die Maßnahme geht auf Bestrebungen von Kremlchef Wladimir Putin zur Verstärkung der militärischen Präsenz zurück."
+          ],
+          "omittedContext": "Es fehlen konkrete Angaben darüber, welche Art von Fracht oder Truppen transportiert wurden und wie NATO-Staaten darauf reagieren.",
+          "framingNote": "WELT rahmt die Analyse alarmierend und betont die strategische Bedrohung durch den Einsatz riesiger Transportmaschinen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Flugdaten - Russland verstärkt Militärflüge nach Kaliningrad",
+          "url": "https://www.deutschlandfunk.de/russland-verstaerkt-militaerfluege-nach-kaliningrad-106.html",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland hat die Zahl der Militärflüge in die Exklave Kaliningrad in den letzten Wochen verstärkt.",
+            "Die Erkenntnisse basieren auf einer Analyse von Flugdaten."
+          ],
+          "omittedContext": "Hintergründe zu den politischen Motiven Putins oder Reaktionen westlicher Nachbarländer werden nicht genannt.",
+          "framingNote": "Der Deutschlandfunk fasst die Analyse kurz, sachlich und nüchtern zusammen."
+        }
+      ]
+    },
+    {
+      "id": "story_25413943c8fe",
+      "title": "UNO-Sicherheitsrat nominiert Catherine Pollard als kommissarische Generalsekretärin",
+      "summary": "Aufgrund ausbleibender Einigungen auf einen regulären Nachfolger für den scheidenden UN-Generalsekretär Guterres hat sich der Sicherheitsrat auf eine Übergangslösung verständigt. Die erfahrene Diplomatin Catherine Pollard aus Guyana soll die Vereinten Nationen ab Januar für zwei Monate kommissarisch leiten. Damit soll eine Vakanz an der Spitze der Organisation verhindert werden.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T06:19:43.000Z",
+      "articles": [
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+          "url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224",
+          "publishedAt": "2026-12-22T06:19:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Uno-Sicherheitsrat konnte sich monatelang nicht auf einen neuen Generalsekretär einigen.",
+            "Catherine Pollard wurde als vorläufige Generalsekretärin nominiert.",
+            "Es handelt sich um eine reine Übergangslösung."
+          ],
+          "omittedContext": "Die genauen Gründe für das Scheitern einer langfristigen Einigung unter den Vetomächten werden nicht detailliert aufgeschlüsselt.",
+          "framingNote": "Die NZZ bewertet die Personalie kritisch als reinen Notbehelf nach monatelangem diplomatischem Stillstand."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
           "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard aus Guyana nominiert",
-            "Zwei Monate kommissarische Führung"
+            "Catherine Pollard aus Guyana soll die UNO ab Januar für zwei Monate kommissarisch führen.",
+            "Die Entscheidung ist eine Reaktion auf die andauernde Suche nach einer Guterres-Nachfolge.",
+            "Die Mitglieder des Sicherheitsrates gaben die Personalie offiziell bekannt."
           ],
-          "omittedContext": "Keine Erwähnung der Gründe für das Scheitern einer dauerhaften Lösung.",
-          "framingNote": "Sachlich-berichtend."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres",
-          "publishedAt": "2026-12-22T02:27:09.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Suche nach Nachfolge bleibt schwierig",
-            "Pollard führt UN zwei Monate"
-          ],
-          "omittedContext": "Keine Erwähnung der beruflichen Laufbahn von Pollard.",
-          "framingNote": "Neutral, fokussiert auf die Schwierigkeit der Nachfolgesuche."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-          "url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224",
-          "publishedAt": "2026-12-22T01:59:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Monatelange Verhandlungen im Sicherheitsrat",
-            "Nur Übergangslösung erreicht"
-          ],
-          "omittedContext": "Keine Erwähnung der Nationalität von Pollard.",
-          "framingNote": "Kritisch, betont die Handlungsunfähigkeit des Sicherheitsrats."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
-          "url": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756",
-          "publishedAt": "2026-12-21T22:55:42.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Pollard arbeitet seit über 30 Jahren für die UN",
-            "Erste Frau an der Spitze"
-          ],
-          "omittedContext": "Keine Erwähnung der politischen Hintergründe der Wahl.",
-          "framingNote": "Porträtiert die Person Catherine Pollard."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Guterres-Nachfolge: Catherine Pollard soll kommissarische UN-Generalsekretärin werden",
-          "url": "https://www.sueddeutsche.de/politik/un-catherine-pollard-generalsekretaerin-kommissarisch-antonio-guterres-streit-sicherheitsrat-li.3599689",
-          "publishedAt": "2026-12-21T22:36:50.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "66-jährige Diplomatin aus Guyana",
-            "Problem der Nachfolge nicht gelöst"
-          ],
-          "omittedContext": "Keine Erwähnung der spezifischen Aufgaben während der Übergangszeit.",
-          "framingNote": "Sachlich, betont die vorläufige Natur der Entscheidung."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Zweimonatige Zwischenlösung: UN-Sicherheitsrat einigt sich auf vorläufige Guterres-Nachfolge",
-          "url": "https://www.n-tv.de/politik/UN-Sicherheitsrat-einigt-sich-auf-vorlaeufige-Guterres-Nachfolge-id31669961.html",
-          "publishedAt": "2026-12-21T22:08:38.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Erstmals Frau an der Spitze",
-            "Erstmals kommissarische Führung"
-          ],
-          "omittedContext": "Keine Erwähnung der diplomatischen Hürden im Sicherheitsrat.",
-          "framingNote": "Betont die historischen Aspekte der Personalie."
+          "omittedContext": "Welche Kandidaten für die dauerhafte Nachfolge im Gespräch sind, wird in der Meldung nicht erwähnt.",
+          "framingNote": "Der Deutschlandfunk berichtet rein informativ über den Beschluss des Sicherheitsrates."
         }
       ]
     },
     {
-      "id": "story_335f0c3c8668",
-      "title": "Erfolgreicher Starship-Testflug von SpaceX",
-      "summary": "Das US-Raumfahrtunternehmen SpaceX hat einen weiteren Testflug seines Starship-Systems durchgeführt. Dabei gelang es erstmals, die untere Boosterstufe der Rakete erfolgreich mit Greifarmen aufzufangen. Das Manöver gilt als wichtiger Meilenstein für die Entwicklung vollständig wiederverwendbarer Raketensysteme.",
-      "articleCount": 7,
-      "sourceCount": 6,
-      "leftPercent": 29,
-      "centerPercent": 14,
-      "rightPercent": 57,
+      "id": "story_aae66c246a1d",
+      "title": "US-Angriffe im Irak und diplomatische Spannungen am Persischen Golf",
+      "summary": "Zwischen den USA und dem Iran ist es zu neuen militärischen Spannungen gekommen, nachdem die USA Ziele und ein Auto im Irak angegriffen haben. Der irakische Regierungschef verurteilte den US-Angriff scharf, während der Iran zudem von Attacken auf eine US-Militärbasis in Kuwait berichtete. Parallel dazu führt der israelische Ministerpräsident Eisenkot Gespräche mit US-Präsident Trump über die Lage im Iran-Krieg.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T02:25:22.000Z",
+      "latestPublishedAt": "2026-12-22T06:20:40.000Z",
       "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Weltall: SpaceX fängt bei Starship-Testflug Raketen-Booster erfolgreich auf",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-accg-201797705.html",
-          "publishedAt": "2026-12-22T02:25:22.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "SpaceX fängt Raketen-Booster erfolgreich auf",
-            "Wichtiger Schritt zur Wiederverwendbarkeit"
-          ],
-          "omittedContext": "Keine Erwähnung der technischen Probleme vor dem Start.",
-          "framingNote": "Technikbegeistert, betont den Erfolg."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "SpaceX: Greifarme fangen untere Raketenstufe bei Testflug wieder auf",
-          "url": "https://www.zeit.de/wissenschaft/2026-12/starship-spacex-testflug-elon-musk-texas",
-          "publishedAt": "2026-12-21T23:38:42.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Starship in Umlaufbahn geschickt",
-            "Greifarme sollen zwei Stufen auffangen"
-          ],
-          "omittedContext": "Keine Erwähnung des Ausgangs des Fangversuchs.",
-          "framingNote": "Neutral, beschreibt die Erwartungen."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Booster wieder aufgefangen: Starship-Testflug startet vielversprechend",
-          "url": "https://www.n-tv.de/wirtschaft/Starship-Testflug-startet-vielversprechend-id31670032.html",
-          "publishedAt": "2026-12-21T22:59:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "16. Testflug",
-            "Erster Erfolg beim Auffangen"
-          ],
-          "omittedContext": "Keine Details zu den technischen Problemen vor dem Start.",
-          "framingNote": "Berichtend, hebt den Erfolg hervor."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Elon Musk: SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf",
-          "url": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73",
-          "publishedAt": "2026-12-21T22:51:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Untere Raketenstufe erfolgreich aufgefangen",
-            "Oberer Teil soll Erde 14 Mal umrunden"
-          ],
-          "omittedContext": "Keine Erwähnung der Ziele der NASA mit dem Starship.",
-          "framingNote": "Sachlich, fokussiert auf den Ablauf."
-        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
-          "url": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
-          "publishedAt": "2026-12-21T22:21:26.000Z",
+          "title": "+++ Nahost-Konflikt +++: USA greifen iranische Ziele im Irak an – Irakischer Regierungschef verurteilt Angriff",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
+          "publishedAt": "2026-12-22T06:20:40.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Nasa will Starship für Mondmissionen nutzen",
-            "Fangversuch gelungen"
+            "Die USA haben iranische Ziele im Irak angegriffen.",
+            "Der irakische Regierungschef hat den Angriff verurteilt.",
+            "Der Iran meldete zudem einen Angriff auf eine US-Militärbasis in Kuwait."
           ],
-          "omittedContext": "Keine Erwähnung der Mars-Ambitionen von Musk.",
-          "framingNote": "Betont die Bedeutung für die Raumfahrt."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279300.html",
-          "publishedAt": "2026-12-21T22:03:26.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Elon Musk will Mars erschließen",
-            "Erster Erfolg beim Testflug"
-          ],
-          "omittedContext": "Keine Details zum Fangmanöver selbst.",
-          "framingNote": "Fokussiert auf die Vision von Elon Musk."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Auftakt zu historischer Mission geglückt – SpaceX gelingt spektakuläres Raketenmanöver",
-          "url": "https://www.welt.de/wirtschaft/article6b299bc59418357c2b2fbf67/texas-auftakt-zu-historischer-mission-geglueckt-spacex-gelingt-spektakulaeres-raketenmanoever.html",
-          "publishedAt": "2026-12-21T21:57:28.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Vollständig wiederverwendbare Rakete",
-            "Wichtige Etappe bewältigt"
-          ],
-          "omittedContext": "Keine Erwähnung der technischen Herausforderungen.",
-          "framingNote": "Positiv, betont die historische Bedeutung."
-        }
-      ]
-    },
-    {
-      "id": "story_2d05ada331cc",
-      "title": "Spannungen zwischen Iran und USA",
-      "summary": "Nach einem tödlichen Angriff auf ein Auto im Irak, für den der Iran die USA verantwortlich macht, haben sich die Spannungen verschärft. Der Iran reagierte mit Angriffen auf eine US-Militärbasis in Kuwait. Die internationale Gemeinschaft beobachtet die Lage im Nahen Osten mit Sorge.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:33:52.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Irankrieg: Irak wirft USA nach Angriff auf Auto Verletzung des Völkerrechts vor",
-          "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-          "publishedAt": "2026-12-22T03:33:52.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA führen tödliche Angriffe auf iranische Ziele aus",
-            "Iran beschießt US-Basis in Kuwait"
-          ],
-          "omittedContext": "Keine Details zum Angriff auf das Auto.",
-          "framingNote": "Fokussiert auf die Eskalation."
+          "omittedContext": "Die Hintergründe, die zu den US-Luftangriffen geführt haben, sowie genauere Opferzahlen werden nicht genannt.",
+          "framingNote": "Das Handelsblatt nutzt einen Live-Blog-Stil, um militärische und diplomatische Nahost-Ereignisse gebündelt darzustellen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Persischer Golf - Iran wirft USA Angriff auf Auto im Irak vor",
           "url": "https://www.deutschlandfunk.de/iran-wirft-usa-angriff-auf-auto-im-irak-vor-100.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
+          "publishedAt": "2026-12-22T06:14:03.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Iran wirft USA Angriff auf Auto vor",
-            "Spannungen am Persischen Golf"
+            "Der Iran wirft den USA einen Angriff auf ein Auto im Irak vor.",
+            "Die Spannungen zwischen den beiden Staaten haben sich erneut verschärft."
           ],
-          "omittedContext": "Keine Erwähnung der Angriffe auf die US-Basis.",
-          "framingNote": "Neutral, beschreibt die diplomatische Krise."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Erst letzte Woche Ziel gewesen: Iran greift erneut US-Militärbasis in Kuwait an",
-          "url": "https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html",
-          "publishedAt": "2026-12-22T01:34:29.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Luftwaffenstützpunkt Ali Al Salem unter Beschuss",
-            "Zweiter Angriff innerhalb einer Woche"
-          ],
-          "omittedContext": "Keine Erwähnung der Hintergründe des ersten Angriffs.",
-          "framingNote": "Dramatisierend, betont die Wiederholung der Angriffe."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Iran-Krieg: Iran meldet erneut Angriff auf US-Militärbasis in Kuwait",
-          "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
-          "publishedAt": "2026-12-22T01:16:14.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Iran meldet Angriff auf US-Basis in Kuwait",
-            "Lage im Nahen Osten verändert sich"
-          ],
-          "omittedContext": "Keine Erwähnung der diplomatischen Reaktionen.",
-          "framingNote": "Ticker-Stil, fokussiert auf aktuelle Ereignisse."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Irak: Bagdad kritisiert angeblichen US-Angriff mit Drohne auf eigenem Boden",
-          "url": "https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150",
-          "publishedAt": "2026-12-22T01:50:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Vier Leichen aus Auto im Südirak geborgen",
-            "Drei Opfer sollen Iraner sein"
-          ],
-          "omittedContext": "Keine Erwähnung der US-Reaktion auf die Vorwürfe.",
-          "framingNote": "Sachlich, fokussiert auf den Vorfall im Irak."
+          "omittedContext": "Die US-amerikanische Sicht auf den Vorfall oder offizielle Stellungnahmen der beteiligten Regierungen fehlen.",
+          "framingNote": "Der Deutschlandfunk hält sich extrem kurz und berichtet neutral über den iranischen Vorwurf."
         }
       ]
     },
     {
-      "id": "story_292a963db167",
-      "title": "Commerzbank-Vorstände bieten Rücktritt an",
-      "summary": "Im Zuge der Übernahmebestrebungen durch die italienische UniCredit haben vier Vorstandsmitglieder der Commerzbank, darunter Chefin Bettina Orlopp, ihren Rücktritt angeboten. Die Manager wollen Aufhebungsvereinbarungen unterzeichnen, um den Machtkampf zu entschärfen. Im Gegenzug verzichtet die UniCredit auf einen direkten Vertrauensentzug.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
+      "id": "story_babf46f9bbd6",
+      "title": "Verstorbener US-Schauspieler Richard Portnow gewürdigt",
+      "summary": "Der aus zahlreichen Spielfilmen und vor allem der Kultserie „Sopranos“ bekannte US-Schauspieler Richard Portnow ist im Alter von 79 Jahren gestorben. In der Erfolgsserie verkörperte er den Anwalt Harold „Mel“ Melvoin. Weggefährten und Medien würdigen sein schauspielerisches Schaffen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:00:03.000Z",
+      "latestPublishedAt": "2026-12-22T05:52:28.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Unicredit-Übernahme - Commerzbank-Chefin Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
-          "url": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Orlopp und drei Vorstände bieten Rückzug an",
-            "Unicredit-Übernahme"
-          ],
-          "omittedContext": "Keine Erwähnung der Hintergründe des Machtkampfs.",
-          "framingNote": "Kurz und sachlich."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Übernahme der Commerzbank: Commerzbank-Vorstände bieten UniCredit ihren Rücktritt an",
-          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/commerzbank-unicredit-uebernahme-bettina-orlopp-vorstaende-ruecktritt-angeboten",
-          "publishedAt": "2026-12-22T01:06:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Machtkampf entspannt sich",
-            "Verträge werden aufgehoben"
-          ],
-          "omittedContext": "Keine Erwähnung der Rolle der UniCredit-Führung.",
-          "framingNote": "Betont die Entspannung der Situation."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Commerzbank-Vorstände bieten Rücktritt an",
-          "url": "https://www.welt.de/wirtschaft/article6b29ac11369371d2290f117e/unicredit-uebernahme-commerzbank-vorstaende-bieten-ruecktritt-an.html",
-          "publishedAt": "2026-12-21T23:02:05.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Unicredit will eigene Leute in Vorstand setzen",
-            "Druck auf Vorstände"
-          ],
-          "omittedContext": "Keine Erwähnung der genauen Namen der Vorstände.",
-          "framingNote": "Betont den Druck durch den Übernahmeinteressenten."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
-          "publishedAt": "2026-12-21T22:20:42.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Star in „Sopranos“: Schauspieler Richard Portnow mit 79 Jahren gestorben",
+          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/sopranos-star-richard-portnow-mit-79-jahren-gestorben-accg-201797725.html",
+          "publishedAt": "2026-12-22T05:52:28.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Unicredit-Chef Orcel verzichtet auf Vertrauensentzug",
-            "Orcel kommt in Pressemitteilung zu Wort"
+            "Schauspieler Richard Portnow ist mit 79 Jahren gestorben.",
+            "Er spielte in der Kultserie „Sopranos“ den Anwalt Harold „Mel“ Melvoin.",
+            "Er wirkte in Dutzenden Spielfilmen mit."
           ],
-          "omittedContext": "Keine Erwähnung der Reaktion der Mitarbeiter.",
-          "framingNote": "Wirtschaftsorientiert, fokussiert auf die Verhandlungsergebnisse."
-        }
-      ]
-    },
-    {
-      "id": "story_e8b2706091df",
-      "title": "Studie zur Mietbelastung in Deutschland",
-      "summary": "Eine Studie des Kiel Instituts für Weltwirtschaft kommt zu dem Ergebnis, dass die Mietbelastung für Haushalte im Schnitt stabil geblieben ist oder sogar leicht zurückging. Dennoch wird betont, dass die Suche nach bezahlbarem Wohnraum bei Neuverträgen zunehmend schwieriger wird. Die Wahrnehmung einer allgemeinen Mietpreisexplosion wird durch die Daten teilweise relativiert.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T03:15:05.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Wohnen: Kiel Institut: Mietbelastung ist stabil oder geht zurück",
-          "url": "https://www.zeit.de/news/2026-12/22/kiel-institut-mietbelastung-ist-stabil-oder-geht-zurueck",
-          "publishedAt": "2026-12-22T03:15:05.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kiel Institut für Weltwirtschaft",
-            "Mietbelastung stabil oder rückläufig"
-          ],
-          "omittedContext": "Keine Erwähnung der regionalen Unterschiede.",
-          "framingNote": "Sachlich, zitiert die Studie."
+          "omittedContext": "Todesursache oder nähere Umstände seines Todes werden im Text nicht genannt.",
+          "framingNote": "Die Frankfurter Allgemeine Zeitung bringt einen kurzen, würdigenden Nachruf auf den bekannten Charakterdarsteller."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Wohnen: Kiel Institut: Mietbelastung ist stabil oder geht zurück",
-          "url": "https://www.handelsblatt.com/politik/deutschland/wohnen-kiel-institut-mietbelastung-ist-stabil-oder-geht-zurueck/100279614.html",
-          "publishedAt": "2026-12-22T03:15:05.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "„Sopranos“-Star Richard Portnow ist tot",
+          "url": "https://www.focus.de/kultur/stars/sopranos-star-richard-portnow-ist-tot_6cda97c0-90ac-4c8f-94ae-f6b6b1c35a74.html",
+          "publishedAt": "2026-12-22T05:50:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Forscher kommen zu anderem Ergebnis als verbreitete Vorstellung",
-            "Schwierigkeiten vor allem für eine Gruppe"
+            "Der US-Schauspieler Richard Portnow ist tot.",
+            "Bekannt war er unter anderem durch seine Rolle in den „Sopranos“."
           ],
-          "omittedContext": "Keine Erwähnung, welche Gruppe genau betroffen ist.",
-          "framingNote": "Hinterfragend, stellt die öffentliche Wahrnehmung in Frage."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Wohnungsmarkt - Mietbelastung im Schnitt stabil, Neuverträge werden teurer",
-          "url": "https://www.deutschlandfunk.de/mietbelastung-im-schnitt-stabil-neuvertraege-werden-teurer-100.html",
-          "publishedAt": "2026-12-22T03:00:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mietbelastung im Schnitt stabil",
-            "Neuverträge werden teurer"
-          ],
-          "omittedContext": "Keine Erwähnung der Datenbasis der Studie.",
-          "framingNote": "Neutral, fasst die Ergebnisse zusammen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Mieten: Mietkosten haben sich einer Studie zufolge stabilisiert",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen",
-          "publishedAt": "2026-12-22T01:22:35.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Haushalte gaben 2024 weniger für Miete aus als 11 Jahre zuvor",
-            "IfW-Studie"
-          ],
-          "omittedContext": "Keine Erwähnung der Inflationsbereinigung.",
-          "framingNote": "Sachlich, ordnet die Daten zeitlich ein."
+          "omittedContext": "Über sein Privatleben oder weitere Stationen seiner Karriere wird nicht berichtet.",
+          "framingNote": "Focus Online bringt eine sehr kurze, reißarme Eilmeldung zum Todesfall."
         }
       ]
     }
