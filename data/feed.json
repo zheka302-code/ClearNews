@@ -1,20 +1,312 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T21:30:09.794Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-22T00:37:31.571Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_d5ca34f40710",
-      "title": "UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-      "summary": "Der Sicherheitsrat der Vereinten Nationen hat sich nach monatelangem Stillstand bei der Suche nach einer Nachfolge für António Guterres auf eine Übergangslösung geeinigt. Die langjährige Diplomatin Catherine Pollard aus Guyana soll die UNO ab Januar für zwei Monate kommissarisch leiten. Damit ist die Frage einer dauerhaften Nachfolge jedoch vorerst nur aufgeschoben.",
-      "articleCount": 8,
+      "id": "story_e70b5a1d0ffb",
+      "title": "US-Kongress verschärft Chip-Exportkontrollen nach China",
+      "summary": "Nach einem Vorfall um den Nvidia-Chef haben sowohl der US-Senat als auch das Repräsentantenhaus einstimmig oder mit breiter Mehrheit neue Gesetze zur Verschärfung von Chip-Exporten nach China beschlossen. Die Maßnahmen sollen China von leistungsstarken Künstliche-Intelligenz-Chips sowie den dazugehörigen Herstellungsmaschinen abschneiden. Von den Regelungen sind neben US-Konzernen auch europäische Unternehmen wie der niederländische Ausrüster ASML und sein deutscher Partner Zeiss betroffen.",
+      "articleCount": 6,
       "sourceCount": 5,
-      "leftPercent": 25,
-      "centerPercent": 25,
+      "leftPercent": 33,
+      "centerPercent": 17,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T21:17:56.000Z",
+      "latestPublishedAt": "2026-12-22T00:25:18.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA: US-Kongress bewilligt einstimmig Kontrollen für Chipexporte nach China",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-ki-chips-usa-kongress-repraesentantenhaus-nvidia-china-match-act",
+          "publishedAt": "2026-12-22T00:25:18.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Kongress hat einstimmig Kontrollen für Chipexporte nach China bewilligt.",
+            "Demokraten und Republikaner treiben die neuen Exportkontrollen nach einem Nvidia-Skandal voran.",
+            "Deutsche und holländische Firmen sind ebenfalls von den Regelungen betroffen."
+          ],
+          "omittedContext": "Es wird nicht im Detail erläutert, worum es bei dem erwähnten 'Nvidia-Skandal' konkret ging.",
+          "framingNote": "Die Quelle betont die seltene politische Eintracht zwischen Demokraten und Republikanern sowie die direkte Betroffenheit europäischer Firmen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
+          "url": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+          "publishedAt": "2026-12-22T00:23:57.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Kongress hat schärfere Chip-Exportkontrollen nach China beschlossen.",
+            "Washington will China von KI-Chips und Maschinen zu deren Herstellung abschneiden.",
+            "Das Gesetz trifft Europas wertvollsten Konzern ASML und dessen deutschen Partner Zeiss."
+          ],
+          "omittedContext": "Die genauen technischen Spezifikationen der betroffenen Maschinen und Chips werden nicht näher ausgeführt.",
+          "framingNote": "Der Artikel stellt die wirtschaftlichen Auswirkungen auf europäische Schlüsselkonzerne in den Vordergrund."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
+          "url": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html",
+          "publishedAt": "2026-12-22T00:10:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach dem Senat hat auch das Repräsentantenhaus Gesetze zur Verschärfung von Chip-Exporten gebilligt.",
+            "Es gibt Kritik aus der EU an den neuen US-Vorschriften."
+          ],
+          "omittedContext": "Die konkreten Kritikpunkte aus der EU werden im Text nicht weiter ausgeführt.",
+          "framingNote": "Die Berichterstattung beleuchtet neben dem parlamentarischen Vorgang in den USA auch direkt die diplomatischen und wirtschaftlichen Reaktionen in Europa."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Nvidia-Skandal: US-Kongress erschwert Export von KI-Chips",
+          "url": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80",
+          "publishedAt": "2026-12-21T23:47:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Die USA wollen die illegale Ausfuhr von KI-Chips mit strengeren Vorschriften verhindern.",
+            "Chinas Regierung hat umgehend protestiert.",
+            "Die Neuregelung sorgt auch in Europa für Frust."
+          ],
+          "omittedContext": "Die konkreten Mechanismen zur Überwachung der illegalen Ausfuhr werden nicht im Detail erklärt.",
+          "framingNote": "Der Text fokussiert sich stark auf den internationalen Konfliktcharakter inklusive chinesischer Proteste und europäischer Frustration."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Stoppschild für Jensen Huang und Nvidia“ – USA wollen Chiplieferungen nach China blockieren",
+          "url": "https://www.welt.de/wirtschaft/article6b29a8a29418357c2b2fbffa/kuenstliche-intelligenz-stoppschild-fuer-jensen-huang-und-nvidia-usa-wollen-chiplieferungen-nach-china-blockieren.html",
+          "publishedAt": "2026-12-21T22:48:01.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Senat und Repräsentantenhaus beschließen Blockade leistungsstarker KI-Chips für China.",
+            "Zuvor gab es eine Spionage-Affäre um Nvidia-Chef Jensen Huang."
+          ],
+          "omittedContext": "Hintergründe oder Beweise zu der genannten Spionage-Affäre werden nicht dargelegt.",
+          "framingNote": "Die Quelle nutzt eine sehr markante, zugespitzte Sprache ('Stoppschild für Jensen Huang und Nvidia')."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "KI-Wettlauf: US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
+          "url": "https://www.handelsblatt.com/technik/it-internet/ki-wettlauf-us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/100279580.html",
+          "publishedAt": "2026-12-21T22:15:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der US-Kongress hat Gesetze zu Chiplieferungen nach China beschlossen.",
+            "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas in den Fokus."
+          ],
+          "omittedContext": "Die genauen parlamentarischen Abstimmungsergebnisse oder Mehrheitsverhältnisse werden nicht genannt.",
+          "framingNote": "Der Artikel rahmt die Gesetzgebung als logische Konsequenz der Debatte um Nvidia-Chef Huang im globalen KI-Wettlauf."
+        }
+      ]
+    },
+    {
+      "id": "story_c4f078218840",
+      "title": "UN-Sicherheitsrat einigt sich auf Catherine Pollard als vorläufige Generalsekretärin",
+      "summary": "Nach monatelanger Hängepartie und einem Patt bei der Suche nach einer Nachfolge für UN-Generalsekretär António Guterres hat sich der Sicherheitsrat auf eine Übergangslösung verständigt. Die langjährige UN-Diplomatin Catherine Pollard aus Guyana soll die Vereinten Nationen ab Januar für zwei Monate kommissarisch leiten. Damit steht erstmals in der Geschichte der Organisation eine Frau an der Spitze, wenngleich es sich lediglich um eine zweimonatige Interimslösung handelt.",
+      "articleCount": 14,
+      "sourceCount": 11,
+      "leftPercent": 36,
+      "centerPercent": 28,
+      "rightPercent": 36,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T00:10:17.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+          "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html",
+          "publishedAt": "2026-12-22T00:10:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Sicherheitsrat hat sich auf eine Übergangslösung geeinigt.",
+            "Catherine Pollard aus Guyana soll die UNO ab Januar für zwei Monate kommissarisch führen.",
+            "Pollard ist eine langjährige Diplomatin bei den Vereinten Nationen."
+          ],
+          "omittedContext": "Es wird nicht erklärt, warum die bisherige Suche nach einer regulären Nachfolge für Guterres so lange blockiert war.",
+          "framingNote": "Sachliche und informative Kurzmeldung über die Personalie."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
+          "url": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756",
+          "publishedAt": "2026-12-21T22:55:42.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Catherine Pollard arbeitet seit mehr als drei Jahrzehnten für die UN.",
+            "Der Sicherheitsrat einigte sich auf sie für eine Übergangsphase."
+          ],
+          "omittedContext": "Die politischen Hintergründe und Streitigkeiten im Sicherheitsrat vor der Einigung werden kaum beleuchtet.",
+          "framingNote": "Der Artikel stellt das Porträt der Kandidatin und ihren Werdegang in den Vordergrund."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Guterres-Nachfolge: Catherine Pollard soll kommissarische UN-Generalsekretärin werden",
+          "url": "https://www.sueddeutsche.de/politik/un-catherine-pollard-generalsekretaerin-kommissarisch-antonio-guterres-streit-sicherheitsrat-li.3599689",
+          "publishedAt": "2026-12-21T22:36:50.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Sicherheitsrat hat sich auf eine zweimonatige Übergangslösung geeinigt.",
+            "Die 66-jährige Catherine Pollard aus Guyana übernimmt kommissarisch die UN-Spitze.",
+            "Das grundlegende Problem der dauerhaften Nachfolge ist damit noch nicht gelöst."
+          ],
+          "omittedContext": "Details zu den anderen potenziellen Kandidaten, die zuvor im Gespräch waren, fehlen.",
+          "framingNote": "Die Berichterstattung betont den Charakter der Personalie als unzureichenden Kompromiss in einem zerstrittenen Gremium."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Zweimonatige Zwischenlösung: UN-Sicherheitsrat einigt sich auf vorläufige Guterres-Nachfolge",
+          "url": "https://www.n-tv.de/politik/UN-Sicherheitsrat-einigt-sich-auf-vorlaeufige-Guterres-Nachfolge-id31669961.html",
+          "publishedAt": "2026-12-21T22:08:38.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach langem Ringen verständigt sich der UN-Sicherheitsrat auf Catherine Pollard.",
+            "Es ist das erste Mal, dass eine Frau die UN leitet.",
+            "Erstmals wird die Leitung zudem nur kommissarisch ausgeübt."
+          ],
+          "omittedContext": "Die genauen Argumente der einzelnen Vetomächte während des Ringens werden nicht genannt.",
+          "framingNote": "Der Artikel hebt vor allem die historische und symbolische Dimension der doppelten Premiere (Frau an der Spitze, kommissarisch) hervor."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Uno-Sicherheitsrat nominiert erstmals vorläufige Generalsekretärin",
+          "url": "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078",
+          "publishedAt": "2026-12-21T21:56:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Sicherheitsrat nominiert nach monatelanger Hängepartie eine vorläufige Generalsekretärin.",
+            "Catherine Pollard übernimmt die Übergangsleitung."
+          ],
+          "omittedContext": "Die genaue Dauer der kommissarischen Amtszeit wird in dieser Kurzmeldung nicht erwähnt.",
+          "framingNote": "Die Quelle betont die Handlungsunfähigkeit des Sicherheitsrates vor diesem Kompromiss."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+          "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+          "publishedAt": "2026-12-21T21:55:27.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Staaten im UN-Sicherheitsrat haben sich auf eine Übergangslösung geeinigt.",
+            "Catherine Pollard übernimmt das Amt ab Januar für zwei Monate."
+          ],
+          "omittedContext": "Die Ursachen für das monatelange Patt werden nicht näher ausgeführt.",
+          "framingNote": "Klassischer, neutraler Nachrichtenüberblick zum Beschluss der Vereinten Nationen."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Guterres-Nachfolge: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+          "url": "https://www.sueddeutsche.de/politik/un-generalsekretaer-guterres-nachfolge-catherine-pollard-li.3599737",
+          "publishedAt": "2026-12-21T21:40:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der UN-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin.",
+            "Die Amtszeit soll von Januar an zwei Monate betragen."
+          ],
+          "omittedContext": "Es wird nicht beleuchtet, wie nach den zwei Monaten eine dauerhafte Lösung gefunden werden soll.",
+          "framingNote": "Der Fokus liegt sachlich auf dem Kompromisscharakter der Personalie nach langer Blockade."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "UN-Generalsekretär: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres",
+          "publishedAt": "2026-12-21T21:38:29.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Catherine Pollard soll die Vereinten Nationen zwei Monate lang kommissarisch führen.",
+            "Die Suche nach einer Guterres-Nachfolge bleibt ansonsten schwierig."
+          ],
+          "omittedContext": "Der genaue Werdegang von Pollard wird nicht tiefgehend beschrieben.",
+          "framingNote": "Kurze, faktenorientierte Einordnung der aktuellen UN-Personalie."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "UN-Sicherheitsrat nominiert in ungewöhnlichem Schritt vorläufige Generalsekretärin",
+          "url": "https://www.welt.de/politik/ausland/article6b2997cc9418357c2b2fbf45/un-sicherheitsrat-nominiert-in-ungewoehnlichem-schritt-vorlaeufige-generalsekretaerin.html",
+          "publishedAt": "2026-12-21T21:30:44.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Zum ersten Mal wird bald eine Frau die UN anführen, vorerst kommissarisch.",
+            "Catherine Pollard folgt auf António Guterres, bis eine endgültige Lösung gefunden ist."
+          ],
+          "omittedContext": "Hintergründe zu den Verhandlungen hinter verschlossenen Türen fehlen.",
+          "framingNote": "Die Quelle hebt den ungewöhnlichen und historischen Schritt der UN hervor."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Catherine Pollard als vorläufige UN-Generalsekretärin nominiert",
+          "url": "https://www.zdfheute.de/politik/ausland/un-generalsekretaerin-kommissarisch-catherine-pollard-100.html",
+          "publishedAt": "2026-12-21T21:24:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Sicherheitsrat hat sich auf eine Übergangslösung geeinigt.",
+            "Catherine Pollard wurde als vorläufige UN-Generalsekretärin nominiert."
+          ],
+          "omittedContext": "Die exakte Dauer der Interimsphase oder das Startdatum werden in dieser Meldung nicht genannt.",
+          "framingNote": "Sehr knappe, neutrale Nachricht ohne zusätzlichen weltpolitischen Kontext."
+        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
@@ -26,46 +318,11 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard soll die UN ab Januar für zwei Monate kommissarisch führen",
-            "Die Suche nach einer Guterres-Nachfolge gestaltete sich monatelang schwierig"
+            "Catherine Pollard soll die UN ab Januar für zwei Monate führen.",
+            "Die Suche war zuvor eine monatelange Hängepartie."
           ],
-          "omittedContext": "Es werden keine Details darüber genannt, welche Mitgliedstaaten die Einigung blockiert hatten.",
-          "framingNote": "Sachlich-informierender Wirtschafts- und Politikjournalismus."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-          "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-100.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der UN-Sicherheitsrat einigte sich auf eine Übergangslösung",
-            "Catherine Pollard aus Guyana übernimmt das Amt ab Januar für zwei Monate",
-            "Sie ist eine langjährige Diplomatin bei den Vereinten Nationen"
-          ],
-          "omittedContext": "Die genauen Gründe für das monatelange Patt im Sicherheitsrat bleiben ungenannt.",
-          "framingNote": "Klassischer, neutraler öffentlich-rechtlicher Nachrichtenton."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-          "url": "https://www.focus.de/politik/ausland/un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin_3b11cea0-1c7c-4186-b5ca-5082a091829c.html",
-          "publishedAt": "2026-12-21T21:12:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Sicherheitsrat hat sich auf eine Übergangslösung geeinigt",
-            "Es gab zuvor ein Patt bei der Nachfolgersuche für António Guterres"
-          ],
-          "omittedContext": "Hintergründe zur Person von Catherine Pollard oder den Abläufen der Nominierung werden nicht vertieft.",
-          "framingNote": "Kurze, faktenorientierte Newsmeldung."
+          "omittedContext": "Welche konkreten Kandidaten für eine langfristige Nachfolge im Gespräch waren, wird verschwiegen.",
+          "framingNote": "Wirtschafts- und politikfokussierte Kurzzusammenfassung der Ereignisse in New York."
         },
         {
           "sourceId": "faz",
@@ -78,28 +335,12 @@
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard soll kommissarische UN-Generalsekretärin werden",
-            "Die Diplomatin stammt aus Guyana",
-            "In New York wird weiter über einen dauerhaften Nachfolger gerungen"
+            "Der UN-Sicherheitsrat einigt sich auf eine Interimslösung.",
+            "Catherine Pollard aus Guyana wird kommissarische Generalsekretärin.",
+            "Um einen dauerhaften Nachfolger wird weiter gerungen."
           ],
-          "omittedContext": "Konkrete Namen möglicher dauerhafter Nachfolger werden nicht genannt.",
-          "framingNote": "Überblickartig und informativ im Stil einer Tageszeitung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Guterres-Nachfolge: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-          "url": "https://www.zeit.de/news/2026-12/21/ringen-um-guterres-nachfolge-un-sucht-uebergangsloesung",
-          "publishedAt": "2026-12-21T21:09:15.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "UN-Sicherheitsrat nominiert vorläufige Generalsekretärin"
-          ],
-          "omittedContext": "Der Artikel enthält im Wesentlichen nur die Überschrift und keine ausformulierten Details im Textkörper.",
-          "framingNote": "Kurzmeldung ohne ausführlichen redaktionellen Kontext."
+          "omittedContext": "Details zu den genauen Reaktionen der UN-Mitgliedstaaten außerhalb des Sicherheitsrats fehlen.",
+          "framingNote": "Konzentriert sich auf das diplomatische Ringen und den Status als Zwischenlösung."
         },
         {
           "sourceId": "handelsblatt",
@@ -112,243 +353,248 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Der UN-Sicherheitsrat hat eine Übergangslösung beschlossen",
-            "Die Suche dauerte monatelang an"
+            "Monatelanges Ringen im Sicherheitsrat führt zu einer Übergangslösung.",
+            "Catherine Pollard übernimmt vorläufig das Amt."
           ],
-          "omittedContext": "Es wird nicht erläutert, welche Kriterien für die Interimslösung ausschlaggebend waren.",
-          "framingNote": "Wirtschaftsnah und prägnant formuliert."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Generalsekretär - UNO-Sicherheitsrat berät über Übergangslösung für Guterres-Nachfolge",
-          "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-beraet-ueber-uebergangsloesung-fuer-guterres-nachfolge-100.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Sicherheitsrat beriet über eine Übergangslösung",
-            "Monatelange Verhandlungen blieben zuvor ohne Einigung auf einen regulären Nachfolger"
-          ],
-          "omittedContext": "Die konkrete Einigung auf Catherine Pollard wird in dieser Meldung noch als bevorstehender Beratungspunkt oder im Kontext der anhaltenden Verhandlungen beschrieben.",
-          "framingNote": "Aktueller Berichtsstil über laufende diplomatische Prozesse."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "UN: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
-          "url": "https://www.zeit.de/news/2026-12/21/un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin",
-          "publishedAt": "2026-12-21T21:01:14.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "UN-Sicherheitsrat nominiert vorläufige Generalsekretärin"
-          ],
-          "omittedContext": "Der Text enthält keinen redaktionellen Artikelinhalt.",
-          "framingNote": "Sehr knappe digital-Redaktionsmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_3be6d2c73749",
-      "title": "Darts-WM: Martin Schindler zieht in die dritte Runde ein",
-      "summary": "Der deutsche Darts-Profi Martin Schindler hat bei der Weltmeisterschaft in London einen souveränen Erfolg gefeiert. Mit einem Sieg über den Tschechen Karel Sedlacek erreichte er als erster Deutscher die dritte Runde. Dabei sorgte er mit einem sogenannten \"Big Fish\"-Finish für ein sportliches Highlight.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
-      "centerPercent": 33,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T21:01:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Starker Schindler bei Darts-WM weiter - Aus für Pietreczko",
-          "url": "https://www.zdfheute.de/sport/darts-wm-ricardo-pietreczko-martin-schindler-100.html",
-          "publishedAt": "2026-12-21T21:01:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler besiegt Karel Sedlacek",
-            "Er steht als erster Deutscher in der dritten Runde der Darts-WM",
-            "Ricardo Pietreczko ist dagegen ausgeschieden"
-          ],
-          "omittedContext": "Es fehlen genaue Details über die Satzverläufe und den genauen Turnierbaum.",
-          "framingNote": "Sportlicher Newston mit Fokus auf die nationale Perspektive."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Darts-WM: Starker Schindler weiter in Runde drei",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-starker-schindler-ist-weiter-201797561.html",
-          "publishedAt": "2026-12-21T20:57:13.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler bleibt bei der Darts-WM in London auf Kurs",
-            "Es kommt zur Neuauflage des EM-Halbfinals von Dortmund"
-          ],
-          "omittedContext": "Der genaue Gegner für die nächste Runde wird nicht detailliert beschrieben.",
-          "framingNote": "Kompakter Sportbericht."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Kirsche auf der Torte“ – bei seinem Sieg sorgt Schindler für einen großen Moment",
-          "url": "https://www.welt.de/sport/darts/article6b298a99369371d2290f1017/darts-wm-kirsche-auf-der-torte-schindler-sorgt-bei-sieg-fuer-grossen-moment.html",
-          "publishedAt": "2026-12-21T20:55:25.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler steht als erster Deutscher in der 3. Runde",
-            "Er erzielte ein höchstmögliches Finish gegen Karel Sedlacek"
-          ],
-          "omittedContext": "Die sportliche Einordnung im Gesamtkontext des Turniers bleibt knapp.",
-          "framingNote": "Emotionalisierender und begeisterter Sportjournalismus."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Deutscher Topspieler in Runde 3: \"Big Fish\" bringt Hobby-Angler Martin Schindler auf Siegkurs bei Darts-WM",
-          "url": "https://www.n-tv.de/sport/Big-Fish-bringt-Hobby-Angler-Martin-Schindler-auf-Siegkurs-bei-Darts-WM-id31669816.html",
-          "publishedAt": "2026-12-21T20:45:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler setzt sich gegen Karel Sedlacek durch",
-            "Er landet den \"Big Fish\""
-          ],
-          "omittedContext": "Hintergründe zu den Karrieren der beteiligten Spieler werden ausgespart.",
-          "framingNote": "Unterhaltsamer und begriffsfixierter Sportbericht."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Turnier in London: Starker Schindler bei Darts-WM weiter - Ratajski wartet",
-          "url": "https://www.zeit.de/news/2026-12/21/cross-zu-stark-naechster-deutscher-bei-darts-wm-draussen",
-          "publishedAt": "2026-12-21T20:18:24.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Starker Schindler bei Darts-WM weiter",
-            "Ratajski wartet als nächster Gegner"
-          ],
-          "omittedContext": "Ausführliche Spielanalysen fehlen.",
-          "framingNote": "Kurze Sportnachricht."
+          "omittedContext": "Der Artikel bleibt sehr knapp und lässt Hintergrundinformationen zu Pollard aus.",
+          "framingNote": "Faktenorientierte und nüchterne Darstellung der Einigung."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Ally Pally bebt nach Big Fish! Martin Schindler holt nächsten Sieg bei Darts-WM",
-          "url": "https://www.focus.de/sport/darts-wm-im-liveticker-schindler-kaempft-gegen-sedlacek-ums-weiterkommen_e7f9d79a-8609-4c76-8edf-24c890a527c0.html",
-          "publishedAt": "2026-12-21T20:06:00.000Z",
+          "title": "UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+          "url": "https://www.focus.de/politik/ausland/un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin_3b11cea0-1c7c-4186-b5ca-5082a091829c.html",
+          "publishedAt": "2026-12-21T21:12:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Martin Schindler gewinnt in drei Sätzen gegen Karel Sedlacek",
-            "Er erreicht die dritte Runde und erzielt den Big Fish"
+            "Der Sicherheitsrat hat sich auf eine Übergangslösung verständigt.",
+            "Catherine Pollard ist vorläufige Generalsekretärin."
           ],
-          "omittedContext": "Taktische Spielanalysen werden nicht vertieft.",
-          "framingNote": "Dynamisch und nah am Fan geschrieben."
+          "omittedContext": "Es fehlen jegliche Details zur Person Pollard oder zur Dauer des Mandats.",
+          "framingNote": "Äußerst kompakte Eilmeldung ohne vertiefende Erklärungen."
         }
       ]
     },
     {
-      "id": "story_b2059f9402ee",
-      "title": "Italienische Regierung gewinnt Vertrauensabstimmung zum Haushalt",
-      "summary": "Die italienische Ministerpräsidentin Giorgia Meloni hat im Parlament eine wichtige Hürde für ihre Haushaltspläne genommen. Im Unterhaus stimmte eine deutliche Mehrheit für die Vorlage zum Etat des Jahres 2027. In der kommenden Woche steht noch die Abstimmung im Senat an.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
+      "id": "story_14fce51a0de5",
+      "title": "SpaceX gelingt erfolgreicher Starship-Testflug mit Fangversuch der Boosterstufe",
+      "summary": "Das US-Raumfahrtunternehmen SpaceX hat einen weiteren unbemannten Testflug seines Starship-System absolviert. Dabei gelang es den Spezial-Greifarmen erstmals, die untere Raketenstufe (den Booster) nach dem Start wieder aufzufangen. Mit diesen Manövern strebt Elon Musks Unternehmen eine vollständige Wiederverwendbarkeit der Raketen an, um die Transportkosten in den Weltraum drastisch zu senken.",
+      "articleCount": 7,
+      "sourceCount": 5,
+      "leftPercent": 43,
+      "centerPercent": 14,
+      "rightPercent": 43,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T21:16:33.000Z",
+      "latestPublishedAt": "2026-12-21T23:38:42.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rom - Meloni gewinnt Haushalts-Vertrauensabstimmung deutlich",
-          "url": "https://www.deutschlandfunk.de/meloni-gewinnt-haushalts-vertrauensabstimmung-deutlich-100.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "SpaceX: Greifarme fangen untere Raketenstufe bei Testflug wieder auf",
+          "url": "https://www.zeit.de/wissenschaft/2026-12/starship-spacex-testflug-elon-musk-texas",
+          "publishedAt": "2026-12-21T23:38:42.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Meloni gewinnt Haushalts-Vertrauensabstimmung im Unterhaus",
-            "Das Abstimmungsergebnis lag bei 216 zu 134 Stimmen",
-            "Der Senat stimmt voraussichtlich nächste Woche ab"
+            "SpaceX hat eine Starship-Rakete in eine Umlaufbahn geschickt.",
+            "Greifarme sollten erstmals zwei Stufen auffangen.",
+            "Das Unternehmen hofft auf einen Meilenstein."
           ],
-          "omittedContext": "Die genauen Inhalte und Streitpunkte des Haushalts werden nicht erläutert.",
-          "framingNote": "Nüchterne und informative Kurzmeldung."
+          "omittedContext": "Die genauen technischen Abläufe und potenziellen Risiken des Fangversuchs werden nicht tiefgehend erläutert.",
+          "framingNote": "Der Artikel rahmt den Testflug als spannenden Meilenstein für die Raumfahrt."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rom - Italiens Parlament stimmt über Melonis Vertrauensfrage zum Haushalt ab",
-          "url": "https://www.deutschlandfunk.de/italiens-parlament-stimmt-ueber-melonis-vertrauensfrage-zum-haushalt-ab-102.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Booster wieder aufgefangen: Starship-Testflug startet vielversprechend",
+          "url": "https://www.n-tv.de/wirtschaft/Starship-Testflug-startet-vielversprechend-id31670032.html",
+          "publishedAt": "2026-12-21T22:59:40.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Italiens Abgeordnetenkammer stimmt über Melonis Vertrauensfrage ab",
-            "Die Vertrauensfrage ist an den Haushaltsentwurf gekoppelt"
+            "Technische Probleme und das Wetter verzögerten zunächst den 16. Starship-Testflug.",
+            "Die Riesenrakete ist schließlich ins All gestartet.",
+            "Es gab einen ersten Erfolg beim Auffangen des Boosters."
           ],
-          "omittedContext": "Das tatsächliche Ergebnis der Abendabstimmung ist in dieser Vorab-Meldung noch offen.",
-          "framingNote": "Ankündigender Berichtsstil."
+          "omittedContext": "Die exakten Wetterbedingungen und die Art der technischen Probleme werden nicht näher geschildert.",
+          "framingNote": "Die Berichterstattung beschreibt den Test dramaturgisch mit anfänglichen Schwierigkeiten und erfolgreichem Ausgang."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Elon Musk: SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf",
+          "url": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73",
+          "publishedAt": "2026-12-21T22:51:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX feiert beim 16. Testflug einen Erfolg.",
+            "Die untere Boosterstufe konnte erfolgreich aufgefangen werden.",
+            "Der obere Teil soll 14 Mal die Erde umrunden."
+          ],
+          "omittedContext": "Die langfristigen Pläne der NASA bezüglich des Mondprogramms werden in diesem Artikel nicht erwähnt.",
+          "framingNote": "Fokussiert sich auf die technischen Fakten und den glatten Ablauf des Manövers."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Italien: Meloni gewinnt Haushalts-Vertrauensabstimmung – Etat enthält wählerfreundliche Änderungen",
-          "url": "https://www.handelsblatt.com/politik/international/italien-meloni-gewinnt-haushalts-vertrauensabstimmung/100279572.html",
-          "publishedAt": "2026-12-21T20:36:14.000Z",
+          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+          "url": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
+          "publishedAt": "2026-12-21T22:21:26.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Meloni sichert sich deutliche Zustimmung zum Haushalt 2027",
-            "Der Etat enthält wählerfreundliche Änderungen",
-            "Die Vorlage stößt teilweise auf Kritik"
+            "Die NASA plant, Starship für Astronauten-Mondmissionen zu nutzen.",
+            "SpaceX hofft langfristig auf Flüge zum Mars.",
+            "Ein erneuter Testflug zeigt erste Erfolge beim Fangversuch."
           ],
-          "omittedContext": "Welche konkreten Kritikpunkte von der Opposition vorgebracht wurden, wird nicht vertieft.",
-          "framingNote": "Wirtschaftspolitisch orientierter Nachrichtenbeitrag."
+          "omittedContext": "Technische Details des Auffangmechanismus bleiben unerwähnt.",
+          "framingNote": "Betrefft die übergeordnete Bedeutung des Tests für zukünftige bemannte Mond- und Marsmissionen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+          "url": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+          "publishedAt": "2026-12-21T22:03:26.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Fangversuch beim Starship-Testflug war gelungen.",
+            "Es handelt sich um einen Raumfahrt-Test."
+          ],
+          "omittedContext": "Der Artikel enthält fast keinen Fließtext oder zusätzliche Details über den Verlauf.",
+          "framingNote": "Sehr knappe Kurzinformation ohne analytischen Tiefgang."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279300.html",
+          "publishedAt": "2026-12-21T22:03:26.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Elon Musk will den Mars erschließen.",
+            "Das Starship ist zu einem erneuten Testflug aufgebrochen.",
+            "Es gab einen ersten Erfolg beim Fangversuch."
+          ],
+          "omittedContext": "Konkrete Parameter des Fluges werden nicht genannt.",
+          "framingNote": "Stellt die Vision des Unternehmers in den Vordergrund."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Auftakt zu historischer Mission geglückt – SpaceX gelingt spektakuläres Raketenmanöver",
+          "url": "https://www.welt.de/wirtschaft/article6b299bc59418357c2b2fbf67/texas-auftakt-zu-historischer-mission-geglueckt-spacex-gelingt-spektakulaeres-raketenmanoever.html",
+          "publishedAt": "2026-12-21T21:57:28.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX bewältigte eine wichtige Etappe bei einer vollständig wiederverwendbaren Rakete.",
+            "Ziel ist es, die Transportkosten drastisch zu senken."
+          ],
+          "omittedContext": "Konkrete Kosten- oder Budgetzahlen des Unternehmens werden nicht genannt.",
+          "framingNote": "Enthusiastische Rahmung als 'historische Mission' und 'spektakuläres Raketenmanöver'."
         }
       ]
     },
     {
-      "id": "story_0fe350de6c7b",
-      "title": "Polizeieinsatz und Ausschreitungen in Berlin an der 'Rigaer 94'",
-      "summary": "Knapp eine Woche nach der Räumung des Hauses der linksextremen Szene in Berlin-Friedrichshain ist es erneut zu Auseinandersetzungen gekommen. Die Polizei nahm Dutzende vermummte Personen fest. Die Lage rund um das Objekt bleibt angespannt.",
+      "id": "story_55af5ff9b98b",
+      "title": "Schwerer Verkehrsunfall auf der B19 in Thüringen fordert zwei Menschenleben",
+      "summary": "Auf der Bundesstraße 19 in Thüringen hat sich am Abend ein verheerender Frontalcrash ereignet. Ein 19-jähriger Autofahrer hatte aus bisher ungeklärter Ursache die Kontrolle über seinen Wagen verloren. Bei dem Unfall starben eine 58-jährige Frau und ein 59-jähriger Mann, während vier weitere Personen schwer verletzt wurden.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T00:17:14.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Frontalcrash auf der B19: Zwei Menschen sterben bei schwerem Autounfall in Thüringen",
+          "url": "https://www.n-tv.de/panorama/Zwei-Menschen-sterben-bei-schwerem-Autounfall-in-Thueringen-id31670060.html",
+          "publishedAt": "2026-12-22T00:17:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein 19-jähriger Fahrer verlor in Thüringen die Kontrolle über seinen Wagen auf der B19.",
+            "Eine 58-Jährige und ein 59-Jähriger starben bei dem Frontalcrash.",
+            "Vier Menschen erlitten schwere Verletzungen."
+          ],
+          "omittedContext": "Die genaue Unfallursache sowie Details zum Hergang des Frontalzusammenstoßes sind unklar.",
+          "framingNote": "Sachliche Berichterstattung über ein schweres regionales Unglück mit Fokus auf die Opferzahlen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Thüringen: Frontalcrash auf B19 - Zwei Tote, vier Schwerverletzte",
+          "url": "https://www.zeit.de/news/2026-12/21/frontalcrash-auf-b19-zwei-tote-vier-schwerverletzte",
+          "publishedAt": "2026-12-21T22:38:18.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Frontalcrash auf der B19 in Thüringen.",
+            "Zwei Tote und vier Schwerverletzte."
+          ],
+          "omittedContext": "Der Artikel bietet nahezu keinen weiteren Text oder Kontext.",
+          "framingNote": "Extrem kurze Newsmeldung ohne Hintergründe."
+        }
+      ]
+    },
+    {
+      "id": "story_ed631e66d405",
+      "title": "Polizeieinsatz und Festnahmen rund um das besetzte Haus 'Rigaer 94' in Berlin",
+      "summary": "Knapp eine Woche nach der vorherigen Räumung ist es an dem als linksextreme Hochburg geltenden Haus in der Rigaer Straße in Berlin-Friedrichshain erneut zu einem größeren Polizeieinsatz gekommen. Mehrere Personen versammelten sich vermummt vor dem Gebäude und warfen unter anderem Böller auf die Einsatzkräfte. Die Polizei nahm insgesamt 27 Personen im Zuge der Ausschreitungen fest.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 33,
       "centerPercent": 0,
       "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T20:55:08.000Z",
+      "latestPublishedAt": "2026-12-21T23:49:44.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Rigaer Straße 94: Polizei nimmt 27 Personen vor besetztem Haus in Berlin fest",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/rigaer-strasse-94-berlin-polizei-festnahmen-besetztes-haus",
+          "publishedAt": "2026-12-21T23:49:44.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Polizei hat 27 Personen vor einem besetzten Haus in Berlin festgenommen.",
+            "Die 'Rigaer Straße 94' gilt als Hochburg der linksextremen Szene.",
+            "Vermummte wehrten sich und warfen Böller."
+          ],
+          "omittedContext": "Der exakte rechtliche Status der Wohnungen zum Zeitpunkt des Zugriffs wird nicht vollständig erläutert.",
+          "framingNote": "Der Text betont den konfrontativen und gewaltsamen Charakter der Szene."
+        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
@@ -360,12 +606,11 @@
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Polizei nimmt Dutzende Vermummte an der 'Rigaer 94' fest",
-            "Es kommt zu gewaltsamen Auseinandersetzungen mit linksextremen Aktivisten",
-            "Die Räumung liegt knapp eine Woche zurück"
+            "Knapp eine Woche nach der Räumung kam es zu neuen Auseinandersetzungen.",
+            "Die Polizei nahm Dutzende Vermummte an der 'Rigaer 94' fest."
           ],
-          "omittedContext": "Hintergründe zur ursprünglichen Räumung oder Verletztenzahlen werden nicht genannt.",
-          "framingNote": "Sachlicher Lokalbericht."
+          "omittedContext": "Gründe für das erneute Aufleben der Proteste an diesem Tag werden nicht im Detail analysiert.",
+          "framingNote": "Beschreibt die Situation als andauernden Konflikt zwischen radikalen Aktivisten und der Staatsgewalt."
         },
         {
           "sourceId": "focus",
@@ -378,123 +623,11 @@
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Es gab 27 Festnahmen bei einem erneuten Polizeieinsatz",
-            "Der Einsatz fand an der 'Rigaer 94' in Berlin-Friedrichshain statt"
+            "Es gab 27 Festnahmen bei einem erneuten Polizeieinsatz in Berlin-Friedrichshain.",
+            "Der Einsatz fand an einem Gebäude der linksextremen Szene statt."
           ],
-          "omittedContext": "Die genauen Ursachen für das erneute Ausbrechen der Gewalt an diesem Tag werden nicht detailliert analysiert.",
-          "framingNote": "Fokussierter Polizeibericht."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Linksextreme Szene: Polizei nimmt Dutzende Vermummte an «Rigaer 94» fest",
-          "url": "https://www.zeit.de/news/2026-12/21/polizei-nimmt-dutzende-vermummte-an-rigaer-94-fest",
-          "publishedAt": "2026-12-21T20:21:21.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Polizei nimmt Dutzende Vermummte an der 'Rigaer 94' fest"
-          ],
-          "omittedContext": "Der Text enthält keine weiteren redaktionellen Details.",
-          "framingNote": "Kurze Agenturmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_4e9fcb684c25",
-      "title": "Ermittlungen und Insolvenzantrag beim Flughafen Rostock-Laage",
-      "summary": "Für den Flughafen Rostock-Laage in Mecklenburg-Vorpommern wurde offiziell ein Insolvenzverfahren beantragt. Der zivile Flugbetrieb ruht bereits seit Anfang Dezember. Der Regionalflughafen kämpft schon länger mit wirtschaftlichen Schwierigkeiten.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T21:16:33.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Mecklenburg-Vorpommern - Insolvenzverfahren für Flughafen Rostock-Laage beantragt",
-          "url": "https://www.deutschlandfunk.de/insolvenzverfahren-fuer-flughafen-rostock-laage-beantragt-100.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Insolvenzverfahren für den Flughafen Rostock-Laage beantragt"
-          ],
-          "omittedContext": "Es werden keine Gründe für die langjährigen Probleme oder konkrete Zahlen genannt.",
-          "framingNote": "Kurze Regionalnachricht."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Flughafen Rostock-Laage: Insolvenz droht",
-          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/flughafen-rostock-laage-insolvenz-verfahren-100.html",
-          "publishedAt": "2026-12-21T20:11:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der zivile Flugbetrieb ruht seit Anfang Dezember",
-            "Ein Insolvenzverfahren ist angeordnet worden"
-          ],
-          "omittedContext": "Wie es für Angestellte oder bestehende Verträge weitergeht, wird nicht beleuchtet.",
-          "framingNote": "Kompakte Landesmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_2b8667e8b697",
-      "title": "Messerangriff an Schule in Thüringen verhindert",
-      "summary": "In Mühlhausen in Thüringen hat ein 17-Jähriger an einer Schule mit einem Messer auf Menschen eingestochen und drei Personen verletzt. Das Einschreiten eines Vaters verhinderte vermutlich noch Schlimmeres, da dieser den Angreifer überwältigte. Die Ermittler meldeten im Zuge der Aufarbeitung eine weitere Festnahme.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-21T21:16:33.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Angriff an Thüringer Schule - Eingreifen eines Vaters hat wohl Schlimmeres verhindert",
-          "url": "https://www.deutschlandfunk.de/eingreifen-eines-vaters-hat-wohl-schlimmeres-verhindert-100.html",
-          "publishedAt": "2026-12-21T21:16:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Drei Menschen bei einem Angriff an einer Schule in Mühlhausen verletzt",
-            "Das Eingreifen eines Vaters verhinderte Schlimmeres"
-          ],
-          "omittedContext": "Motive des Täters oder der genaue Tathergang werden nicht im Detail geschildert.",
-          "framingNote": "Kurze, sachliche Nachrichtenmeldung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Mühlhausen: Vater überwältigt Messerangreifer - »Held des Jahres«",
-          "url": "https://www.spiegel.de/panorama/muehlhausen-vater-ueberwaeltigt-messerangreifer-held-des-jahres-a-d2a244f1-67ad-4c1f-8970-6ba0b2d16376",
-          "publishedAt": "2026-12-21T20:57:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein 17-Jähriger sticht an einer Schule auf Menschen ein",
-            "Ein Vater hält den Täter auf",
-            "Die Ermittler berichten von einer weiteren Festnahme"
-          ],
-          "omittedContext": "Über die Identität der verletzten Personen oder des zweiten Festgenommenen gibt es keine Details.",
-          "framingNote": "Reportagenhafter und lobender Nachrichtenstil."
+          "omittedContext": "Die Identität der Festgenommenen oder der genaue Sachschaden werden nicht genannt.",
+          "framingNote": "Nüchterne und kompakte Polizeimeldung."
         }
       ]
     }
