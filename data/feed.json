@@ -1,371 +1,376 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T06:47:12.562Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-22T09:42:06.727Z",
+  "storyCount": 7,
   "stories": [
     {
-      "id": "story_dc6d074b7756",
-      "title": "US-Kongress verschärft Exportkontrollen für Computerchips",
-      "summary": "Der US-Kongress hat neue Gesetze zur Verschärfung von Chip-Exporten nach China gebilligt, insbesondere um den Zugang zu fortschrittlichsten Halbleitern zu erschweren. Unternehmen wie Nvidia sollen künftig verdächtige Umleitungen von Lieferungen sofort melden. Die neuen Vorschriften stoßen international, unter anderem in der EU, auf Kritik.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T06:42:13.000Z",
+      "id": "story_c16faabeb91e",
+      "title": "Ablehnung einer Bund-Länder-Arbeitsgruppe zum AfD-Verbot",
+      "summary": "Bundeskanzler Merz hat den Vorschlag einer gemeinsamen Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens explizit abgelehnt. Er stellt sich damit gegen die Mehrheit der Ministerpräsidenten und den Koalitionspartner SPD. Die Entscheidung löst politische Debatten über den richtigen Umgang mit der Partei aus.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-22T09:14:24.000Z",
       "articles": [
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-          "publishedAt": "2026-12-22T06:42:13.000Z",
+          "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+          "publishedAt": "2026-12-22T09:14:24.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Der US-Kongress hat über Gesetze zur Verschärfung von Chip-Exportkontrollen abgestimmt.",
-            "Insbesondere der Zugang Chinas zu fortschrittlichsten Computerchips soll erschwert werden.",
-            "Die Abstimmung steht im Zusammenhang mit dem Nvidia-Skandal."
+            "Bundesrat will Arbeitsgruppe zur AfD-Verbotsprüfung",
+            "Kanzler Merz lehnt Arbeitsgruppe ab",
+            "Union sieht darin falschen Weg"
           ],
-          "omittedContext": "Es wird nicht im Detail erläutert, worin der genaue Nvidia-Skandal besteht oder welche konkreten Ausnahmeregelungen die Gesetze enthalten.",
-          "framingNote": "Die Tagesschau berichtet sachlich und ordnet die Maßnahme geopolitisch sowie in den Kontext des Nvidia-Skandals ein."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
-          "url": "https://www.zeit.de/news/2026-12/22/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china",
-          "publishedAt": "2026-12-22T06:21:28.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Kongress hat ein Gesetzespaket zur Erschwerung von Chiplieferungen nach China verabschiedet."
-          ],
-          "omittedContext": "Der Artikel ist eine kurze Kurzmeldung und lässt jegliche Hintergründe zur internationalen Reaktion und den genauen Gesetzestext aus.",
-          "framingNote": "Die Quelle beschränkt sich auf eine extrem knappe Faktenwiedergabe ohne narrative Ausschmückung."
+          "omittedContext": "Die genauen rechtlichen Hürden für ein Parteiverbot werden nicht erläutert.",
+          "framingNote": "Berichtet neutral über die politische Blockadehaltung der Union."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
-          "url": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279596.html",
-          "publishedAt": "2026-12-22T06:21:28.000Z",
+          "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
+          "url": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
+          "publishedAt": "2026-12-22T09:04:47.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Der US-Kongress greift bei Chip-Lieferungen nach China durch.",
-            "Die Kontroverse um Nvidia-Chef Jensen Huang rückte das Thema in den Fokus."
+            "Merz erteilt Absage an Bund-Länder-Arbeitsgruppe",
+            "Streit um AfD-Verbotsantrag"
           ],
-          "omittedContext": "Die wirtschaftlichen und technologischen Folgen für europäische und amerikanische Halbleiterunternehmen werden nicht vertieft.",
-          "framingNote": "Das Handelsblatt fokussiert sich stark auf die wirtschaftliche Komponente und die Rolle des Nvidia-Chefs."
+          "omittedContext": "Die Position der SPD-Ministerpräsidenten wird nicht im Detail ausgeführt.",
+          "framingNote": "Fokussiert auf den Konflikt zwischen Kanzler und Ministerpräsidenten."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-          "url": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
+          "title": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-ab-100.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sowohl der US-Senat als auch das Repräsentantenhaus haben Gesetze zur Verschärfung der Chip-Exporte nach China gebilligt.",
-            "Nvidia und ähnliche Unternehmen müssen den Verdacht illegaler Umleitungen sofort melden.",
-            "In Europa werden die Neuregelungen kritisch gesehen."
+            "Merz lehnt Arbeitsgruppe im Podcast 'Machtwechsel' ab",
+            "Absage an Koalitionspartner SPD"
           ],
-          "omittedContext": "Es bleibt offen, welche konkreten Gegenmaßnahmen die Europäische Union oder China als Reaktion planen.",
-          "framingNote": "Der Deutschlandfunk bietet einen kompakten Überblick über die parlamentarischen Schritte in den USA und die europäische Kritik."
+          "omittedContext": "Die Argumente der Befürworter der Arbeitsgruppe kommen kaum zur Geltung.",
+          "framingNote": "Sachliche Zusammenfassung der Äußerungen von Merz."
         }
       ]
     },
     {
-      "id": "story_b9574f9a1d72",
-      "title": "Debatte um ein mögliches Verbot der AfD in Deutschland",
-      "summary": "In der deutschen Politik wird weiterhin kontrovers über die Prüfung eines AfD-Verbotsverfahrens diskutiert. Bundeskanzler Merz erteilte einer gemeinsamen Bund-Länder-Arbeitsgruppe eine Absage, betonte jedoch, dass dem Bundesrat der Weg für einen eigenen Antrag freistehe. Währenddessen gibt es unterschiedliche Stimmen aus der Regierung, von Landespolitikern und ehemaligen Verfassungsrichtern zu den Erfolgsaussichten und der Sinnhaftigkeit eines solchen Vorgehens.",
-      "articleCount": 4,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T06:14:03.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Parteien - Bundeskanzler Merz erteilt Absage an Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
-          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-erteilt-absage-an-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-102.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundeskanzler Merz hat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens abgelehnt.",
-            "Merz äußerte sich dazu im Podcast 'Machtwechsel'.",
-            "Dem Bundesrat steht es laut Merz frei, eigenständig einen Verbotsantrag zu stellen."
-          ],
-          "omittedContext": "Die konkreten Argumente und Gegenstimmen der Bundesländer, die eine solche Arbeitsgruppe gefordert hatten, werden nicht näher beleuchtet.",
-          "framingNote": "Der Deutschlandfunk zitiert direkt die Äußerungen des Kanzlers und dokumentiert die offizielle Absage."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens",
-          "url": "https://www.deutschlandfunk.de/weiter-keine-einigung-ueber-gremium-zur-pruefung-eines-afd-verbotsverfahrens-118.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Es gibt weiterhin keine Einigung über ein Gremium zur Prüfung eines AfD-Verbotsverfahrens.",
-            "Regierungssprecher Meyer erklärte, man wolle zunächst alle Ansätze prüfen.",
-            "Bundeskanzler Merz strebt eine für die gesamte Regierung tragfähige Lösung an."
-          ],
-          "omittedContext": "Die rechtlichen Hürden und Details eines möglichen Verbotsverfahrens vor dem Bundesverfassungsgericht werden in dieser Meldung nicht ausgeführt.",
-          "framingNote": "Die Berichterstattung ist neutral, verwaltungsorientiert und gibt die Haltung der Bundesregierung wieder."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-          "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-02/100279152.html",
-          "publishedAt": "2026-12-22T06:14:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesinnenminister Dobrindt stößt mit Vorbehalten gegen ein Verbotsverfahren auf Kritik.",
-            "In Sachsen-Anhalt lockert die AfD derweil die Extremismusprüfungen.",
-            "Die Diskussion spaltet die Parteienlandschaft."
-          ],
-          "omittedContext": "Die genauen rechtlichen Mechanismen der Lockerungen in Sachsen-Anhalt bleiben oberflächlich.",
-          "framingNote": "Das Handelsblatt verbindet bundespolitische Zurückhaltung mit konkreten landespolitischen Fakten aus Sachsen-Anhalt."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Verbotsdebatte: „Es wäre eine Illusion“: Ehemalige Bundesverfassungsrichter sehen AfD-Vorprüfung kritisch",
-          "url": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-ex-bundesverfassungsrichter-sehen-afd-vorpruefung-kritisch/100279524.html",
-          "publishedAt": "2026-12-22T05:49:26.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ehemalige Bundesverfassungsrichter stehen der politischen Vorprüfung eines AfD-Verbots skeptisch gegenüber.",
-            "Die Kritiker werten das Vorhaben als Illusion.",
-            "Die Politik streitet intensiv über die Erfolgsaussichten."
-          ],
-          "omittedContext": "Die genaue juristische Argumentation der ehemaligen Verfassungsrichter im Detail wird nur verkürzt dargestellt.",
-          "framingNote": "Das Handelsblatt beleuchtet die verfassungsrechtliche Meta-Ebene durch Expertenkritik."
-        }
-      ]
-    },
-    {
-      "id": "story_a300dc11d9e3",
-      "title": "Verstärkte russische Militärflüge in die Exklave Kaliningrad",
-      "summary": "Russland hat seine militärische Präsenz und die Zahl der Transportflüge in die Exklave Kaliningrad deutlich erhöht. Auswertungen von Flugdaten zeigen, dass im Dezember mindestens 24 große Militärflugzeuge zwischen dem russischen Festland und Kaliningrad im Einsatz waren. Kremlchef Wladimir Putin treibt damit offenkundig die strategische Stärkung der Region voran.",
+      "id": "story_f6c95380aa1f",
+      "title": "Übernahmekampf bei der Commerzbank",
+      "summary": "Die Commerzbank steht unter Druck durch eine drohende Übernahme durch die italienische Unicredit. Die Vorstandsvorsitzende Bettina Orlopp und weitere Vorstandsmitglieder haben nun ihren Rückzug angeboten. Dies markiert eine Zäsur im monatelangen Widerstand gegen den Übernahmedruck.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T06:33:55.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Russland steigert Zahl der Militärflüge nach Kaliningrad – riesige Transportmaschinen im Einsatz",
-          "url": "https://www.welt.de/politik/ausland/article6b2a0ede9418357c2b2fc244/russland-steigert-militaerfluege-nach-kaliningrad-riesige-transportmaschinen-im-einsatz.html",
-          "publishedAt": "2026-12-22T06:33:55.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland steigert die Zahl der Militärflüge nach Kaliningrad.",
-            "Im Dezember wurden mindestens 24 Flüge großer Transportmaschinen zwischen Kaliningrad und dem Festland registriert.",
-            "Die Maßnahme geht auf Bestrebungen von Kremlchef Wladimir Putin zur Verstärkung der militärischen Präsenz zurück."
-          ],
-          "omittedContext": "Es fehlen konkrete Angaben darüber, welche Art von Fracht oder Truppen transportiert wurden und wie NATO-Staaten darauf reagieren.",
-          "framingNote": "WELT rahmt die Analyse alarmierend und betont die strategische Bedrohung durch den Einsatz riesiger Transportmaschinen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Flugdaten - Russland verstärkt Militärflüge nach Kaliningrad",
-          "url": "https://www.deutschlandfunk.de/russland-verstaerkt-militaerfluege-nach-kaliningrad-106.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland hat die Zahl der Militärflüge in die Exklave Kaliningrad in den letzten Wochen verstärkt.",
-            "Die Erkenntnisse basieren auf einer Analyse von Flugdaten."
-          ],
-          "omittedContext": "Hintergründe zu den politischen Motiven Putins oder Reaktionen westlicher Nachbarländer werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk fasst die Analyse kurz, sachlich und nüchtern zusammen."
-        }
-      ]
-    },
-    {
-      "id": "story_25413943c8fe",
-      "title": "UNO-Sicherheitsrat nominiert Catherine Pollard als kommissarische Generalsekretärin",
-      "summary": "Aufgrund ausbleibender Einigungen auf einen regulären Nachfolger für den scheidenden UN-Generalsekretär Guterres hat sich der Sicherheitsrat auf eine Übergangslösung verständigt. Die erfahrene Diplomatin Catherine Pollard aus Guyana soll die Vereinten Nationen ab Januar für zwei Monate kommissarisch leiten. Damit soll eine Vakanz an der Spitze der Organisation verhindert werden.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T06:19:43.000Z",
-      "articles": [
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-          "url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224",
-          "publishedAt": "2026-12-22T06:19:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Uno-Sicherheitsrat konnte sich monatelang nicht auf einen neuen Generalsekretär einigen.",
-            "Catherine Pollard wurde als vorläufige Generalsekretärin nominiert.",
-            "Es handelt sich um eine reine Übergangslösung."
-          ],
-          "omittedContext": "Die genauen Gründe für das Scheitern einer langfristigen Einigung unter den Vetomächten werden nicht detailliert aufgeschlüsselt.",
-          "framingNote": "Die NZZ bewertet die Personalie kritisch als reinen Notbehelf nach monatelangem diplomatischem Stillstand."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-          "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Catherine Pollard aus Guyana soll die UNO ab Januar für zwei Monate kommissarisch führen.",
-            "Die Entscheidung ist eine Reaktion auf die andauernde Suche nach einer Guterres-Nachfolge.",
-            "Die Mitglieder des Sicherheitsrates gaben die Personalie offiziell bekannt."
-          ],
-          "omittedContext": "Welche Kandidaten für die dauerhafte Nachfolge im Gespräch sind, wird in der Meldung nicht erwähnt.",
-          "framingNote": "Der Deutschlandfunk berichtet rein informativ über den Beschluss des Sicherheitsrates."
-        }
-      ]
-    },
-    {
-      "id": "story_aae66c246a1d",
-      "title": "US-Angriffe im Irak und diplomatische Spannungen am Persischen Golf",
-      "summary": "Zwischen den USA und dem Iran ist es zu neuen militärischen Spannungen gekommen, nachdem die USA Ziele und ein Auto im Irak angegriffen haben. Der irakische Regierungschef verurteilte den US-Angriff scharf, während der Iran zudem von Attacken auf eine US-Militärbasis in Kuwait berichtete. Parallel dazu führt der israelische Ministerpräsident Eisenkot Gespräche mit US-Präsident Trump über die Lage im Iran-Krieg.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T06:20:40.000Z",
+      "latestPublishedAt": "2026-12-22T09:24:38.000Z",
       "articles": [
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "+++ Nahost-Konflikt +++: USA greifen iranische Ziele im Irak an – Irakischer Regierungschef verurteilt Angriff",
-          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
-          "publishedAt": "2026-12-22T06:20:40.000Z",
+          "title": "Übernahmekampf: Commerzbank-Vorstände geben Unicredit-Druck nach",
+          "url": "https://www.handelsblatt.com/politik/deutschland/uebernahmekampf-commerzbank-vorstaende-geben-unicredit-druck-nach/100279693.html",
+          "publishedAt": "2026-12-22T09:24:38.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Die USA haben iranische Ziele im Irak angegriffen.",
-            "Der irakische Regierungschef hat den Angriff verurteilt.",
-            "Der Iran meldete zudem einen Angriff auf eine US-Militärbasis in Kuwait."
+            "Commerzbank-Vorstände geben Unicredit-Druck nach",
+            "Bettina Orlopp wehrte sich lange gegen Übernahme"
           ],
-          "omittedContext": "Die Hintergründe, die zu den US-Luftangriffen geführt haben, sowie genauere Opferzahlen werden nicht genannt.",
-          "framingNote": "Das Handelsblatt nutzt einen Live-Blog-Stil, um militärische und diplomatische Nahost-Ereignisse gebündelt darzustellen."
+          "omittedContext": "Die Details der 'trickreichen' Vorgehensweise der Unicredit bleiben vage.",
+          "framingNote": "Stellt die Situation als Niederlage des Vorstands dar."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Persischer Golf - Iran wirft USA Angriff auf Auto im Irak vor",
-          "url": "https://www.deutschlandfunk.de/iran-wirft-usa-angriff-auf-auto-im-irak-vor-100.html",
-          "publishedAt": "2026-12-22T06:14:03.000Z",
+          "title": "Unicredit-Übernahme - Commerzbank-Chefin Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
+          "url": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Iran wirft den USA einen Angriff auf ein Auto im Irak vor.",
-            "Die Spannungen zwischen den beiden Staaten haben sich erneut verschärft."
+            "Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
+            "Unicredit-Übernahme als Hintergrund"
           ],
-          "omittedContext": "Die US-amerikanische Sicht auf den Vorfall oder offizielle Stellungnahmen der beteiligten Regierungen fehlen.",
-          "framingNote": "Der Deutschlandfunk hält sich extrem kurz und berichtet neutral über den iranischen Vorwurf."
+          "omittedContext": "Die Auswirkungen auf die Bankkunden werden nicht thematisiert.",
+          "framingNote": "Kurze, faktenorientierte Meldung."
         }
       ]
     },
     {
-      "id": "story_babf46f9bbd6",
-      "title": "Verstorbener US-Schauspieler Richard Portnow gewürdigt",
-      "summary": "Der aus zahlreichen Spielfilmen und vor allem der Kultserie „Sopranos“ bekannte US-Schauspieler Richard Portnow ist im Alter von 79 Jahren gestorben. In der Erfolgsserie verkörperte er den Anwalt Harold „Mel“ Melvoin. Weggefährten und Medien würdigen sein schauspielerisches Schaffen.",
+      "id": "story_a0b83ea1b516",
+      "title": "Spannungen zwischen den USA und Kuba",
+      "summary": "Die diplomatischen Spannungen zwischen den USA und Kuba haben sich durch US-Militärmanöver in der Karibik verschärft. Kuba warnt vor einer Eskalation und einer militärischen Konfrontation, betont jedoch seine Verteidigungsbereitschaft. Die USA haben ihre Übungen in der Region fortgesetzt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-22T09:33:03.000Z",
+      "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Karibik: Kuba bereitet sich auf mögliche US-Angriffe vor und bietet Dialog an",
+          "url": "https://www.handelsblatt.com/video/politik/kuba-bereitet-sich-auf-moegliche-us-angriffe-vor-und-bietet-dialog-an/100279690.html",
+          "publishedAt": "2026-12-22T09:33:03.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kubas UN-Botschafter warnt vor Eskalation",
+            "Kuba sucht keinen militärischen Konflikt"
+          ],
+          "omittedContext": "Die konkreten Ziele der US-Manöver werden nicht genannt.",
+          "framingNote": "Betont die kubanische Perspektive und deren Warnung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Havanna warnt vor \"Blutbad\": US-Streitkräfte trainieren in der Nähe von Kuba",
+          "url": "https://www.n-tv.de/politik/US-Streitkraefte-trainieren-in-der-Naehe-von-Kuba-id31670751.html",
+          "publishedAt": "2026-12-22T09:25:59.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Havanna warnt vor Blutbad",
+            "US-Streitkräfte trainieren nahe Kuba"
+          ],
+          "omittedContext": "Die Hintergründe der US-Manöver bleiben unklar.",
+          "framingNote": "Wählt eine alarmistische Wortwahl ('Blutbad')."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Karibik - US-Militär hält Manöver nahe Kuba ab - Spannungen nehmen zu",
+          "url": "https://www.deutschlandfunk.de/us-militaer-haelt-manoever-nahe-kuba-ab-spannungen-nehmen-zu-100.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Militär hält Manöver nahe Kuba ab",
+            "Spannungen nehmen zu"
+          ],
+          "omittedContext": "Die Reaktion der kubanischen Regierung wird nur kurz angedeutet.",
+          "framingNote": "Neutraler, zusammenfassender Bericht."
+        }
+      ]
+    },
+    {
+      "id": "story_90e47746c2c7",
+      "title": "Erfolgreicher Testflug der SpaceX-Rakete Starship",
+      "summary": "Das US-Raumfahrtunternehmen SpaceX hat bei einem Testflug seiner Riesenrakete Starship einen wichtigen Erfolg erzielt. Die untere Raketenstufe konnte erfolgreich eingefangen werden. Weitere Tests der Oberstufe sind für den kommenden Dienstag geplant.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
+      "centerPercent": 50,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T05:52:28.000Z",
+      "latestPublishedAt": "2026-12-22T09:33:00.000Z",
       "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Star in „Sopranos“: Schauspieler Richard Portnow mit 79 Jahren gestorben",
-          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/sopranos-star-richard-portnow-mit-79-jahren-gestorben-accg-201797725.html",
-          "publishedAt": "2026-12-22T05:52:28.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Schauspieler Richard Portnow ist mit 79 Jahren gestorben.",
-            "Er spielte in der Kultserie „Sopranos“ den Anwalt Harold „Mel“ Melvoin.",
-            "Er wirkte in Dutzenden Spielfilmen mit."
-          ],
-          "omittedContext": "Todesursache oder nähere Umstände seines Todes werden im Text nicht genannt.",
-          "framingNote": "Die Frankfurter Allgemeine Zeitung bringt einen kurzen, würdigenden Nachruf auf den bekannten Charakterdarsteller."
-        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "„Sopranos“-Star Richard Portnow ist tot",
-          "url": "https://www.focus.de/kultur/stars/sopranos-star-richard-portnow-ist-tot_6cda97c0-90ac-4c8f-94ae-f6b6b1c35a74.html",
-          "publishedAt": "2026-12-22T05:50:00.000Z",
+          "title": "SpaceX fängt Mars-Raketenstufe wieder ein",
+          "url": "https://www.focus.de/panorama/welt/spacex-faengt-mars-raketenstufe-wieder-ein_8a94f597-4b3c-45d7-9bbf-32a151acaf3d.html",
+          "publishedAt": "2026-12-22T09:33:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Der US-Schauspieler Richard Portnow ist tot.",
-            "Bekannt war er unter anderem durch seine Rolle in den „Sopranos“."
+            "Fang der unteren Raketenstufe gelungen",
+            "Oberstufe soll am Dienstag eingefangen werden"
           ],
-          "omittedContext": "Über sein Privatleben oder weitere Stationen seiner Karriere wird nicht berichtet.",
-          "framingNote": "Focus Online bringt eine sehr kurze, reißarme Eilmeldung zum Todesfall."
+          "omittedContext": "Die Bedeutung des Erfolgs für die Mars-Mission wird nicht weiter ausgeführt.",
+          "framingNote": "Technik-fokussierter Bericht."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug Raketen-Booster erfolgreich auf",
+          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-102.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX fängt Raketen-Booster erfolgreich auf",
+            "Testflug der Riesenrakete Starship"
+          ],
+          "omittedContext": "Keine Details zu den weiteren geplanten Schritten.",
+          "framingNote": "Kurze, sachliche Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_1ad94618f1ac",
+      "title": "Nominierung von Catherine Pollard als Übergangs-UN-Generalsekretärin",
+      "summary": "Der UN-Sicherheitsrat hat sich auf die Diplomatin Catherine Pollard als Übergangs-Generalsekretärin geeinigt. Sie soll das Amt ab Januar für zwei Monate übernehmen, da die Nachfolge des scheidenden Generalsekretärs Guterres noch ungeklärt ist. Dies wäre das erste Mal, dass eine Frau an der Spitze der Vereinten Nationen steht.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T09:33:23.000Z",
+      "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Catherine Pollard: UN-Sicherheitsrat nominiert Übergangsgeneralsekretärin",
+          "url": "https://www.handelsblatt.com/video/politik/catherine-pollard-un-sicherheitsrat-nominiert-uebergangsgeneralsekretaerin/100279691.html",
+          "publishedAt": "2026-12-22T09:33:23.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Catherine Pollard als Übergangsgeneralsekretärin nominiert",
+            "Amtszeit von Guterres endet am 31. Dezember"
+          ],
+          "omittedContext": "Die Gründe für die ungeklärte Nachfolge werden nicht genannt.",
+          "framingNote": "Fokussiert auf den diplomatischen Prozess."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vereinte Nation - Warum die UNO mit Catherine Pollard eine Übergangs-Generalsekretärin bekommt",
+          "url": "https://www.deutschlandfunk.de/warum-die-uno-mit-catherine-pollard-eine-uebergangs-generalsekretaerin-bekommt-100.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sicherheitsrat schlägt Pollard vor",
+            "Erste Frau an der Spitze der UNO"
+          ],
+          "omittedContext": "Keine Details zu Pollards bisheriger Karriere.",
+          "framingNote": "Erklärender Bericht über die Bedeutung der Personalie."
+        }
+      ]
+    },
+    {
+      "id": "story_4c99002d69d3",
+      "title": "Entscheidung des Bundesverfassungsgerichts zum Elternunterhalt",
+      "summary": "Das Bundesverfassungsgericht hat eine Klage von sieben Kommunen gegen die 100.000-Euro-Grenze beim Elternunterhalt abgewiesen. Damit bleibt die Regelung bestehen, dass Kinder erst ab einem Jahresbruttoeinkommen von 100.000 Euro zu den Pflegekosten ihrer Eltern herangezogen werden können. Die Kommunen hatten gegen diese Entlastung geklagt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T09:19:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Pflege: Städte und Kreise scheitern mit Klage gegen Elternunterhalt-Grenze",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7",
+          "publishedAt": "2026-12-22T09:19:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Sieben Kommunen mit Klage gescheitert",
+            "100.000-Euro-Grenze bleibt bestehen"
+          ],
+          "omittedContext": "Die Argumentation der klagenden Kommunen wird nur oberflächlich behandelt.",
+          "framingNote": "Fokussiert auf das Urteil und dessen Folgen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Karlsruhe - Bundesverfassungsgericht entscheidet über 100.000-Euro-Grenze bei Elternunterhalt",
+          "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-entscheidet-ueber-100-000-euro-grenze-bei-elternunterhalt-100.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesverfassungsgericht entscheidet über Elternunterhalt",
+            "Verfassungsbeschwerde von Städten und Kreisen"
+          ],
+          "omittedContext": "Keine Details zum Inhalt des Beschlusses.",
+          "framingNote": "Kurze, neutrale Ankündigung."
+        }
+      ]
+    },
+    {
+      "id": "story_089e2cb241e4",
+      "title": "Treffen zwischen US-Präsident Trump und Israels Regierungschef Eisenkot",
+      "summary": "Der neue israelische Ministerpräsident Eisenkot trifft sich zu seinem ersten offiziellen Gespräch mit US-Präsident Trump. Im Zentrum der Gespräche stehen die Spannungen im Iran, im Gazastreifen und im Libanon. Das Treffen gilt als wegweisend für die künftige Nahost-Politik.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T09:26:40.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Iran, Gazastreifen, Libanon: Trump empfängt Eisenkot - um diese Themen dürfte es gehen",
+          "url": "https://www.n-tv.de/politik/Trump-empfaengt-Eisenkot-um-diese-Themen-duerfte-es-gehen-id31670589.html",
+          "publishedAt": "2026-12-22T09:26:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Erstes Treffen zwischen Eisenkot und Trump",
+            "Themen: Iran, Gazastreifen, Libanon"
+          ],
+          "omittedContext": "Die politische Ausgangslage in Israel wird nicht erläutert.",
+          "framingNote": "Analytischer Ausblick auf das Treffen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
+          "url": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
+          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eisenkot spricht mit Trump über Iran-Krieg",
+            "Antrittsbesuch des israelischen Regierungschefs"
+          ],
+          "omittedContext": "Keine Details zu den Erwartungen beider Seiten.",
+          "framingNote": "Kurze, sachliche Meldung."
         }
       ]
     }
