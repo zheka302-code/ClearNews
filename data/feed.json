@@ -1,376 +1,518 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T09:42:06.727Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-22T12:42:40.994Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_c16faabeb91e",
-      "title": "Ablehnung einer Bund-Länder-Arbeitsgruppe zum AfD-Verbot",
-      "summary": "Bundeskanzler Merz hat den Vorschlag einer gemeinsamen Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens explizit abgelehnt. Er stellt sich damit gegen die Mehrheit der Ministerpräsidenten und den Koalitionspartner SPD. Die Entscheidung löst politische Debatten über den richtigen Umgang mit der Partei aus.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-22T09:14:24.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-          "publishedAt": "2026-12-22T09:14:24.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat will Arbeitsgruppe zur AfD-Verbotsprüfung",
-            "Kanzler Merz lehnt Arbeitsgruppe ab",
-            "Union sieht darin falschen Weg"
-          ],
-          "omittedContext": "Die genauen rechtlichen Hürden für ein Parteiverbot werden nicht erläutert.",
-          "framingNote": "Berichtet neutral über die politische Blockadehaltung der Union."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-          "url": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
-          "publishedAt": "2026-12-22T09:04:47.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz erteilt Absage an Bund-Länder-Arbeitsgruppe",
-            "Streit um AfD-Verbotsantrag"
-          ],
-          "omittedContext": "Die Position der SPD-Ministerpräsidenten wird nicht im Detail ausgeführt.",
-          "framingNote": "Fokussiert auf den Konflikt zwischen Kanzler und Ministerpräsidenten."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
-          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-ab-100.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz lehnt Arbeitsgruppe im Podcast 'Machtwechsel' ab",
-            "Absage an Koalitionspartner SPD"
-          ],
-          "omittedContext": "Die Argumente der Befürworter der Arbeitsgruppe kommen kaum zur Geltung.",
-          "framingNote": "Sachliche Zusammenfassung der Äußerungen von Merz."
-        }
-      ]
-    },
-    {
-      "id": "story_f6c95380aa1f",
-      "title": "Übernahmekampf bei der Commerzbank",
-      "summary": "Die Commerzbank steht unter Druck durch eine drohende Übernahme durch die italienische Unicredit. Die Vorstandsvorsitzende Bettina Orlopp und weitere Vorstandsmitglieder haben nun ihren Rückzug angeboten. Dies markiert eine Zäsur im monatelangen Widerstand gegen den Übernahmedruck.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "id": "story_be9591e14867",
+      "title": "Debatte um AfD-Verbotsverfahren",
+      "summary": "Bundeskanzler Friedrich Merz lehnt die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab, was auf breite Kritik stößt. Während SPD und Grüne die Entscheidung als Missachtung der Länder kritisieren, äußern sich auch ehemalige Verfassungsrichter skeptisch gegenüber einer politischen Vorprüfung. Es bleibt unklar, ob der Bundesrat das Verfahren ohne die Unterstützung des Kanzlers weiterverfolgen kann.",
+      "articleCount": 7,
+      "sourceCount": 4,
+      "leftPercent": 43,
+      "centerPercent": 29,
+      "rightPercent": 28,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T09:24:38.000Z",
+      "latestPublishedAt": "2026-12-22T12:33:34.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Parteien: Widerstand gegen Merz' Absage an AfD-Vorprüfung",
+          "url": "https://www.zeit.de/news/2026-12/22/merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage",
+          "publishedAt": "2026-12-22T12:33:34.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Widerstand gegen Merz' Absage an AfD-Vorprüfung"
+          ],
+          "omittedContext": "Details zur Begründung der Absage durch den Kanzler fehlen.",
+          "framingNote": "Neutral berichtend über den politischen Konflikt."
+        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Übernahmekampf: Commerzbank-Vorstände geben Unicredit-Druck nach",
-          "url": "https://www.handelsblatt.com/politik/deutschland/uebernahmekampf-commerzbank-vorstaende-geben-unicredit-druck-nach/100279693.html",
-          "publishedAt": "2026-12-22T09:24:38.000Z",
+          "title": "Parteien: Widerstand gegen Merz' Absage an AfD-Vorprüfung",
+          "url": "https://www.handelsblatt.com/politik/deutschland/parteien-widerstand-gegen-merz-absage-an-afd-vorpruefung/100279601.html",
+          "publishedAt": "2026-12-22T12:33:34.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Commerzbank-Vorstände geben Unicredit-Druck nach",
-            "Bettina Orlopp wehrte sich lange gegen Übernahme"
+            "Mehrheit der Länder will AfD-Verbotsverfahren prüfen",
+            "Kanzler Merz lehnt Arbeitsgruppe ab",
+            "Merz erntet Kritik für seine Haltung"
           ],
-          "omittedContext": "Die Details der 'trickreichen' Vorgehensweise der Unicredit bleiben vage.",
-          "framingNote": "Stellt die Situation als Niederlage des Vorstands dar."
+          "omittedContext": "Die rechtlichen Hürden für ein Parteienverbot werden nicht erläutert.",
+          "framingNote": "Fokussiert auf die politische Isolation des Kanzlers in dieser Frage."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Unicredit-Übernahme - Commerzbank-Chefin Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
-          "url": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "title": "AfD-Verbotsverfahren - SPD kritisiert Äußerungen von Bundeskanzler Merz zu Arbeitsgruppe",
+          "url": "https://www.deutschlandfunk.de/spd-kritisiert-aeusserungen-von-bundeskanzler-merz-zu-arbeitsgruppe-100.html",
+          "publishedAt": "2026-12-22T12:25:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
-            "Unicredit-Übernahme als Hintergrund"
+            "SPD kritisiert Merz' Nein zur Arbeitsgruppe",
+            "Bundesrat stimmte für Arbeitsgruppe",
+            "SPD-Generalsekretär Klüssendorf fordert Umsetzung des Beschlusses"
           ],
-          "omittedContext": "Die Auswirkungen auf die Bankkunden werden nicht thematisiert.",
-          "framingNote": "Kurze, faktenorientierte Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_a0b83ea1b516",
-      "title": "Spannungen zwischen den USA und Kuba",
-      "summary": "Die diplomatischen Spannungen zwischen den USA und Kuba haben sich durch US-Militärmanöver in der Karibik verschärft. Kuba warnt vor einer Eskalation und einer militärischen Konfrontation, betont jedoch seine Verteidigungsbereitschaft. Die USA haben ihre Übungen in der Region fortgesetzt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-22T09:33:03.000Z",
-      "articles": [
+          "omittedContext": "Die Position der CDU/CSU-Fraktion wird nicht explizit dargelegt.",
+          "framingNote": "Gibt die Kritik der SPD-Seite wieder."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsverfahren: SPD und Grüne kritisieren Merz’ Absage an gemeinsame AfD-Prüfung",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe",
+          "publishedAt": "2026-12-22T12:16:31.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "SPD und Grüne kritisieren Merz",
+            "Grüne werfen Merz Missachtung der Länder vor"
+          ],
+          "omittedContext": "Die genaue Argumentation von Merz bleibt vage.",
+          "framingNote": "Betont die Spannungen innerhalb der Koalition."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "AfD-Verbotsverfahren: Ist die Prüfung eines AfD-Verbots schon wieder am Ende?",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-pruefung-arbeitsgruppe-alexander-dobrindt",
+          "publishedAt": "2026-12-22T12:10:20.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz lehnt Bund-Länder-Gruppe ab",
+            "Unklarheit über Merz' genaue Intention"
+          ],
+          "omittedContext": "Die rechtlichen Möglichkeiten des Bundesrates ohne den Kanzler werden nur angerissen.",
+          "framingNote": "Analytisch-fragend."
+        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Karibik: Kuba bereitet sich auf mögliche US-Angriffe vor und bietet Dialog an",
-          "url": "https://www.handelsblatt.com/video/politik/kuba-bereitet-sich-auf-moegliche-us-angriffe-vor-und-bietet-dialog-an/100279690.html",
-          "publishedAt": "2026-12-22T09:33:03.000Z",
+          "title": "Merz-Absage an Bundesrat: Ist der Weg zu einem AfD-Verbotsantrag jetzt blockiert?",
+          "url": "https://www.handelsblatt.com/politik/deutschland/merz-absage-an-bundesrat-ist-der-weg-zu-einem-afd-verbotsantrag-jetzt-blockiert/100279595.html",
+          "publishedAt": "2026-12-22T12:03:50.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Kubas UN-Botschafter warnt vor Eskalation",
-            "Kuba sucht keinen militärischen Konflikt"
+            "Kanzler und Innenminister gegen Arbeitsgruppe",
+            "Bundesrat könnte theoretisch allein handeln"
           ],
-          "omittedContext": "Die konkreten Ziele der US-Manöver werden nicht genannt.",
-          "framingNote": "Betont die kubanische Perspektive und deren Warnung."
+          "omittedContext": "Die Erfolgsaussichten eines solchen Alleingangs werden nicht bewertet.",
+          "framingNote": "Sachlich-analytisch."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Havanna warnt vor \"Blutbad\": US-Streitkräfte trainieren in der Nähe von Kuba",
-          "url": "https://www.n-tv.de/politik/US-Streitkraefte-trainieren-in-der-Naehe-von-Kuba-id31670751.html",
-          "publishedAt": "2026-12-22T09:25:59.000Z",
+          "title": "\"Richter sind keine Ratgeber\": Ex-Verfassungsrichter sehen AfD-Vorprüfung skeptisch",
+          "url": "https://www.n-tv.de/politik/Ex-Verfassungsrichter-sehen-AfD-Vorpruefung-skeptisch-id31671169.html",
+          "publishedAt": "2026-12-22T12:22:51.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Havanna warnt vor Blutbad",
-            "US-Streitkräfte trainieren nahe Kuba"
+            "Bundesrat will Arbeitsgruppe",
+            "Innenminister Dobrindt schlägt Gremium aus sechs Richtern vor",
+            "Drei frühere Verfassungsrichter äußern Bedenken"
           ],
-          "omittedContext": "Die Hintergründe der US-Manöver bleiben unklar.",
-          "framingNote": "Wählt eine alarmistische Wortwahl ('Blutbad')."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Karibik - US-Militär hält Manöver nahe Kuba ab - Spannungen nehmen zu",
-          "url": "https://www.deutschlandfunk.de/us-militaer-haelt-manoever-nahe-kuba-ab-spannungen-nehmen-zu-100.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Militär hält Manöver nahe Kuba ab",
-            "Spannungen nehmen zu"
-          ],
-          "omittedContext": "Die Reaktion der kubanischen Regierung wird nur kurz angedeutet.",
-          "framingNote": "Neutraler, zusammenfassender Bericht."
+          "omittedContext": "Die Qualifikation der vorgeschlagenen Richter wird nicht weiter ausgeführt.",
+          "framingNote": "Fokussiert auf die verfassungsrechtliche Debatte."
         }
       ]
     },
     {
-      "id": "story_90e47746c2c7",
-      "title": "Erfolgreicher Testflug der SpaceX-Rakete Starship",
-      "summary": "Das US-Raumfahrtunternehmen SpaceX hat bei einem Testflug seiner Riesenrakete Starship einen wichtigen Erfolg erzielt. Die untere Raketenstufe konnte erfolgreich eingefangen werden. Weitere Tests der Oberstufe sind für den kommenden Dienstag geplant.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "id": "story_9782e6a10118",
+      "title": "Vereitelter Anschlag auf Rüstungsfirma in Baden-Württemberg",
+      "summary": "Die Sicherheitsbehörden haben einen geplanten Brandanschlag auf ein Rüstungsunternehmen in Südbaden vereitelt. Zwei lettische Staatsbürger wurden in diesem Zusammenhang festgenommen. Es wird ein möglicher Bezug zu Russland geprüft, da das Unternehmen Drohnenteile für die Ukraine herstellt.",
+      "articleCount": 5,
+      "sourceCount": 4,
+      "leftPercent": 40,
+      "centerPercent": 20,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T09:33:00.000Z",
+      "latestPublishedAt": "2026-12-22T12:36:00.000Z",
       "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "SpaceX fängt Mars-Raketenstufe wieder ein",
-          "url": "https://www.focus.de/panorama/welt/spacex-faengt-mars-raketenstufe-wieder-ein_8a94f597-4b3c-45d7-9bbf-32a151acaf3d.html",
-          "publishedAt": "2026-12-22T09:33:00.000Z",
+          "title": "Terrorverdacht in Baden-Württemberg: Anschlagsversuch auf Rüstungsfirma –zwei Letten in Haft",
+          "url": "https://www.focus.de/panorama/brandanschlag-auf-ruestungsfirma-zwei-maenner-festgenommen_88f5a5e0-2bb9-4489-937d-691c1d8a8834.html",
+          "publishedAt": "2026-12-22T12:36:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Fang der unteren Raketenstufe gelungen",
-            "Oberstufe soll am Dienstag eingefangen werden"
+            "Zwei Letten in Haft",
+            "Anschlag auf Rüstungsfirma in Südbaden geplant"
           ],
-          "omittedContext": "Die Bedeutung des Erfolgs für die Mars-Mission wird nicht weiter ausgeführt.",
-          "framingNote": "Technik-fokussierter Bericht."
+          "omittedContext": "Die Verbindung zum Ukraine-Krieg wird nur angedeutet.",
+          "framingNote": "Betont den Terrorverdacht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Rüstungsfirma im Visier: Hagel: «Anschlagspläne reichen bis vor unsere Werkstore»",
+          "url": "https://www.zeit.de/news/2026-12/22/hagel-anschlagsplaene-reichen-bis-vor-unsere-werkstore",
+          "publishedAt": "2026-12-22T12:29:44.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Anschlagspläne gegen Rüstungsfirma",
+            "Hagel äußert sich zu Bedrohungslage"
+          ],
+          "omittedContext": "Hintergründe zu den Tätern fehlen.",
+          "framingNote": "Zitiert eine offizielle Warnung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug Raketen-Booster erfolgreich auf",
-          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-102.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "title": "Breisgau-Hochschwarzwald - Brandanschlag in Baden-Württemberg vereitelt - Russland-Bezug \"nicht ausgeschlossen\"",
+          "url": "https://www.deutschlandfunk.de/brandanschlag-in-baden-wuerttemberg-vereitelt-russland-bezug-nicht-ausgeschlossen-100.html",
+          "publishedAt": "2026-12-22T12:25:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "SpaceX fängt Raketen-Booster erfolgreich auf",
-            "Testflug der Riesenrakete Starship"
+            "Brandanschlag in Baden-Württemberg vereitelt",
+            "Russland-Bezug nicht ausgeschlossen"
           ],
-          "omittedContext": "Keine Details zu den weiteren geplanten Schritten.",
-          "framingNote": "Kurze, sachliche Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_1ad94618f1ac",
-      "title": "Nominierung von Catherine Pollard als Übergangs-UN-Generalsekretärin",
-      "summary": "Der UN-Sicherheitsrat hat sich auf die Diplomatin Catherine Pollard als Übergangs-Generalsekretärin geeinigt. Sie soll das Amt ab Januar für zwei Monate übernehmen, da die Nachfolge des scheidenden Generalsekretärs Guterres noch ungeklärt ist. Dies wäre das erste Mal, dass eine Frau an der Spitze der Vereinten Nationen steht.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T09:33:23.000Z",
-      "articles": [
+          "omittedContext": "Details zur Festnahme fehlen.",
+          "framingNote": "Sachlich-nüchtern."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
+          "publishedAt": "2026-12-22T12:22:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei Letten in U-Haft",
+            "Firma produziert Drohnenteile für die Ukraine"
+          ],
+          "omittedContext": "Die genaue Art der Beweise wird nicht genannt.",
+          "framingNote": "Erklärt den Hintergrund der Zielwahl."
+        },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Catherine Pollard: UN-Sicherheitsrat nominiert Übergangsgeneralsekretärin",
-          "url": "https://www.handelsblatt.com/video/politik/catherine-pollard-un-sicherheitsrat-nominiert-uebergangsgeneralsekretaerin/100279691.html",
-          "publishedAt": "2026-12-22T09:33:23.000Z",
+          "title": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
+          "publishedAt": "2026-12-22T12:05:35.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard als Übergangsgeneralsekretärin nominiert",
-            "Amtszeit von Guterres endet am 31. Dezember"
+            "Anschlag vereitelt",
+            "Zwei lettische Staatsbürger festgenommen",
+            "Serie von Angriffen auf Rüstungsunternehmen"
           ],
-          "omittedContext": "Die Gründe für die ungeklärte Nachfolge werden nicht genannt.",
-          "framingNote": "Fokussiert auf den diplomatischen Prozess."
+          "omittedContext": "Keine Informationen zu den anderen Angriffen.",
+          "framingNote": "Ordnet den Vorfall in eine Serie ein."
+        }
+      ]
+    },
+    {
+      "id": "story_53fce13f663b",
+      "title": "US-Exportbeschränkungen für KI-Chips und chinesische Reaktionen",
+      "summary": "Die USA haben scharfe Exportkontrollen für Computerchips nach China verhängt, was in Europa und China auf Kritik stößt. Während China mit Gegenmaßnahmen droht, versuchen Unternehmen wie Intel und diverse Zwischenhändler, die Beschränkungen zu umgehen oder von der Marktsituation zu profitieren. Die geopolitische Lage belastet dabei auch deutsche Unternehmen wie Trumpf, die für die Chip-Produktion essenziell sind.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 17,
+      "centerPercent": 17,
+      "rightPercent": 66,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T12:32:07.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "US-Exportkontrollen: Das ist ein Angriff auf Europa",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
+          "publishedAt": "2026-12-22T12:32:07.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "USA wollen Exportkontrollen auf Verbündete ausweiten",
+            "Kritik aus Europa"
+          ],
+          "omittedContext": "Konkrete Maßnahmen der EU werden nicht genannt.",
+          "framingNote": "Kritisch gegenüber der US-Außenpolitik."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
+          "publishedAt": "2026-12-22T12:31:38.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Trumpf ist essenziell für KI-Chip-Produktion",
+            "Geopolitische Brisanz durch US-Exportkontrollen"
+          ],
+          "omittedContext": "Details zur Technologie von Trumpf fehlen.",
+          "framingNote": "Betont die deutsche Betroffenheit."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vereinte Nation - Warum die UNO mit Catherine Pollard eine Übergangs-Generalsekretärin bekommt",
-          "url": "https://www.deutschlandfunk.de/warum-die-uno-mit-catherine-pollard-eine-uebergangs-generalsekretaerin-bekommt-100.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "title": "Entscheidung im Kongress - EU kritisiert Beschränkungen der USA für den Export von Computerchips",
+          "url": "https://www.deutschlandfunk.de/eu-kritisiert-beschraenkungen-der-usa-fuer-den-export-von-computerchips-100.html",
+          "publishedAt": "2026-12-22T12:25:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sicherheitsrat schlägt Pollard vor",
-            "Erste Frau an der Spitze der UNO"
+            "EU kritisiert US-Exportbeschränkungen für Chips"
           ],
-          "omittedContext": "Keine Details zu Pollards bisheriger Karriere.",
-          "framingNote": "Erklärender Bericht über die Bedeutung der Personalie."
+          "omittedContext": "Keine Details zur EU-Reaktion.",
+          "framingNote": "Kurze Meldung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Exportbeschränkungen für KI-Chips: China reagiert auf US-Exportbegrenzung für KI-Chips mit Drohungen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/ki-chips-export-beschraenkungen-usa-china-gxe",
+          "publishedAt": "2026-12-22T11:58:36.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA beschränken Export von KI-Chips nach China",
+            "China droht mit Gegenmaßnahmen"
+          ],
+          "omittedContext": "Art der Gegenmaßnahmen bleibt unklar.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Mit Fön und falschen Servern – Der irre Milliarden-Betrug um Nvidias KI-Chips",
+          "url": "https://www.welt.de/wirtschaft/plus6b2a454efdf90f269f74bab0/mit-foehn-und-falschen-servern-der-irre-milliarden-betrug-um-nvidias-ki-chips.html",
+          "publishedAt": "2026-12-22T11:53:46.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Netzwerk aus Zwischenhändlern umgeht US-Beschränkungen",
+            "Kronzeuge enthüllt Tricks"
+          ],
+          "omittedContext": "Keine Informationen zur Identität der Zwischenhändler.",
+          "framingNote": "Investigativer Ton."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "KI: Intel will von Nvidias Krise profitieren und hofft offenbar auf Milliardenaufträge aus China",
+          "url": "https://www.handelsblatt.com/technik/ki/ki-intel-will-durch-auftraege-aus-china-von-nvidias-krise-profitieren/100279665.html",
+          "publishedAt": "2026-12-22T11:53:20.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Intel hofft auf Milliardenaufträge aus China",
+            "Neue US-Exportrestriktionen erschweren Geschäft"
+          ],
+          "omittedContext": "Keine Details zu den Verträgen.",
+          "framingNote": "Wirtschaftsfokussiert."
         }
       ]
     },
     {
-      "id": "story_4c99002d69d3",
-      "title": "Entscheidung des Bundesverfassungsgerichts zum Elternunterhalt",
-      "summary": "Das Bundesverfassungsgericht hat eine Klage von sieben Kommunen gegen die 100.000-Euro-Grenze beim Elternunterhalt abgewiesen. Damit bleibt die Regelung bestehen, dass Kinder erst ab einem Jahresbruttoeinkommen von 100.000 Euro zu den Pflegekosten ihrer Eltern herangezogen werden können. Die Kommunen hatten gegen diese Entlastung geklagt.",
+      "id": "story_b8ad9d4ac2a0",
+      "title": "Litauen führt Übergewinnsteuer für Ölkonzerne ein",
+      "summary": "Aufgrund der durch geopolitische Krisen gestiegenen Ölpreise und der daraus resultierenden Gewinnsprünge für Ölkonzerne hat Litauen eine Übergewinnsteuer eingeführt. Die Einnahmen aus dieser Steuer sollen dazu dienen, die Sicherheit des Landes zu erhöhen. Die Maßnahme ist eine Reaktion auf die wirtschaftlichen Auswirkungen der aktuellen globalen Lage.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T12:30:24.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Energiepreise: Litauen führt Übergewinnsteuer für Ölkonzerne ein",
+          "url": "https://www.zeit.de/news/2026-12/22/litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein",
+          "publishedAt": "2026-12-22T12:30:24.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Litauen führt Übergewinnsteuer für Ölkonzerne ein"
+          ],
+          "omittedContext": "Keine Details zur Verwendung der Einnahmen.",
+          "framingNote": "Kurze Nachricht."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Energiepreise: Litauen führt Übergewinnsteuer für Ölkonzerne ein",
+          "url": "https://www.handelsblatt.com/politik/deutschland/energiepreise-litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein/100279760.html",
+          "publishedAt": "2026-12-22T12:30:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Geopolitische Krisen treiben Ölpreise",
+            "Litauen besteuert Profite zur Erhöhung der Sicherheit"
+          ],
+          "omittedContext": "Keine Angaben zur Höhe der Steuer.",
+          "framingNote": "Erklärend."
+        }
+      ]
+    },
+    {
+      "id": "story_19832ee401f4",
+      "title": "Nominierung von Catherine Pollard als UN-Generalsekretärin",
+      "summary": "Der UN-Sicherheitsrat hat Catherine Pollard aus Guyana als kommissarische Generalsekretärin nominiert. Sie übernimmt das Amt inmitten einer Finanzkrise der Vereinten Nationen für eine Übergangszeit von zwei Monaten. Die langfristige Nachfolge von António Guterres bleibt weiterhin ungeklärt.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T09:19:00.000Z",
+      "latestPublishedAt": "2026-12-22T12:27:00.000Z",
       "articles": [
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Pflege: Städte und Kreise scheitern mit Klage gegen Elternunterhalt-Grenze",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7",
-          "publishedAt": "2026-12-22T09:19:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "UN-Sicherheitsrat nominiert Pollard: Eine Frau als Zwischenlösung",
+          "url": "https://taz.de/UN-Sicherheitsrat-nominiert-Pollard/!6240587/",
+          "publishedAt": "2026-12-22T12:27:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Sieben Kommunen mit Klage gescheitert",
-            "100.000-Euro-Grenze bleibt bestehen"
+            "Catherine Pollard übernimmt kommissarisch UN-Führung",
+            "UN in Finanzkrise",
+            "Nachfolge von Guterres ungeklärt"
           ],
-          "omittedContext": "Die Argumentation der klagenden Kommunen wird nur oberflächlich behandelt.",
-          "framingNote": "Fokussiert auf das Urteil und dessen Folgen."
+          "omittedContext": "Gründe für die Finanzkrise werden nicht genannt.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Karlsruhe - Bundesverfassungsgericht entscheidet über 100.000-Euro-Grenze bei Elternunterhalt",
-          "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-entscheidet-ueber-100-000-euro-grenze-bei-elternunterhalt-100.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "title": "Vereinte Nationen - Warum die UNO mit Catherine Pollard eine Übergangs-Generalsekretärin bekommt",
+          "url": "https://www.deutschlandfunk.de/warum-die-uno-mit-catherine-pollard-eine-uebergangs-generalsekretaerin-bekommt-100.html",
+          "publishedAt": "2026-12-22T12:25:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesverfassungsgericht entscheidet über Elternunterhalt",
-            "Verfassungsbeschwerde von Städten und Kreisen"
+            "Pollard für zwei Monate nominiert",
+            "Erste Frau an der Spitze der UN"
           ],
-          "omittedContext": "Keine Details zum Inhalt des Beschlusses.",
-          "framingNote": "Kurze, neutrale Ankündigung."
+          "omittedContext": "Keine Details zum Auswahlprozess.",
+          "framingNote": "Erklärend."
         }
       ]
     },
     {
-      "id": "story_089e2cb241e4",
-      "title": "Treffen zwischen US-Präsident Trump und Israels Regierungschef Eisenkot",
-      "summary": "Der neue israelische Ministerpräsident Eisenkot trifft sich zu seinem ersten offiziellen Gespräch mit US-Präsident Trump. Im Zentrum der Gespräche stehen die Spannungen im Iran, im Gazastreifen und im Libanon. Das Treffen gilt als wegweisend für die künftige Nahost-Politik.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
+      "id": "story_d19871aa1081",
+      "title": "Wettervorhersage für Weihnachten",
+      "summary": "In Deutschland wird es an Weihnachten voraussichtlich keine weißen Weihnachten geben, da das Wetter mild, nass und windig vorhergesagt ist. Die Temperaturen könnten an Heiligabend bis zu 12 Grad erreichen. Schnee wird lediglich in höheren Lagen, insbesondere in den Alpen, erwartet.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T09:26:40.000Z",
+      "latestPublishedAt": "2026-12-22T12:34:51.000Z",
       "articles": [
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Iran, Gazastreifen, Libanon: Trump empfängt Eisenkot - um diese Themen dürfte es gehen",
-          "url": "https://www.n-tv.de/politik/Trump-empfaengt-Eisenkot-um-diese-Themen-duerfte-es-gehen-id31670589.html",
-          "publishedAt": "2026-12-22T09:26:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Wetter an Weihnachten: Weihnachtswetter soll laut DWD »mild, nass und windig« werden",
+          "url": "https://www.zeit.de/wissenschaft/umwelt/2026-12/wetter-weihnachten-heiligabend-schnee-deutschland",
+          "publishedAt": "2026-12-22T12:34:51.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Erstes Treffen zwischen Eisenkot und Trump",
-            "Themen: Iran, Gazastreifen, Libanon"
+            "Keine weißen Weihnachten in Deutschland",
+            "Bis zu 12 Grad an Heiligabend",
+            "Mild, nass und windig"
           ],
-          "omittedContext": "Die politische Ausgangslage in Israel wird nicht erläutert.",
-          "framingNote": "Analytischer Ausblick auf das Treffen."
+          "omittedContext": "Keine regionalen Unterschiede genannt.",
+          "framingNote": "Informierend."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Bis zu 15 Grad an Weihnachten – Schnee vor allem in den Alpen",
+          "url": "https://www.focus.de/wetter/bis-zu-15-grad-an-weihnachten-schnee-vor-allem-in-den-alpen_24ad2bc3-6e19-4192-a2b1-5c7c8f165149.html",
+          "publishedAt": "2026-12-22T12:23:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bis zu 15 Grad an Weihnachten",
+            "Schnee vor allem in den Alpen"
+          ],
+          "omittedContext": "Keine Angaben zur Windlage.",
+          "framingNote": "Wetterfokussiert."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
-          "url": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
-          "publishedAt": "2026-12-22T09:02:05.000Z",
+          "title": "Wetter - Oft bedeckt, in höheren Lagen etwas Sonne",
+          "url": "https://www.deutschlandfunk.de/oft-bedeckt-in-hoeheren-lagen-etwas-sonne-100.html",
+          "publishedAt": "2026-12-22T12:25:02.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Eisenkot spricht mit Trump über Iran-Krieg",
-            "Antrittsbesuch des israelischen Regierungschefs"
+            "Meist bedeckt oder neblig",
+            "Temperaturen 1 bis 9 Grad",
+            "Regen im Westen und Südwesten"
           ],
-          "omittedContext": "Keine Details zu den Erwartungen beider Seiten.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Keine explizite Weihnachtsprognose.",
+          "framingNote": "Wetterbericht."
         }
       ]
     }
