@@ -1,282 +1,352 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T18:35:53.058Z",
+  "generatedAt": "2026-12-22T21:26:31.870Z",
   "storyCount": 4,
   "stories": [
     {
-      "id": "story_05d1ee407c61",
-      "title": "Debatte um den Umgang mit der AfD und geplante Gespräche zwischen Bund und Ländern",
-      "summary": "Kanzler Friedrich Merz steht wegen seiner anfänglichen Absage an eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens in der Kritik. Trotz des Widerstands gegen die Arbeitsgruppe soll es nun Gespräche zwischen dem Bund und den Ländern geben. Unterdessen plant die CDU-Führung eine Klausur, um eine gemeinsame Linie im Umgang mit der AfD zu finden.",
-      "articleCount": 6,
-      "sourceCount": 5,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-22T18:27:15.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Prüfung eines Verbotsverfahrens - Warken: Umgang mit AfD wird mit Ländern besprochen",
-          "url": "https://www.deutschlandfunk.de/warken-umgang-mit-afd-wird-mit-laendern-besprochen-100.html",
-          "publishedAt": "2026-12-22T18:27:15.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kanzleramtschefin Warken kündigte Gespräche des Bundes mit den Ländern über den Umgang mit der AfD an",
-            "Eine einvernehmliche Lösung soll gefunden werden"
-          ],
-          "omittedContext": "Welche konkreten Maßnahmen oder Ergebnisse aus den Gesprächen erwartet werden, bleibt unklar.",
-          "framingNote": "Der Sender berichtet sachlich über die Ankündigung der Regierungsseite."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Umgang mit der AfD: Der Kanzler spricht ein Machtwort",
-          "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-spricht-ein-machtwort-zum-umgang-mit-der-afd-201799174.html",
-          "publishedAt": "2026-12-22T18:22:17.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Kanzler erklärte, eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots werde es nicht geben",
-            "Es wird über Spielräume für eine Einigung mit den Ministerpräsidenten diskutiert"
-          ],
-          "omittedContext": "Die genauen Beweggründe des Kanzlers für diese Entscheidung werden nur angerissen.",
-          "framingNote": "Die FAZ analysiert die Machtfrage und den politischen Spielraum zwischen Kanzler und Ländern."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Merz plant CDU-Klausur zum Umgang mit der AfD",
-          "url": "https://www.focus.de/politik/deutschland/merz-plant-cdu-klausur-zum-umgang-mit-der-afd_c6911aca-63d3-40f6-8c2a-f4ca948335d2.html",
-          "publishedAt": "2026-12-22T18:06:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kanzler Friedrich Merz plant eine CDU-Klausur im Januar",
-            "Hauptthema soll eine Verständigung über den Umgang mit der AfD sein"
-          ],
-          "omittedContext": "Es ist unklar, welche Beschlüsse auf der Klausur konkret gefasst werden sollen.",
-          "framingNote": "Fokus berichtet aus dem direkten Umfeld des Kanzlers."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Debatte über Verbot: Die SPD zeigt sich irritiert über Merz’ Absage an eine AfD-Arbeitsgruppe",
-          "url": "https://www.faz.net/aktuell/politik/inland/debatte-um-afd-verbot-friedrich-merz-stellt-sich-gegen-ministerpraesidenten-accg-201797807.html",
-          "publishedAt": "2026-12-22T18:05:15.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Die SPD zeigt sich irritiert über Merz' Absage an eine Arbeitsgruppe",
-            "Die designierte SPD-Vorsitzende Schwesig ermahnt den Kanzler, den Bundesratsbeschluss ernst zu nehmen"
-          ],
-          "omittedContext": "Der genaue Wortlaut oder die Reaktion der anderen Bundesländer auf die Absage wird nicht detailliert vertieft.",
-          "framingNote": "Die Berichterstattung beleuchtet den Koalitions- und Parteienstreit kritisch."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "AfD-Streit: Merz gegen die Länder?",
-          "url": "https://www.zdfheute.de/video/zdfheute-live/merz-afd-verbotsverfahren-video-100.html",
-          "publishedAt": "2026-12-22T18:00:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kanzler Merz hat einer Initiative aus dem Bundesrat zu einem Verbotsverfahren zunächst eine Absage erteilt",
-            "Nun soll es dennoch Gespräche geben"
-          ],
-          "omittedContext": "Die Hintergründe des plötzlichen Kurswechsels hin zu Gesprächen werden im Format nur kurz eingeordnet.",
-          "framingNote": "ZDFheute live ordnet die Entwicklung als tagesaktuellen politischen Konflikt ein."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-          "publishedAt": "2026-12-22T17:55:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung eines AfD-Verbotsverfahrens ab",
-            "Dafür gibt es scharfe Kritik aus mehreren Parteien"
-          ],
-          "omittedContext": "Die rechtlichen Hürden eines Verbotsverfahrens werden nicht im Detail beleuchtet.",
-          "framingNote": "Die Tagesschau berichtet neutral und stellt die Kritik anderer Parteien in den Vordergrund."
-        }
-      ]
-    },
-    {
-      "id": "story_f549bffb4643",
-      "title": "Donald Trump plant Erweiterung des Weißen Hauses durch Eingliederung des Roten Kreuzes",
-      "summary": "US-Präsident Donald Trump kritisiert den Ostflügel des Weißen Hauses als zu klein und plant eine Vergrößerung seines Amtssitzes. Dafür zieht er in Betracht, die Zentrale des Roten Kreuzes in unmittelbarer Nachbarschaft einzugliedern. Das Vorhaben reiht sich in eine Reihe von baulichen Veränderungen ein, die Trump während seiner Amtszeit vorgenommen hat.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
+      "id": "story_93446435cbc6",
+      "title": "Erfolgreicher Starship-Testflug von SpaceX",
+      "summary": "Das Raumfahrtunternehmen SpaceX hat bei einem Testflug erstmals beide Stufen seiner Starship-Rakete erfolgreich eingefangen. Elon Musk bezeichnete den Vorgang als einen bedeutenden Durchbruch für die Raumfahrt. Die Technologie soll dazu beitragen, Raketenflüge durch Wiederverwendbarkeit kostengünstiger zu gestalten.",
+      "articleCount": 9,
+      "sourceCount": 8,
+      "leftPercent": 11,
       "centerPercent": 33,
-      "rightPercent": 33,
+      "rightPercent": 56,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T18:25:52.000Z",
+      "latestPublishedAt": "2026-12-22T21:16:09.000Z",
       "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+          "publishedAt": "2026-12-22T21:16:09.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX hat beide Stufen der Starship-Rakete eingefangen",
+            "Elon Musk spricht von einem Durchbruch"
+          ],
+          "omittedContext": "Technische Details zum Fangmechanismus oder zum genauen Ablauf des Testflugs fehlen.",
+          "framingNote": "Sachlich-informativ, fokussiert auf den technologischen Fortschritt."
+        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Historische Immobilie: Trump will Zentrale des Roten Kreuzes ins Weiße Haus eingliedern",
-          "url": "https://www.n-tv.de/politik/Trump-will-Zentrale-des-Roten-Kreuzes-ins-Weisse-Haus-eingliedern-id31673340.html",
-          "publishedAt": "2026-12-22T18:25:52.000Z",
+          "title": "Greifarme fangen Raketenstufen: SpaceX gelingt beim 16. Starship-Testflug Meilenstein",
+          "url": "https://www.n-tv.de/wissen/SpaceX-gelingt-beim-16-Starship-Testflug-Meilenstein-id31673582.html",
+          "publishedAt": "2026-12-22T21:12:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump beklagt zu wenig Platz im Ostflügel des Weißen Hauses",
-            "Der US-Präsident plant die Eingliederung der Zentrale des Roten Kreuzes in der Nachbarschaft"
+            "16. Starship-Testflug",
+            "Booster und obere Stufe am Startturm gelandet"
           ],
-          "omittedContext": "Es ist unklar, wie das Rote Kreuz auf diesen Plan reagiert und ob rechtliche oder finanzielle Hürden bestehen.",
-          "framingNote": "n-tv berichtet im gewohnt lockeren, aber informativen Nachrichtenstil über die Pläne des US-Präsidenten."
+          "omittedContext": "Keine Informationen zu den langfristigen Zielen über den Mars hinaus.",
+          "framingNote": "Betont den Meilenstein-Charakter des Ereignisses."
         },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
+          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-102.html",
+          "publishedAt": "2026-12-22T20:59:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX fing beide Raketenstufen auf",
+            "Schritt hin zu mehrfach einsetzbaren Raumschiffen"
+          ],
+          "omittedContext": "Keine Details zu den Herausforderungen bei der Landung.",
+          "framingNote": "Neutral und sachlich."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+          "url": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas",
+          "publishedAt": "2026-12-22T20:52:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Beide Stufen der Starship-Rakete eingefangen",
+            "Landung am Weltraumstützpunkt in Texas"
+          ],
+          "omittedContext": "Keine Einordnung der Kostenersparnis.",
+          "framingNote": "Kurz und prägnant."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+          "publishedAt": "2026-12-22T20:41:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erfolg in Texas",
+            "Ziel: Günstigere Raumfahrt"
+          ],
+          "omittedContext": "Keine technischen Details zum Fangarm-System.",
+          "framingNote": "Fokussiert auf den wirtschaftlichen Nutzen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "SpaceX: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+          "url": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html",
+          "publishedAt": "2026-12-22T20:48:09.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erstmals beide Stufen aufgefangen",
+            "Ziel: Mars erreichen"
+          ],
+          "omittedContext": "Keine Informationen zu den Risiken des Manövers.",
+          "framingNote": "Sachlich, ordnet das Ereignis in die Unternehmensstrategie ein."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Erfolg für Starship: Beide Raketenstufen erstmals sicher aufgefangen",
+          "url": "https://www.nzz.ch/wissenschaft/erfolg-fuer-starship-beide-raketenstufen-erstmals-sicher-aufgefangen-ld.10099961",
+          "publishedAt": "2026-12-22T20:44:19.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Beide Stufen und Booster aufgefangen",
+            "Elon Musk will Mars erschließen"
+          ],
+          "omittedContext": "Keine Details zum Testverlauf.",
+          "framingNote": "Neutral, ordnet das Ereignis in die Vision von Musk ein."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Musk beendet die Ära der Wegwerfraketen – revolutionärer „Doppel-Catch“ erstmals geglückt",
+          "url": "https://www.welt.de/wirtschaft/article6b2ad4f95a25007e0a3682eb/spacex-musk-beendet-die-aera-der-wegwerfraketen-revolutionaerer-doppel-catch-erstmals-geglueckt.html",
+          "publishedAt": "2026-12-22T20:33:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Erster Doppel-Catch geglückt",
+            "Ende der Ära der Wegwerfraketen"
+          ],
+          "omittedContext": "Keine Details zu den technischen Herausforderungen.",
+          "framingNote": "Enthusiastisch, verwendet Begriffe wie 'revolutionär'."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Raumfahrt: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279830.html",
+          "publishedAt": "2026-12-22T20:16:01.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erstmals beide Stufen aufgefangen",
+            "Testflug in Texas"
+          ],
+          "omittedContext": "Keine Details zum Fangmechanismus.",
+          "framingNote": "Sachlich und kurz."
+        }
+      ]
+    },
+    {
+      "id": "story_b85cb15ff011",
+      "title": "Explosion in serbischer Munitionsfabrik",
+      "summary": "In einer Sprengstofffabrik in Serbien kam es zu einer Serie von Explosionen, die nach Medienberichten durch Drohnen verursacht wurden. Es gibt Berichte über zahlreiche Tote und Verletzte, wobei die genauen Hintergründe noch untersucht werden. Ein Geheimdienstexperte ordnet den Vorfall in den Kontext hybrider Bedrohungen ein.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-22T21:23:00.000Z",
+      "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Trump will Gelände des Weißen Hauses erweitern",
-          "url": "https://www.focus.de/politik/ausland/trump-will-gelaende-des-weissen-hauses-erweitern_4de7c76a-6ccb-4911-b704-1f8e97cbba9b.html",
-          "publishedAt": "2026-12-22T18:18:00.000Z",
+          "title": "Russische Drohne steckt wohl hinter Explosion in Serbien",
+          "url": "https://www.focus.de/politik/russische-drohne-steckt-wohl-hinter-explosion-in-serbien_46386f85-db50-4dc9-b02f-e91636dfcb03.html",
+          "publishedAt": "2026-12-22T21:23:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Donald Trump will das Gelände des Weißen Hauses erweitern",
-            "Es ist ein weiterer Vorstoß zur Veränderung des Aussehens des Amtssitzes"
+            "Explosion in Sprengstoffwerk in Serbien",
+            "Bericht der New York Times über russische Drohnen"
           ],
-          "omittedContext": "Konkrete Zeitpläne oder Genehmigungsverfahren für das Projekt werden nicht genannt.",
-          "framingNote": "Fokus fasst die Agenturmeldung knapp zusammen."
+          "omittedContext": "Keine Angaben zu Opferzahlen.",
+          "framingNote": "Berichtet über den Verdacht gegen Russland."
         },
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Trump will Gelände des Weißen Hauses erweitern",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-weisses-haus-li.3593852",
-          "publishedAt": "2026-12-22T18:00:17.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "DIE NEUESTEN ENTWICKLUNGEN - Explosion in Munitionsfabrik bei Belgrad: Laut «New York Times» wurden die Explosionen mutmasslich von bewaffneten Drohnen im Auftrag Russlands ausgelöst",
+          "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.10091682",
+          "publishedAt": "2026-12-22T21:02:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Trump verändert in seiner zweiten Amtszeit immer wieder das Aussehen des Weißen Hauses",
-            "Er hat eine neue Idee zur Vergrößerung des Geländes vorgelegt"
+            "Explosion in Sprengstofffabrik in Baric",
+            "Mindestens 20 Tote, über 1700 Verletzte",
+            "Ursache unklar"
           ],
-          "omittedContext": "Reaktionen aus der US-Politik auf diesen Plan werden nicht erwähnt.",
-          "framingNote": "Die Süddeutsche Zeitung beleuchtet das Vorhaben im Rahmen von Trumps wiederholten Umgestaltungen."
+          "omittedContext": "Keine Details zur Herkunft der Drohnen.",
+          "framingNote": "Berichtet über die Schwere der Katastrophe."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vermutete Sabotage in Serbien - Geheimdienstexperte Henrichmann (CDU) sieht Deutschland gut gerüstet gegen hybride Bedrohungen",
+          "url": "https://www.deutschlandfunk.de/geheimdienstexperte-henrichmann-cdu-sieht-deutschland-gut-geruestet-gegen-hybride-bedrohungen-100.html",
+          "publishedAt": "2026-12-22T20:59:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in serbischer Sprengstofffabrik",
+            "Verdacht auf russische Akteure",
+            "Sicherheitsdebatte in Deutschland ausgelöst"
+          ],
+          "omittedContext": "Keine Details zu den Opferzahlen.",
+          "framingNote": "Fokussiert auf die sicherheitspolitischen Konsequenzen für Deutschland."
         }
       ]
     },
     {
-      "id": "story_288d6b93fcce",
-      "title": "Urteile im Todesfall des argentinischen Fußball-Idols Diego Maradona",
-      "summary": "Mehr als sechs Jahre nach dem Tod des legendären Fußballspielers Diego Maradona hat ein Gericht in Buenos Aires die Urteile verkündet. Die drei Hauptverantwortlichen des medizinischen Behandlungsteams wurden zu langjährigen Haftstrafen verurteilt. Dem Gericht zufolge trägt das Team die Verantwortung für das qualvolle Ende Maradonas.",
+      "id": "story_940e5453f2f2",
+      "title": "Personaldebatten um AfD-Regierung in Sachsen-Anhalt",
+      "summary": "Die Personalpolitik der AfD-geführten Landesregierung in Sachsen-Anhalt steht aufgrund der beruflichen Vergangenheit von Staatskanzleichef Laurens Nothdurft in der Kritik. Medienberichte werfen ihm Verbindungen zu rechtsextremen Strukturen vor. Zudem gibt es Berichte über weitere umstrittene Personalentscheidungen im Justizministerium.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T18:27:15.000Z",
+      "latestPublishedAt": "2026-12-22T21:19:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Argentinien - Gericht verhängt langjährige Haftstrafen gegen Behandlungsteam von Diego Maradona",
-          "url": "https://www.deutschlandfunk.de/gericht-verhaengt-langjaehrige-haftstrafen-gegen-behandlungsteam-von-diego-maradona-100.html",
-          "publishedAt": "2026-12-22T18:27:15.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Gericht in Argentinien hat langjährige Haftstrafen gegen das Behandlungsteam von Diego Maradona verhängt",
-            "Die drei Hauptangeklagten wurden schuldig gesprochen"
-          ],
-          "omittedContext": "Die genauen Strafmaße in Jahren werden in dieser Meldung nicht beziffert.",
-          "framingNote": "Deutschlandfunk bringt eine kurze, faktenbasierte Kurzmeldung zum Urteil."
-        },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Diego Maradona: Gericht in Buenos Aires fällt Schuldsprüche im Todesfall",
-          "url": "https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22",
-          "publishedAt": "2026-12-22T17:58:00.000Z",
+          "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war bis vor Kurzem für rechtsextremen Verlag tätig",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-bis-vor-kurzem-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce",
+          "publishedAt": "2026-12-22T21:19:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Das Gericht in Buenos Aires fällte Schuldsprüche im Todesfall Maradona",
-            "Die Verantwortung für das Ende im sogenannten „Haus des Grauens“ liegt beim Betreuerteam"
+            "Laurens Nothdurft war für rechtsextremen Verlag tätig",
+            "Ehemalige Tätigkeit bei HDJ"
           ],
-          "omittedContext": "Der genaue Hergang des Prozesses und die Verteidigungsargumente der Ärzte werden nicht vertieft.",
-          "framingNote": "Der Spiegel beleuchtet den emotionalen Hintergrund und das Urteil mit Fokus auf die historische Dimension des Sportlers."
+          "omittedContext": "Keine Stellungnahme der AfD zur aktuellen Kritik.",
+          "framingNote": "Kritisch, beleuchtet die rechtsextreme Vergangenheit."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Linken Demonstranten angefahren: Bericht: AfD-Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
+          "url": "https://www.n-tv.de/politik/Bericht-AfD-Justizminister-stellt-verurteilten-Gewalttaeter-als-Bueroleiter-ein-id31673552.html",
+          "publishedAt": "2026-12-22T20:35:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Kritik an Personalpolitik der AfD-Landesregierung",
+            "Justizminister stellt verurteilten Gewalttäter als Büroleiter ein"
+          ],
+          "omittedContext": "Keine Details zur Art der Verurteilung des Büroleiters.",
+          "framingNote": "Kritisch, stellt die Personalpolitik in einen größeren Kontext."
         }
       ]
     },
     {
-      "id": "story_92449bce9eeb",
-      "title": "Untersuchungsausschuss in NRW und Vorwürfe gegen Landesministerin Scharrenbach",
-      "summary": "In Nordrhein-Westfalen beschäftigt ein Untersuchungsausschuss die Vorwürfe gegen Heimatministerin Ina Scharrenbach. Im Zentrum stehen Anschuldigungen eines Behördenpräsidenten wegen angeblicher Schikane und Mobbings. Ministerpräsident Hendrik Wüst versicherte vor dem Ausschuss, die Vorwürfe sehr ernst zu nehmen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T18:16:00.000Z",
+      "id": "story_25384141cc8f",
+      "title": "Ski Alpin: Nachtslalom in Courchevel",
+      "summary": "Beim Nachtslalom der Damen in Courchevel erreichte die Albanerin Lara Colturi den ersten Platz. Die deutsche Skirennläuferin Emma Aicher fuhr nach einer starken Aufholjagd auf den vierten Platz. Lena Dürr belegte den achten Platz, was ihr bestes Saisonergebnis darstellt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-22T21:20:16.000Z",
       "articles": [
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ina Scharrenbach in NRW: Wer kontrolliert die Ministerin von Hendrik Wüst?",
-          "url": "https://www.spiegel.de/politik/deutschland/ina-scharrenbach-in-nrw-wer-kontrolliert-die-ministerin-von-hendrik-wuest-a-13c283a3-30e9-42e0-a641-5819ba2af70c",
-          "publishedAt": "2026-12-22T18:16:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Ski alpin: Emma Aicher stürmt in Courchevel noch auf Platz vier",
+          "url": "https://www.faz.net/aktuell/sport/wintersport/emma-aicher-stuermt-in-courchevel-noch-auf-platz-vier-201800566.html",
+          "publishedAt": "2026-12-22T21:20:16.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Die Vorwürfe gegen Ministerin Scharrenbach beschäftigen einen Untersuchungsausschuss in NRW",
-            "Ministerpräsident Wüst und sein Staatskanzleichef mussten sich Fragen stellen"
+            "Emma Aicher auf Platz vier",
+            "Lena Dürr auf Platz acht"
           ],
-          "omittedContext": "Die konkreten Details und Beweise für die Mobbing-Vorwürfe werden nicht detailliert dargelegt.",
-          "framingNote": "Der Spiegel analysiert kritisch die Kontrollmechanismen innerhalb der Landesregierung."
+          "omittedContext": "Keine Erwähnung der Siegerin.",
+          "framingNote": "Sportlich-fokussiert auf deutsche Athletinnen."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Ministerin soll Mitarbeiter gemobbt haben – Wüst versichert, Vorwürfe ernst zu nehmen",
-          "url": "https://www.welt.de/politik/article6b2a9bdd5a25007e0a367ef5/nrw-ministerin-soll-mitarbeiter-angeschrien-und-gemobbt-haben-liminski-sieht-ausnahmefall.html",
-          "publishedAt": "2026-12-22T18:01:00.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Mir war es wurscht\": Emma Aicher schrammt bei fulminanter Aufholjagd am Podium vorbei",
+          "url": "https://www.n-tv.de/sport/Wintersport/Emma-Aicher-schrammt-bei-fulminanter-Aufholjagd-am-Podium-vorbei-id31673613.html",
+          "publishedAt": "2026-12-22T21:00:29.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Ein Behördenpräsident wirft der Digitalministerin in NRW Schikane vor",
-            "Ministerpräsident Wüst versicherte, die Vorwürfe nicht auf sich beruhen zu lassen"
+            "Emma Aicher nach erstem Durchgang auf Rang elf",
+            "Aicher erreicht Platz vier"
           ],
-          "omittedContext": "Es bleibt offen, welche Konsequenzen aus den Vorwürfen gezogen werden könnten.",
-          "framingNote": "WELT berichtet sachlich über die Aussagen des Ministerpräsidenten im Zuge der Kontroverse."
+          "omittedContext": "Keine Erwähnung der weiteren Platzierungen.",
+          "framingNote": "Betont die sportliche Leistung der Aufholjagd."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Lara Colturi gewinnt den Nachtslalom von Courchevel. Die Schweizerin Camille Rast erreicht den zweiten Platz",
+          "url": "https://www.nzz.ch/sport/lara-colturi-gewinnt-den-nachtslalom-von-courchevel-die-schweizerin-camille-rast-erreicht-den-zweiten-platz-ld.10099972",
+          "publishedAt": "2026-12-22T20:56:56.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Lara Colturi gewinnt Nachtslalom",
+            "Camille Rast auf Platz zwei"
+          ],
+          "omittedContext": "Keine Erwähnung der deutschen Athletinnen.",
+          "framingNote": "Neutral, fokussiert auf das Podium."
         }
       ]
     }
