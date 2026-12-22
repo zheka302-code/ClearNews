@@ -1,518 +1,282 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T12:42:40.994Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-22T18:35:53.058Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_be9591e14867",
-      "title": "Debatte um AfD-Verbotsverfahren",
-      "summary": "Bundeskanzler Friedrich Merz lehnt die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab, was auf breite Kritik stößt. Während SPD und Grüne die Entscheidung als Missachtung der Länder kritisieren, äußern sich auch ehemalige Verfassungsrichter skeptisch gegenüber einer politischen Vorprüfung. Es bleibt unklar, ob der Bundesrat das Verfahren ohne die Unterstützung des Kanzlers weiterverfolgen kann.",
-      "articleCount": 7,
-      "sourceCount": 4,
-      "leftPercent": 43,
-      "centerPercent": 29,
-      "rightPercent": 28,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:33:34.000Z",
+      "id": "story_05d1ee407c61",
+      "title": "Debatte um den Umgang mit der AfD und geplante Gespräche zwischen Bund und Ländern",
+      "summary": "Kanzler Friedrich Merz steht wegen seiner anfänglichen Absage an eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens in der Kritik. Trotz des Widerstands gegen die Arbeitsgruppe soll es nun Gespräche zwischen dem Bund und den Ländern geben. Unterdessen plant die CDU-Führung eine Klausur, um eine gemeinsame Linie im Umgang mit der AfD zu finden.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-22T18:27:15.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Parteien: Widerstand gegen Merz' Absage an AfD-Vorprüfung",
-          "url": "https://www.zeit.de/news/2026-12/22/merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage",
-          "publishedAt": "2026-12-22T12:33:34.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Widerstand gegen Merz' Absage an AfD-Vorprüfung"
-          ],
-          "omittedContext": "Details zur Begründung der Absage durch den Kanzler fehlen.",
-          "framingNote": "Neutral berichtend über den politischen Konflikt."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Parteien: Widerstand gegen Merz' Absage an AfD-Vorprüfung",
-          "url": "https://www.handelsblatt.com/politik/deutschland/parteien-widerstand-gegen-merz-absage-an-afd-vorpruefung/100279601.html",
-          "publishedAt": "2026-12-22T12:33:34.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mehrheit der Länder will AfD-Verbotsverfahren prüfen",
-            "Kanzler Merz lehnt Arbeitsgruppe ab",
-            "Merz erntet Kritik für seine Haltung"
-          ],
-          "omittedContext": "Die rechtlichen Hürden für ein Parteienverbot werden nicht erläutert.",
-          "framingNote": "Fokussiert auf die politische Isolation des Kanzlers in dieser Frage."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "AfD-Verbotsverfahren - SPD kritisiert Äußerungen von Bundeskanzler Merz zu Arbeitsgruppe",
-          "url": "https://www.deutschlandfunk.de/spd-kritisiert-aeusserungen-von-bundeskanzler-merz-zu-arbeitsgruppe-100.html",
-          "publishedAt": "2026-12-22T12:25:02.000Z",
+          "title": "Prüfung eines Verbotsverfahrens - Warken: Umgang mit AfD wird mit Ländern besprochen",
+          "url": "https://www.deutschlandfunk.de/warken-umgang-mit-afd-wird-mit-laendern-besprochen-100.html",
+          "publishedAt": "2026-12-22T18:27:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "SPD kritisiert Merz' Nein zur Arbeitsgruppe",
-            "Bundesrat stimmte für Arbeitsgruppe",
-            "SPD-Generalsekretär Klüssendorf fordert Umsetzung des Beschlusses"
+            "Kanzleramtschefin Warken kündigte Gespräche des Bundes mit den Ländern über den Umgang mit der AfD an",
+            "Eine einvernehmliche Lösung soll gefunden werden"
           ],
-          "omittedContext": "Die Position der CDU/CSU-Fraktion wird nicht explizit dargelegt.",
-          "framingNote": "Gibt die Kritik der SPD-Seite wieder."
+          "omittedContext": "Welche konkreten Maßnahmen oder Ergebnisse aus den Gesprächen erwartet werden, bleibt unklar.",
+          "framingNote": "Der Sender berichtet sachlich über die Ankündigung der Regierungsseite."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "AfD-Verbotsverfahren: SPD und Grüne kritisieren Merz’ Absage an gemeinsame AfD-Prüfung",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe",
-          "publishedAt": "2026-12-22T12:16:31.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD und Grüne kritisieren Merz",
-            "Grüne werfen Merz Missachtung der Länder vor"
-          ],
-          "omittedContext": "Die genaue Argumentation von Merz bleibt vage.",
-          "framingNote": "Betont die Spannungen innerhalb der Koalition."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "AfD-Verbotsverfahren: Ist die Prüfung eines AfD-Verbots schon wieder am Ende?",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-pruefung-arbeitsgruppe-alexander-dobrindt",
-          "publishedAt": "2026-12-22T12:10:20.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz lehnt Bund-Länder-Gruppe ab",
-            "Unklarheit über Merz' genaue Intention"
-          ],
-          "omittedContext": "Die rechtlichen Möglichkeiten des Bundesrates ohne den Kanzler werden nur angerissen.",
-          "framingNote": "Analytisch-fragend."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Merz-Absage an Bundesrat: Ist der Weg zu einem AfD-Verbotsantrag jetzt blockiert?",
-          "url": "https://www.handelsblatt.com/politik/deutschland/merz-absage-an-bundesrat-ist-der-weg-zu-einem-afd-verbotsantrag-jetzt-blockiert/100279595.html",
-          "publishedAt": "2026-12-22T12:03:50.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Umgang mit der AfD: Der Kanzler spricht ein Machtwort",
+          "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-spricht-ein-machtwort-zum-umgang-mit-der-afd-201799174.html",
+          "publishedAt": "2026-12-22T18:22:17.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Kanzler und Innenminister gegen Arbeitsgruppe",
-            "Bundesrat könnte theoretisch allein handeln"
+            "Der Kanzler erklärte, eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots werde es nicht geben",
+            "Es wird über Spielräume für eine Einigung mit den Ministerpräsidenten diskutiert"
           ],
-          "omittedContext": "Die Erfolgsaussichten eines solchen Alleingangs werden nicht bewertet.",
-          "framingNote": "Sachlich-analytisch."
+          "omittedContext": "Die genauen Beweggründe des Kanzlers für diese Entscheidung werden nur angerissen.",
+          "framingNote": "Die FAZ analysiert die Machtfrage und den politischen Spielraum zwischen Kanzler und Ländern."
         },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Richter sind keine Ratgeber\": Ex-Verfassungsrichter sehen AfD-Vorprüfung skeptisch",
-          "url": "https://www.n-tv.de/politik/Ex-Verfassungsrichter-sehen-AfD-Vorpruefung-skeptisch-id31671169.html",
-          "publishedAt": "2026-12-22T12:22:51.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesrat will Arbeitsgruppe",
-            "Innenminister Dobrindt schlägt Gremium aus sechs Richtern vor",
-            "Drei frühere Verfassungsrichter äußern Bedenken"
-          ],
-          "omittedContext": "Die Qualifikation der vorgeschlagenen Richter wird nicht weiter ausgeführt.",
-          "framingNote": "Fokussiert auf die verfassungsrechtliche Debatte."
-        }
-      ]
-    },
-    {
-      "id": "story_9782e6a10118",
-      "title": "Vereitelter Anschlag auf Rüstungsfirma in Baden-Württemberg",
-      "summary": "Die Sicherheitsbehörden haben einen geplanten Brandanschlag auf ein Rüstungsunternehmen in Südbaden vereitelt. Zwei lettische Staatsbürger wurden in diesem Zusammenhang festgenommen. Es wird ein möglicher Bezug zu Russland geprüft, da das Unternehmen Drohnenteile für die Ukraine herstellt.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 40,
-      "centerPercent": 20,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:36:00.000Z",
-      "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Terrorverdacht in Baden-Württemberg: Anschlagsversuch auf Rüstungsfirma –zwei Letten in Haft",
-          "url": "https://www.focus.de/panorama/brandanschlag-auf-ruestungsfirma-zwei-maenner-festgenommen_88f5a5e0-2bb9-4489-937d-691c1d8a8834.html",
-          "publishedAt": "2026-12-22T12:36:00.000Z",
+          "title": "Merz plant CDU-Klausur zum Umgang mit der AfD",
+          "url": "https://www.focus.de/politik/deutschland/merz-plant-cdu-klausur-zum-umgang-mit-der-afd_c6911aca-63d3-40f6-8c2a-f4ca948335d2.html",
+          "publishedAt": "2026-12-22T18:06:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Letten in Haft",
-            "Anschlag auf Rüstungsfirma in Südbaden geplant"
+            "Kanzler Friedrich Merz plant eine CDU-Klausur im Januar",
+            "Hauptthema soll eine Verständigung über den Umgang mit der AfD sein"
           ],
-          "omittedContext": "Die Verbindung zum Ukraine-Krieg wird nur angedeutet.",
-          "framingNote": "Betont den Terrorverdacht."
+          "omittedContext": "Es ist unklar, welche Beschlüsse auf der Klausur konkret gefasst werden sollen.",
+          "framingNote": "Fokus berichtet aus dem direkten Umfeld des Kanzlers."
         },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Rüstungsfirma im Visier: Hagel: «Anschlagspläne reichen bis vor unsere Werkstore»",
-          "url": "https://www.zeit.de/news/2026-12/22/hagel-anschlagsplaene-reichen-bis-vor-unsere-werkstore",
-          "publishedAt": "2026-12-22T12:29:44.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Anschlagspläne gegen Rüstungsfirma",
-            "Hagel äußert sich zu Bedrohungslage"
-          ],
-          "omittedContext": "Hintergründe zu den Tätern fehlen.",
-          "framingNote": "Zitiert eine offizielle Warnung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Breisgau-Hochschwarzwald - Brandanschlag in Baden-Württemberg vereitelt - Russland-Bezug \"nicht ausgeschlossen\"",
-          "url": "https://www.deutschlandfunk.de/brandanschlag-in-baden-wuerttemberg-vereitelt-russland-bezug-nicht-ausgeschlossen-100.html",
-          "publishedAt": "2026-12-22T12:25:02.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Brandanschlag in Baden-Württemberg vereitelt",
-            "Russland-Bezug nicht ausgeschlossen"
-          ],
-          "omittedContext": "Details zur Festnahme fehlen.",
-          "framingNote": "Sachlich-nüchtern."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
-          "publishedAt": "2026-12-22T12:22:21.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwei Letten in U-Haft",
-            "Firma produziert Drohnenteile für die Ukraine"
-          ],
-          "omittedContext": "Die genaue Art der Beweise wird nicht genannt.",
-          "framingNote": "Erklärt den Hintergrund der Zielwahl."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-          "publishedAt": "2026-12-22T12:05:35.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Anschlag vereitelt",
-            "Zwei lettische Staatsbürger festgenommen",
-            "Serie von Angriffen auf Rüstungsunternehmen"
-          ],
-          "omittedContext": "Keine Informationen zu den anderen Angriffen.",
-          "framingNote": "Ordnet den Vorfall in eine Serie ein."
-        }
-      ]
-    },
-    {
-      "id": "story_53fce13f663b",
-      "title": "US-Exportbeschränkungen für KI-Chips und chinesische Reaktionen",
-      "summary": "Die USA haben scharfe Exportkontrollen für Computerchips nach China verhängt, was in Europa und China auf Kritik stößt. Während China mit Gegenmaßnahmen droht, versuchen Unternehmen wie Intel und diverse Zwischenhändler, die Beschränkungen zu umgehen oder von der Marktsituation zu profitieren. Die geopolitische Lage belastet dabei auch deutsche Unternehmen wie Trumpf, die für die Chip-Produktion essenziell sind.",
-      "articleCount": 6,
-      "sourceCount": 5,
-      "leftPercent": 17,
-      "centerPercent": 17,
-      "rightPercent": 66,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:32:07.000Z",
-      "articles": [
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "US-Exportkontrollen: Das ist ein Angriff auf Europa",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
-          "publishedAt": "2026-12-22T12:32:07.000Z",
+          "title": "Debatte über Verbot: Die SPD zeigt sich irritiert über Merz’ Absage an eine AfD-Arbeitsgruppe",
+          "url": "https://www.faz.net/aktuell/politik/inland/debatte-um-afd-verbot-friedrich-merz-stellt-sich-gegen-ministerpraesidenten-accg-201797807.html",
+          "publishedAt": "2026-12-22T18:05:15.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "USA wollen Exportkontrollen auf Verbündete ausweiten",
-            "Kritik aus Europa"
+            "Die SPD zeigt sich irritiert über Merz' Absage an eine Arbeitsgruppe",
+            "Die designierte SPD-Vorsitzende Schwesig ermahnt den Kanzler, den Bundesratsbeschluss ernst zu nehmen"
           ],
-          "omittedContext": "Konkrete Maßnahmen der EU werden nicht genannt.",
-          "framingNote": "Kritisch gegenüber der US-Außenpolitik."
+          "omittedContext": "Der genaue Wortlaut oder die Reaktion der anderen Bundesländer auf die Absage wird nicht detailliert vertieft.",
+          "framingNote": "Die Berichterstattung beleuchtet den Koalitions- und Parteienstreit kritisch."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
-          "publishedAt": "2026-12-22T12:31:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trumpf ist essenziell für KI-Chip-Produktion",
-            "Geopolitische Brisanz durch US-Exportkontrollen"
-          ],
-          "omittedContext": "Details zur Technologie von Trumpf fehlen.",
-          "framingNote": "Betont die deutsche Betroffenheit."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Entscheidung im Kongress - EU kritisiert Beschränkungen der USA für den Export von Computerchips",
-          "url": "https://www.deutschlandfunk.de/eu-kritisiert-beschraenkungen-der-usa-fuer-den-export-von-computerchips-100.html",
-          "publishedAt": "2026-12-22T12:25:02.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "AfD-Streit: Merz gegen die Länder?",
+          "url": "https://www.zdfheute.de/video/zdfheute-live/merz-afd-verbotsverfahren-video-100.html",
+          "publishedAt": "2026-12-22T18:00:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "EU kritisiert US-Exportbeschränkungen für Chips"
+            "Kanzler Merz hat einer Initiative aus dem Bundesrat zu einem Verbotsverfahren zunächst eine Absage erteilt",
+            "Nun soll es dennoch Gespräche geben"
           ],
-          "omittedContext": "Keine Details zur EU-Reaktion.",
-          "framingNote": "Kurze Meldung."
+          "omittedContext": "Die Hintergründe des plötzlichen Kurswechsels hin zu Gesprächen werden im Format nur kurz eingeordnet.",
+          "framingNote": "ZDFheute live ordnet die Entwicklung als tagesaktuellen politischen Konflikt ein."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Exportbeschränkungen für KI-Chips: China reagiert auf US-Exportbegrenzung für KI-Chips mit Drohungen",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/ki-chips-export-beschraenkungen-usa-china-gxe",
-          "publishedAt": "2026-12-22T11:58:36.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA beschränken Export von KI-Chips nach China",
-            "China droht mit Gegenmaßnahmen"
-          ],
-          "omittedContext": "Art der Gegenmaßnahmen bleibt unklar.",
-          "framingNote": "Sachlich."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Mit Fön und falschen Servern – Der irre Milliarden-Betrug um Nvidias KI-Chips",
-          "url": "https://www.welt.de/wirtschaft/plus6b2a454efdf90f269f74bab0/mit-foehn-und-falschen-servern-der-irre-milliarden-betrug-um-nvidias-ki-chips.html",
-          "publishedAt": "2026-12-22T11:53:46.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Netzwerk aus Zwischenhändlern umgeht US-Beschränkungen",
-            "Kronzeuge enthüllt Tricks"
-          ],
-          "omittedContext": "Keine Informationen zur Identität der Zwischenhändler.",
-          "framingNote": "Investigativer Ton."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "KI: Intel will von Nvidias Krise profitieren und hofft offenbar auf Milliardenaufträge aus China",
-          "url": "https://www.handelsblatt.com/technik/ki/ki-intel-will-durch-auftraege-aus-china-von-nvidias-krise-profitieren/100279665.html",
-          "publishedAt": "2026-12-22T11:53:20.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Intel hofft auf Milliardenaufträge aus China",
-            "Neue US-Exportrestriktionen erschweren Geschäft"
-          ],
-          "omittedContext": "Keine Details zu den Verträgen.",
-          "framingNote": "Wirtschaftsfokussiert."
-        }
-      ]
-    },
-    {
-      "id": "story_b8ad9d4ac2a0",
-      "title": "Litauen führt Übergewinnsteuer für Ölkonzerne ein",
-      "summary": "Aufgrund der durch geopolitische Krisen gestiegenen Ölpreise und der daraus resultierenden Gewinnsprünge für Ölkonzerne hat Litauen eine Übergewinnsteuer eingeführt. Die Einnahmen aus dieser Steuer sollen dazu dienen, die Sicherheit des Landes zu erhöhen. Die Maßnahme ist eine Reaktion auf die wirtschaftlichen Auswirkungen der aktuellen globalen Lage.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:30:24.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Energiepreise: Litauen führt Übergewinnsteuer für Ölkonzerne ein",
-          "url": "https://www.zeit.de/news/2026-12/22/litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein",
-          "publishedAt": "2026-12-22T12:30:24.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Litauen führt Übergewinnsteuer für Ölkonzerne ein"
-          ],
-          "omittedContext": "Keine Details zur Verwendung der Einnahmen.",
-          "framingNote": "Kurze Nachricht."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Energiepreise: Litauen führt Übergewinnsteuer für Ölkonzerne ein",
-          "url": "https://www.handelsblatt.com/politik/deutschland/energiepreise-litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein/100279760.html",
-          "publishedAt": "2026-12-22T12:30:24.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Geopolitische Krisen treiben Ölpreise",
-            "Litauen besteuert Profite zur Erhöhung der Sicherheit"
-          ],
-          "omittedContext": "Keine Angaben zur Höhe der Steuer.",
-          "framingNote": "Erklärend."
-        }
-      ]
-    },
-    {
-      "id": "story_19832ee401f4",
-      "title": "Nominierung von Catherine Pollard als UN-Generalsekretärin",
-      "summary": "Der UN-Sicherheitsrat hat Catherine Pollard aus Guyana als kommissarische Generalsekretärin nominiert. Sie übernimmt das Amt inmitten einer Finanzkrise der Vereinten Nationen für eine Übergangszeit von zwei Monaten. Die langfristige Nachfolge von António Guterres bleibt weiterhin ungeklärt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:27:00.000Z",
-      "articles": [
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "UN-Sicherheitsrat nominiert Pollard: Eine Frau als Zwischenlösung",
-          "url": "https://taz.de/UN-Sicherheitsrat-nominiert-Pollard/!6240587/",
-          "publishedAt": "2026-12-22T12:27:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Catherine Pollard übernimmt kommissarisch UN-Führung",
-            "UN in Finanzkrise",
-            "Nachfolge von Guterres ungeklärt"
-          ],
-          "omittedContext": "Gründe für die Finanzkrise werden nicht genannt.",
-          "framingNote": "Sachlich."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Vereinte Nationen - Warum die UNO mit Catherine Pollard eine Übergangs-Generalsekretärin bekommt",
-          "url": "https://www.deutschlandfunk.de/warum-die-uno-mit-catherine-pollard-eine-uebergangs-generalsekretaerin-bekommt-100.html",
-          "publishedAt": "2026-12-22T12:25:02.000Z",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+          "publishedAt": "2026-12-22T17:55:17.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Pollard für zwei Monate nominiert",
-            "Erste Frau an der Spitze der UN"
+            "Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung eines AfD-Verbotsverfahrens ab",
+            "Dafür gibt es scharfe Kritik aus mehreren Parteien"
           ],
-          "omittedContext": "Keine Details zum Auswahlprozess.",
-          "framingNote": "Erklärend."
+          "omittedContext": "Die rechtlichen Hürden eines Verbotsverfahrens werden nicht im Detail beleuchtet.",
+          "framingNote": "Die Tagesschau berichtet neutral und stellt die Kritik anderer Parteien in den Vordergrund."
         }
       ]
     },
     {
-      "id": "story_d19871aa1081",
-      "title": "Wettervorhersage für Weihnachten",
-      "summary": "In Deutschland wird es an Weihnachten voraussichtlich keine weißen Weihnachten geben, da das Wetter mild, nass und windig vorhergesagt ist. Die Temperaturen könnten an Heiligabend bis zu 12 Grad erreichen. Schnee wird lediglich in höheren Lagen, insbesondere in den Alpen, erwartet.",
+      "id": "story_f549bffb4643",
+      "title": "Donald Trump plant Erweiterung des Weißen Hauses durch Eingliederung des Roten Kreuzes",
+      "summary": "US-Präsident Donald Trump kritisiert den Ostflügel des Weißen Hauses als zu klein und plant eine Vergrößerung seines Amtssitzes. Dafür zieht er in Betracht, die Zentrale des Roten Kreuzes in unmittelbarer Nachbarschaft einzugliedern. Das Vorhaben reiht sich in eine Reihe von baulichen Veränderungen ein, die Trump während seiner Amtszeit vorgenommen hat.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T12:34:51.000Z",
+      "latestPublishedAt": "2026-12-22T18:25:52.000Z",
       "articles": [
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Wetter an Weihnachten: Weihnachtswetter soll laut DWD »mild, nass und windig« werden",
-          "url": "https://www.zeit.de/wissenschaft/umwelt/2026-12/wetter-weihnachten-heiligabend-schnee-deutschland",
-          "publishedAt": "2026-12-22T12:34:51.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Historische Immobilie: Trump will Zentrale des Roten Kreuzes ins Weiße Haus eingliedern",
+          "url": "https://www.n-tv.de/politik/Trump-will-Zentrale-des-Roten-Kreuzes-ins-Weisse-Haus-eingliedern-id31673340.html",
+          "publishedAt": "2026-12-22T18:25:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Keine weißen Weihnachten in Deutschland",
-            "Bis zu 12 Grad an Heiligabend",
-            "Mild, nass und windig"
+            "Donald Trump beklagt zu wenig Platz im Ostflügel des Weißen Hauses",
+            "Der US-Präsident plant die Eingliederung der Zentrale des Roten Kreuzes in der Nachbarschaft"
           ],
-          "omittedContext": "Keine regionalen Unterschiede genannt.",
-          "framingNote": "Informierend."
+          "omittedContext": "Es ist unklar, wie das Rote Kreuz auf diesen Plan reagiert und ob rechtliche oder finanzielle Hürden bestehen.",
+          "framingNote": "n-tv berichtet im gewohnt lockeren, aber informativen Nachrichtenstil über die Pläne des US-Präsidenten."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Bis zu 15 Grad an Weihnachten – Schnee vor allem in den Alpen",
-          "url": "https://www.focus.de/wetter/bis-zu-15-grad-an-weihnachten-schnee-vor-allem-in-den-alpen_24ad2bc3-6e19-4192-a2b1-5c7c8f165149.html",
-          "publishedAt": "2026-12-22T12:23:00.000Z",
+          "title": "Trump will Gelände des Weißen Hauses erweitern",
+          "url": "https://www.focus.de/politik/ausland/trump-will-gelaende-des-weissen-hauses-erweitern_4de7c76a-6ccb-4911-b704-1f8e97cbba9b.html",
+          "publishedAt": "2026-12-22T18:18:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bis zu 15 Grad an Weihnachten",
-            "Schnee vor allem in den Alpen"
+            "US-Präsident Donald Trump will das Gelände des Weißen Hauses erweitern",
+            "Es ist ein weiterer Vorstoß zur Veränderung des Aussehens des Amtssitzes"
           ],
-          "omittedContext": "Keine Angaben zur Windlage.",
-          "framingNote": "Wetterfokussiert."
+          "omittedContext": "Konkrete Zeitpläne oder Genehmigungsverfahren für das Projekt werden nicht genannt.",
+          "framingNote": "Fokus fasst die Agenturmeldung knapp zusammen."
         },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "USA: Trump will Gelände des Weißen Hauses erweitern",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-weisses-haus-li.3593852",
+          "publishedAt": "2026-12-22T18:00:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump verändert in seiner zweiten Amtszeit immer wieder das Aussehen des Weißen Hauses",
+            "Er hat eine neue Idee zur Vergrößerung des Geländes vorgelegt"
+          ],
+          "omittedContext": "Reaktionen aus der US-Politik auf diesen Plan werden nicht erwähnt.",
+          "framingNote": "Die Süddeutsche Zeitung beleuchtet das Vorhaben im Rahmen von Trumps wiederholten Umgestaltungen."
+        }
+      ]
+    },
+    {
+      "id": "story_288d6b93fcce",
+      "title": "Urteile im Todesfall des argentinischen Fußball-Idols Diego Maradona",
+      "summary": "Mehr als sechs Jahre nach dem Tod des legendären Fußballspielers Diego Maradona hat ein Gericht in Buenos Aires die Urteile verkündet. Die drei Hauptverantwortlichen des medizinischen Behandlungsteams wurden zu langjährigen Haftstrafen verurteilt. Dem Gericht zufolge trägt das Team die Verantwortung für das qualvolle Ende Maradonas.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T18:27:15.000Z",
+      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Wetter - Oft bedeckt, in höheren Lagen etwas Sonne",
-          "url": "https://www.deutschlandfunk.de/oft-bedeckt-in-hoeheren-lagen-etwas-sonne-100.html",
-          "publishedAt": "2026-12-22T12:25:02.000Z",
+          "title": "Argentinien - Gericht verhängt langjährige Haftstrafen gegen Behandlungsteam von Diego Maradona",
+          "url": "https://www.deutschlandfunk.de/gericht-verhaengt-langjaehrige-haftstrafen-gegen-behandlungsteam-von-diego-maradona-100.html",
+          "publishedAt": "2026-12-22T18:27:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Meist bedeckt oder neblig",
-            "Temperaturen 1 bis 9 Grad",
-            "Regen im Westen und Südwesten"
+            "Ein Gericht in Argentinien hat langjährige Haftstrafen gegen das Behandlungsteam von Diego Maradona verhängt",
+            "Die drei Hauptangeklagten wurden schuldig gesprochen"
           ],
-          "omittedContext": "Keine explizite Weihnachtsprognose.",
-          "framingNote": "Wetterbericht."
+          "omittedContext": "Die genauen Strafmaße in Jahren werden in dieser Meldung nicht beziffert.",
+          "framingNote": "Deutschlandfunk bringt eine kurze, faktenbasierte Kurzmeldung zum Urteil."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Diego Maradona: Gericht in Buenos Aires fällt Schuldsprüche im Todesfall",
+          "url": "https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22",
+          "publishedAt": "2026-12-22T17:58:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Gericht in Buenos Aires fällte Schuldsprüche im Todesfall Maradona",
+            "Die Verantwortung für das Ende im sogenannten „Haus des Grauens“ liegt beim Betreuerteam"
+          ],
+          "omittedContext": "Der genaue Hergang des Prozesses und die Verteidigungsargumente der Ärzte werden nicht vertieft.",
+          "framingNote": "Der Spiegel beleuchtet den emotionalen Hintergrund und das Urteil mit Fokus auf die historische Dimension des Sportlers."
+        }
+      ]
+    },
+    {
+      "id": "story_92449bce9eeb",
+      "title": "Untersuchungsausschuss in NRW und Vorwürfe gegen Landesministerin Scharrenbach",
+      "summary": "In Nordrhein-Westfalen beschäftigt ein Untersuchungsausschuss die Vorwürfe gegen Heimatministerin Ina Scharrenbach. Im Zentrum stehen Anschuldigungen eines Behördenpräsidenten wegen angeblicher Schikane und Mobbings. Ministerpräsident Hendrik Wüst versicherte vor dem Ausschuss, die Vorwürfe sehr ernst zu nehmen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-22T18:16:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Ina Scharrenbach in NRW: Wer kontrolliert die Ministerin von Hendrik Wüst?",
+          "url": "https://www.spiegel.de/politik/deutschland/ina-scharrenbach-in-nrw-wer-kontrolliert-die-ministerin-von-hendrik-wuest-a-13c283a3-30e9-42e0-a641-5819ba2af70c",
+          "publishedAt": "2026-12-22T18:16:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Vorwürfe gegen Ministerin Scharrenbach beschäftigen einen Untersuchungsausschuss in NRW",
+            "Ministerpräsident Wüst und sein Staatskanzleichef mussten sich Fragen stellen"
+          ],
+          "omittedContext": "Die konkreten Details und Beweise für die Mobbing-Vorwürfe werden nicht detailliert dargelegt.",
+          "framingNote": "Der Spiegel analysiert kritisch die Kontrollmechanismen innerhalb der Landesregierung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Ministerin soll Mitarbeiter gemobbt haben – Wüst versichert, Vorwürfe ernst zu nehmen",
+          "url": "https://www.welt.de/politik/article6b2a9bdd5a25007e0a367ef5/nrw-ministerin-soll-mitarbeiter-angeschrien-und-gemobbt-haben-liminski-sieht-ausnahmefall.html",
+          "publishedAt": "2026-12-22T18:01:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Behördenpräsident wirft der Digitalministerin in NRW Schikane vor",
+            "Ministerpräsident Wüst versicherte, die Vorwürfe nicht auf sich beruhen zu lassen"
+          ],
+          "omittedContext": "Es bleibt offen, welche Konsequenzen aus den Vorwürfen gezogen werden könnten.",
+          "framingNote": "WELT berichtet sachlich über die Aussagen des Ministerpräsidenten im Zuge der Kontroverse."
         }
       ]
     }
