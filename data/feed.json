@@ -1,915 +1,297 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T03:40:50.712Z",
-  "storyCount": 9,
+  "generatedAt": "2026-12-23T06:47:11.246Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_7270d1c570bc",
-      "title": "Tod des Schauspielers Clint Eastwood",
-      "summary": "Der US-amerikanische Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren verstorben. Sein Tod wurde von einer Familiensprecherin bestätigt und ereignete sich auf seiner Ranch in Carmel, Kalifornien. Eastwood galt als Hollywood-Ikone, die sowohl als Westernheld als auch als vielfach ausgezeichneter Filmemacher Weltruhm erlangte.",
-      "articleCount": 11,
-      "sourceCount": 11,
-      "leftPercent": 27,
-      "centerPercent": 37,
-      "rightPercent": 36,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T03:25:46.000Z",
+      "id": "story_f29bd0aa570e",
+      "title": "Tod des Hollywood-Schauspielers Clint Eastwood",
+      "summary": "Der US-amerikanische Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren auf seiner Ranch in Kalifornien verstorben. Sein Tod wurde von seiner Sprecherin bestätigt und löste weltweit Anteilnahme in der Filmbranche aus. Eastwood galt als eine der prägendsten Figuren des Kinos, insbesondere durch seine Rollen in Italowestern.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-23T06:44:16.000Z",
       "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
-          "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
-          "publishedAt": "2026-12-23T03:25:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood ist mit 96 Jahren gestorben.",
-            "Der Tod wurde von Familiensprecherin Susie Arons bestätigt.",
-            "Er starb auf seiner Ranch in Carmel, Kalifornien."
-          ],
-          "omittedContext": "Es fehlen Details zu den genauen Todesumständen oder einer etwaigen Vorerkrankung.",
-          "framingNote": "Sachlich-berichtende Darstellung des Todesfalls."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Schauspieler & Politiker: Clint Eastwood ist tot",
-          "url": "https://www.handelsblatt.com/politik/international/schauspieler-politiker-clint-eastwood-ist-tot/100279855.html",
-          "publishedAt": "2026-12-23T02:58:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood war 96 Jahre alt.",
-            "Er war Bürgermeister von Carmel, Kalifornien."
-          ],
-          "omittedContext": "Die politische Einordnung Eastwoods bleibt vage.",
-          "framingNote": "Fokussiert auf die Doppelfunktion als Schauspieler und Politiker."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
           "url": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
+          "publishedAt": "2026-12-23T06:44:16.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Clint Eastwood war ein Oscar-prämierter Filmemacher.",
-            "Er starb im Alter von 96 Jahren."
+            "Clint Eastwood ist im Alter von 96 Jahren gestorben.",
+            "Der Tod ereignete sich auf seiner Ranch in Kalifornien.",
+            "Eastwood war vierfacher Oscar-Preisträger."
           ],
-          "omittedContext": "Keine Angaben zum Sterbeort.",
-          "framingNote": "Kurze, neutrale Meldung."
+          "omittedContext": "Es fehlen Details zu den genauen Umständen oder der Todesursache.",
+          "framingNote": "Sachlich-informativ, fokussiert auf die biografischen Eckdaten."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
           "title": "Hollywood-Star Clint Eastwood mit 96 Jahren gestorben",
           "url": "https://www.zdfheute.de/panorama/prominente/hollywoodstar-clint-eastwood-tot-100.html",
-          "publishedAt": "2026-12-23T02:49:00.000Z",
+          "publishedAt": "2026-12-23T06:22:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood wurde 96 Jahre alt.",
-            "Er war bekannt für Rollen als Cowboy und Cop."
-          ],
-          "omittedContext": "Keine Informationen zur Todesursache oder zum Ort.",
-          "framingNote": "Würdigt seine bekanntesten Rollen."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Zum Tod von Clint Eastwood: Im Minenfeld zwischen Recht und Gerechtigkeit",
-          "url": "https://www.nzz.ch/feuilleton/nachruf-clint-eastwood-vom-man-with-no-name-zum-grandseigneur-ld.1316248",
-          "publishedAt": "2026-12-23T02:34:26.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood war eine Legende des amerikanischen Kinos.",
-            "Er ist verstorben."
-          ],
-          "omittedContext": "Keine biografischen Details zum Alter oder Ort.",
-          "framingNote": "Kulturjournalistische Würdigung."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Hollywood-Legende: Clint Eastwood gestorben",
-          "url": "https://www.sueddeutsche.de/panorama/hollywood-li.3600449",
-          "publishedAt": "2026-12-23T02:21:01.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood wurde 96 Jahre alt.",
-            "Er war Westernheld und Regisseur."
-          ],
-          "omittedContext": "Keine Details zum Sterbeort.",
-          "framingNote": "Respektvolle Zusammenfassung seiner Karriere."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Hollywood-Star Clint Eastwood ist tot",
-          "url": "https://www.welt.de/vermischtes/article6b2b28db690a1123deaaa9e6/im-alter-von-96-jahren-hollywood-star-clint-eastwood-ist-tot.html",
-          "publishedAt": "2026-12-23T02:15:41.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood war Oscar-Preisträger.",
-            "Er starb mit 96 Jahren."
-          ],
-          "omittedContext": "Keine Details zum Sterbeort.",
-          "framingNote": "Kurze Nachricht über den Tod einer Hollywood-Größe."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Clint Eastwood im Alter von 96 Jahren gestorben",
-          "url": "https://www.spiegel.de/kultur/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-a-ad545e54-aa25-4b21-bf09-293cbe2b88c1",
-          "publishedAt": "2026-12-23T02:12:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
             "Clint Eastwood starb im Alter von 96 Jahren.",
-            "Die Nachricht wurde durch eine Familiensprecherin bestätigt."
+            "Er war als Schauspieler und Regisseur tätig."
           ],
-          "omittedContext": "Keine Angaben zum Sterbeort.",
-          "framingNote": "Sachliche Nachrichtenmeldung."
+          "omittedContext": "Keine Angaben zur Todesursache oder Hinterbliebenen.",
+          "framingNote": "Kurze, würdigende Nachricht."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Hollywood: Oscarpreisträger Clint Eastwood ist tot",
-          "url": "https://www.zeit.de/feuilleton/film/2026-12/oscarpreistraeger-clint-eastwood-tot",
-          "publishedAt": "2026-12-23T02:11:47.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Clint Eastwood ist tot: Arnold Schwarzenegger und Steven Spielberg trauern",
+          "url": "https://www.spiegel.de/kultur/kino/clint-eastwood-ist-tot-arnold-schwarzenegger-und-steven-spielberg-trauern-a-244c0031-c648-436a-ad82-afc9454cb1ea",
+          "publishedAt": "2026-12-23T06:37:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Clint Eastwood war 96 Jahre alt.",
-            "Er war bis ins hohe Alter als Filmemacher tätig."
+            "Arnold Schwarzenegger, Steven Spielberg und Viola Davis würdigten Eastwood.",
+            "Schwarzenegger bezeichnete ihn als seinen Lehrer."
           ],
-          "omittedContext": "Keine Details zum Sterbeort.",
-          "framingNote": "Fokus auf seine lebenslange Aktivität im Filmgeschäft."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Oscar-Preisträger: Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
-          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-accg-201800690.html",
-          "publishedAt": "2026-12-23T02:03:02.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood war Oscar-Preisträger.",
-            "Er starb mit 96 Jahren."
-          ],
-          "omittedContext": "Keine Details zum Sterbeort.",
-          "framingNote": "Betont seine Langlebigkeit im Filmgeschäft."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Hollywood-Legende stirbt mit 96: Clint Eastwood ist tot",
-          "url": "https://www.n-tv.de/leute/Clint-Eastwood-ist-tot-id31673776.html",
-          "publishedAt": "2026-12-23T01:53:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood gewann vier Oscars als Regisseur.",
-            "Er starb mit 96 Jahren."
-          ],
-          "omittedContext": "Keine Details zum Sterbeort.",
-          "framingNote": "Würdigung seiner Karriere als Ikone."
+          "omittedContext": "Keine Details zum Lebenswerk oder zur Karriere des Verstorbenen.",
+          "framingNote": "Fokussiert auf die Reaktionen prominenter Zeitgenossen."
         }
       ]
     },
     {
-      "id": "story_0d80eec67767",
-      "title": "Erfolgreicher Starship-Testflug von SpaceX",
-      "summary": "Das US-Raumfahrtunternehmen SpaceX hat einen bedeutenden Meilenstein erreicht, indem bei einem Testflug des Starship-Systems erstmals beide Raketenstufen erfolgreich aufgefangen wurden. Elon Musk bezeichnete den Vorgang als Durchbruch für die Entwicklung mehrfach einsetzbarer Raumschiffe. Die Rakete landete planmäßig am Weltraumstützpunkt in Texas.",
-      "articleCount": 6,
-      "sourceCount": 5,
+      "id": "story_706c8d99cc7c",
+      "title": "US-Präsident Trump und Israels Premier Eisenkot beraten über Iran",
+      "summary": "US-Präsident Donald Trump und der neue israelische Regierungschef Eisenkot haben sich zu einem ersten persönlichen Treffen in Florida getroffen. Im Zentrum der Gespräche stand die Lage im Iran, wobei Trump betonte, dass derzeit keine konkreten Pläne für neue Militärschläge existieren. Die diplomatischen Bemühungen konzentrieren sich auf die Bewertung der regionalen Sicherheitslage.",
+      "articleCount": 4,
+      "sourceCount": 4,
       "leftPercent": 50,
-      "centerPercent": 33,
-      "rightPercent": 17,
+      "centerPercent": 25,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T03:17:46.000Z",
+      "latestPublishedAt": "2026-12-23T06:44:16.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
-          "url": "https://www.zeit.de/news/2026-12/22/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen",
-          "publishedAt": "2026-12-23T03:17:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Beide Raketenstufen wurden aufgefangen.",
-            "Es handelte sich um einen Starship-Testflug."
-          ],
-          "omittedContext": "Keine Details zum Ort oder den technischen Hintergründen.",
-          "framingNote": "Kurze, sachliche Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-bei-starship-test-erstmals-beide-raketenstufen-aufgefangen/100279830.html",
-          "publishedAt": "2026-12-23T03:17:46.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Elon Musk will den Mars erschließen.",
-            "Beide Raketenstufen wurden wieder aufgefangen."
-          ],
-          "omittedContext": "Keine Informationen zum genauen Ort des Tests.",
-          "framingNote": "Verknüpft den Test mit Musks Mars-Vision."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
-          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-108.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
+          "title": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran",
+          "url": "https://www.deutschlandfunk.de/usa-und-israel-planen-laut-trump-keine-neuen-angriffe-auf-den-iran-102.html",
+          "publishedAt": "2026-12-23T06:44:16.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "SpaceX hat beide Raketenstufen aufgefangen.",
-            "Es ist ein Schritt hin zu mehrfach einsetzbaren Raumschiffen."
+            "Treffen zwischen Trump und Eisenkot in Florida.",
+            "Keine konkreten Pläne für neue Militärschläge gegen den Iran."
           ],
-          "omittedContext": "Keine Details zum Testverlauf.",
-          "framingNote": "Sachliche Zusammenfassung des Erfolgs."
+          "omittedContext": "Keine Informationen zu weiteren Themen des Treffens.",
+          "framingNote": "Neutral berichtend."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-          "url": "https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9",
-          "publishedAt": "2026-12-22T23:34:00.000Z",
+          "title": "Donald Trump: USA und Israel haben für Iran »keinen unmittelbaren Plan«",
+          "url": "https://www.spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8",
+          "publishedAt": "2026-12-23T06:15:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Beide Stufen der Starship-Rakete wurden aufgefangen.",
-            "Elon Musk verfolgt das Ziel der Mars-Erschließung."
+            "Erstes persönliches Treffen zwischen Trump und Eisenkot.",
+            "Militärisches Vorgehen gegen Iran derzeit nicht geplant."
           ],
-          "omittedContext": "Keine Details zum Ort des Tests.",
-          "framingNote": "Fokus auf den technologischen Fortschritt."
+          "omittedContext": "Keine Details zur Dauer oder zum weiteren Verlauf des Treffens.",
+          "framingNote": "Sachlich, ordnet das Treffen in den Kontext der Iran-Politik ein."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
-          "url": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas",
-          "publishedAt": "2026-12-22T23:26:05.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "SpaceX fing beide Stufen ein.",
-            "Die Rakete landete in Texas."
-          ],
-          "omittedContext": "Keine Details zu den technischen Herausforderungen.",
-          "framingNote": "Betont den Meilensteincharakter."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "SpaceX gelingt Schritt zu mehrfach einsetzbaren Raumschiffen",
-          "url": "https://www.zdfheute.de/video/panorama-space-x-mond-mars-100.html",
-          "publishedAt": "2026-12-22T22:41:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Elon Musk sprach von einem Durchbruch.",
-            "SpaceX ist ein Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt."
-          ],
-          "omittedContext": "Keine Details zum Testverlauf.",
-          "framingNote": "Hervorhebung der Bedeutung durch Zitat von Musk."
-        }
-      ]
-    },
-    {
-      "id": "story_abebc166d708",
-      "title": "Russische Raketenangriffe auf Kiew und die Ukraine",
-      "summary": "Kurz vor einer angekündigten Waffenruhe hat Russland die ukrainische Hauptstadt Kiew sowie Saporischschja mit ballistischen Raketen angegriffen. Die Attacken führten zu massiven Strom- und Wasserausfällen sowie zu Todesopfern in Saporischschja. Die ukrainische Seite meldete zudem Einschränkungen im russischen Flugbetrieb als Reaktion.",
-      "articleCount": 8,
-      "sourceCount": 7,
-      "leftPercent": 13,
-      "centerPercent": 50,
-      "rightPercent": 37,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T02:54:13.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukrainekrieg - Russland greift mit Raketen Kiew an",
-          "url": "https://www.deutschlandfunk.de/russland-greift-mit-raketen-kiew-an-106.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland griff Kiew mit ballistischen Raketen an.",
-            "Der Angriff erfolgte kurz vor einer Waffenruhe."
-          ],
-          "omittedContext": "Keine Details zu Schäden oder Opfern.",
-          "framingNote": "Sachliche Nachrichtenmeldung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukrainekrieg - Russland attackiert Saporischschja und Kiew",
-          "url": "https://www.deutschlandfunk.de/russland-attackiert-saporischschja-und-kiew-102.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland attackierte Saporischschja und Kiew.",
-            "Der Angriff fand am Abend statt."
-          ],
-          "omittedContext": "Keine Details zu den Auswirkungen.",
-          "framingNote": "Kurze Meldung über die Eskalation."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ballistische Raketen tauchen Kyjiw in Finsternis",
-          "url": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0",
-          "publishedAt": "2026-12-23T01:18:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Etwa 15 Einschläge in Kiew gemeldet.",
-            "Stadtteile ohne Strom und Wasser.",
-            "Russische Flughäfen schränkten Betrieb ein."
-          ],
-          "omittedContext": "Keine Details zu den Opfern in Saporischschja.",
-          "framingNote": "Fokus auf die Auswirkungen der Angriffe."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-          "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-          "publishedAt": "2026-12-23T00:44:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sechs Tote in Saporischschja.",
-            "Kiew mit ballistischen Raketen angegriffen."
-          ],
-          "omittedContext": "Keine Details zur Waffenruhe.",
-          "framingNote": "Bericht über die Opferzahlen."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Stromausfälle nach Luftangriffen: Russische Raketen bringen Kiew Feuer und Finsternis",
-          "url": "https://www.n-tv.de/politik/Russische-Raketen-bringen-Kiew-Feuer-und-Finsternis-id31673693.html",
-          "publishedAt": "2026-12-22T23:10:10.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Wohnblöcke und Infrastruktur getroffen.",
-            "Strom- und Wasserausfälle in Kiew."
-          ],
-          "omittedContext": "Keine Details zu den Opfern.",
-          "framingNote": "Betont die Zerstörung ziviler Infrastruktur."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Einschläge, Stromausfall, Dunkelheit – Russland beschießt Kiew mit Raketen kurz vor Waffenruhe",
-          "url": "https://www.welt.de/politik/ausland/article6b2affa1690a1123deaaa958/ukraine-krieg-einschlaege-stromausfall-dunkelheit-russland-beschiesst-kiew-mit-raketen-kurz-vor-waffenruhe.html",
-          "publishedAt": "2026-12-22T23:03:29.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff kurz vor Waffenruhe.",
-            "Infrastruktur und Wohnblöcke getroffen."
-          ],
-          "omittedContext": "Keine Details zu den Opfern.",
-          "framingNote": "Fokus auf den Zeitpunkt kurz vor der Waffenruhe."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Vor Waffenruhe: Russische Armee greift Kiew mit ballistischen Raketen an",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html",
-          "publishedAt": "2026-12-22T22:11:59.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Weite Teile von Kiew ohne Strom.",
-            "Russland greift mit ballistischen Raketen an."
-          ],
-          "omittedContext": "Keine Details zu den Opfern.",
-          "framingNote": "Live-Ticker-Format."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Russland greift Kiew massiv mit ballistischen Raketen an – weite Teile der Stadt sind ohne Strom",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
-          "publishedAt": "2026-12-22T21:55:32.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Massiver Raketenangriff auf Kiew.",
-            "Weite Teile ohne Strom."
-          ],
-          "omittedContext": "Keine Details zu den Opfern.",
-          "framingNote": "Live-Ticker-Format."
-        }
-      ]
-    },
-    {
-      "id": "story_089f7de2da54",
-      "title": "Antrittsbesuch des israelischen Ministerpräsidenten Eisenkot bei Trump",
-      "summary": "Der neue israelische Ministerpräsident Gadi Eisenkot traf US-Präsident Donald Trump zu einem ersten persönlichen Gespräch in Florida. Im Zentrum der Unterredung stand die Lage im Nahen Osten, insbesondere der Iran-Krieg. Trump betonte, dass es derzeit keine unmittelbaren Pläne für weitere militärische Angriffe gegen den Iran gebe.",
-      "articleCount": 10,
-      "sourceCount": 8,
-      "leftPercent": 10,
-      "centerPercent": 40,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T02:54:13.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran",
-          "url": "https://www.deutschlandfunk.de/us-praesident-trump-kein-erneutes-militaerisches-vorgehen-gegen-den-iran-100.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump und Eisenkot planen derzeit keinen Iran-Angriff.",
-            "Es war ein Antrittsbesuch."
-          ],
-          "omittedContext": "Keine Details zum Ort des Treffens.",
-          "framingNote": "Sachliche Kurzmeldung."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Trump: Haben \"keinen unmittelbaren Plan\" zu Iran",
-          "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html",
-          "publishedAt": "2026-12-23T01:46:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump traf Eisenkot in Florida.",
-            "Kein konkreter Plan für militärisches Vorgehen gegen Iran."
-          ],
-          "omittedContext": "Keine Details zur politischen Bedeutung.",
-          "framingNote": "Fokus auf die Iran-Politik."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Israel: Trump und Eisenkot haben keinen »unmittelbaren Plan« für Iran",
+          "title": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran",
           "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel",
-          "publishedAt": "2026-12-23T01:36:27.000Z",
+          "publishedAt": "2026-12-23T05:58:24.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Gespräch in Florida.",
-            "Militärisches Vorgehen gegen Iran derzeit nicht nötig."
+            "Trump und Eisenkot sprachen über den Iran.",
+            "Militärisches Vorgehen wird derzeit als unnötig erachtet."
           ],
-          "omittedContext": "Keine Details zum Hintergrund der Beziehung.",
-          "framingNote": "Sachliche Zusammenfassung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-          "publishedAt": "2026-12-23T01:22:53.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump empfing Eisenkot in Florida.",
-            "Keine unmittelbaren Pläne für Angriff gegen Iran."
-          ],
-          "omittedContext": "Keine Details zu weiteren Themen.",
-          "framingNote": "Bericht über das Treffen."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Eisenkot bei Trump: Der Beginn einer wunderbaren Freundschaft?",
-          "url": "https://www.faz.net/aktuell/politik/ausland/eisenkot-bei-trump-beginn-einer-wunderbaren-freundschaft-accg-201800657.html",
-          "publishedAt": "2026-12-23T00:37:41.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Treffen zum Kennenlernen.",
-            "Suche nach Ausweg aus der Krise."
-          ],
-          "omittedContext": "Keine Details zu den konkreten Ergebnissen.",
-          "framingNote": "Analytischer Kommentar zum Treffen."
+          "omittedContext": "Keine Erwähnung anderer regionaler Konflikte.",
+          "framingNote": "Neutral und zusammenfassend."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
-          "url": "https://www.handelsblatt.com/politik/international/usa-und-israel-trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran/100279850.html",
-          "publishedAt": "2026-12-23T00:23:32.000Z",
+          "title": "Israel: Trump trifft Eisenkot: US-Präsident sieht derzeit keine Notwendigkeit für neue Angriffe auf Iran",
+          "url": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
+          "publishedAt": "2026-12-23T05:49:41.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Eisenkot trifft Trump erstmals.",
-            "Thema war der Iran-Krieg."
+            "Treffen zwischen Trump und Eisenkot.",
+            "Fokus auf Iran und mögliche Entspannung in Syrien."
           ],
-          "omittedContext": "Keine Details zum Ort.",
-          "framingNote": "Kurze Zusammenfassung."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Treffen mit Eisenkot: Trump hat es beim Thema Iran nicht eilig",
-          "url": "https://www.n-tv.de/politik/Trump-hat-es-beim-Thema-Iran-nicht-eilig-id31673710.html",
-          "publishedAt": "2026-12-23T00:21:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump scheint mit Status quo zufrieden.",
-            "Eisenkot sucht Unterstützung."
-          ],
-          "omittedContext": "Keine Details zum Ort.",
-          "framingNote": "Analytische Einordnung der Positionen."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot",
-          "url": "https://www.welt.de/politik/ausland/article6b2b10c3690a1123deaaa9a8/usa-und-israel-iran-krieg-hamas-in-gaza-us-finanzhilfen-so-lief-das-treffen-zwischen-trump-und-eisenkot.html",
-          "publishedAt": "2026-12-23T00:16:55.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump lobt Eisenkot als General.",
-            "Netanjahu widerspricht Trump in Iran-Frage."
-          ],
-          "omittedContext": "Keine Details zum Ort.",
-          "framingNote": "Fokus auf die Dynamik zwischen den Akteuren."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Israel: Trump trifft Eisenkot in Mar-a-Lago – vorerst keine Pläne für Iran-Angriffe",
-          "url": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
-          "publishedAt": "2026-12-22T23:59:02.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Treffen in Mar-a-Lago.",
-            "Iran ist wichtiges Thema."
-          ],
-          "omittedContext": "Keine Details zum Ausgang des Gesprächs.",
-          "framingNote": "Vorausschauende Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Erstes Kennenlernen in Florida: Treffen zwischen Trump und Eisenkot hat begonnen",
-          "url": "https://www.handelsblatt.com/politik/international/erstes-kennenlernen-in-florida-treffen-zwischen-trump-und-eisenkot-hat-begonnen/100279838.html",
-          "publishedAt": "2026-12-22T22:29:17.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Treffen in Florida hat begonnen.",
-            "Iran ist ein wichtiges Thema."
-          ],
-          "omittedContext": "Keine Details zum Ergebnis.",
-          "framingNote": "Aktuelle Meldung zum laufenden Treffen."
+          "omittedContext": "Keine Details zur Syrien-Strategie.",
+          "framingNote": "Fokussiert auf geopolitische Implikationen."
         }
       ]
     },
     {
-      "id": "story_a87b20bfa561",
-      "title": "Begnadigung von Rapper 50 Cent durch New York",
-      "summary": "Die Gouverneurin von New York, Kathy Hochul, hat den Rapper 50 Cent (Curtis Jackson) für Drogendelikte aus dem Jahr 1994 begnadigt. Die Vorstrafen aus seiner Jugend hatten den Musiker und Unternehmer nach eigenen Angaben über Jahrzehnte hinweg beruflich eingeschränkt. Die Entscheidung wurde kurz vor Weihnachten bekannt gegeben.",
+      "id": "story_e403caf287d9",
+      "title": "Nvidia-Chips in iranischen Drohnen entdeckt",
+      "summary": "Medienberichten zufolge wurden hochmoderne Chips des US-Konzerns Nvidia in iranischen Drohnen gefunden, die gegen US-Streitkräfte eingesetzt wurden. Die US-Behörden untersuchen, wie diese Technologie trotz bestehender Exportbeschränkungen nach Teheran gelangen konnte. Es wird vermutet, dass Zwischenhändler für die Beschaffung verantwortlich sind.",
       "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-22T21:53:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "50 Cent: New York begnadigt Rapper für Drogendelikte von 1994",
-          "url": "https://www.spiegel.de/panorama/leute/50-cent-new-york-begnadigt-rapper-fuer-drogendelikte-von-1994-a-08ebbf29-9226-4f95-807a-381a2d916b79",
-          "publishedAt": "2026-12-22T21:53:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "50 Cent wurde für Drogendelikte von 1994 begnadigt.",
-            "Gouverneurin Kathy Hochul vollzog die Begnadigung."
-          ],
-          "omittedContext": "Keine Details zu den Auswirkungen der Vorstrafen.",
-          "framingNote": "Persönliche Note durch Zitat der Gouverneurin."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Nach 32 Jahren: Rapper 50 Cent wird von New Yorker Gouverneurin begnadigt",
-          "url": "https://www.focus.de/kultur/stars/nach-32-jahren-rapper-50-cent-wird-von-new-yorker-gouverneurin-begnadigt_679e7c7c-1561-437b-8d88-0b61f04156b1.html",
-          "publishedAt": "2026-12-22T21:44:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "50 Cent ist Musiker, Schauspieler und Unternehmer.",
-            "Begnadigung nach 32 Jahren."
-          ],
-          "omittedContext": "Keine Details zum genauen Delikt.",
-          "framingNote": "Fokus auf die Karriere des Rappers."
-        }
-      ]
-    },
-    {
-      "id": "story_3d5e6e10158e",
-      "title": "Terrorverdacht und russische Aktivitäten in Südbaden",
-      "summary": "Der Verfassungsschutz warnt vor verstärkten russischen Angriffen in Deutschland, nachdem zwei Männer in Südbaden Pyrotechnik und brennbare Flüssigkeiten nahe einer Firma für Drohnenkomponenten deponiert haben sollen. Die Behörden untersuchen den Vorfall als Terrorverdacht. Es wird über die Gefährdung von Unternehmen der Rüstungsbranche diskutiert.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T03:00:43.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Terrorverdacht in Südbaden: Verfassungsschutz warnt vor mehr russischen Angriffen",
-          "url": "https://www.zeit.de/news/2026-12/23/verfassungsschutz-warnt-vor-mehr-russischen-angriffen",
-          "publishedAt": "2026-12-23T03:00:43.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verfassungsschutz warnt vor russischen Angriffen.",
-            "Terrorverdacht in Südbaden."
-          ],
-          "omittedContext": "Keine Details zum Vorfall.",
-          "framingNote": "Sachliche Warnmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Terrorverdacht in Südbaden: Verfassungsschutz warnt vor mehr russischen Angriffen",
-          "url": "https://www.handelsblatt.com/politik/deutschland/terrorverdacht-in-suedbaden-verfassungsschutz-warnt-vor-mehr-russischen-angriffen/100279858.html",
-          "publishedAt": "2026-12-23T03:00:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwei Männer deponierten Pyrotechnik und brennbare Flüssigkeiten.",
-            "Ziel war eine Firma für Drohnenkomponenten."
-          ],
-          "omittedContext": "Keine Details zur Identität der Täter.",
-          "framingNote": "Analytische Einordnung der Sicherheitslage."
-        }
-      ]
-    },
-    {
-      "id": "story_a37370024140",
-      "title": "Berichte über russischen Angriff auf serbische Sprengstofffabrik",
-      "summary": "Medienberichten zufolge, darunter von der New York Times, könnte eine Explosion in einer serbischen Sprengstofffabrik durch russische Drohnen verursacht worden sein. Sicherheitskreise deuten auf eine Beteiligung russischer Geheimdienste hin. Es gibt nun weitere Informationen über die mutmaßliche Durchführung des Angriffs.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
+      "leftPercent": 0,
+      "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T03:20:40.000Z",
+      "latestPublishedAt": "2026-12-23T06:44:16.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "New York Times - Nvidia-Chips in iranischen Drohnen gefunden",
+          "url": "https://www.deutschlandfunk.de/nvidia-chips-in-iranischen-drohnen-gefunden-102.html",
+          "publishedAt": "2026-12-23T06:44:16.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nvidia-Chips in iranischen Drohnen gefunden."
+          ],
+          "omittedContext": "Keine Informationen zur Herkunft der Chips oder den Umständen des Fundes.",
+          "framingNote": "Kurze Meldung basierend auf Medienberichten."
+        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Bericht der New York Times: Sprengstofffabrik soll mit Drohnen angegriffen worden sein",
-          "url": "https://www.n-tv.de/politik/Sprengstofffabrik-soll-mit-Drohnen-angegriffen-worden-sein-id31673770.html",
-          "publishedAt": "2026-12-23T03:20:40.000Z",
+          "title": "Trotz US-Exportbeschränkungen: Nvidia-Chips offenbar in iranischen Drohnen gefunden",
+          "url": "https://www.n-tv.de/wirtschaft/Nvidia-Chips-offenbar-in-iranischen-Drohnen-gefunden-id31674062.html",
+          "publishedAt": "2026-12-23T06:40:41.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "New York Times berichtet über russische Beteiligung.",
-            "Sprengstofffabrik in Serbien explodierte."
+            "Nvidia-Chips in abgefangenen iranischen Drohnen entdeckt.",
+            "Drohnen wurden gegen US-Streitkräfte eingesetzt.",
+            "Teheran soll Chips über Zwischenhändler bezogen haben."
           ],
-          "omittedContext": "Keine Details zur Beweislage.",
-          "framingNote": "Bericht über internationale Geheimdienstaktivitäten."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
-          "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e",
-          "publishedAt": "2026-12-22T22:11:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in Munitionsfabrik.",
-            "Sicherheitskreise vermuten russische Drohnen."
-          ],
-          "omittedContext": "Keine Details zu den Folgen für Serbien.",
-          "framingNote": "Fokus auf die Rolle russischer Geheimdienste."
+          "omittedContext": "Keine Details zu den spezifischen Sanktionen, die umgangen wurden.",
+          "framingNote": "Analytisch, beleuchtet den Umgehungsweg der Sanktionen."
         }
       ]
     },
     {
-      "id": "story_74a3e925e6ae",
-      "title": "Anhaltend hohe Spendenbereitschaft in Deutschland",
-      "summary": "Deutsche Hilfsorganisationen verzeichnen für das Jahr 2026 eine anhaltend hohe Spendenbereitschaft der Bevölkerung. Vertreter der Organisationen loben die Solidarität der Bürger, die trotz wirtschaftlich schwieriger Zeiten bestehen bleibt. Die Spenden werden als bemerkenswertes Zeichen der Unterstützung gewertet.",
+      "id": "story_4d72045c2931",
+      "title": "Erfolgreicher Testflug des SpaceX-Raumschiffs Starship",
+      "summary": "Das US-Raumfahrtunternehmen SpaceX hat bei einem Testflug seines Starship-Systems einen wichtigen Meilenstein erreicht. Erstmals gelang es, beide Raketenstufen nach dem Flug erfolgreich aufzufangen. Dieser Erfolg gilt als entscheidender Schritt für die Entwicklung wiederverwendbarer Raumfahrzeuge.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T02:54:13.000Z",
+      "latestPublishedAt": "2026-12-23T06:44:16.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Deutschland - Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
-          "url": "https://www.deutschlandfunk.de/hilfsorganisationen-sehen-anhaltend-hohe-spendenbereitschaft-100.html",
-          "publishedAt": "2026-12-23T02:54:13.000Z",
+          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
+          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-108.html",
+          "publishedAt": "2026-12-23T06:44:16.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Hilfsorganisationen melden hohe Spendenbereitschaft.",
-            "Daten beziehen sich auf das Jahr 2026."
+            "SpaceX fing beide Raketenstufen erfolgreich auf.",
+            "Testflug des Starship-Systems."
           ],
-          "omittedContext": "Keine Details zu den begünstigten Projekten.",
-          "framingNote": "Positive Nachrichtenmeldung."
+          "omittedContext": "Keine technischen Details zum Auffangmechanismus.",
+          "framingNote": "Technikbegeistert und positiv."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Solidarität: Hilfsorganisationen danken Deutschland für anhaltend hohe Spendenbereitschaft",
-          "url": "https://www.faz.net/aktuell/gesellschaft/hilfsorganisationen-danken-fuer-hohe-spendenbereitschaft-accg-201800680.html",
-          "publishedAt": "2026-12-23T02:46:33.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "SpaceX fängt erstmals alle Stufen von Rakete auf",
+          "url": "https://www.focus.de/panorama/welt/spacex-faengt-erstmals-alle-stufen-von-rakete-auf_d44e0ff2-47ab-4796-ae4d-c3aeca76a123.html",
+          "publishedAt": "2026-12-23T06:10:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Hilfswerke loben Solidarität der Deutschen.",
-            "Spendenbereitschaft trotz schwieriger Zeiten hoch."
+            "Erstmals konnten alle Stufen einer Rakete aufgefangen werden.",
+            "Testflug der Riesenrakete Starship."
           ],
-          "omittedContext": "Keine Details zu den Spendensummen.",
-          "framingNote": "Würdigung des gesellschaftlichen Engagements."
+          "omittedContext": "Keine Informationen zum weiteren Zeitplan des Programms.",
+          "framingNote": "Sachlich-berichtend."
         }
       ]
     },
     {
-      "id": "story_4cad92706a7d",
-      "title": "Pläne für Erweiterung des Weißen Hauses",
-      "summary": "US-Präsident Donald Trump plant, das Gelände des Weißen Hauses durch den Zukauf angrenzender Gebäude, darunter das Hauptquartier des Roten Kreuzes, zu erweitern. Die Pläne stoßen auf Kritik und werden in Medienberichten diskutiert. Zudem gibt es Berichte über militärische Übungen der USA in der Nähe von Kuba.",
-      "articleCount": 3,
+      "id": "story_6a51ceaace50",
+      "title": "Russische Angriffe auf die Ukraine vor Waffenruhe",
+      "summary": "Kurz vor dem geplanten Beginn einer Waffenruhe hat Russland die Ukraine mit Raketen angegriffen. Dabei wurden unter anderem Kiew und Saporischschja getroffen. Es gibt Berichte über mindestens zwölf Todesopfer durch die jüngsten Attacken.",
+      "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T01:09:46.000Z",
+      "latestPublishedAt": "2026-12-23T06:44:16.000Z",
       "articles": [
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Trump will Regierungssitz um Rot-Kreuz-Hauptquartier erweitern",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-rotes-kreuz-weisses-haus-guantanamo-kuba-trump-li.3593852",
-          "publishedAt": "2026-12-23T01:09:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Russische Raketen treffen Kiew und Saporischschja - wenige Stunden vor vereinbarter Waffenruhe",
+          "url": "https://www.deutschlandfunk.de/russische-raketen-treffen-kiew-und-saporischschja-wenige-stunden-vor-vereinbarter-waffenruhe-102.html",
+          "publishedAt": "2026-12-23T06:44:16.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Trump will Rot-Kreuz-Hauptquartier eingliedern.",
-            "Militärübungen bei Guantanamo Bay."
+            "Russische Raketenangriffe auf Kiew und Saporischschja.",
+            "Angriffe erfolgten kurz vor vereinbarter Waffenruhe."
           ],
-          "omittedContext": "Keine Details zur Begründung der Erweiterung.",
-          "framingNote": "Bericht über Trumps Baupläne."
+          "omittedContext": "Keine Angaben zu Opferzahlen.",
+          "framingNote": "Neutral berichtend."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Trump und Washington: Was steckt hinter Trumps Plan für ein größeres Weißes Haus?",
-          "url": "https://www.handelsblatt.com/politik/international/trump-und-washington-was-steckt-hinter-trumps-plan-fuer-ein-groesseres-weisses-haus/100279818.html",
-          "publishedAt": "2026-12-23T01:09:03.000Z",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Russland greift vor Waffenruhe ukrainische Städte an – mindestens zwölf Tote",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
+          "publishedAt": "2026-12-23T06:08:30.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Trump plant Ballsaal und Triumphbogen.",
-            "Pläne stoßen auf Protest."
+            "Russland greift ukrainische Städte an.",
+            "Mindestens zwölf Tote gemeldet."
           ],
-          "omittedContext": "Keine Details zum Zeitplan.",
-          "framingNote": "Kritische Einordnung der Pläne."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Washington: Trump will Gebäude bei Weißem Haus für Büros kaufen",
-          "url": "https://www.handelsblatt.com/politik/international/washington-trump-will-gebaeude-bei-weissem-haus-fuer-bueros-kaufen/100279845.html",
-          "publishedAt": "2026-12-22T23:38:02.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump will Gebäude für Büros kaufen.",
-            "Erweiterung des Weißen Hauses geplant."
-          ],
-          "omittedContext": "Keine Details zur Finanzierung.",
-          "framingNote": "Sachliche Berichterstattung."
+          "omittedContext": "Keine Details zu den betroffenen Städten.",
+          "framingNote": "Ticker-Stil, fokussiert auf die Eskalation."
         }
       ]
     }
