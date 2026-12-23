@@ -1,554 +1,282 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:42:26.824Z",
-  "storyCount": 9,
+  "generatedAt": "2026-12-23T15:38:58.015Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_f21cf0030351",
-      "title": "Kritik an Bundeskanzler Merz und Debatte um AfD-Verbot",
-      "summary": "Der ehemalige Bundespräsident Joachim Gauck kritisiert Bundeskanzler Merz für mangelndes Führungsvermögen und eine Mitschuld am Erfolg der AfD. Gleichzeitig stößt Merz' kategorische Ablehnung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots auf parteiübergreifende Kritik. Die Debatte wird durch verschiedene politische Akteure und Medienberichte weiter befeuert.",
-      "articleCount": 3,
+      "id": "story_7a8f07aed38a",
+      "title": "Russische Luftangriffe auf die Ukraine",
+      "summary": "Russland hat kurz vor einer geplanten Weihnachtswaffenruhe massive Raketenangriffe auf ukrainische Städte durchgeführt. In Kiew und Saporischschja wurden mehrere Tote gemeldet und die Stromversorgung in der Hauptstadt schwer beschädigt. Die Angriffe führen zu einer weiteren Verschärfung der humanitären Lage in der Ukraine.",
+      "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:35:00.000Z",
+      "latestPublishedAt": "2026-12-23T15:06:59.000Z",
       "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Ex-Bundespräsident: Faschismus steht nicht vor der Tür",
-          "url": "https://www.zdfheute.de/politik/deutschland/gauck-afd-kritik-merz-100.html",
-          "publishedAt": "2026-12-23T12:35:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Joachim Gauck wirbt für sachlichen Umgang mit der AfD",
-            "Gauck gibt Kanzler Merz Mitschuld am Erfolg der Populisten"
-          ],
-          "omittedContext": "Die genauen Gründe für die Mitschuld von Merz werden nicht detailliert ausgeführt.",
-          "framingNote": "Neutral berichtend, fasst Gaucks Position zusammen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen",
-          "url": "https://www.deutschlandfunk.de/alt-bundespraesident-gauck-vermisst-bei-kanzler-merz-fuehrungsvermoegen-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gauck attestiert Merz mangelnde Führungsqualitäten",
-            "Gauck kritisiert CDU, CSU und SPD für das Erstarken der AfD"
-          ],
-          "omittedContext": "Die Reaktion der betroffenen Parteien auf die Kritik bleibt unerwähnt.",
-          "framingNote": "Fokussiert auf die Kritik an der aktuellen Regierungsführung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "AfD-Verbotsprüfung - Merz steht nach kategorischem Nein zur Arbeitsgruppe weiter massiv in der Kritik",
-          "url": "https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab",
-            "Thüringens Innenminister Maier kritisiert Merz' Haltung als unangemessen"
-          ],
-          "omittedContext": "Die rechtlichen Hürden eines AfD-Verbots werden nicht erläutert.",
-          "framingNote": "Betont den Konflikt zwischen Kanzleramt und Landespolitik."
-        }
-      ]
-    },
-    {
-      "id": "story_9d9c96c10459",
-      "title": "Regierungsbildung und politische Entwicklungen in Serbien",
-      "summary": "In Serbien hat die siegreiche Studentenliste den Wirtschaftsprofessor und ehemaligen Notenbankchef Dejan Šoškić als Kandidaten für das Amt des Ministerpräsidenten nominiert. Die Nominierung erfolgt in einer Phase politischer Instabilität, die auch durch Berichte über Sabotage in einer Sprengstofffabrik begleitet wird. Die politische Zukunft des Landes bleibt aufgrund der internen Uneinigkeit über den Kandidaten spannend.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Kandidat der Studentenliste - Dejan Šoškić soll neuer Ministerpräsident Serbiens werden",
-          "url": "https://www.deutschlandfunk.de/dejan-o-ki-soll-neuer-ministerpraesident-serbiens-werden-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Dejan Šoškić als Kandidat für das Amt des Ministerpräsidenten nominiert",
-            "Šoškić ist ehemaliger Gouverneur der serbischen Zentralbank"
-          ],
-          "omittedContext": "Hintergründe zur 'Studentenliste' und deren politisches Programm fehlen.",
-          "framingNote": "Sachlich-informativ."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Ex-Notenbanker Soskic soll Serbiens Ministerpräsident werden",
-          "url": "https://www.zdfheute.de/politik/ausland/serbien-studentenliste-ministerpraesident-dejan-soskic-100.html",
-          "publishedAt": "2026-12-23T12:01:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Studentenliste hat Regierungschef benannt",
-            "Dejan Soskic soll das Land führen"
-          ],
-          "omittedContext": "Keine Erwähnung der Kontroversen um den Kandidaten.",
-          "framingNote": "Kurz und prägnant."
-        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-          "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
-          "publishedAt": "2026-12-23T11:58:32.000Z",
+          "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+          "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+          "publishedAt": "2026-12-23T15:06:59.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Dejan Soskic ist unter Studenten nicht unumstritten",
-            "Nominierung durch Studentenbewegung"
+            "Massive russische Angriffe kurz vor Weihnachtswaffenruhe",
+            "Mindestens neun Tote in Saporischschja",
+            "Fünf Tote in Kiew",
+            "Stromausfälle in Kiew und Saporischschja"
           ],
-          "omittedContext": "Die Verbindung zur Explosion in der Sprengstofffabrik wird hier nicht thematisiert.",
-          "framingNote": "Analytisch, beleuchtet interne Spannungen."
+          "omittedContext": "Keine Informationen über die genauen Hintergründe der geplanten Waffenruhe oder die militärische Reaktion der Ukraine.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf die zivilen Opfer und die Infrastrukturschäden."
         },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Explosion in Belgrad: Die Hinweise auf russische Sabotage in der Sprengstofffabrik mehren sich",
-          "url": "https://www.nzz.ch/international/nach-explosion-in-belgrad-hinweise-auf-russischen-geheimdienst-gru-ld.10099365",
-          "publishedAt": "2026-12-23T12:29:37.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hinweise auf russische Sabotage in Sprengstofffabrik in Baric",
-            "Studentenbewegung nominiert Kandidaten für Ministerpräsidentenamt"
-          ],
-          "omittedContext": "Die Beweislage für die russische Sabotage bleibt vage.",
-          "framingNote": "Verknüpft Sicherheitslage mit politischem Machtvakuum."
-        }
-      ]
-    },
-    {
-      "id": "story_983216a371f6",
-      "title": "Tod von Hollywood-Legende Clint Eastwood",
-      "summary": "Der US-amerikanische Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren auf seiner Ranch in Kalifornien verstorben. Der vierfache Oscar-Preisträger gilt als eine der prägendsten Figuren der Filmgeschichte. Weggefährten und Kollegen würdigen ihn als einzigartigen Künstler und Antihelden.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 67,
-      "centerPercent": 33,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
-      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
-          "url": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
+          "title": "Ukraine-Krieg - Russische Luftangriffe treffen Kiews Stromversorgung",
+          "url": "https://www.deutschlandfunk.de/russische-luftangriffe-treffen-kiews-stromversorgung-102.html",
+          "publishedAt": "2026-12-23T14:56:35.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Clint Eastwood im Alter von 96 Jahren gestorben",
-            "Vierfacher Oscar-Preisträger"
+            "Russische Luftangriffe auf Kiew",
+            "Über 330.000 Haushalte ohne Strom"
           ],
-          "omittedContext": "Keine Details zu seiner Filmografie.",
-          "framingNote": "Nachruf-Stil."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Clint Eastwood ist tot: Cowboy, Cop, Kinolegende - der Nachruf im Video",
-          "url": "https://www.spiegel.de/kultur/kino/clint-eastwood-ist-tot-cowboy-cop-kinolegende-der-nachruf-im-video-a-ae24ce06-c508-4670-9d51-3656a6e9dd3c",
-          "publishedAt": "2026-12-23T12:16:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood wurde durch Rolle als Revolverheld bekannt",
-            "Rückblick auf Karriere im Video"
-          ],
-          "omittedContext": "Keine Erwähnung der Todesursache.",
-          "framingNote": "Würdigend, fokussiert auf das filmische Erbe."
-        },
+          "omittedContext": "Keine Details zu Opfern oder anderen betroffenen Städten.",
+          "framingNote": "Kurz und faktenorientiert."
+        }
+      ]
+    },
+    {
+      "id": "story_2e122d028cc7",
+      "title": "Abfangung eines Flugobjekts an der finnisch-russischen Grenze",
+      "summary": "Die finnische Luftwaffe hat ein unbemanntes Flugobjekt abgefangen, das von Russland aus in den finnischen Luftraum eingedrungen war. Der Vorfall ereignete sich vor dem Hintergrund der angespannten Sicherheitslage an der Grenze. Die Identität und Herkunft des Flugobjekts sind Gegenstand laufender Untersuchungen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T15:35:44.000Z",
+      "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Clint Eastwood : Keiner hielt länger durch",
-          "url": "https://www.zeit.de/kultur/film/2023-09/clint-eastwood-schauspieler-regisseur-usa-fs",
-          "publishedAt": "2026-12-23T12:14:28.000Z",
+          "title": "Finnisch-russische Grenze: Finnische Luftwaffe schießt Flugobjekt aus Russland ab",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe",
+          "publishedAt": "2026-12-23T15:35:44.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Clint Eastwood als Hollywoods großer Antiheld bezeichnet",
-            "Verstorben auf Ranch in Kalifornien"
+            "Finnische Luftwaffe schoss Flugobjekt ab",
+            "Objekt drang von Russland in finnischen Luftraum ein",
+            "Objekt war sehr wahrscheinlich unbemannt"
           ],
-          "omittedContext": "Keine biografischen Details über sein Privatleben.",
-          "framingNote": "Respektvoll, bildorientiert."
-        }
-      ]
-    },
-    {
-      "id": "story_c48408a5ada2",
-      "title": "Anstieg von Infektionskrankheiten in Deutschland",
-      "summary": "In Deutschland ist ein deutlicher Anstieg von Corona-Fällen und Grippeinfektionen zu verzeichnen. Das Robert Koch-Institut stuft die aktuelle Infektionslage als jahreszeitlich üblich ein. Die Gesundheitsbehörden beobachten die Entwicklung vor dem Hintergrund der kalten Jahreszeit.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Gesundheit - Zahl der Corona-Fälle in Deutschland deutlich gestiegen",
-          "url": "https://www.deutschlandfunk.de/zahl-der-corona-faelle-in-deutschland-deutlich-gestiegen-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zahl der Corona-Fälle in Deutschland deutlich gestiegen"
-          ],
-          "omittedContext": "Keine Einordnung durch Experten oder RKI.",
-          "framingNote": "Kurzmeldung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
-          "publishedAt": "2026-12-23T12:31:54.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zahl an Grippe- und Corona-Fällen nimmt zu",
-            "RKI hält Ansteckungszahlen für jahreszeitlich üblich"
-          ],
-          "omittedContext": "Keine Angaben zu Hospitalisierungsraten.",
-          "framingNote": "Einordnend und beruhigend."
-        }
-      ]
-    },
-    {
-      "id": "story_55c0509999d4",
-      "title": "Trainerwechsel beim Karlsruher SC",
-      "summary": "Der Fußball-Zweitligist Karlsruher SC hat sich von seinem Trainerteam um Maximilian Senft getrennt. Als Nachfolger wurde Thorsten Fink präsentiert, der den Verein in einer sportlich schwierigen Phase stabilisieren soll. Der KSC begründet die Entscheidung mit der sportlichen Bilanz der laufenden Saison.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:35:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "2. Liga: KSC entlässt Trainer Senft, Fink übernimmt",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-ksc-trainer-senft-entlassung-100.html",
-          "publishedAt": "2026-12-23T12:35:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "KSC entlässt Trainer Senft",
-            "Thorsten Fink übernimmt als neuer Trainer"
-          ],
-          "omittedContext": "Keine Details zur Vertragslaufzeit von Fink.",
-          "framingNote": "Sportnachricht."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Fußball - Zweitligist Karlsruher SC trennt sich von Trainer Maximilian Senft - Thorsten Fink übernimmt",
-          "url": "https://www.deutschlandfunk.de/zweitligist-karlsruher-sc-trennt-sich-von-trainer-maximilian-senft-thorsten-fink-uebernimmt-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "KSC nach drei Siegen in 16 Ligaspielen in der Krise",
-            "Thorsten Fink ist ehemaliger KSC-Profi"
-          ],
-          "omittedContext": "Keine Stellungnahme des entlassenen Trainers.",
-          "framingNote": "Sportjournalistische Analyse."
-        }
-      ]
-    },
-    {
-      "id": "story_50a50dd0fb41",
-      "title": "Internationale Reaktionen auf den Iran-Konflikt",
-      "summary": "Nach einem Treffen zwischen US-Präsident Trump und dem israelischen Regierungschef Eisenkot gibt es Signale für eine vorerst deeskalierende Strategie. Dennoch bleibt die Sorge vor iranischen Drohnen bestehen, in denen moderne Nvidia-Chips entdeckt wurden. Die Bundesregierung hofft auf einen Strategiewechsel der USA zur Entspannung der Lage.",
-      "articleCount": 4,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran",
-          "url": "https://www.deutschlandfunk.de/usa-und-israel-planen-laut-trump-keine-neuen-angriffe-auf-den-iran-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und Israel planen keine unmittelbaren neuen Angriffe auf den Iran",
-            "Trump und Eisenkot betonen, Iran dürfe keine Atomwaffe besitzen"
-          ],
-          "omittedContext": "Keine Details zu den militärischen Kapazitäten der beteiligten Staaten.",
-          "framingNote": "Diplomatisch-neutral."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nahost - Transatlantik-Koordinator Hakverdi hofft auf Strategiewechsel der USA im Iran-Konflikt",
-          "url": "https://www.deutschlandfunk.de/transatlantik-koordinator-hakverdi-hofft-auf-strategiewechsel-der-usa-im-iran-konflikt-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Transatlantik-Koordinator Hakverdi hofft auf Strategiewechsel der USA",
-            "Erstes Treffen von Trump und Eisenkot"
-          ],
-          "omittedContext": "Keine Erläuterung, was genau ein 'Strategiewechsel' beinhalten würde.",
-          "framingNote": "Politisch-analytisch."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "New York Times - Nvidia-Chips in iranischen Drohnen gefunden",
-          "url": "https://www.deutschlandfunk.de/nvidia-chips-in-iranischen-drohnen-gefunden-102.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Nvidia-Chips in iranischen Drohnen gefunden"
-          ],
-          "omittedContext": "Keine Informationen darüber, wie die Chips in den Iran gelangten.",
-          "framingNote": "Technisch-investigativ."
+          "omittedContext": "Keine Angaben zum genauen Ort des Abschusses oder zu möglichen diplomatischen Reaktionen.",
+          "framingNote": "Neutral, sicherheitspolitisch orientiert."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "+++ Nahost-Konflikt +++: Iran verbaute offenbar Nvidia-Chips in Drohnen",
-          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
-          "publishedAt": "2026-12-23T12:28:00.000Z",
+          "title": "+++ Ukraine-Krieg +++: Finnlands Luftwaffe schießt mutmaßliche Drohne über Zentrum des Landes ab",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-finnlands-luftwaffe-schiesst-drohne-ueber-zentrum-des-landes-ab/27982126.html",
+          "publishedAt": "2026-12-23T15:13:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Iran verbaute Nvidia-Chips in Drohnen",
-            "Eisenkot sieht keine akute Chemiewaffengefahr durch den Iran"
+            "Finnische Luftwaffe fing Drohne ab",
+            "Drohne über Zentrum des Landes abgefangen"
           ],
-          "omittedContext": "Die Quelle der Informationen über die Chips bleibt unklar.",
-          "framingNote": "Ticker-Stil."
-        }
-      ]
-    },
-    {
-      "id": "story_ae472cf49296",
-      "title": "Cyberangriffe auf Unternehmen in Europa",
-      "summary": "Mehrere europäische Unternehmen, darunter der Netto-Mutterkonzern Salling Group, wurden Opfer von Hackerangriffen. Dabei wurden persönliche Daten von Mitarbeitern entwendet. Experten warnen vor einer zunehmenden Nutzung von Künstlicher Intelligenz durch Cyberkriminelle.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:20:42.000Z",
-      "articles": [
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "DIE NEUESTEN ENTWICKLUNGEN - Cyberattacken in Europa: Hackerangriff auf Netto-Mutterkonzern – auch Mitarbeiter in Deutschland betroffen",
-          "url": "https://www.nzz.ch/wissenschaft/cyberattacken-in-europa-outdoor-haendler-transa-meldet-ki-gestuetzten-angriff-ld.10096507",
-          "publishedAt": "2026-12-23T12:20:42.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hackerangriff auf Netto-Mutterkonzern",
-            "Cyberkriminelle setzen zunehmend auf KI"
-          ],
-          "omittedContext": "Keine Angaben zur Schadenshöhe.",
-          "framingNote": "Warnend, technologisch orientiert."
+          "omittedContext": "Keine Details zur Art der Drohne oder zum genauen Zeitpunkt.",
+          "framingNote": "Ticker-Stil, eingebettet in allgemeine Ukraine-Krieg-News."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Cyberkriminalität: Hackerangriff bei dänischem Mutterkonzern von Netto",
-          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279981.html",
-          "publishedAt": "2026-12-23T12:04:36.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Abgeschossene Drohne flog von Russland nach Finnland",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-abgeschossene-drohne-flog-von-russland-nach-finnland-faz-110683325.html",
+          "publishedAt": "2026-12-23T15:08:05.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Salling Group Opfer von Hackerangriff",
-            "Persönliche Daten von Mitarbeitern betroffen"
+            "Flugobjekt im Zentrum Finnlands abgefangen",
+            "Drohne flog von Russland nach Finnland"
           ],
-          "omittedContext": "Keine Informationen zu Sicherheitsmaßnahmen der Unternehmen.",
-          "framingNote": "Wirtschaftsjournalistisch."
+          "omittedContext": "Keine Informationen über den Verbleib oder die Analyse des Objekts.",
+          "framingNote": "Faktenorientiert im Rahmen eines Liveblogs."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Nach langer Verfolgung: Finnische Kampfjets fangen mutmaßliche Drohne ab",
+          "url": "https://www.n-tv.de/politik/Finnische-Kampfjets-fangen-mutmassliche-Drohne-ab-id31675949.html",
+          "publishedAt": "2026-12-23T15:05:26.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Finnische Kampfjets fingen Drohne ab",
+            "Herkunft der Drohne noch offen"
+          ],
+          "omittedContext": "Keine Details zu den beteiligten Flugzeugtypen.",
+          "framingNote": "Analytisch, betont die Unsicherheit über den Urheber."
         }
       ]
     },
     {
-      "id": "story_b6203ef25551",
-      "title": "Beteiligung von Stromerzeugern an Netzkosten",
-      "summary": "Die Bundesnetzagentur hat entschieden, dass sich Stromerzeuger und Betreiber großer Batteriespeicher ab 2029 an den Kosten der Stromnetze beteiligen müssen. Diese Maßnahme soll die Finanzierung der Netzinfrastruktur langfristig sichern. Für private Haushalte mit Solaranlagen könnte dies Auswirkungen auf die Grundpreise haben.",
+      "id": "story_3406ce518210",
+      "title": "Erfolgreicher Starship-Testflug von SpaceX",
+      "summary": "Das US-Raumfahrtunternehmen SpaceX hat bei einem Testflug erstmals beide Stufen seines Starship-Systems erfolgreich eingefangen. Dieser technologische Fortschritt ist ein wichtiger Schritt in Richtung vollständig wiederverwendbarer Raketensysteme. Die Mission unterstreicht die Ambitionen des Unternehmens in der orbitalen Raumfahrt.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
+      "latestPublishedAt": "2026-12-23T15:11:34.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Stromversorgung - Bundesnetzagentur beteiligt Stromerzeuger und Solaranlagen-Besitzer ab 2029 an Netzkosten",
-          "url": "https://www.deutschlandfunk.de/bundesnetzagentur-beteiligt-stromerzeuger-und-solaranlagen-besitzer-ab-2029-an-netzkosten-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
-            "Betreiber großer Batteriespeicher betroffen"
-          ],
-          "omittedContext": "Keine Angaben zur Höhe der Kostenbeteiligung.",
-          "framingNote": "Sachlich-informativ."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
-          "publishedAt": "2026-12-23T12:13:34.000Z",
+          "title": "Raumfahrt: SpaceX fängt erstmals beide Starship-Stufen ein",
+          "url": "https://www.zeit.de/video/2026-12/spacex-faengt-erstmals-beide-starship-stufen-ein",
+          "publishedAt": "2026-12-23T15:11:34.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Grundpreis für Haushalte mit Solaranlagen steigt",
-            "Beteiligung ab 2029"
+            "SpaceX fing erstmals beide Starship-Stufen ein",
+            "Oberstufe setzte 24 Starlink-Satelliten aus",
+            "Erste vollständig geborgene Orbitalrakete"
           ],
-          "omittedContext": "Keine Erläuterung der ökonomischen Logik hinter der Entscheidung.",
-          "framingNote": "Verbraucherorientiert."
+          "omittedContext": "Keine Details zu den technischen Herausforderungen des Einfangmanövers.",
+          "framingNote": "Technikbegeistert und informativ."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
+          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-108.html",
+          "publishedAt": "2026-12-23T14:56:35.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "SpaceX fing beide Raketenstufen erfolgreich auf",
+            "Entscheidender Schritt für mehrfach einsetzbare Raumschiffe"
+          ],
+          "omittedContext": "Keine Angaben zur Anzahl der Satelliten oder zur Dauer des Flugs.",
+          "framingNote": "Kurz und prägnant."
         }
       ]
     },
     {
-      "id": "story_638ca5dcda13",
-      "title": "Anhaltende Spendenbereitschaft in Deutschland",
-      "summary": "Trotz wirtschaftlicher Herausforderungen wie Inflation und Energiekrise verzeichnen deutsche Hilfsorganisationen eine anhaltend hohe Spendenbereitschaft. Die Organisationen konnten im Jahr 2026 ein höheres Spendenaufkommen als im Vorjahr erzielen. Dennoch wird Kritik an staatlichen Kürzungen im sozialen Bereich geäußert.",
-      "articleCount": 3,
+      "id": "story_554a0e981d5b",
+      "title": "Konstituierung des spanischen Parlaments",
+      "summary": "Nach den Parlamentswahlen in Spanien ist das neue Abgeordnetenhaus zu seiner ersten Sitzung zusammengekommen. Die konservative PP und die rechtspopulistische Vox stimmten bei der Wahl der Parlamentspräsidentin gemeinsam ab. Über die Bildung einer Regierung wird weiterhin verhandelt.",
+      "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 33,
-      "centerPercent": 67,
+      "leftPercent": 50,
+      "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T12:32:11.000Z",
+      "latestPublishedAt": "2026-12-23T15:19:00.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Deutschland - Viele Weihnachtsmärkte schließen - manche bleiben bis nach Neujahr offen - Schausteller mit durchwachsener Bilanz",
-          "url": "https://www.deutschlandfunk.de/viele-weihnachtsmaerkte-schliessen-manche-bleiben-bis-nach-neujahr-offen-schausteller-mit-durchwachs-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Nach der Wahl in Spanien: Konservative und Rechtsradikale stimmen zusammen ab",
+          "url": "https://taz.de/Regierungsbildung-in-Spanien/!6240890/",
+          "publishedAt": "2026-12-23T15:19:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Interesse an Weihnachtsmärkten auf hohem Niveau",
-            "Schausteller mit durchwachsener Bilanz"
+            "PP und Vox wählen gemeinsam konservative Parlamentspräsidentin",
+            "Koalitionsverhandlungen dauern an"
           ],
-          "omittedContext": "Keine Details zu den wirtschaftlichen Faktoren der Schausteller.",
-          "framingNote": "Wirtschaftlich-sozial."
+          "omittedContext": "Keine Angaben zur Sitzverteilung im Parlament.",
+          "framingNote": "Fokussiert auf die Zusammenarbeit der rechten Parteien."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Deutschland - Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
-          "url": "https://www.deutschlandfunk.de/hilfsorganisationen-sehen-anhaltend-hohe-spendenbereitschaft-100.html",
-          "publishedAt": "2026-12-23T12:32:11.000Z",
+          "title": "Madrid - Nach Wahlsieg von rechtem Lager: Spanisches Parlament zu erster Sitzung zusammengekommen",
+          "url": "https://www.deutschlandfunk.de/nach-wahlsieg-von-rechtem-lager-spanisches-parlament-zu-erster-sitzung-zusammengekommen-100.html",
+          "publishedAt": "2026-12-23T14:56:35.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Hilfsorganisationen verzeichnen hohe Spendenbereitschaft",
-            "Fast 30 Millionen Euro mehr Spenden als 2025"
+            "Spanisches Parlament zu erster Sitzung zusammengekommen",
+            "Dreieinhalb Wochen nach Wahlsieg des rechten Lagers"
           ],
-          "omittedContext": "Keine Aufschlüsselung, welche Organisationen besonders profitierten.",
-          "framingNote": "Positiv-berichtend."
+          "omittedContext": "Keine Details zur Wahl der Parlamentspräsidentin.",
+          "framingNote": "Neutral und kurz."
+        }
+      ]
+    },
+    {
+      "id": "story_6be830256af6",
+      "title": "Finanzielle Unterstützung für Frankfurter Betriebe nach Ausschreitungen",
+      "summary": "Nach den Ausschreitungen am Rande von Protesten in Frankfurt am Main erhalten betroffene Geschäfte finanzielle Unterstützung. Insgesamt werden bis zu 600.000 Euro bereitgestellt, um die Schäden zu kompensieren. Die Maßnahme soll den betroffenen Unternehmen in der schwierigen Zeit helfen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T15:06:30.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Rhein-Main-Liveblog: Finanzielle Hilfe für Geschäfte nach Krawallen auf der Zeil",
+          "url": "https://www.faz.net/aktuell/rhein-main/finanzielle-hilfe-fuer-geschaefte-nach-krawallen-auf-der-zeil-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+          "publishedAt": "2026-12-23T15:06:30.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Finanzielle Hilfe für Geschäfte nach Krawallen auf der Zeil"
+          ],
+          "omittedContext": "Keine Angaben zur Höhe der Summe oder den Kriterien der Vergabe.",
+          "framingNote": "Ticker-Stil, lokalpolitisch."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Wohltätigkeit: Hilfsorganisationen melden anhaltende Spendenbereitschaft",
-          "url": "https://www.zeit.de/gesellschaft/2026-12/spenden-hilfsorganisationen-humanitaere-hilfe-entwicklungshilfe-kuerzungen-gxe",
-          "publishedAt": "2026-12-23T12:13:28.000Z",
+          "title": "Ausschreitungen nach Gen-Z-Protest: Geschädigte Betriebe in Frankfurt am Main erhalten finanzielle Hilfe",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/ausschreitungen-frankfurt-gen-z-proteste-hilfefonds-hessen-gxe",
+          "publishedAt": "2026-12-23T15:00:30.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Kritik an Kürzungen durch Regierungen",
-            "Spendenbereitschaft trotz Inflation hoch"
+            "Unterstützung für geschädigte Geschäfte nach Protesten vom 31. Oktober",
+            "Insgesamt 600.000 Euro bereitgestellt"
           ],
-          "omittedContext": "Keine Details zu den kritisierten Kürzungen.",
-          "framingNote": "Kritisch-sozial."
+          "omittedContext": "Keine Details zum Verlauf der Proteste selbst.",
+          "framingNote": "Sachlich-berichtend."
         }
       ]
     }
