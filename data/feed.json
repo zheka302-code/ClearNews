@@ -1,282 +1,332 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T15:38:58.015Z",
+  "generatedAt": "2026-12-23T18:37:35.738Z",
   "storyCount": 5,
   "stories": [
     {
-      "id": "story_7a8f07aed38a",
-      "title": "Russische Luftangriffe auf die Ukraine",
-      "summary": "Russland hat kurz vor einer geplanten Weihnachtswaffenruhe massive Raketenangriffe auf ukrainische Städte durchgeführt. In Kiew und Saporischschja wurden mehrere Tote gemeldet und die Stromversorgung in der Hauptstadt schwer beschädigt. Die Angriffe führen zu einer weiteren Verschärfung der humanitären Lage in der Ukraine.",
-      "articleCount": 2,
-      "sourceCount": 2,
+      "id": "story_3a5cb390d6e3",
+      "title": "Tod des Hollywood-Stars Clint Eastwood",
+      "summary": "Der renommierte Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren auf seiner Ranch in Kalifornien verstorben. Weggefährten und Filmkollegen würdigen sein Lebenswerk und seinen Einfluss auf das amerikanische Kino. Der vierfache Oscar-Preisträger hinterlässt ein bedeutendes filmisches Erbe.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T15:06:59.000Z",
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-23T18:32:11.000Z",
       "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-          "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-          "publishedAt": "2026-12-23T15:06:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Massive russische Angriffe kurz vor Weihnachtswaffenruhe",
-            "Mindestens neun Tote in Saporischschja",
-            "Fünf Tote in Kiew",
-            "Stromausfälle in Kiew und Saporischschja"
-          ],
-          "omittedContext": "Keine Informationen über die genauen Hintergründe der geplanten Waffenruhe oder die militärische Reaktion der Ukraine.",
-          "framingNote": "Sachlich-berichtend, fokussiert auf die zivilen Opfer und die Infrastrukturschäden."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Russische Luftangriffe treffen Kiews Stromversorgung",
-          "url": "https://www.deutschlandfunk.de/russische-luftangriffe-treffen-kiews-stromversorgung-102.html",
-          "publishedAt": "2026-12-23T14:56:35.000Z",
+          "title": "Schauspieler und Regisseur - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
+          "url": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html",
+          "publishedAt": "2026-12-23T18:32:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Russische Luftangriffe auf Kiew",
-            "Über 330.000 Haushalte ohne Strom"
+            "Clint Eastwood ist im Alter von 96 Jahren gestorben.",
+            "Er verstarb auf seiner Ranch in Kalifornien.",
+            "Er war ein vierfacher Oscar-Preisträger."
           ],
-          "omittedContext": "Keine Details zu Opfern oder anderen betroffenen Städten.",
-          "framingNote": "Kurz und faktenorientiert."
-        }
-      ]
-    },
-    {
-      "id": "story_2e122d028cc7",
-      "title": "Abfangung eines Flugobjekts an der finnisch-russischen Grenze",
-      "summary": "Die finnische Luftwaffe hat ein unbemanntes Flugobjekt abgefangen, das von Russland aus in den finnischen Luftraum eingedrungen war. Der Vorfall ereignete sich vor dem Hintergrund der angespannten Sicherheitslage an der Grenze. Die Identität und Herkunft des Flugobjekts sind Gegenstand laufender Untersuchungen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T15:35:44.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Finnisch-russische Grenze: Finnische Luftwaffe schießt Flugobjekt aus Russland ab",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe",
-          "publishedAt": "2026-12-23T15:35:44.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Finnische Luftwaffe schoss Flugobjekt ab",
-            "Objekt drang von Russland in finnischen Luftraum ein",
-            "Objekt war sehr wahrscheinlich unbemannt"
-          ],
-          "omittedContext": "Keine Angaben zum genauen Ort des Abschusses oder zu möglichen diplomatischen Reaktionen.",
-          "framingNote": "Neutral, sicherheitspolitisch orientiert."
+          "omittedContext": "Es fehlen Details zu den genauen Umständen oder der Todesursache.",
+          "framingNote": "Sachlich-informativer Nachruf."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Ukraine-Krieg +++: Finnlands Luftwaffe schießt mutmaßliche Drohne über Zentrum des Landes ab",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-finnlands-luftwaffe-schiesst-drohne-ueber-zentrum-des-landes-ab/27982126.html",
-          "publishedAt": "2026-12-23T15:13:00.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Arnold Schwarzenegger trauert um sein „Kumpel“ Clint Eastwood",
+          "url": "https://www.focus.de/kultur/stars/arnold-schwarzenegger-trauert-um-sein-kumpel-clint-eastwood_b01bff3b-1da7-45d5-9d4a-65830674c5c1.html",
+          "publishedAt": "2026-12-23T17:45:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Finnische Luftwaffe fing Drohne ab",
-            "Drohne über Zentrum des Landes abgefangen"
+            "Arnold Schwarzenegger war ein enger Freund von Clint Eastwood.",
+            "Schwarzenegger bezeichnet Eastwood als sein Idol."
           ],
-          "omittedContext": "Keine Details zur Art der Drohne oder zum genauen Zeitpunkt.",
-          "framingNote": "Ticker-Stil, eingebettet in allgemeine Ukraine-Krieg-News."
+          "omittedContext": "Der Artikel konzentriert sich rein auf die persönliche Beziehung zu Schwarzenegger, nicht auf Eastwoods Gesamtkarriere.",
+          "framingNote": "Emotional geprägte Würdigung durch einen Kollegen."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Abgeschossene Drohne flog von Russland nach Finnland",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-abgeschossene-drohne-flog-von-russland-nach-finnland-faz-110683325.html",
-          "publishedAt": "2026-12-23T15:08:05.000Z",
+          "title": "Tod einer Legende: Clint Eastwood wäre ein besserer Präsident gewesen",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/clint-eastwood-schauspieler-regisseur-und-fast-praesident-201802707.html",
+          "publishedAt": "2026-12-23T17:41:33.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Flugobjekt im Zentrum Finnlands abgefangen",
-            "Drohne flog von Russland nach Finnland"
+            "Clint Eastwood war Schauspieler und Regisseur.",
+            "Er prägte das Bild des amerikanischen Kinos."
           ],
-          "omittedContext": "Keine Informationen über den Verbleib oder die Analyse des Objekts.",
-          "framingNote": "Faktenorientiert im Rahmen eines Liveblogs."
+          "omittedContext": "Der Artikel enthält keine biografischen Details zum Tod, sondern eine filmkritische Einordnung.",
+          "framingNote": "Analytisch-würdigender Kommentar."
+        }
+      ]
+    },
+    {
+      "id": "story_4984a282a601",
+      "title": "Ermittlungen nach Amoktat an Thüringer Schule",
+      "summary": "Nach einer Amoktat an einer Grundschule in Mühlhausen prüfen die Behörden einen rechtsextremen Hintergrund des 17-jährigen Tatverdächtigen. Der Jugendliche befindet sich in Untersuchungshaft und soll die Tat gestreamt haben. Es wurden Symbole wie ein Hakenkreuz im Zusammenhang mit dem Verdächtigen sichergestellt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-23T18:07:00.000Z",
+      "articles": [
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Amoktat an Schule: Hinweise auf rechtsextreme Gesinnung",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/amoktat-muelhausen-rechtsextreme-gesinnung-100.html",
+          "publishedAt": "2026-12-23T18:07:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Amoktat in Mühlhausen.",
+            "17-jähriger Verdächtiger.",
+            "Ermittler prüfen rechtsextreme Hintergründe."
+          ],
+          "omittedContext": "Keine Details zur Anzahl der Opfer oder zum genauen Tathergang.",
+          "framingNote": "Neutraler Nachrichtenbericht."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Nach langer Verfolgung: Finnische Kampfjets fangen mutmaßliche Drohne ab",
-          "url": "https://www.n-tv.de/politik/Finnische-Kampfjets-fangen-mutmassliche-Drohne-ab-id31675949.html",
-          "publishedAt": "2026-12-23T15:05:26.000Z",
+          "title": "17-Jähriger in U-Haft: Messerangriff an Schule - Zusammenhang mit \"rechtsextremer Ideologie\"?",
+          "url": "https://www.n-tv.de/panorama/Messerangriff-an-Schule-in-Muehlhausen-Zusammenhang-mit-rechtsextremer-Ideologie-id31676399.html",
+          "publishedAt": "2026-12-23T18:06:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Finnische Kampfjets fingen Drohne ab",
-            "Herkunft der Drohne noch offen"
+            "Dem 17-Jährigen wird dreifacher versuchter Mord vorgeworfen.",
+            "Der Jugendliche soll die Tat gestreamt haben."
           ],
-          "omittedContext": "Keine Details zu den beteiligten Flugzeugtypen.",
-          "framingNote": "Analytisch, betont die Unsicherheit über den Urheber."
+          "omittedContext": "Die genaue Beweislage für die rechtsextreme Gesinnung wird nur angedeutet.",
+          "framingNote": "Fokus auf die strafrechtliche Einordnung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Erkennbar ist mindestens ein Hakenkreuz“ – neue Details zu Amoktat an Thüringer Schule",
+          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2c019e2e12c8bd39aac0f5/amok-in-muehlhausen-erkennbar-ist-mindestens-ein-hakenkreuz-neue-details-zu-gewalttat-an-thueringer-schule.html",
+          "publishedAt": "2026-12-23T17:45:11.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Bei dem Verdächtigen wurde ein Hakenkreuz festgestellt.",
+            "Die Tat ereignete sich an einer Thüringer Grundschule."
+          ],
+          "omittedContext": "Keine Informationen zum Zustand der Opfer.",
+          "framingNote": "Fokus auf die ideologischen Beweismittel."
         }
       ]
     },
     {
-      "id": "story_3406ce518210",
-      "title": "Erfolgreicher Starship-Testflug von SpaceX",
-      "summary": "Das US-Raumfahrtunternehmen SpaceX hat bei einem Testflug erstmals beide Stufen seines Starship-Systems erfolgreich eingefangen. Dieser technologische Fortschritt ist ein wichtiger Schritt in Richtung vollständig wiederverwendbarer Raketensysteme. Die Mission unterstreicht die Ambitionen des Unternehmens in der orbitalen Raumfahrt.",
-      "articleCount": 2,
+      "id": "story_a50a108c3b4f",
+      "title": "Debatte über Umgang mit der AfD",
+      "summary": "Innerhalb der FDP und der CDU gibt es kontroverse Diskussionen über eine mögliche Zusammenarbeit oder Abstimmung mit der AfD. Während Teile der FDP und CDU-Politiker wie Stahlknecht eine inhaltliche Zusammenarbeit befürworten, stoßen diese Ansätze auf scharfe Kritik von anderen Parteien und innerhalb der eigenen Reihen. Bundeskanzler Merz lehnt eine formelle Verbotsprüfung der AfD weiterhin kategorisch ab.",
+      "articleCount": 3,
       "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T15:11:34.000Z",
+      "latestPublishedAt": "2026-12-23T18:32:11.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "AfD-Verbotsprüfung - Merz steht nach kategorischem Nein zur Arbeitsgruppe weiter massiv in der Kritik",
+          "url": "https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html",
+          "publishedAt": "2026-12-23T18:32:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundeskanzler Merz lehnt eine Arbeitsgruppe zur AfD-Verbotsprüfung ab.",
+            "Thüringens Innenminister Maier kritisiert Merz."
+          ],
+          "omittedContext": "Die Argumente von Merz für seine Ablehnung werden nicht detailliert ausgeführt.",
+          "framingNote": "Kritisch gegenüber der Haltung des Kanzlers."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Sachsen-Anhalt - CDU-Politiker Stahlknecht bekräftigt: offen für gemeinsame Anträge mit AfD - auch FDP-Mitglieder wollen Abstimmungen mit AfD ermöglichen",
+          "url": "https://www.deutschlandfunk.de/cdu-politiker-stahlknecht-bekraeftigt-offen-fuer-gemeinsame-antraege-mit-afd-auch-fdp-mitglieder-wol-100.html",
+          "publishedAt": "2026-12-23T18:32:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "CDU-Politiker Stahlknecht ist offen für gemeinsame Anträge mit der AfD.",
+            "Auch FDP-Mitglieder zeigen sich offen für Abstimmungen."
+          ],
+          "omittedContext": "Die Reaktion der Parteispitzen auf diese Äußerungen fehlt.",
+          "framingNote": "Berichtend über parteiinterne Strömungen."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Keine Brandmauer mehr: Deutsche Liberale stimmen für neuen Umgang mit der AfD",
+          "url": "https://www.nzz.ch/international/deutsche-liberale-stimmen-gegen-brandmauer-kurs-ld.10100660",
+          "publishedAt": "2026-12-23T17:48:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die FDP hat sich für einen neuen Umgang mit der AfD entschieden.",
+            "Künftig soll nur noch inhaltlich abgestimmt werden."
+          ],
+          "omittedContext": "Die Auswirkungen auf die Koalitionspartner werden nicht beleuchtet.",
+          "framingNote": "Analytisch, fokussiert auf den Kurswechsel der FDP."
+        }
+      ]
+    },
+    {
+      "id": "story_f3f5899a0c6d",
+      "title": "Brand von Fahrzeugen in Berlin nahe KaDeWe",
+      "summary": "Am späten Nachmittag kam es in der Nähe des Berliner Luxuskaufhauses KaDeWe zu einem Brand, bei dem mehrere Autos beschädigt oder zerstört wurden. Die Feuerwehr war mit einem Großeinsatz vor Ort und konnte das Feuer unter Kontrolle bringen. Über die Ursache des Brandes liegen noch keine gesicherten Informationen vor.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T18:32:37.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Autos brennen nahe Berliner Luxuskaufhaus KaDeWe – Großeinsatz der Feuerwehr",
+          "url": "https://www.welt.de/vermischtes/article6b2c055cd0f788edb2deea7a/berlin-autos-brennen-vor-luxuskaufhaus-kadewe-grosseinsatz-der-polizei.html",
+          "publishedAt": "2026-12-23T18:32:37.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Drei Autos brannten, zwei weitere wurden beschädigt.",
+            "Einsatzort nahe dem KaDeWe in Berlin."
+          ],
+          "omittedContext": "Keine Angaben zur Brandursache.",
+          "framingNote": "Sachlicher Polizeibericht-Stil."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Nahe Berliner KaDeWe brennen mehrere Autos komplett aus",
+          "url": "https://www.focus.de/panorama/welt/nahe-berliner-kadewe-brennen-mehrere-autos-komplett-aus_eda126a6-cc8f-424f-b193-6866212ac25e.html",
+          "publishedAt": "2026-12-23T18:11:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Brand ereignete sich im Bereich des Wittenbergplatzes.",
+            "Mehrere Autos brannten komplett aus."
+          ],
+          "omittedContext": "Keine Informationen über Verletzte.",
+          "framingNote": "Kurzmeldung."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Raumfahrt: SpaceX fängt erstmals beide Starship-Stufen ein",
-          "url": "https://www.zeit.de/video/2026-12/spacex-faengt-erstmals-beide-starship-stufen-ein",
-          "publishedAt": "2026-12-23T15:11:34.000Z",
+          "title": "Feuerwehreinsatz: Nahe KaDeWe: Mehrere Autos brennen komplett aus",
+          "url": "https://www.zeit.de/news/2026-12/23/nahe-kadewe-mehrere-autos-brennen-komplett-aus",
+          "publishedAt": "2026-12-23T18:06:32.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "SpaceX fing erstmals beide Starship-Stufen ein",
-            "Oberstufe setzte 24 Starlink-Satelliten aus",
-            "Erste vollständig geborgene Orbitalrakete"
+            "Feuerwehreinsatz nahe KaDeWe.",
+            "Mehrere Autos ausgebrannt."
           ],
-          "omittedContext": "Keine Details zu den technischen Herausforderungen des Einfangmanövers.",
-          "framingNote": "Technikbegeistert und informativ."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
-          "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-108.html",
-          "publishedAt": "2026-12-23T14:56:35.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "SpaceX fing beide Raketenstufen erfolgreich auf",
-            "Entscheidender Schritt für mehrfach einsetzbare Raumschiffe"
-          ],
-          "omittedContext": "Keine Angaben zur Anzahl der Satelliten oder zur Dauer des Flugs.",
-          "framingNote": "Kurz und prägnant."
+          "omittedContext": "Keine Details zum Ablauf des Einsatzes.",
+          "framingNote": "Sehr knappe Schlagzeile."
         }
       ]
     },
     {
-      "id": "story_554a0e981d5b",
-      "title": "Konstituierung des spanischen Parlaments",
-      "summary": "Nach den Parlamentswahlen in Spanien ist das neue Abgeordnetenhaus zu seiner ersten Sitzung zusammengekommen. Die konservative PP und die rechtspopulistische Vox stimmten bei der Wahl der Parlamentspräsidentin gemeinsam ab. Über die Bildung einer Regierung wird weiterhin verhandelt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T15:19:00.000Z",
+      "id": "story_fe1cf50395ad",
+      "title": "Ausschluss russischer Biathleten vom Weltcup",
+      "summary": "Der Internationale Sportgerichtshof (CAS) hat den Antrag russischer Biathleten auf eine Starterlaubnis im Weltcup abgewiesen. Das Gericht verwies auf seine fehlende Zuständigkeit in dieser Angelegenheit. Damit bleibt der Ausschluss russischer Athleten vom internationalen Biathlon-Wettbewerb vorerst bestehen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-23T18:08:41.000Z",
       "articles": [
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Nach der Wahl in Spanien: Konservative und Rechtsradikale stimmen zusammen ab",
-          "url": "https://taz.de/Regierungsbildung-in-Spanien/!6240890/",
-          "publishedAt": "2026-12-23T15:19:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Rückkehr russischer Biathleten abgewiesen",
+          "url": "https://www.welt.de/sport/wintersport/article6b2c05b2d0f788edb2deea81/biathlon-cas-entscheid-rueckkehr-russischer-athleten-abgeschmettert.html",
+          "publishedAt": "2026-12-23T18:08:41.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "PP und Vox wählen gemeinsam konservative Parlamentspräsidentin",
-            "Koalitionsverhandlungen dauern an"
+            "Russlands Antrag auf Starterlaubnis im Biathlon-Weltcup erfolglos.",
+            "CAS verwies auf fehlende Zuständigkeit."
           ],
-          "omittedContext": "Keine Angaben zur Sitzverteilung im Parlament.",
-          "framingNote": "Fokussiert auf die Zusammenarbeit der rechten Parteien."
+          "omittedContext": "Die Hintergründe des ursprünglichen Ausschlusses werden nicht explizit genannt.",
+          "framingNote": "Sportnachricht."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Madrid - Nach Wahlsieg von rechtem Lager: Spanisches Parlament zu erster Sitzung zusammengekommen",
-          "url": "https://www.deutschlandfunk.de/nach-wahlsieg-von-rechtem-lager-spanisches-parlament-zu-erster-sitzung-zusammengekommen-100.html",
-          "publishedAt": "2026-12-23T14:56:35.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Klage abgewiesen: Russen bleiben vom Biathlon-Weltcup ausgeschlossen",
+          "url": "https://www.n-tv.de/sport/Wintersport/Russen-bleiben-vom-Biathlon-Weltcup-ausgeschlossen-id31676334.html",
+          "publishedAt": "2026-12-23T17:42:21.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Spanisches Parlament zu erster Sitzung zusammengekommen",
-            "Dreieinhalb Wochen nach Wahlsieg des rechten Lagers"
+            "CAS wies Klage der russischen Biathleten ab.",
+            "Ausschluss bleibt vorerst bestehen."
           ],
-          "omittedContext": "Keine Details zur Wahl der Parlamentspräsidentin.",
-          "framingNote": "Neutral und kurz."
-        }
-      ]
-    },
-    {
-      "id": "story_6be830256af6",
-      "title": "Finanzielle Unterstützung für Frankfurter Betriebe nach Ausschreitungen",
-      "summary": "Nach den Ausschreitungen am Rande von Protesten in Frankfurt am Main erhalten betroffene Geschäfte finanzielle Unterstützung. Insgesamt werden bis zu 600.000 Euro bereitgestellt, um die Schäden zu kompensieren. Die Maßnahme soll den betroffenen Unternehmen in der schwierigen Zeit helfen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T15:06:30.000Z",
-      "articles": [
+          "omittedContext": "Keine Details zur Argumentation der russischen Seite.",
+          "framingNote": "Kurzmeldung."
+        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Rhein-Main-Liveblog: Finanzielle Hilfe für Geschäfte nach Krawallen auf der Zeil",
-          "url": "https://www.faz.net/aktuell/rhein-main/finanzielle-hilfe-fuer-geschaefte-nach-krawallen-auf-der-zeil-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-          "publishedAt": "2026-12-23T15:06:30.000Z",
+          "title": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+          "url": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html",
+          "publishedAt": "2026-12-23T17:47:03.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Finanzielle Hilfe für Geschäfte nach Krawallen auf der Zeil"
+            "CAS weist Antrag ab.",
+            "Russische Biathleten bleiben ausgeschlossen."
           ],
-          "omittedContext": "Keine Angaben zur Höhe der Summe oder den Kriterien der Vergabe.",
-          "framingNote": "Ticker-Stil, lokalpolitisch."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Ausschreitungen nach Gen-Z-Protest: Geschädigte Betriebe in Frankfurt am Main erhalten finanzielle Hilfe",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/ausschreitungen-frankfurt-gen-z-proteste-hilfefonds-hessen-gxe",
-          "publishedAt": "2026-12-23T15:00:30.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Unterstützung für geschädigte Geschäfte nach Protesten vom 31. Oktober",
-            "Insgesamt 600.000 Euro bereitgestellt"
-          ],
-          "omittedContext": "Keine Details zum Verlauf der Proteste selbst.",
-          "framingNote": "Sachlich-berichtend."
+          "omittedContext": "Keine Informationen über mögliche weitere Rechtsmittel.",
+          "framingNote": "Sportnachricht."
         }
       ]
     }
