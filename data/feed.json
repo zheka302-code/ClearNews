@@ -1,332 +1,439 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T18:37:35.738Z",
+  "generatedAt": "2026-12-23T21:29:38.503Z",
   "storyCount": 5,
   "stories": [
     {
-      "id": "story_3a5cb390d6e3",
-      "title": "Tod des Hollywood-Stars Clint Eastwood",
-      "summary": "Der renommierte Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren auf seiner Ranch in Kalifornien verstorben. Weggefährten und Filmkollegen würdigen sein Lebenswerk und seinen Einfluss auf das amerikanische Kino. Der vierfache Oscar-Preisträger hinterlässt ein bedeutendes filmisches Erbe.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-23T18:32:11.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Schauspieler und Regisseur - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
-          "url": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html",
-          "publishedAt": "2026-12-23T18:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood ist im Alter von 96 Jahren gestorben.",
-            "Er verstarb auf seiner Ranch in Kalifornien.",
-            "Er war ein vierfacher Oscar-Preisträger."
-          ],
-          "omittedContext": "Es fehlen Details zu den genauen Umständen oder der Todesursache.",
-          "framingNote": "Sachlich-informativer Nachruf."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Arnold Schwarzenegger trauert um sein „Kumpel“ Clint Eastwood",
-          "url": "https://www.focus.de/kultur/stars/arnold-schwarzenegger-trauert-um-sein-kumpel-clint-eastwood_b01bff3b-1da7-45d5-9d4a-65830674c5c1.html",
-          "publishedAt": "2026-12-23T17:45:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Arnold Schwarzenegger war ein enger Freund von Clint Eastwood.",
-            "Schwarzenegger bezeichnet Eastwood als sein Idol."
-          ],
-          "omittedContext": "Der Artikel konzentriert sich rein auf die persönliche Beziehung zu Schwarzenegger, nicht auf Eastwoods Gesamtkarriere.",
-          "framingNote": "Emotional geprägte Würdigung durch einen Kollegen."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Tod einer Legende: Clint Eastwood wäre ein besserer Präsident gewesen",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/clint-eastwood-schauspieler-regisseur-und-fast-praesident-201802707.html",
-          "publishedAt": "2026-12-23T17:41:33.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Clint Eastwood war Schauspieler und Regisseur.",
-            "Er prägte das Bild des amerikanischen Kinos."
-          ],
-          "omittedContext": "Der Artikel enthält keine biografischen Details zum Tod, sondern eine filmkritische Einordnung.",
-          "framingNote": "Analytisch-würdigender Kommentar."
-        }
-      ]
-    },
-    {
-      "id": "story_4984a282a601",
-      "title": "Ermittlungen nach Amoktat an Thüringer Schule",
-      "summary": "Nach einer Amoktat an einer Grundschule in Mühlhausen prüfen die Behörden einen rechtsextremen Hintergrund des 17-jährigen Tatverdächtigen. Der Jugendliche befindet sich in Untersuchungshaft und soll die Tat gestreamt haben. Es wurden Symbole wie ein Hakenkreuz im Zusammenhang mit dem Verdächtigen sichergestellt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-23T18:07:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Amoktat an Schule: Hinweise auf rechtsextreme Gesinnung",
-          "url": "https://www.zdfheute.de/panorama/kriminalitaet/amoktat-muelhausen-rechtsextreme-gesinnung-100.html",
-          "publishedAt": "2026-12-23T18:07:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Amoktat in Mühlhausen.",
-            "17-jähriger Verdächtiger.",
-            "Ermittler prüfen rechtsextreme Hintergründe."
-          ],
-          "omittedContext": "Keine Details zur Anzahl der Opfer oder zum genauen Tathergang.",
-          "framingNote": "Neutraler Nachrichtenbericht."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "17-Jähriger in U-Haft: Messerangriff an Schule - Zusammenhang mit \"rechtsextremer Ideologie\"?",
-          "url": "https://www.n-tv.de/panorama/Messerangriff-an-Schule-in-Muehlhausen-Zusammenhang-mit-rechtsextremer-Ideologie-id31676399.html",
-          "publishedAt": "2026-12-23T18:06:08.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Dem 17-Jährigen wird dreifacher versuchter Mord vorgeworfen.",
-            "Der Jugendliche soll die Tat gestreamt haben."
-          ],
-          "omittedContext": "Die genaue Beweislage für die rechtsextreme Gesinnung wird nur angedeutet.",
-          "framingNote": "Fokus auf die strafrechtliche Einordnung."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Erkennbar ist mindestens ein Hakenkreuz“ – neue Details zu Amoktat an Thüringer Schule",
-          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2c019e2e12c8bd39aac0f5/amok-in-muehlhausen-erkennbar-ist-mindestens-ein-hakenkreuz-neue-details-zu-gewalttat-an-thueringer-schule.html",
-          "publishedAt": "2026-12-23T17:45:11.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Bei dem Verdächtigen wurde ein Hakenkreuz festgestellt.",
-            "Die Tat ereignete sich an einer Thüringer Grundschule."
-          ],
-          "omittedContext": "Keine Informationen zum Zustand der Opfer.",
-          "framingNote": "Fokus auf die ideologischen Beweismittel."
-        }
-      ]
-    },
-    {
-      "id": "story_a50a108c3b4f",
-      "title": "Debatte über Umgang mit der AfD",
-      "summary": "Innerhalb der FDP und der CDU gibt es kontroverse Diskussionen über eine mögliche Zusammenarbeit oder Abstimmung mit der AfD. Während Teile der FDP und CDU-Politiker wie Stahlknecht eine inhaltliche Zusammenarbeit befürworten, stoßen diese Ansätze auf scharfe Kritik von anderen Parteien und innerhalb der eigenen Reihen. Bundeskanzler Merz lehnt eine formelle Verbotsprüfung der AfD weiterhin kategorisch ab.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 67,
+      "id": "story_e989ace93444",
+      "title": "Waffenruhe im Ukraine-Krieg und Angriffe auf Kiew",
+      "summary": "Unmittelbar vor dem Inkrafttreten einer vereinbarten zweitägigen Waffenruhe über Weihnachten hat Russland die ukrainische Hauptstadt Kiew mit schweren Luftangriffen überzogen. Dabei wurden unter anderem Büros des Internationalen Komitees vom Roten Kreuz getroffen, wodurch das Gebäude in Brand geriet. Die Konfliktparteien warnen einander vor Verstößen gegen die nun beginnende Feuerpause.",
+      "articleCount": 9,
+      "sourceCount": 6,
+      "leftPercent": 45,
+      "centerPercent": 22,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T18:32:11.000Z",
+      "latestPublishedAt": "2026-12-23T21:29:25.572Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "AfD-Verbotsprüfung - Merz steht nach kategorischem Nein zur Arbeitsgruppe weiter massiv in der Kritik",
-          "url": "https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html",
-          "publishedAt": "2026-12-23T18:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundeskanzler Merz lehnt eine Arbeitsgruppe zur AfD-Verbotsprüfung ab.",
-            "Thüringens Innenminister Maier kritisiert Merz."
-          ],
-          "omittedContext": "Die Argumente von Merz für seine Ablehnung werden nicht detailliert ausgeführt.",
-          "framingNote": "Kritisch gegenüber der Haltung des Kanzlers."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - CDU-Politiker Stahlknecht bekräftigt: offen für gemeinsame Anträge mit AfD - auch FDP-Mitglieder wollen Abstimmungen mit AfD ermöglichen",
-          "url": "https://www.deutschlandfunk.de/cdu-politiker-stahlknecht-bekraeftigt-offen-fuer-gemeinsame-antraege-mit-afd-auch-fdp-mitglieder-wol-100.html",
-          "publishedAt": "2026-12-23T18:32:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "CDU-Politiker Stahlknecht ist offen für gemeinsame Anträge mit der AfD.",
-            "Auch FDP-Mitglieder zeigen sich offen für Abstimmungen."
-          ],
-          "omittedContext": "Die Reaktion der Parteispitzen auf diese Äußerungen fehlt.",
-          "framingNote": "Berichtend über parteiinterne Strömungen."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Keine Brandmauer mehr: Deutsche Liberale stimmen für neuen Umgang mit der AfD",
-          "url": "https://www.nzz.ch/international/deutsche-liberale-stimmen-gegen-brandmauer-kurs-ld.10100660",
-          "publishedAt": "2026-12-23T17:48:59.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
+          "publishedAt": "2026-12-23T21:29:25.572Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Die FDP hat sich für einen neuen Umgang mit der AfD entschieden.",
-            "Künftig soll nur noch inhaltlich abgestimmt werden."
+            "Erste von drei Waffenruhen im Ukraine-Krieg ist in Kraft",
+            "Selenskyj schlägt Trump eine längere Waffenruhe vor",
+            "Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew",
+            "Finnische Luftwaffe schießt mutmaßliche Drohne ab"
           ],
-          "omittedContext": "Die Auswirkungen auf die Koalitionspartner werden nicht beleuchtet.",
-          "framingNote": "Analytisch, fokussiert auf den Kurswechsel der FDP."
-        }
-      ]
-    },
-    {
-      "id": "story_f3f5899a0c6d",
-      "title": "Brand von Fahrzeugen in Berlin nahe KaDeWe",
-      "summary": "Am späten Nachmittag kam es in der Nähe des Berliner Luxuskaufhauses KaDeWe zu einem Brand, bei dem mehrere Autos beschädigt oder zerstört wurden. Die Feuerwehr war mit einem Großeinsatz vor Ort und konnte das Feuer unter Kontrolle bringen. Über die Ursache des Brandes liegen noch keine gesicherten Informationen vor.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-23T18:32:37.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Autos brennen nahe Berliner Luxuskaufhaus KaDeWe – Großeinsatz der Feuerwehr",
-          "url": "https://www.welt.de/vermischtes/article6b2c055cd0f788edb2deea7a/berlin-autos-brennen-vor-luxuskaufhaus-kadewe-grosseinsatz-der-polizei.html",
-          "publishedAt": "2026-12-23T18:32:37.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Drei Autos brannten, zwei weitere wurden beschädigt.",
-            "Einsatzort nahe dem KaDeWe in Berlin."
-          ],
-          "omittedContext": "Keine Angaben zur Brandursache.",
-          "framingNote": "Sachlicher Polizeibericht-Stil."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Nahe Berliner KaDeWe brennen mehrere Autos komplett aus",
-          "url": "https://www.focus.de/panorama/welt/nahe-berliner-kadewe-brennen-mehrere-autos-komplett-aus_eda126a6-cc8f-424f-b193-6866212ac25e.html",
-          "publishedAt": "2026-12-23T18:11:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Brand ereignete sich im Bereich des Wittenbergplatzes.",
-            "Mehrere Autos brannten komplett aus."
-          ],
-          "omittedContext": "Keine Informationen über Verletzte.",
-          "framingNote": "Kurzmeldung."
+          "omittedContext": "Es fehlen genaue Details darüber, wer die Waffenruhe konkret ausgehandelt hat und welche Bedingungen an die weiteren geplanten Feuerpausen geknüpft sind.",
+          "framingNote": "Sachlicher Nachrichtenteaser im Rahmen eines Newsblogs."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Feuerwehreinsatz: Nahe KaDeWe: Mehrere Autos brennen komplett aus",
-          "url": "https://www.zeit.de/news/2026-12/23/nahe-kadewe-mehrere-autos-brennen-komplett-aus",
-          "publishedAt": "2026-12-23T18:06:32.000Z",
+          "title": "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt",
+          "url": "https://www.zeit.de/news/2026-12/23/ballistische-raketen-tauchen-kiew-in-finsternis",
+          "publishedAt": "2026-12-23T21:22:15.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Feuerwehreinsatz nahe KaDeWe.",
-            "Mehrere Autos ausgebrannt."
+            "Feuerpausen über den Jahreswechsel beginnen",
+            "Es handelt sich um die erste von drei vereinbarten Waffenruhen"
           ],
-          "omittedContext": "Keine Details zum Ablauf des Einsatzes.",
-          "framingNote": "Sehr knappe Schlagzeile."
-        }
-      ]
-    },
-    {
-      "id": "story_fe1cf50395ad",
-      "title": "Ausschluss russischer Biathleten vom Weltcup",
-      "summary": "Der Internationale Sportgerichtshof (CAS) hat den Antrag russischer Biathleten auf eine Starterlaubnis im Weltcup abgewiesen. Das Gericht verwies auf seine fehlende Zuständigkeit in dieser Angelegenheit. Damit bleibt der Ausschluss russischer Athleten vom internationalen Biathlon-Wettbewerb vorerst bestehen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-23T18:08:41.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Rückkehr russischer Biathleten abgewiesen",
-          "url": "https://www.welt.de/sport/wintersport/article6b2c05b2d0f788edb2deea81/biathlon-cas-entscheid-rueckkehr-russischer-athleten-abgeschmettert.html",
-          "publishedAt": "2026-12-23T18:08:41.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Russlands Antrag auf Starterlaubnis im Biathlon-Weltcup erfolglos.",
-            "CAS verwies auf fehlende Zuständigkeit."
-          ],
-          "omittedContext": "Die Hintergründe des ursprünglichen Ausschlusses werden nicht explizit genannt.",
-          "framingNote": "Sportnachricht."
+          "omittedContext": "Der Artikel selbst enthält im Wesentlichen nur eine Überschrift ohne Fließtext, weshalb Hintergründe völlig unerklärt bleiben.",
+          "framingNote": "Sehr knappe Kurzmeldung."
         },
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Klage abgewiesen: Russen bleiben vom Biathlon-Weltcup ausgeschlossen",
-          "url": "https://www.n-tv.de/sport/Wintersport/Russen-bleiben-vom-Biathlon-Weltcup-ausgeschlossen-id31676334.html",
-          "publishedAt": "2026-12-23T17:42:21.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten tritt in Kraft",
+          "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-ueber-weihnachten-tritt-in-kraft-102.html",
+          "publishedAt": "2026-12-23T21:15:12.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "CAS wies Klage der russischen Biathleten ab.",
-            "Ausschluss bleibt vorerst bestehen."
+            "Zweitägige Waffenruhe über Weihnachten tritt zwischen Russland und der Ukraine in Kraft",
+            "Die Feuerpause wurde von den USA vermittelt"
           ],
-          "omittedContext": "Keine Details zur Argumentation der russischen Seite.",
-          "framingNote": "Kurzmeldung."
+          "omittedContext": "Es wird nicht näher beleuchtet, wie stabil die Waffenruhe angesichts der vorherigen Angriffe sein wird.",
+          "framingNote": "Neutral und direkt formulierter Radiobericht."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+          "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e",
+          "publishedAt": "2026-12-23T21:11:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland führt vor Beginn der Waffenruhe Luftangriffe auf Kyjiw durch",
+            "Eine humanitäre Einrichtung des Roten Kreuzes wurde getroffen",
+            "Kriegsparteien warnen sich vor Verstößen gegen die Feuerpause"
+          ],
+          "omittedContext": "Die genauen Opferzahlen oder das Ausmaß der Zerstörung am Rot-Kreuz-Gebäude werden nicht beziffert.",
+          "framingNote": "Kompakter und dramatisierender Nachrichtenüberblick."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Konflikte: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
+          "url": "https://www.zeit.de/news/2026-12/23/erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft",
+          "publishedAt": "2026-12-23T21:05:58.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erste von drei Waffenruhen im Ukraine-Krieg ist in Kraft getreten"
+          ],
+          "omittedContext": "Der Kurztitel liefert kaum Kontext zu den vorausgangenen Ereignissen in Kiew.",
+          "framingNote": "Neutraler und sehr kurzer Kurzeintrag."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-          "url": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html",
-          "publishedAt": "2026-12-23T17:47:03.000Z",
+          "title": "Liveblog Ukrainekrieg: Luftangriff trifft Rotes Kreuz in Kiew",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-luftangriff-trifft-rotes-kreuz-in-kiew-faz-110683325.html",
+          "publishedAt": "2026-12-23T20:27:36.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "CAS weist Antrag ab.",
-            "Russische Biathleten bleiben ausgeschlossen."
+            "Luftangriff trifft Rotes Kreuz in Kiew",
+            "IKRK verurteilt den Angriff",
+            "Weihnachts-Waffenruhe soll am Abend in Kraft treten",
+            "Finnland meldet Drohnenabschuss und Selenskyj billigt Rekord-Verteidigungsbudget"
           ],
-          "omittedContext": "Keine Informationen über mögliche weitere Rechtsmittel.",
-          "framingNote": "Sportnachricht."
+          "omittedContext": "Die konkreten Reaktionen Russlands auf die Vorwürfe bezüglich des Angriffs auf das Rote Kreuz werden nicht ausgeführt.",
+          "framingNote": "Übersichtlicher Liveblog-Eintrag mit schnellen Stichpunkten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Krieg gegen die Ukraine: Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
+          "url": "https://www.handelsblatt.com/politik/international/krieg-gegen-die-ukraine-ukraine-luftangriff-trifft-rotes-kreuz-in-kiew/100280052.html",
+          "publishedAt": "2026-12-23T20:06:09.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Luftangriff in Kiew traf das Internationale Komitee vom Roten Kreuz",
+            "Ausländische Vertretungen waren in der Vergangenheit wiederholt betroffen"
+          ],
+          "omittedContext": "Es wird offen gelassen, ob das Rote Kreuz gezielt oder durch herabfallende Trümmerteile getroffen wurde.",
+          "framingNote": "Analytisch und sachlich gehaltener Handelsblatt-Artikel."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Russland greift Rote-Kreuz-Büros in Kyjiw an",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-23T20:13:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland greift Rote-Kreuz-Büros in Kyjiw an",
+            "Papst Leo versichert der Ukraine seine Solidarität"
+          ],
+          "omittedContext": "Die strategische Bedeutung der vereinbarten Waffenruhe im Gesamtkonflikt wird nicht vertieft.",
+          "framingNote": "Kompakter Ticker-Eintrag mit Fokus auf aktuelle Meldungen."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Kurz vor Weihnachts-Waffenruhe: Rotkreuz-Gebäude in Kiew brennt nach russischem Angriff lichterloh",
+          "url": "https://www.n-tv.de/politik/Rotkreuz-Gebaeude-in-Kiew-brennt-nach-russischem-Angriff-lichterloh-id31676733.html",
+          "publishedAt": "2026-12-23T19:59:49.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Rotkreuz-Gebäude in Kiew brennt nach russischem Angriff lichterloh",
+            "Der Angriff erfolgte kurz vor Beginn der vereinbarten Weihnachts-Waffenruhe"
+          ],
+          "omittedContext": "Reaktionen der ukrainischen Regierung oder Rettungskräfte vor Ort werden nicht detailliert beschrieben.",
+          "framingNote": "Emotionalisierende und zugespitzte Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_019cd04a6d34",
+      "title": "Bestätigung von Catherine Pollard als kommissarische UN-Generalsekretärin",
+      "summary": "Nach längeren Beratungen im Sicherheitsrat hat die UN-Vollversammlung die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Damit ist eine Übergangslösung für die Nachfolge von António Guterres gefunden worden. Der Posten war zuvor umstritten gewesen.",
+      "articleCount": 5,
+      "sourceCount": 4,
+      "leftPercent": 20,
+      "centerPercent": 20,
+      "rightPercent": 60,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T21:18:21.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Guterres-Nachfolge: «Historisch»: Übergangs-Generalsekretärin für UN bestätigt",
+          "url": "https://www.zeit.de/news/2026-12/23/un-pollard-als-uebergangs-generalsekretaerin-bestaetigt",
+          "publishedAt": "2026-12-23T21:18:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Übergangs-Generalsekretärin für die UN wurde bestätigt",
+            "Der Schritt wird als historisch bezeichnet"
+          ],
+          "omittedContext": "Die Hintergründe der schwierigen Suche im Sicherheitsrat werden kaum beleuchtet.",
+          "framingNote": "Kurzer und positiver Nachrichtenton."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt",
+          "url": "https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-102.html",
+          "publishedAt": "2026-12-23T21:15:12.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "UNO-Vollversammlung hat Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin bestätigt"
+          ],
+          "omittedContext": "Es wird nicht genannt, wie lange diese Übergangsphase dauern soll oder wann eine dauerhafte Nachfolge gesucht wird.",
+          "framingNote": "Sachlich-nüchterne Agenturmeldung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Vereinte NATIOnen: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+          "url": "https://www.faz.net/aktuell/politik/ausland/un-vollversammlung-bestaetigt-catherine-pollard-als-generalsekretaerin-201803525.html",
+          "publishedAt": "2026-12-23T21:04:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "UN-Sicherheitsrat versuchte lange, sich auf Guterres-Nachfolge zu einigen",
+            "Es wurde lediglich eine Übergangslösung gefunden",
+            "Die Vollversammlung hat die Personalie abgenickt"
+          ],
+          "omittedContext": "Es fehlen Informationen über andere mögliche Kandidaten, die im Vorfeld im Gespräch waren.",
+          "framingNote": "Einordnender und etwas kritischer FAZ-Bericht."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "United Nations: Pollard als Übergangs-Generalsekretärin bestätigt",
+          "url": "https://www.handelsblatt.com/politik/international/united-nations-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html",
+          "publishedAt": "2026-12-23T20:47:13.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Pollard als Übergangs-Generalsekretärin der UN bestätigt",
+            "Sicherheitsrat rang lange um Nachfolge von Guterres"
+          ],
+          "omittedContext": "Die genaue biografische Herkunft oder berufliche Stationen Pollards außerhalb ihrer Herkunft werden nicht genannt.",
+          "framingNote": "Kompakte Handelsblatt-Meldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Guterres-Nachfolge: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+          "url": "https://www.handelsblatt.com/politik/international/guterres-nachfolge-un-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280054.html",
+          "publishedAt": "2026-12-23T20:31:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "UN-Vollversammlung nickt Übergangslösung für Guterres-Nachfolge ab",
+            "Catherine Pollard übernimmt den Posten kommissarisch"
+          ],
+          "omittedContext": "Die genauen Stimmenverhältnisse bei der Abstimmung in der Vollversammlung werden verschwiegen.",
+          "framingNote": "Standardisierte Wirtschaftsnachrichten-Präsentation."
+        }
+      ]
+    },
+    {
+      "id": "story_387726a58fee",
+      "title": "Ermittlungen zu geplanten Anschlägen auf Lulas Amtseinführung in Brasilien",
+      "summary": "Die brasilianische Polizei ermittelt in Zusammenhang mit mutmaßlich geplanten Anschlägen auf die Amtseinführung des gewählten Präsidenten Luiz Inácio Lula da Silva. Extremisten sollen Attacken in der Hauptstadt Brasília geplant haben. Behörden untersuchen derzeit die Ziele der Verdächtigen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T21:15:12.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Südamerika - Polizei in Brasilien ermittelt zu mutmaßlichen geplanten Angriffen auf Amtseinführung von Präsident Lula",
+          "url": "https://www.deutschlandfunk.de/polizei-in-brasilien-ermittelt-zu-mutmasslichen-geplanten-angriffen-auf-amtseinfuehrung-von-praeside-100.html",
+          "publishedAt": "2026-12-23T21:15:12.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizei in Brasilien ermittelt zu mutmaßlich geplanten Angriffen",
+            "Ziel der Angriffe sollte die Amtseinführung von Präsident Lula sein"
+          ],
+          "omittedContext": "Es werden keine Namen oder Gruppierungen genannt, die hinter den Anschlagsplänen vermutet werden.",
+          "framingNote": "Knappe Kurzmeldung des Deutschlandfunks."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Ermittlungen gegen Extremisten: Brasilien: Anschläge um Lulas Amtseinführung geplant",
+          "url": "https://www.zeit.de/news/2026-12/23/brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant",
+          "publishedAt": "2026-12-23T20:40:44.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittlungen gegen Extremisten in Brasilien wegen geplanter Anschläge",
+            "Anschläge waren rund um Lulas Amtseinführung geplant"
+          ],
+          "omittedContext": "Die konkreten Sicherheitsmaßnahmen der Behörden nach Bekanntwerden der Pläne bleiben unerwähnt.",
+          "framingNote": "Kurzer, faktenorientierter Tickertext."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Ermittlungen gegen Extremisten: Brasilien: Anschläge um Lulas Amtseinführung geplant",
+          "url": "https://www.handelsblatt.com/politik/international/ermittlungen-gegen-extremisten-brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant/100280057.html",
+          "publishedAt": "2026-12-23T20:40:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Extremisten sollen Anschläge in Brasília geplant haben",
+            "Die Pläne standen im Kontext der Amtseinführung des linken Politikers Lula"
+          ],
+          "omittedContext": "Details zu den Hintermännern oder möglichen Festnahmen werden nicht genannt.",
+          "framingNote": "Neutraler Handelsblatt-Bericht."
+        }
+      ]
+    },
+    {
+      "id": "story_5efc61ef921c",
+      "title": "Lebensgefährliche ICE-Fahrt eines Jugendlichen in Niedersachsen",
+      "summary": "Ein 17-jähriger Jugendlicher ist mit einer Actionkamera und einer Skibrille ausgerüstet rund 150 Kilometer auf der Kupplung eines ICE von Hamburg nach Hannover gefahren. Dabei begab er sich in extreme Lebensgefahr. Die Bundespolizei hat Ermittlungen gegen den jungen Mann eingeleitet.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T21:28:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Lebensgefahr: 17-Jähriger fährt 150 Kilometer auf ICE-Kuppel",
+          "url": "https://www.focus.de/panorama/lebensgefahr-17-jaehriger-faehrt-150-kilometer-auf-ice-kuppel_1875d7e2-11ee-41b8-b6c1-38c6a1b0da6c.html",
+          "publishedAt": "2026-12-23T21:28:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "17-Jähriger fährt 150 Kilometer auf ICE-Kuppel von Hamburg bis Hannover",
+            "Er hatte eine Actionkamera und eine Skibrille im Gepäck",
+            "Gegen ihn wird nun ermittelt"
+          ],
+          "omittedContext": "Es wird nicht erklärt, wie es dem Jugendlichen gelingen konnte, während der Fahrt unbemerkt auf der Kupplung zu verweilen.",
+          "framingNote": "Achtung heischende, auf den Vorfall fokussierte Boulevard-Berichterstattung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Trainsurfing: Lebensgefahr: 17-Jähriger fährt 150 Kilometer auf ICE-Kuppel",
+          "url": "https://www.zeit.de/news/2026-12/23/lebensgefahr-17-jaehriger-faehrt-150-kilometer-auf-ice-kuppel",
+          "publishedAt": "2026-12-23T21:20:59.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trainsurfing-Vorfall mit einem 17- Jugendlichen",
+            "Fahrt ging über 150 Kilometer auf einer ICE-Kuppel"
+          ],
+          "omittedContext": "Der Fließtext fehlt in dieser Version komplett, wodurch Details zur Aufgreifung des Jugendlichen fehlen.",
+          "framingNote": "Sehr knappe Überschriften-Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_ae96256b278d",
+      "title": "Extremwetter und Überschwemmungen durch El Niño in Südamerika",
+      "summary": "Mehrere Länder in Südamerika leiden unter den extremen Auswirkungen des besonders starken Klimaphänomens El Niño, das heftige Regenfälle und Überflutungen ausgelöst hat. In Peru kamen infolge von Erdrutschen zahlreiche Menschen ums Leben. Zudem mussten in Paraguay zehntausende Anwohner ihre überfluteten Häuser verlassen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-23T20:53:25.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+          "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+          "publishedAt": "2026-12-23T20:53:25.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Klimaphänomen El Niño ist in diesem Jahr außergewöhnlich stark",
+            "Südamerikanische Länder berichten von Starkregen und Überschwemmungen",
+            "Zahlreiche Tote in Peru und zehntausende Vertriebene in Paraguay"
+          ],
+          "omittedContext": "Welche konkreten Hilfsmaßnahmen die betroffenen Regierungen ergreifen, wird nicht ausgeführt.",
+          "framingNote": "Sachliche und informative Berichterstattung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Extremwetter in Südamerika: El Niño fordert immer mehr Tote",
+          "url": "https://www.spiegel.de/ausland/extremwetter-in-suedamerika-el-nino-fordert-immer-mehr-tote-a-b6a0afa9-ffb2-4c8a-87e5-3736800c761d",
+          "publishedAt": "2026-12-23T20:10:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Heftige Regenfälle in den Anden verursachen Überschwemmungen und Erdrutsche",
+            "Erdrutsch in Peru fordert Dutzende Todesopfer",
+            "Eingeschlossene Bergleute in Bolivien bangen um ihr Leben"
+          ],
+          "omittedContext": "Es wird keine Prognose abgegeben, wie lange das Unwetter in der Region noch anhalten wird.",
+          "framingNote": "Dramatische und betroffen machende Berichterstattung."
         }
       ]
     }
