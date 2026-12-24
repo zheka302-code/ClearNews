@@ -1,328 +1,280 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:48:43.408Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-24T09:42:57.312Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_7006c6a430ee",
-      "title": "Verlängerung der Zollpause zwischen den USA und China",
-      "summary": "Die USA und China haben sich auf eine Verlängerung ihres Handelsfriedens im Zollstreit um sechs Monate geeinigt. Trotz dieser Entspannung bleibt das Verhältnis durch den Konflikt um den Export von KI-Chips belastet. Peking hat bereits mit möglichen Gegenmaßnahmen gedroht.",
-      "articleCount": 8,
-      "sourceCount": 6,
-      "leftPercent": 38,
-      "centerPercent": 25,
-      "rightPercent": 37,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T06:25:59.000Z",
+      "id": "story_07b5a684c5fe",
+      "title": "Kritik an Personalentscheidung des AfD-Justizministers in Sachsen-Anhalt",
+      "summary": "Der Deutsche Richterbund fordert vom Justizminister Sachsen-Anhalts, Brämer, Aufklärung über die Einstellung eines vorbestraften Straftäters als Büroleiter. Die Personalie wird als Alarmsignal für die Justiz gewertet. Die Debatte findet vor dem Hintergrund einer angespannten politischen Lage im Bundesland statt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-24T09:39:57.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Außenhandel - USA und China verlängern Frist im Zollstreit",
-          "url": "https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html",
-          "publishedAt": "2026-12-24T06:25:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und China verlängern Handelsfrieden um sechs Monate"
-          ],
-          "omittedContext": "Die Hintergründe der Einigung und die Rolle der KI-Chip-Problematik werden nicht detailliert erläutert.",
-          "framingNote": "Sachlich-neutrale Kurzmeldung."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: USA und China verlängern Pause im Zollstreit um sechs Monate",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-zoelle-pause-li.3593852",
-          "publishedAt": "2026-12-24T06:09:50.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und China verlängern Zollpause um sechs Monate",
-            "Einigung knüpft an Gespräche zwischen Trump und Xi Jinping in Miami an"
-          ],
-          "omittedContext": "Die spezifischen Auswirkungen auf die globale Wirtschaft werden nicht weiter ausgeführt.",
-          "framingNote": "Neutraler Bericht mit Einordnung des diplomatischen Hintergrunds."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
-          "url": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
-          "publishedAt": "2026-12-24T05:56:07.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und China verlängern Stillhalteabkommen um sechs Monate"
-          ],
-          "omittedContext": "Die Details der Vereinbarung und die Auswirkungen auf andere Handelsbereiche fehlen.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung."
-        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-          "publishedAt": "2026-12-24T05:26:01.000Z",
+          "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+          "publishedAt": "2026-12-24T09:39:57.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "USA und China verlängern Zollpause um sechs Monate",
-            "Handelsfrieden dauert bis zum 10. Juli des kommenden Jahres"
+            "Sachsen-Anhalts Justizminister Brämer ist Mitglied der AfD",
+            "Ein verurteilter Straftäter wurde als Büroleiter eingestellt",
+            "Der Richterbund fordert Aufklärung"
           ],
-          "omittedContext": "Die geopolitischen Spannungen bezüglich der Chip-Technologie werden nicht erwähnt.",
-          "framingNote": "Klassische, neutrale Nachrichtenmeldung."
+          "omittedContext": "Es wird nicht explizit erwähnt, welche rechtlichen Konsequenzen oder Befugnisse der Richterbund in diesem Fall tatsächlich hat.",
+          "framingNote": "Die Berichterstattung ist kritisch und ordnet die Personalie als sicherheitspolitisches oder institutionelles Risiko ein."
         },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
-          "url": "https://www.zeit.de/news/2026-12/23/trump-handelsstreit-pause-mit-china-sechs-monate-verlaengert",
-          "publishedAt": "2026-12-24T05:15:55.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und China verlängern Zollpause um sechs Monate"
-          ],
-          "omittedContext": "Es fehlen jegliche Hintergründe oder Kontextinformationen zum Handelsstreit.",
-          "framingNote": "Sehr knappe, rein faktische Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
-          "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280065.html",
-          "publishedAt": "2026-12-24T05:15:55.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und China verlängern Zollpause um sechs Monate",
-            "Streit um KI-Chips belastet die Beziehungen weiterhin"
-          ],
-          "omittedContext": "Die konkreten Auswirkungen der KI-Chip-Beschränkungen auf die Industrie werden nur angerissen.",
-          "framingNote": "Wirtschaftsorientierte Einordnung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA",
-          "url": "https://www.zeit.de/news/2026-12/24/china-bestaetigt-verlaengerung-der-zollpause-mit-den-usa",
-          "publishedAt": "2026-12-24T05:06:04.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "China bestätigt Verlängerung der Zollpause mit den USA"
-          ],
-          "omittedContext": "Der Kontext der vorangegangenen Verhandlungen fehlt.",
-          "framingNote": "Kurze Bestätigungsmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA",
-          "url": "https://www.handelsblatt.com/politik/deutschland/aussenhandel-china-bestaetigt-verlaengerung-der-zollpause-mit-den-usa/100280108.html",
-          "publishedAt": "2026-12-24T05:06:04.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "China bestätigt Verlängerung der Zollpause mit den USA",
-            "Streit um KI-Chips belastet die Beziehungen"
-          ],
-          "omittedContext": "Die Details der Chip-Exportbeschränkungen werden nicht weiter ausgeführt.",
-          "framingNote": "Wirtschaftsjournalistischer Bericht."
-        }
-      ]
-    },
-    {
-      "id": "story_82954fdb4ab1",
-      "title": "Zunahme von Angriffen auf Bahn-Beschäftigte",
-      "summary": "Die Bundespolizei verzeichnet einen deutlichen Anstieg von Übergriffen auf Mitarbeiter im Bahnverkehr. Bis Oktober wurden bereits über 3.100 Angriffe registriert, was fast dem Wert des gesamten Vorjahres entspricht. Die Gewerkschaften fordern infolgedessen verstärkte Schutzmaßnahmen für das Personal.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T06:25:59.000Z",
-      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum",
-          "url": "https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html",
-          "publishedAt": "2026-12-24T06:25:59.000Z",
+          "title": "Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister",
+          "url": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html",
+          "publishedAt": "2026-12-24T09:39:22.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mehr als 3.100 Angriffe auf Bahn-Beschäftigte bis Oktober verzeichnet"
+            "Der Deutsche Richterbund verlangt Aufklärung von Justizminister Brämer",
+            "Der Büroleiter ist vorbestraft"
           ],
-          "omittedContext": "Es fehlen Angaben zu den konkreten Maßnahmen, die zur Verbesserung der Sicherheit geplant sind.",
-          "framingNote": "Sachliche Wiedergabe der Polizeistatistik."
+          "omittedContext": "Die Hintergründe zur Person des Büroleiters oder die Art der Vorstrafe werden nicht näher spezifiziert.",
+          "framingNote": "Sachlich-distanzierte Berichterstattung über die Forderung einer Interessenvertretung."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Angriffe auf Zugbegleiter: Polizei verzeichnet mehr als 3.000 Angriffe auf Bahnbeschäftigte",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/bahnen-gewalt-angriffe-zugpersonal-deutsche-bahn-evg-gxe",
-          "publishedAt": "2026-12-24T06:08:15.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Rund 3.100 Angriffe auf Bahn-Mitarbeiter bis Oktober",
-            "Eisenbahngewerkschaft fordert mehr Schutzmaßnahmen"
-          ],
-          "omittedContext": "Die Art der Angriffe wird nicht näher spezifiziert.",
-          "framingNote": "Neutraler Bericht mit Fokus auf die gewerkschaftliche Forderung."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Beleidigt, bespuckt, angegriffen“ – Zahl der Attacken auf Bahn-Beschäftigte nimmt zu",
-          "url": "https://www.welt.de/vermischtes/article6b2ca89b5a25007e0a369e3d/deutsche-bahn-beleidigt-bespuckt-angegriffen-zahl-der-attacken-auf-bahn-beschaeftigte-nimmt-zu.html",
-          "publishedAt": "2026-12-24T05:22:22.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Zahl der Angriffe auf Bahn-Mitarbeiter steigt",
-            "Bahn stockt Personal und Budget für Sicherheit auf"
-          ],
-          "omittedContext": "Die soziologischen Ursachen für die Gewaltbereitschaft werden nicht analysiert.",
-          "framingNote": "Bericht mit Fokus auf die Reaktion des Unternehmens."
-        }
-      ]
-    },
-    {
-      "id": "story_fb5f6301347a",
-      "title": "Rückzug von BAMF-Sprachempfehlungen",
-      "summary": "Das Bundesamt für Migration und Flüchtlinge (BAMF) hat umstrittene Sprachempfehlungen für private Gespräche über Migration zurückgezogen. Die Veröffentlichung, die als Tipps für Weihnachtsdiskussionen gedacht war, stieß auf deutliche Kritik. In der Folge wurde der Beitrag von der Webseite des Amtes entfernt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T06:36:49.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Bundesamt für Migration und Flüchtlinge: Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe",
-          "publishedAt": "2026-12-24T06:36:49.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "BAMF zieht Sprachempfehlungen für Migrationsdiskussionen zurück",
-            "Beitrag wurde nach Kritik gelöscht"
-          ],
-          "omittedContext": "Die konkreten Inhalte der Sprachempfehlungen werden nicht zitiert.",
-          "framingNote": "Sachliche Berichterstattung über einen behördlichen Vorgang."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Kontroverse Debatten - BAMF zieht Sprachempfehlungen für private Gespräche über Migration zurück",
-          "url": "https://www.deutschlandfunk.de/bamf-zieht-sprachempfehlungen-fuer-private-gespraeche-ueber-migration-zurueck-110.html",
-          "publishedAt": "2026-12-24T06:25:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "BAMF zieht Sprachempfehlungen für private Gespräche über Migration zurück"
-          ],
-          "omittedContext": "Die Art der Kritik wird nicht näher erläutert.",
-          "framingNote": "Kurze, neutrale Nachricht."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "„Soll mir vorgeschrieben werden, wie ich diskutiere?“ – Leser über Weihnachts-Spickzettel des Bamf",
-          "url": "https://www.focus.de/die-debatte/soll-mir-vorgeschrieben-werden-wie-ich-diskutiere-leser-ueber-weihnachts-spickzettel-des-bamf_959a60a2-66d7-47db-9854-caf170ac51ac.html",
-          "publishedAt": "2026-12-24T05:44:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Bundespolitik +++: Richterbund fordert Erklärung von AfD-Justizminister",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-richterbund-fordert-stellungnahme-von-afd-justizminister/100137034.html",
+          "publishedAt": "2026-12-24T08:50:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "BAMF veröffentlichte Sprachempfehlungen für Diskussionen",
-            "Leser diskutieren über freie Wortwahl"
+            "Richterbund fordert Erklärung von AfD-Justizminister"
           ],
-          "omittedContext": "Die offizielle Begründung des BAMF für den Rückzug fehlt.",
-          "framingNote": "Leser-Kommentar-Zusammenfassung."
+          "omittedContext": "Der Artikel ist ein Newsblog-Eintrag und bietet keine tiefergehende Analyse der Personalie.",
+          "framingNote": "Kurze, nachrichtliche Zusammenfassung in einem Ticker-Format."
         }
       ]
     },
     {
-      "id": "story_c8202f1e9871",
+      "id": "story_5451704d7442",
       "title": "Weihnachtsansprache von Bundespräsident Steinmeier",
-      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache das gesellschaftliche Engagement der Bürger gewürdigt. Er betonte die Bedeutung dieses Einsatzes für die Stabilität der Demokratie. Seine Amtszeit endet offiziell im März des kommenden Jahres.",
+      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache vor Ende seiner Amtszeit den Wert gesellschaftlichen Engagements für die Demokratie betont. Er rief dazu auf, sich weiterhin für das Gemeinwohl einzusetzen. Der Präsident würdigte die Vielfalt der Gesellschaft und rief zu Dankbarkeit auf.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T06:25:59.000Z",
+      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
           "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html",
-          "publishedAt": "2026-12-24T06:25:59.000Z",
+          "publishedAt": "2026-12-24T09:39:22.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
             "Steinmeier würdigt gesellschaftliches Engagement",
-            "Letzte Weihnachtsansprache des Bundespräsidenten",
+            "Es ist seine letzte Weihnachtsansprache als Staatsoberhaupt",
             "Amtszeit endet im März"
           ],
-          "omittedContext": "Die inhaltlichen Schwerpunkte der Ansprache über das Engagement hinaus werden nicht genannt.",
-          "framingNote": "Sachlicher Bericht über ein staatspolitisches Ereignis."
+          "omittedContext": "Es fehlen Details zu den konkreten Beispielen für das Engagement, die der Bundespräsident möglicherweise genannt hat.",
+          "framingNote": "Neutraler, informativer Ton mit Fokus auf den politischen Abschied."
         },
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Letzte Weihnachtsansprache: Steinmeier: Demokratie dank Engagement \"stärker, als manche glauben\"",
-          "url": "https://www.n-tv.de/politik/Steinmeier-Demokratie-dank-Engagement-staerker-als-manche-glauben-id31676354.html",
-          "publishedAt": "2026-12-24T05:20:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundespräsident: Steinmeier würdigt in Weihnachtsansprache Vielfalt und ruft zu Dankbarkeit auf",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html",
+          "publishedAt": "2026-12-24T09:30:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Steinmeier bestärkt Engagement für Demokratie",
-            "Letzte Weihnachtsansprache"
+            "Steinmeier dankt Menschen, die sich für das Gemeinwohl einsetzen",
+            "Aufruf zum Engagement unabhängig von der Regierung"
           ],
-          "omittedContext": "Die politische Einordnung der Ansprache fehlt.",
-          "framingNote": "Resümierende Berichterstattung."
+          "omittedContext": "Der Kontext der 'letzten Ansprache' wird hier nicht explizit hervorgehoben.",
+          "framingNote": "Fokus auf die inhaltliche Botschaft der Rede."
+        }
+      ]
+    },
+    {
+      "id": "story_4feaba2fc460",
+      "title": "Schneestürme in den USA beeinträchtigen Reiseverkehr",
+      "summary": "Winterstürme mit Schnee und Starkregen führen in den USA an Weihnachten zu massiven Behinderungen im Flug- und Straßenverkehr. Millionen Menschen sind von Flugausfällen und Verspätungen betroffen. Die Wetterlage sorgt für erhebliche Störungen der Reisepläne.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
+          "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html",
+          "publishedAt": "2026-12-24T09:39:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Winterstürme in den USA",
+            "Flugausfälle und Behinderungen im Straßenverkehr"
+          ],
+          "omittedContext": "Es werden keine spezifischen Zahlen zu den betroffenen Flügen genannt.",
+          "framingNote": "Sachliche Berichterstattung über die Auswirkungen des Wetters."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA: Schneestürme durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/schneestuerme-in-den-usa-tausende-fluege-zu-weihnachten-verspaetet-oder-gestrichen-accg-201804177.html",
+          "publishedAt": "2026-12-24T09:33:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Rund 8600 Flüge verspätet",
+            "425 Verbindungen gestrichen"
+          ],
+          "omittedContext": "Der Artikel konzentriert sich rein auf die statistischen Auswirkungen auf den Flugverkehr.",
+          "framingNote": "Datenorientierte Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_39b2baff7cf1",
+      "title": "Rettung von Bergleuten in Bolivien nach Unwetter",
+      "summary": "Nach heftigen Regenfällen und Schlammlawinen in Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet. In der Region kam es durch das Klimaphänomen El Niño zu verheerenden Unwettern. Die Rettungsaktion endete für die meisten Verschütteten glücklich.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru",
+          "url": "https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html",
+          "publishedAt": "2026-12-24T09:39:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "26 Bergleute in Bolivien gerettet",
+            "Nach Überflutungen in Goldmine eingeschlossen"
+          ],
+          "omittedContext": "Der Artikel erwähnt zusätzlich eine Schlammlawine in Peru, ohne diese detailliert von dem bolivianischen Vorfall abzugrenzen.",
+          "framingNote": "Kurze, zusammenfassende Meldung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bolivien: 26 Bergleute nach Sturzflut aus Goldbergwerk gerettet",
+          "url": "https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet-a-7d9a062a-f5a4-4ed9-9260-bdcdf0c8c0f2",
+          "publishedAt": "2026-12-24T09:28:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Grubenunglück in Bolivien",
+            "Hintergrund ist das Klimaphänomen El Niño"
+          ],
+          "omittedContext": "Keine Erwähnung der genauen Anzahl der Geretteten im Vergleich zu anderen Opfern.",
+          "framingNote": "Einordnende Berichterstattung mit Fokus auf die klimatischen Ursachen."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "In Bolivien werden 26 eingeschlossene Bergleute aus einer Goldmine gerettet",
+          "url": "https://www.nzz.ch/panorama/bolivien-34-bergarbeiter-sind-in-einer-mine-eingeschlossen-ld.10100637",
+          "publishedAt": "2026-12-24T08:53:54.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "26 Bergleute gerettet",
+            "Heftige Regenfälle führten zu Überflutungen"
+          ],
+          "omittedContext": "Keine Erwähnung des Klimaphänomens El Niño.",
+          "framingNote": "Kurze, sachliche Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_419e5306a95b",
+      "title": "Angriffe auf Beschäftigte im Bahnverkehr",
+      "summary": "Die Bundespolizei verzeichnet für das laufende Jahr bis Oktober über 3.100 Angriffe auf Beschäftigte im Bahnverkehr. Die Zahlen liegen über dem Vorjahresniveau. Das Thema bleibt aufgrund gewaltsamer Vorfälle in der Vergangenheit von hoher Relevanz.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum",
+          "url": "https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html",
+          "publishedAt": "2026-12-24T09:39:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr als 3.100 Angriffe bis Oktober",
+            "Zunahme gegenüber Vorjahreszeitraum"
+          ],
+          "omittedContext": "Keine Erwähnung der Hintergründe für die Zunahme.",
+          "framingNote": "Statistikbasierte Meldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+          "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+          "publishedAt": "2026-12-24T08:48:06.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr Angriffe als im Vorjahreszeitraum",
+            "Bezugnahme auf den Tod eines Zugbegleiters im Februar"
+          ],
+          "omittedContext": "Keine explizite Nennung der Gesamtzahl von 3.100.",
+          "framingNote": "Berichterstattung mit emotionalem Bezug zu einem früheren Vorfall."
         }
       ]
     }
