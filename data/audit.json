@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "runId": "ee658fe3-eca0-4f94-b851-7941899f30d5",
-  "startedAt": "2026-12-24T03:40:53.586Z",
-  "finishedAt": "2026-12-24T03:41:27.971Z",
-  "durationMs": 34385,
+  "runId": "aca18201-5ba0-46dd-b85b-b38cf3bbeb00",
+  "startedAt": "2026-12-24T06:47:16.228Z",
+  "finishedAt": "2026-12-24T06:48:43.409Z",
+  "durationMs": 87181,
   "status": "partial",
   "model": "gemini-3.1-flash-lite",
   "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 9,
+  "storyCount": 4,
   "failedFeeds": [
     {
       "sourceId": "dw",
       "sourceName": "Deutsche Welle",
       "url": "https://dw.com/de/s/rss",
       "error": "HTTP 404"
+    },
+    {
+      "sourceId": "correctiv",
+      "sourceName": "correctiv",
+      "url": "https://correctiv.org/feed/",
+      "error": "fetch failed"
+    },
+    {
+      "sourceId": "euvsdisinfo",
+      "sourceName": "EU vs Disinfo",
+      "url": "https://euvsdisinfo.eu/feed/",
+      "error": "HTTP 403"
     },
     {
       "sourceId": "tagesschau-faktenfinder",
@@ -60,8 +72,8 @@
     }
   ],
   "warnings": [
-    "494 Artikel wurden wegen des Limits von 200 verworfen.",
-    "8 von 23 Feeds konnten nicht geladen werden."
+    "451 Artikel wurden wegen des Limits von 200 verworfen.",
+    "10 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null
 }
