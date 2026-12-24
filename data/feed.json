@@ -1,452 +1,284 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T12:42:53.393Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-24T18:31:05.788Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_20f8357b89d6",
-      "title": "Verbot von Meta-KI-Brillen in den Niederlanden",
-      "summary": "Ein Amsterdamer Gericht hat den Verkauf von Metas KI-Kamerabrillen in den Niederlanden untersagt. Die Richter begründeten das Urteil mit einer unzumutbaren Bedrohung der Privatsphäre durch heimliche Aufnahmen. Bei Verstößen drohen dem Unternehmen hohe tägliche Bußgelder.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 20,
-      "rightPercent": 40,
+      "id": "story_2a4153437143",
+      "title": "Waffenruhe im Ukraine-Krieg",
+      "summary": "In der Ukraine hat eine vereinbarte zweitägige Waffenruhe über die Feiertage begonnen, die von beiden Konfliktparteien weitgehend eingehalten wird. Sowohl aus Kiew als auch aus Moskau wurden vereinzelte Verstöße gemeldet, die Lage bleibt jedoch überwiegend ruhig. Mehrere europäische Regierungschefs fordern unterdessen eine Verlängerung der Feuerpausen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
+      "latestPublishedAt": "2026-12-24T18:17:46.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden",
-          "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
-          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
+          "url": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html",
+          "publishedAt": "2026-12-24T18:17:46.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Gericht in Amsterdam hat Verkauf verboten",
-            "Betrifft Kamerabrille von Meta"
+            "Eine zweitägige Waffenruhe an Weihnachten hat begonnen.",
+            "Kiew und Moskau melden, dass die Feuerpause weitgehend respektiert wird.",
+            "Beide Seiten verzeichnen vereinzelte Verstöße."
           ],
-          "omittedContext": "Die genaue Höhe der angedrohten Bußgelder wird nicht genannt.",
-          "framingNote": "Sachliche Kurzmeldung."
+          "omittedContext": "Es fehlen Details darüber, welche konkreten diplomatischen Kanäle oder Bedingungen zur Einigung auf diese spezifische Waffenruhe geführt haben.",
+          "framingNote": "Der Deutschlandfunk berichtet sachlich und neutral über den aktuellen Status der Waffenruhe."
         },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+          "publishedAt": "2026-12-24T16:31:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Waffenruhe zwischen Russland und der Ukraine dauert an und wird laut Berichten weitgehend eingehalten.",
+            "Mehrere EU-Regierungschefs fordern eine Verlängerung der Feuerpause.",
+            "Beide Seiten melden vereinzelte Verstöße."
+          ],
+          "omittedContext": "Die Hintergründe und Reaktionen der einzelnen EU-Regierungschefs auf die Feuerpause werden nicht näher ausgeführt.",
+          "framingNote": "Die Tagesschau informiert nüchtern und faktenorientiert über die Einhaltung der vereinbarten Kampfeinstellung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "ERKLÄRT - Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
+          "url": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
+          "publishedAt": "2026-12-24T16:26:03.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Moskau und Kiew einigten sich auf insgesamt drei Waffenruhen über Weihnachten und Neujahr.",
+            "Beide Kriegsparteien drohen bei Verstößen mit Vergeltung."
+          ],
+          "omittedContext": "Die genauen militärischen und strategischen Motive hinter der zeitlich gestaffelten Festlegung von drei verschiedenen Waffenruhen bleiben unbeleuchtet.",
+          "framingNote": "Die NZZ analysiert das Geschehen kontextualisierend und liefert Einordnungen zu den erwarteten Entwicklungen."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+          "url": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f",
+          "publishedAt": "2026-12-24T16:18:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland und die Ukraine werfen sich gegenseitig begrenzte Verstöße gegen die Waffenruhe vor.",
+            "Präsident Wolodymyr Selenskyj beschwichtigt trotz der gemeldeten Zwischenfälle."
+          ],
+          "omittedContext": "Der genaue Umfang oder die Orte der gemeldeten Verstöße werden im Text nicht detailliert quantifiziert.",
+          "framingNote": "Der Spiegel beleuchtet die Situation aus einer leicht krisenbezogenen Perspektive, bleibt dabei aber journalistisch distanziert."
+        }
+      ]
+    },
+    {
+      "id": "story_373a8f751064",
+      "title": "UN-Ausschuss fordert Stopp der Abschiebung von syrischer Mutter und Tochter in München",
+      "summary": "Eine vierjährige Syrerin und ihre Mutter harren seit Wochen im Transitbereich des Flughafens München aus, da ihnen die Einreise zu ihrem Vater verwehrt wurde. Nun hat sich der UN-Kinderrechtsausschuss eingeschaltet und die deutsche Bundesrepublik aufgefordert, die drohende Abschiebung vorerst zu stoppen. Die Eilentscheidung des Gremiums muss von den deutschen Behörden offenbar umgesetzt werden.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T18:23:12.000Z",
+      "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-          "url": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe",
-          "publishedAt": "2026-12-24T12:21:21.000Z",
+          "title": "Migration: UN-Ausschuss fordert Stopp von Abschiebung an Münchner Flughafen",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
+          "publishedAt": "2026-12-24T18:23:12.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Verkauf von KI-Brillen in den Niederlanden verboten",
-            "Begründung: unzumutbare Bedrohung für Privatsphäre",
-            "Meta drohen hohe Bußgelder"
+            "Eine Vierjährige aus Syrien und ihre Mutter werden im Transitbereich des Flughafens München festgehalten.",
+            "Ein UN-Ausschuss protestiert gegen die Situation und fordert einen Abschiebestopp."
           ],
-          "omittedContext": "Keine Details zur technischen Funktionsweise der Brillen.",
-          "framingNote": "Fokus auf die rechtliche Konsequenz für den Konzern."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0",
-          "publishedAt": "2026-12-24T12:10:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Verbot durch niederländische Richter",
-            "Bußgeld bei Verstoß: 100.000 Euro pro Tag"
-          ],
-          "omittedContext": "Keine Erwähnung, ob Meta bereits Berufung eingelegt hat.",
-          "framingNote": "Betont die Höhe der finanziellen Sanktionen."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
-          "publishedAt": "2026-12-24T12:07:02.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Gericht verbietet Verkauf von KI-Brillen in den Niederlanden"
-          ],
-          "omittedContext": "Keine Begründung oder Details zum Urteil.",
-          "framingNote": "Kurze Nachricht im Rahmen eines Business-Tickers."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-          "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html",
-          "publishedAt": "2026-12-24T11:50:03.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkauf von KI-Brillen in den Niederlanden verboten",
-            "Begründung: Gefahr heimlicher Aufnahmen",
-            "Urteil könnte Signalwirkung haben"
-          ],
-          "omittedContext": "Keine Angabe zur konkreten Bußgeldhöhe.",
-          "framingNote": "Analytischer Blick auf die mögliche Signalwirkung des Urteils."
-        }
-      ]
-    },
-    {
-      "id": "story_4e78b683d558",
-      "title": "Forderungen nach Verlängerung der Waffenruhe in der Ukraine",
-      "summary": "Nach Beginn einer zweitägigen Waffenruhe im Ukraine-Krieg fordern mehrere europäische Staatschefs, darunter Bundeskanzler Merz, eine Ausweitung der Feuerpause. Auch der ukrainische Präsident Selenskyj sprach sich für eine Verlängerung um zwei Wochen aus. Russland reagierte bisher zurückhaltend auf diese Forderungen.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-24T12:38:58.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-          "publishedAt": "2026-12-24T12:38:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zweitägige Waffenruhe in der Ukraine",
-            "EU-Staatschefs fordern Verlängerung auf mindestens zwei Wochen",
-            "Bundeskanzler Merz unterstützt Forderung"
-          ],
-          "omittedContext": "Keine Informationen zur Reaktion Russlands.",
-          "framingNote": "Fokus auf die diplomatische Initiative der EU."
+          "omittedContext": "Es wird nicht im Detail erklärt, warum den beiden Personen zunächst die Einreise verweigert wurde oder welche Papiere genau fehlten.",
+          "framingNote": "Die Zeit rahmt das Thema mit Fokus auf die humanitäre Notlage und die Intervention des UN-Gremiums."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Krieg in der Ukraine - Europäische Staaten fordern Ausweitung der Waffenruhe - Russland und Ukraine sprechen bereits von Bruch",
-          "url": "https://www.deutschlandfunk.de/europaeische-staaten-fordern-ausweitung-der-waffenruhe-russland-und-ukraine-sprechen-bereits-von-bru-100.html",
-          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "title": "Nach Wochen im Transitbereich - UNO-Kinderrechtsausschuss: Frau und Tochter aus Syrien sollen Flughafen München verlassen dürfen",
+          "url": "https://www.deutschlandfunk.de/uno-kinderrechtsausschuss-frau-und-tochter-aus-syrien-sollen-flughafen-muenchen-verlassen-duerfen-100.html",
+          "publishedAt": "2026-12-24T18:17:46.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Waffenruhe in der Nacht gestartet",
-            "Selenskyj fordert Verlängerung um zwei Wochen",
-            "Berichte über Bruch der Waffenruhe"
+            "Der UNO-Kinderrechtsausschuss fordert Deutschland auf, der kurdischen Frau aus Syrien und ihrem Kind die Einreise zu ermöglichen.",
+            "Die Familie befand sich zuvor wochenlang im Transitbereich."
           ],
-          "omittedContext": "Keine Details zu den gemeldeten Verstößen.",
-          "framingNote": "Neutraler Bericht mit Einbezug der aktuellen Lage vor Ort."
+          "omittedContext": "Die genauen rechtlichen Hürden des deutschen Aufenthaltsrechts im konkreten Fall werden nicht tiefgehend juristisch aufgeschlüsselt.",
+          "framingNote": "Der Deutschlandfunk berichtet neutral und ordnet die Aufforderung als offizielle Intervention des UNO-Ausschusses ein."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-          "url": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html",
-          "publishedAt": "2026-12-24T12:04:56.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Flughafen München: Uno-Ausschuss will Abschiebung syrischer Mutter und Tochter aussetzen",
+          "url": "https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen-a-596ab4d9-6922-442f-b166-25c8cd1a6da2",
+          "publishedAt": "2026-12-24T17:39:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Weihnachts-Waffenruhe bis Freitag geplant",
-            "Selenskyj will Verlängerung",
-            "Kreml bremst"
+            "Die Mutter und Tochter kamen aus Syrien und durften nicht zum Vater nach Deutschland einreisen.",
+            "Ein Uno-Gremium fordert die Aussetzung der Abschiebung."
           ],
-          "omittedContext": "Keine explizite Nennung der EU-Staatschefs.",
-          "framingNote": "Wirtschaftsorientierte Einordnung der politischen Lage."
+          "omittedContext": "Es wird offen gelassen, welche konkreten Schritte die Bundespolizei oder das Bundesinnenministerium als Reaktion auf die UN-Forderung einleiten.",
+          "framingNote": "Der Spiegel fokussiert sich prägnant auf das Schicksal der Familie und den Druck durch die Vereinten Nationen."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
-          "publishedAt": "2026-12-24T12:00:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Syrerin und Tochter harren seit Wochen im Flughafen aus – UN fordern sofortige Einreise",
+          "url": "https://www.welt.de/politik/deutschland/article6b2d40b85a25007e0a36a793/muenchen-syrerin-und-tochter-harren-seit-wochen-im-flughafen-aus-un-fordern-sofortige-einreise.html",
+          "publishedAt": "2026-12-24T16:54:17.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Merz für Ausweitung der Weihnachtswaffenruhe",
-            "Selenskyj schlägt Verlängerung vor",
-            "Russland meldet einzelne Verstöße"
+            "Die Personen landeten am 14. November ohne gültige Papiere per Linienflug in München.",
+            "Die UN fordern die sofortige Einreise und Deutschland muss die Eilentscheidung umsetzen."
           ],
-          "omittedContext": "Keine Details zum Umfang der Verstöße.",
-          "framingNote": "Ticker-Format mit Fokus auf aktuelle Entwicklungen."
+          "omittedContext": "Die Hintergründe der Flucht aus Syrien oder die genaue familiäre Situation des Vaters in Deutschland werden nicht vertieft.",
+          "framingNote": "Die Welt betont den behördlichen Kontext der fehlenden gültigen Papiere und den Zwang zur Umsetzung der UN-Entscheidung."
         }
       ]
     },
     {
-      "id": "story_84f97e1ae8d6",
-      "title": "Selbstmordattentat in Pakistan",
-      "summary": "Bei einem Selbstmordattentat während einer Trauerfeier im Nordwesten Pakistans sind mindestens 27 Menschen ums Leben gekommen. Die Hintergründe der Tat sind noch unklar, ebenso wie die genaue Verantwortlichkeit. Die Region ist derzeit Schauplatz politischer Spannungen zwischen der Zentralregierung und lokalen Kräften.",
+      "id": "story_50cb66844f22",
+      "title": "Explosion eines Einfamilienhauses an Heiligabend in Jülich",
+      "summary": "In Jülich im Kreis Düren hat eine schwere Explosion ein Einfamilienhaus am Heiligabend erheblich zerstört. Mindestens eine Bewohnerin wurde bei dem Unglück verletzt und ins Krankenhaus gebracht. Einsatzkräfte suchen unter den Trümmern nach einer weiteren vermissten Person.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-24T17:46:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Konflikt mit Afghanistan - Mindestens 27 Tote nach mutmaßlichem Selbstmordattentat in Pakistan",
-          "url": "https://www.deutschlandfunk.de/mindestens-27-tote-nach-mutmasslichem-selbstmordattentat-in-pakistan-102.html",
-          "publishedAt": "2026-12-24T12:36:56.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 27 Tote",
-            "Ort: Nordwesten Pakistans",
-            "Mutmaßliches Selbstmordattentat"
-          ],
-          "omittedContext": "Keine Informationen zum politischen Kontext der Region.",
-          "framingNote": "Kurze, sachliche Meldung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-          "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-          "publishedAt": "2026-12-24T11:51:01.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Attentäter zündete Sprengstoffweste während Trauerfeier",
-            "Todeszahlen schwanken"
-          ],
-          "omittedContext": "Keine Nennung der Opferzahl.",
-          "framingNote": "Fokus auf den Tathergang."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Streit mit Afghanistan als Grund: Mindestens 27 Tote bei Anschlag auf Trauergesellschaft in Pakistan",
-          "url": "https://www.n-tv.de/politik/Mindestens-27-Tote-bei-Anschlag-auf-Trauergesellschaft-in-Pakistan-id31677651.html",
-          "publishedAt": "2026-12-24T11:48:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 27 Tote",
-            "Streit um Provinz Khyber Pakhtunkhwa als Hintergrund",
-            "Zentralregierung entzieht Region politische Hoheit"
-          ],
-          "omittedContext": "Keine Details zur Identität des Attentäters.",
-          "framingNote": "Kontextualisiert den Anschlag mit dem politischen Konflikt."
-        }
-      ]
-    },
-    {
-      "id": "story_da0c61a75cce",
-      "title": "Thomas Gottschalks Gesundheitsupdate",
-      "summary": "Ein Jahr nach der öffentlichen Bekanntgabe seiner Krebserkrankung hat sich Thomas Gottschalk in einem Video an seine Fans gewandt. Er bezeichnete das Jahr 2026 als ein Jahr der Arzttermine und Physiotherapien. Trotz der gesundheitlichen Herausforderungen blickt der Moderator optimistisch in die Zukunft.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:39:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Thomas Gottschalk nennt 2026 »Jahr der Arzttermine und Physiotherapien«",
-          "url": "https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438",
-          "publishedAt": "2026-12-24T12:39:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Gottschalk gab vor einem Jahr Krebserkrankung bekannt",
-            "Bezeichnet 2026 als Jahr der Arzttermine und Physiotherapien",
-            "Blickt optimistisch nach vorn"
-          ],
-          "omittedContext": "Keine Details zum aktuellen medizinischen Befund.",
-          "framingNote": "Persönlich-emotionaler Fokus."
-        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Gottschalk über 2026: „War ein Jahr der Arzttermine“",
-          "url": "https://www.focus.de/kultur/gottschalk-ueber-2026-war-ein-jahr-der-arzttermine_52187e6a-7692-4f9f-b618-9ab2baffaa4a.html",
-          "publishedAt": "2026-12-24T12:29:00.000Z",
+          "title": "Einfamilienhaus in Jülich: Frau verletzt bei Explosion an Heiligabend – Person vermisst",
+          "url": "https://www.focus.de/panorama/einfamilienhaus-in-juelich-frau-verletzt-bei-explosion-an-heiligabend-person-vermisst_86a37ecc-48eb-4616-ae5f-20d844a92c33.html",
+          "publishedAt": "2026-12-24T17:46:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Gottschalk nannte 2026 Jahr der Arzttermine und Physiotherapien",
-            "Video auf Instagram veröffentlicht"
+            "Bei einer Explosion in einem Einfamilienhaus in Jülich westlich von Köln wurde an Heiligabend mindestens eine Bewohnerin verletzt.",
+            "Eine Person wird nach dem Unglück vermisst."
           ],
-          "omittedContext": "Keine Erwähnung der Krebserkrankung als Hintergrund.",
-          "framingNote": "Kurze Zusammenfassung der Aussage."
+          "omittedContext": "Die Ursache der Explosion wird in dem Bericht nicht genannt.",
+          "framingNote": "Focus berichtet kurz und sachlich über den dramatischen Vorfall an den Feiertagen."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Eine Person in Jülich vermisst: Explosion zerstört Einfamilienhaus an Heiligabend",
+          "url": "https://www.n-tv.de/panorama/Explosion-zerstoert-Einfamilienhaus-an-Heiligabend-id31678081.html",
+          "publishedAt": "2026-12-24T17:29:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Haus im rheinischen Jülich wurde durch eine Explosion zerstört.",
+            "Ein Bewohner wurde verletzt geborgen, Rettungskräfte suchen nach einer vermissten Person."
+          ],
+          "omittedContext": "Ob sich die vermisste Person zum Zeitpunkt der Explosion tatsächlich im Gebäude befand, ist unklar.",
+          "framingNote": "n-tv berichtet aktuell und konzentriert sich auf den laufenden Rettungseinsatz."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "In der Nähe von Köln: Mindestens ein Verletzter bei Explosion in Jülich",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-juelich-einfamilienhaus-zerstoert-zwei-menschen-vermisst-accg-201804632.html",
+          "publishedAt": "2026-12-24T16:23:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Einfamilienhaus im Kreis Düren wurde nach der Explosion stark beschädigt.",
+            "Mindestens ein Bewohner wurde verletzt, zwei Personen wurden zunächst vermisst."
+          ],
+          "omittedContext": "Es gibt keine Informationen darüber, ob technische Defekte, Gas oder vorsätzliches Handen die Explosion ausgelöst haben.",
+          "framingNote": "Die FAZ schildert die Ereignisse nüchtern als regionale Kurznachricht."
         }
       ]
     },
     {
-      "id": "story_336c4f945f4f",
-      "title": "Angriffe auf Bahnpersonal",
-      "summary": "Die Bundespolizei verzeichnet einen deutlichen Anstieg bei Angriffen auf Beschäftigte im Bahnverkehr. Bis Oktober dieses Jahres wurden bereits mehr als 3.100 Fälle von Körperverletzung und Bedrohung registriert. Die Zahlen liegen damit über denen des Vorjahreszeitraums.",
+      "id": "story_a8969f15743a",
+      "title": "Unwetter und Schneestürme beeinträchtigen Weihnachtsreiseverkehr in den USA",
+      "summary": "Heftige Schneestürme und starke Winde sorgen in den Vereinigten Staaten an Heiligabend für erhebliche Beeinträchtigungen im Reiseverkehr. Millionen Menschen sind von den wetterbedingten Verzögerungen bei Flug- und Straßenverbindungen betroffen. Der Bundesstaat New Jersey hat als vorbeugende Maßnahme bereits den Notstand ausgerufen.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
+      "latestPublishedAt": "2026-12-24T18:17:46.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum",
-          "url": "https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html",
-          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
+          "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html",
+          "publishedAt": "2026-12-24T18:17:46.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mehr als 3.100 Angriffe bis Oktober",
-            "Anstieg gegenüber Vorjahreszeitraum"
+            "Schwere Unwetter beeinträchtigen den Flug- und Straßenverkehr in den USA an Heiligabend.",
+            "Die Reisepläne von Millionen Menschen sind durchkreuzt worden."
           ],
-          "omittedContext": "Keine Details zur Art der Angriffe oder Tätergruppen.",
-          "framingNote": "Sachliche Wiedergabe der Polizeistatistik."
+          "omittedContext": "Es werden keine genauen Zahlen genannt, wie viele Flüge konkret gestrichen wurden oder welche Regionen am schwersten betroffen sind.",
+          "framingNote": "Der Deutschlandfunk fasst die globalen Meldungen über das US-Unwetter kompakt zusammen."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Deutsche Bahn, Flixtrain und Co: Mehr als 3100 Angriffe auf Bahn-Beschäftigte gezählt",
-          "url": "https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5",
-          "publishedAt": "2026-12-24T11:49:00.000Z",
+          "title": "USA: Sturm sorgt an Weihnachten für Chaos im Flugverkehr",
+          "url": "https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d",
+          "publishedAt": "2026-12-24T17:52:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Mehr als 3.100 Angriffe gezählt",
-            "Fälle von Körperverletzung und Bedrohung"
+            "Starke Winde und drohende Unwetter sorgen für Chaos im Flugverkehr an der US-Ostküste.",
+            "Der US-Bundesstaat New Jersey rief als vorbeugende Maßnahme den Notstand aus."
           ],
-          "omittedContext": "Keine Erwähnung der genauen zeitlichen Einordnung der Zunahme.",
-          "framingNote": "Fokus auf die Schwere der Delikte."
-        }
-      ]
-    },
-    {
-      "id": "story_5b0c16a9fb46",
-      "title": "Diskussion um Ansiedlung von Rüstungsfirmen in NRW",
-      "summary": "Die nordrhein-westfälische Landesregierung führt Gespräche mit Rüstungskonzernen über mögliche Produktionsstandorte im Bundesland. Im Gespräch ist unter anderem das ehemalige Ford-Gelände in Köln-Niehl. Die Konzerne Lockheed Martin und Rafael werden als potenzielle Interessenten genannt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände",
-          "url": "https://www.deutschlandfunk.de/bericht-nrw-spricht-mit-ruestungskonzernen-ueber-ansiedlung-auf-ford-gelaende-102.html",
-          "publishedAt": "2026-12-24T12:36:56.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "NRW-Regierung führt Gespräche mit Rüstungskonzernen",
-            "Ford-Gelände als möglicher Standort"
-          ],
-          "omittedContext": "Keine Nennung der Firmennamen.",
-          "framingNote": "Bericht über wirtschaftspolitische Gespräche."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html",
-          "publishedAt": "2026-12-24T12:31:14.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Lockheed Martin und Rafael als Interessenten",
-            "Ford-Gelände in Köln-Niehl im Gespräch"
-          ],
-          "omittedContext": "Keine Details zum Stand der Verhandlungen.",
-          "framingNote": "Fokus auf die beteiligten Unternehmen."
-        }
-      ]
-    },
-    {
-      "id": "story_9738b8c31e3c",
-      "title": "Handballer Mathis Häseler verpasst WM",
-      "summary": "Der deutsche Handball-Nationalspieler Mathis Häseler wird aufgrund einer Fußverletzung nicht an der kommenden Weltmeisterschaft im eigenen Land teilnehmen können. Eine notwendige Operation macht den Einsatz unmöglich. Die Nachricht wurde am Heiligabend bekannt gegeben.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T12:36:32.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Operation notwendig: Handballer Häseler verpasst Heim-WM wegen Fußverletzung",
-          "url": "https://www.zeit.de/news/2026-12/24/handballer-haeseler-verpasst-heim-wm-wegen-fussverletzung",
-          "publishedAt": "2026-12-24T12:36:32.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Häseler verpasst Heim-WM",
-            "Grund: Fußverletzung",
-            "Operation notwendig"
-          ],
-          "omittedContext": "Keine Details zur Schwere der Verletzung.",
-          "framingNote": "Kurze Sportmeldung."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Handball-Heimturnier: Verletzung sorgt für WM-Aus von Nationalspieler Häseler",
-          "url": "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-mathis-haeseler-fehlt-deutschland-nach-verletzung-accg-201804366.html",
-          "publishedAt": "2026-12-24T12:20:59.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Mathis Häseler fällt für WM aus",
-            "Verletzung am Fuß"
-          ],
-          "omittedContext": "Keine Erwähnung der notwendigen Operation.",
-          "framingNote": "Sportliche Einordnung des Ausfalls."
+          "omittedContext": "Meteorologische Details über die genaue Entstehung des Sturms fehlen in der Meldung.",
+          "framingNote": "Der Spiegel berichtet knapp und präzise über die Auswirkungen des Sturms auf den Reiseverkehr."
         }
       ]
     }
