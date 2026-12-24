@@ -1,42 +1,131 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:37:00.002Z",
-  "storyCount": 8,
+  "generatedAt": "2026-12-24T03:41:27.968Z",
+  "storyCount": 9,
   "stories": [
     {
-      "id": "story_95809b19b170",
-      "title": "Waffenruhe und Angriffe im Ukraine-Krieg",
-      "summary": "Zwischen Russland und der Ukraine ist eine zweitägige Waffenruhe über Weihnachten in Kraft getreten, die von den USA vermittelt wurde. Unmittelbar vor Beginn der Feuerpause meldete die Ukraine russische Luftangriffe, die unter anderem Einrichtungen des Roten Kreuzes in Kiew trafen. Beide Kriegsparteien haben sich gegenseitig vor einem Bruch der Vereinbarung gewarnt.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
+      "id": "story_0760b1536a61",
+      "title": "Waffenruhe zwischen Russland und der Ukraine",
+      "summary": "Russland und die Ukraine haben unter Vermittlung der USA drei zweitägige Feuerpausen für die Feiertage vereinbart. Die erste dieser Waffenruhen ist bereits in Kraft getreten, wobei beide Seiten vor Verstößen warnen. Während Kiew eine längere Waffenruhe angestrebt hatte, lehnte Moskau dies ab.",
+      "articleCount": 9,
+      "sourceCount": 8,
+      "leftPercent": 33,
+      "centerPercent": 45,
+      "rightPercent": 22,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:08:57.000Z",
+      "latestPublishedAt": "2026-12-24T03:36:00.000Z",
       "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Für 48 Stunden sollen die Waffen schweigen",
+          "url": "https://www.spiegel.de/ausland/fuer-48-stunden-sollen-die-waffen-schweigen-a-313ea32a-72e7-4496-b619-f3fbb07a3f5b",
+          "publishedAt": "2026-12-24T03:36:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Drei kurze Feuerpausen zu den Feiertagen vereinbart",
+            "Kiew wollte längere Waffenruhe",
+            "Erste Feuerpause hat begonnen"
+          ],
+          "omittedContext": "Die genauen Bedingungen der Vermittlung durch die USA werden nicht detailliert erläutert.",
+          "framingNote": "Der Artikel betont die 'seltsam anmutende Uhrzeit' des Beginns auf Wunsch Moskaus."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Die Lage im Überblick: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+          "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew/100280087.html",
+          "publishedAt": "2026-12-24T03:00:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "48 Stunden Waffenruhe",
+            "Drei kurze Feuerpausen vereinbart",
+            "Moskau lehnte längere Pause ab"
+          ],
+          "omittedContext": "Die konkreten Auswirkungen auf die Frontlinie bleiben spekulativ.",
+          "framingNote": "Analytischer Ton, der die strategischen Hintergründe der Ablehnung durch Moskau beleuchtet."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Zweitägige Weihnachts-Waffenruhe in Kraft getreten",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html",
+          "publishedAt": "2026-12-24T02:20:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA vermittelten Waffenruhe",
+            "Drei je zweitägige Feuerpausen vereinbart",
+            "Erste Pause gilt bis Ende Freitag"
+          ],
+          "omittedContext": "Keine Erwähnung der russischen Ablehnung einer längeren Pause.",
+          "framingNote": "Sachliche, nachrichtenorientierte Darstellung."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten",
           "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-ueber-weihnachten-in-kraft-getreten-102.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
+          "publishedAt": "2026-12-24T01:43:40.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zweitägige Waffenruhe über Weihnachten in Kraft",
+            "Zweitägige Waffenruhe in Kraft",
             "Vermittlung durch die USA",
-            "Erste von drei geplanten Waffenruhen"
+            "Erste von drei Feuerpausen"
           ],
-          "omittedContext": "Details zu den anderen zwei geplanten Waffenruhen fehlen.",
-          "framingNote": "Sachlich-berichtend, Fokus auf die diplomatische Vermittlung."
+          "omittedContext": "Keine Details zu den gegenseitigen Warnungen vor Verstößen.",
+          "framingNote": "Neutrale, knappe Zusammenfassung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Erste von drei Waffenruhen laut Russland in Kraft",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-24T01:37:19.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland hält sich laut eigenen Angaben an Waffenruhe",
+            "Ukraine schlug Verlängerung vor"
+          ],
+          "omittedContext": "Die Rolle der USA als Vermittler wird nicht explizit genannt.",
+          "framingNote": "Fokus auf die russische Perspektive und den Liveblog-Charakter."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Zweitägige Feuerpause in Kraft: Trump sieht Ukraine-Waffenruhe als \"wichtigen Schritt in Richtung Frieden\"",
+          "url": "https://www.n-tv.de/politik/Trump-sieht-Ukraine-Waffenruhe-als-wichtigen-Schritt-in-Richtung-Frieden-id31677033.html",
+          "publishedAt": "2026-12-24T01:37:04.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Erste Waffenruhe seit Oktober",
+            "Trump bezeichnet Waffenruhe als wichtigen Schritt",
+            "Selenskyj und Peskow kündigen Antworten bei Verstößen an"
+          ],
+          "omittedContext": "Die Hintergründe der US-Vermittlung werden nur kurz gestreift.",
+          "framingNote": "Fokus auf die politische Einordnung durch Trump und die Drohgebärden der Kriegsparteien."
         },
         {
           "sourceId": "sueddeutsche",
           "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Erste Weihnachts-Waffenruhe in Kraft",
+          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe in Kraft",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
           "publishedAt": "2026-12-23T23:59:02.000Z",
           "bias": "center_left",
@@ -44,12 +133,29 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Drei kurze Feuerpausen für Weihnachten und Neujahr",
-            "Kiew forderte längere Waffenruhe",
-            "Kreml lehnte längere Waffenruhe ab"
+            "Drei Feuerpausen vereinbart",
+            "Kiew wollte längere Waffenruhe",
+            "Kreml lehnte längere Pause ab"
           ],
-          "omittedContext": "Keine Erwähnung der Vermittlung durch die USA.",
-          "framingNote": "Fokus auf die diplomatische Ablehnung durch den Kreml."
+          "omittedContext": "Keine Erwähnung der US-Vermittlung.",
+          "framingNote": "Kurze, prägnante Zusammenfassung der Ereignisse."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
+          "publishedAt": "2026-12-23T22:53:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erste von drei Waffenruhen in Kraft",
+            "Selenskyj schlägt Trump längere Waffenruhe vor"
+          ],
+          "omittedContext": "Keine Details zum genauen Ablauf der Feuerpause.",
+          "framingNote": "Ticker-Stil mit Fokus auf aktuelle Meldungen."
         },
         {
           "sourceId": "tagesschau",
@@ -62,79 +168,76 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Zweitägige Waffenruhe in Kraft",
-            "Gegenseitige Warnungen vor Bruch der Vereinbarung",
-            "Vorherige massive russische Angriffe auf ukrainische Städte"
+            "Erste von drei zweitägigen Waffenruhen in Kraft",
+            "Beide Seiten warnen vor Bruch der Vereinbarung",
+            "Zuvor massive russische Angriffe"
           ],
-          "omittedContext": "Keine Details zur Vermittlung durch die USA.",
-          "framingNote": "Betont die Fragilität der Waffenruhe durch gegenseitige Warnungen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-          "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e",
-          "publishedAt": "2026-12-23T21:11:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Russischer Luftangriff auf Kiew unmittelbar vor Waffenruhe",
-            "Humanitäre Einrichtung des Roten Kreuzes getroffen",
-            "Zweitägige Waffenruhe vereinbart"
-          ],
-          "omittedContext": "Keine Erwähnung der US-Vermittlung.",
-          "framingNote": "Fokus auf die Eskalation kurz vor der Waffenruhe."
-        },
+          "omittedContext": "Die Rolle der USA als Vermittler wird nicht erwähnt.",
+          "framingNote": "Betont die Fragilität der Waffenruhe durch den Hinweis auf vorangegangene Angriffe."
+        }
+      ]
+    },
+    {
+      "id": "story_46bc4eb86db3",
+      "title": "Verlängerung des Handelsfriedens zwischen USA und China",
+      "summary": "Die USA und China haben sich auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt. US-Präsident Trump kündigte an, dass die Aussetzung von Strafzöllen bis zum 10. Juli 2027 gelten soll. Damit soll eine Eskalation im Zollstreit vorerst vermieden werden.",
+      "articleCount": 9,
+      "sourceCount": 7,
+      "leftPercent": 22,
+      "centerPercent": 33,
+      "rightPercent": 45,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T02:52:59.000Z",
+      "articles": [
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt",
-          "url": "https://www.handelsblatt.com/politik/international/feuerpausen-ueber-jahreswechsel-erste-von-drei-waffenruhen-im-ukraine-krieg-beginnt/100279916.html",
-          "publishedAt": "2026-12-23T21:22:15.000Z",
+          "title": "Handelsstreit: USA verlängern Pause im Zollstreit mit China um sechs Monate",
+          "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280065.html",
+          "publishedAt": "2026-12-24T02:52:59.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Drei Feuerpausen für Weihnachten und Neujahr",
-            "Kiew wollte längere Waffenruhe",
-            "Moskau lehnte längere Waffenruhe ab"
+            "USA verlängern Pause im Zollstreit um sechs Monate",
+            "Zwist um KI-Chips spitzt sich zu"
           ],
-          "omittedContext": "Keine Erwähnung der US-Vermittlung.",
-          "framingNote": "Analytisch, hinterfragt die Motive Moskaus."
-        }
-      ]
-    },
-    {
-      "id": "story_35f5ce2d5c00",
-      "title": "Verlängerung des Handelsfriedens zwischen USA und China",
-      "summary": "Die USA und China haben sich auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt. US-Präsident Donald Trump kündigte die Maßnahme an, um eine Eskalation des Zollstreits zu Jahresbeginn zu verhindern. Auch die Ausweitung von Exportkontrollen für seltene Erden durch China bleibt vorerst ausgesetzt.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:08:57.000Z",
-      "articles": [
+          "omittedContext": "Das genaue Enddatum der Frist wird nicht genannt.",
+          "framingNote": "Wirtschaftsorientierte Analyse der Spannungsfelder."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Außenhandel - USA und China verlängern offenbar Frist im Zollstreit",
           "url": "https://www.deutschlandfunk.de/usa-und-china-verlaengern-offenbar-frist-im-zollstreit-104.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
+          "publishedAt": "2026-12-24T01:43:40.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "USA und China verlängern Handelsfrieden um sechs Monate",
-            "Einigung aus Washington gemeldet"
+            "USA und China verlängern Frist im Zollstreit um sechs Monate"
           ],
-          "omittedContext": "Keine Details zu den Hintergründen oder den beteiligten Akteuren.",
+          "omittedContext": "Keine Details zu den Hintergründen oder dem Datum.",
           "framingNote": "Kurze, neutrale Meldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+          "publishedAt": "2026-12-24T00:57:06.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Handelsfrieden bis 10. Juli verlängert",
+            "Vereinbarung zwischen Trump und China"
+          ],
+          "omittedContext": "Keine Erwähnung der Gründe für die Verlängerung.",
+          "framingNote": "Sachliche Berichterstattung über die Ankündigung."
         },
         {
           "sourceId": "n-tv",
@@ -148,10 +251,9 @@
           "factuality": "high",
           "keyFacts": [
             "USA und China verlängern Zoll-Pause bis Sommer",
-            "US-Präsident Trump kündigte Pause an",
-            "Chinas Exportkontrollen für seltene Erden vorerst auf Eis"
+            "Exportkontrollen für seltene Erden vorerst auf Eis"
           ],
-          "omittedContext": "Keine Erwähnung der Handelskammer-Einschätzungen.",
+          "omittedContext": "Das genaue Datum wird nicht genannt.",
           "framingNote": "Fokus auf die Deeskalation und wirtschaftliche Auswirkungen."
         },
         {
@@ -165,11 +267,11 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Handelsfrieden für weitere sechs Monate verlängert",
-            "Beteiligung von Donald Trump und Xi Jinping"
+            "Handelsfrieden für weitere sechs Monate",
+            "Trump und Xi Jinping wollen Zolleskalationen vermeiden"
           ],
-          "omittedContext": "Keine Details zu den spezifischen Zöllen.",
-          "framingNote": "Fokus auf die Staatschefs."
+          "omittedContext": "Keine Erwähnung des konkreten Datums.",
+          "framingNote": "Diplomatische Einordnung des Treffens."
         },
         {
           "sourceId": "spiegel",
@@ -182,44 +284,92 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "USA pausieren Strafzölle gegen China für sechs Monate",
-            "Deeskalation liegt im Interesse beider Seiten",
-            "US-Regierung fürchtet um eigene Wirtschaft"
+            "Trump verlängert Aussetzung der Strafzölle um sechs Monate"
           ],
-          "omittedContext": "Keine Erwähnung der Exportkontrollen für seltene Erden.",
-          "framingNote": "Wirtschaftspolitische Einordnung."
+          "omittedContext": "Keine Erwähnung des Enddatums.",
+          "framingNote": "Fokus auf die wirtschaftliche Notwendigkeit der Deeskalation."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Zollstreit: Handelsstreit-Pause zwischen USA und China sechs Monate verlängert",
-          "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-sechs-monate-verlaengert/100280069.html",
+          "title": "Zollstreit: USA verlängern Pause im Zollstreit mit China um sechs Monate",
+          "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280069.html",
           "publishedAt": "2026-12-23T22:45:06.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Handelspause bis Juli 2027 verlängert",
-            "Zusätzliche Zölle und Exportkontrollen bleiben ausgesetzt"
+            "USA und China verlängern Handelspause bis 10. Juli 2027"
           ],
-          "omittedContext": "Keine Erwähnung der politischen Hintergründe.",
-          "framingNote": "Fokus auf den Zeitrahmen."
+          "omittedContext": "Keine Erwähnung der Hintergründe.",
+          "framingNote": "Sachliche Zusammenfassung der Fakten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ US-Zollpolitik +++: USA und China verlängern Frist im Zollstreit",
+          "url": "https://www.handelsblatt.com/politik/international/usa-und-china-verlaengern-frist-im-zollstreit/30026990.html",
+          "publishedAt": "2026-12-23T21:43:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA und China verlängern Frist im Zollstreit"
+          ],
+          "omittedContext": "Keine Details zur Dauer der Verlängerung.",
+          "framingNote": "Ticker-Stil."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "USA und China verlängern Handelsfrieden um sechs Monate",
+          "url": "https://www.focus.de/politik/ausland/usa-und-china-verlaengern-handelsfrieden-um-sechs-monate_2565eac0-9199-4419-a7e1-ed315eb6b90e.html",
+          "publishedAt": "2026-12-23T21:43:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "USA und China verlängern Handelsfrieden um sechs Monate",
+            "Trump kündigte dies in Rede in Florida an"
+          ],
+          "omittedContext": "Keine Erwähnung des Enddatums.",
+          "framingNote": "Fokus auf die Ankündigung durch Trump."
         }
       ]
     },
     {
-      "id": "story_cd8c1e2d9a43",
-      "title": "Letzte Weihnachtsansprache von Bundespräsident Steinmeier",
-      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache vor dem Ende seiner Amtszeit im März zur Dankbarkeit aufgerufen. Er würdigte das gesellschaftliche Engagement als Gegenmittel zu Hass und Wut. Zudem betonte er die Stärke der deutschen Demokratie und die Bedeutung von Vielfalt.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 60,
-      "rightPercent": 20,
+      "id": "story_27ecca4d77b6",
+      "title": "Steinmeiers letzte Weihnachtsansprache",
+      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache zur Dankbarkeit aufgerufen. Er würdigte das gesellschaftliche Engagement für die Demokratie und betonte, dass Dankbarkeit ein Gegenmittel zu Hass und Wut sei. Seine Amtszeit endet im März des kommenden Jahres.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 14,
+      "centerPercent": 43,
+      "rightPercent": 43,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:21:15.000Z",
+      "latestPublishedAt": "2026-12-24T01:43:40.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
+          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html",
+          "publishedAt": "2026-12-24T01:43:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Steinmeier würdigt gesellschaftliches Engagement",
+            "Letzte Weihnachtsansprache",
+            "Amtszeit endet im März"
+          ],
+          "omittedContext": "Keine Zitate aus der Rede.",
+          "framingNote": "Sachliche Zusammenfassung."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
@@ -232,29 +382,27 @@
           "factuality": "high",
           "keyFacts": [
             "Steinmeier wirbt für Dankbarkeit",
-            "Einsatz für andere als Gegenmittel zu Hass und Wut",
-            "Letzte Weihnachtsansprache des Bundespräsidenten"
-          ],
-          "omittedContext": "Keine Erwähnung des Amtsendes im März.",
-          "framingNote": "Fokus auf die emotionale Botschaft."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
-          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Steinmeier würdigt gesellschaftliches Engagement",
-            "Amtszeit endet im März",
             "Letzte Weihnachtsansprache"
           ],
-          "omittedContext": "Keine Details zum Inhalt der Dankbarkeit.",
-          "framingNote": "Fokus auf die politische Einordnung des Amtsendes."
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Fokus auf die inhaltliche Botschaft."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Weihnachtsansprache: Steinmeier würdigt Vielfalt und ermutigt zur Dankbarkeit",
+          "url": "https://www.handelsblatt.com/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280073.html",
+          "publishedAt": "2026-12-23T23:10:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Steinmeier würdigt Vielfalt und Dankbarkeit",
+            "Dank an Menschen, die sich für Gemeinwohl einsetzen"
+          ],
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Zusammenfassender Bericht."
         },
         {
           "sourceId": "welt",
@@ -267,12 +415,11 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Steinmeier betont Bedeutung von Dankbarkeit und Mitgefühl",
-            "Aussage: Deutsche Demokratie ist stärker als gedacht",
-            "Letzte Weihnachtsansprache"
+            "Steinmeier hält letzte Weihnachtsansprache",
+            "Vielfalt als Stärke betont"
           ],
-          "omittedContext": "Keine Erwähnung des Amtsendes.",
-          "framingNote": "Fokus auf die Stärkung der Demokratie."
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Betont die emotionale und gesellschaftliche Bedeutung der Rede."
         },
         {
           "sourceId": "tagesschau",
@@ -286,11 +433,27 @@
           "factuality": "high",
           "keyFacts": [
             "Dankbarkeit als Gegenmittel zu Hass und Wut",
-            "Dank an Menschen, die sich für Gemeinwohl einsetzen",
-            "Letzte Weihnachtsansprache"
+            "Dank an Menschen, die sich für Gemeinwohl einsetzen"
           ],
-          "omittedContext": "Keine Erwähnung der Demokratie-Stärke.",
-          "framingNote": "Fokus auf die Dankbarkeit."
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Fokus auf die Kernbotschaft der Rede."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
+          "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html",
+          "publishedAt": "2026-12-23T23:01:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Letzte Weihnachtsansprache",
+            "Dankbarkeit als zentrales Thema"
+          ],
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Analytischer Blick auf die Rhetorik des Bundespräsidenten."
         },
         {
           "sourceId": "zdfheute",
@@ -303,24 +466,185 @@
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Dankbarkeit als Gegenmittel zu Hass",
-            "Würdigung von Menschen mit Verantwortung",
-            "Letzte Weihnachtsansprache"
+            "Steinmeier wirbt für Dankbarkeit",
+            "Dankbarkeit als Gegenmittel zu Hass"
           ],
-          "omittedContext": "Keine Erwähnung des Amtsendes.",
-          "framingNote": "Kurze Zusammenfassung."
+          "omittedContext": "Keine Erwähnung des Endes der Amtszeit.",
+          "framingNote": "Kurze, neutrale Zusammenfassung."
         }
       ]
     },
     {
-      "id": "story_bd552798999d",
-      "title": "Kritik an 'Spickzettel' des BAMF zu Migrationsdebatten",
-      "summary": "Das Bundesamt für Migration und Flüchtlinge (BAMF) hat einen 'Spickzettel' mit Tipps für Migrationsdiskussionen an Weihnachten veröffentlicht und nach öffentlicher Kritik wieder gelöscht. Die Behörde distanzierte sich von dem Dokument und erklärte, es sei ohne Wissen der Leitung veröffentlicht worden. In dem Text wurde unter anderem vom Begriff 'Flüchtling' abgeraten.",
-      "articleCount": 3,
+      "id": "story_dd1b89e0840c",
+      "title": "Regulierung von Künstlicher Intelligenz",
+      "summary": "Der OpenAI-Chef Sam Altman fordert die Einrichtung einer staatlichen US-Behörde zur Regulierung von Künstlicher Intelligenz. Er warnt vor den Risiken einer unkontrollierten Entwicklung, die katastrophale Schäden verursachen könnte. Bisher stößt sein Vorstoß bei der US-Regierung jedoch auf wenig Resonanz.",
+      "articleCount": 4,
       "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "leftPercent": 0,
+      "centerPercent": 25,
+      "rightPercent": 75,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-24T00:51:40.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "KI teils \"schlauer als Menschen\": OpenAI-Chef Altman plädiert für staatliche KI-Kontrollbehörde",
+          "url": "https://www.n-tv.de/wirtschaft/OpenAI-Chef-Altman-plaediert-fuer-staatliche-KI-Kontrollbehoerde-id31677009.html",
+          "publishedAt": "2026-12-24T00:51:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Altman plädiert für staatliche KI-Kontrollbehörde",
+            "KI teils schlauer als Menschen"
+          ],
+          "omittedContext": "Keine Erwähnung der bisherigen Reaktion der Regierung.",
+          "framingNote": "Fokus auf die Warnung vor katastrophalen Schäden."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Sam Altman: Seine KI revolutionierte die Welt – nun will er eine Behörde zur Regulierung",
+          "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html",
+          "publishedAt": "2026-12-24T00:42:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Altman schlägt Behörde vor",
+            "US-Regierung schenkt Warnungen wenig Gehör"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Befugnissen der Behörde.",
+          "framingNote": "Analytischer Bericht über die Diskrepanz zwischen Warnung und politischer Reaktion."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html",
+          "publishedAt": "2026-12-24T00:13:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "OpenAI-Chef will US-Behörde zur KI-Regulierung"
+          ],
+          "omittedContext": "Keine Erwähnung der Reaktion der Regierung.",
+          "framingNote": "Sachliche Meldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+          "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280076.html",
+          "publishedAt": "2026-12-23T23:59:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "OpenAI-Chef will US-Behörde zur KI-Regulierung"
+          ],
+          "omittedContext": "Keine Erwähnung der Reaktion der Regierung.",
+          "framingNote": "Sachliche Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_b50b588717b4",
+      "title": "Trainsurfing-Vorfall auf ICE",
+      "summary": "Ein 17-Jähriger wurde von der Bundespolizei festgenommen, nachdem er rund 150 Kilometer auf der Kupplung eines ICE von Hamburg nach Hannover mitgefahren war. Der Jugendliche führte eine Actionkamera und eine Skibrille mit sich. Gegen ihn wird nun wegen Erschleichens von Leistungen ermittelt.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T02:30:51.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Mit Kamera und Skibrille: 17-Jähriger fährt auf ICE-Kupplung von Hamburg nach Hannover",
+          "url": "https://www.n-tv.de/panorama/17-Jaehriger-faehrt-auf-ICE-Kupplung-von-Hamburg-nach-Hannover-id31677072.html",
+          "publishedAt": "2026-12-24T02:30:51.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "17-Jähriger fährt auf ICE-Kupplung",
+            "Hamburg nach Hannover",
+            "Ermittlungen wegen Erschleichens von Leistungen"
+          ],
+          "omittedContext": "Keine Erwähnung der Festnahme trotz Fluchtversuchen.",
+          "framingNote": "Bericht über den Vorfall mit Fokus auf die Ausrüstung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "17-Jähriger fährt 150 Kilometer auf ICE-Kupplung mit",
+          "url": "https://www.spiegel.de/panorama/17-jaehriger-faehrt-150-kilometer-auf-ice-kupplung-mit-a-84b0c1b1-c3d4-4a6d-b93a-2ab4f3b63c2f",
+          "publishedAt": "2026-12-24T02:03:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "17-Jähriger fährt 150 Kilometer auf ICE-Kupplung",
+            "Actionkamera und Skibrille dabei"
+          ],
+          "omittedContext": "Keine Erwähnung der Ermittlungsgründe.",
+          "framingNote": "Sachliche Zusammenfassung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Mit Actionkamera und Skibrille – 17-Jähriger fährt 150 Kilometer auf ICE mit",
+          "url": "https://www.welt.de/vermischtes/article6b2c798ba11b8fcd318478a3/von-hamburg-nach-hannover-mit-actionkamera-und-skibrille-17-jaehriger-faehrt-150-kilometer-auf-ice-mit.html",
+          "publishedAt": "2026-12-24T01:59:11.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "17-Jähriger fährt 150 Kilometer auf ICE",
+            "Bundespolizei nahm ihn trotz Fluchtversuchen fest"
+          ],
+          "omittedContext": "Keine Erwähnung der Ermittlungsgründe.",
+          "framingNote": "Betont die Gefährlichkeit und die Festnahme."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Lebensgefahr: 17-Jähriger fährt 150 Kilometer auf ICE-Kuppel",
+          "url": "https://www.focus.de/panorama/lebensgefahr-17-jaehriger-faehrt-150-kilometer-auf-ice-kuppel_1875d7e2-11ee-41b8-b6c1-38c6a1b0da6c.html",
+          "publishedAt": "2026-12-23T21:28:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "17-Jähriger fährt 150 Kilometer auf ICE-Kuppel"
+          ],
+          "omittedContext": "Keine Details zur Ausrüstung oder Festnahme.",
+          "framingNote": "Kurze Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_2ee5d9cb4ffd",
+      "title": "Bamf-Sprachtipps für Migrationsdebatten",
+      "summary": "Das Bundesamt für Migration und Flüchtlinge (Bamf) hat einen 'Spickzettel' mit Tipps für Migrationsdiskussionen veröffentlicht, der nach Kritik wieder gelöscht wurde. Die Behörde distanzierte sich von den Inhalten, da diese ohne Kenntnis der Leitung publiziert worden seien. Die Tipps enthielten unter anderem Empfehlungen zur Wortwahl.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
       "blindspotType": "none",
       "latestPublishedAt": "2026-12-23T23:32:00.000Z",
       "articles": [
@@ -335,11 +659,11 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "BAMF veröffentlichte Tipps für Migrationsdebatten",
-            "Dokument wurde gelöscht"
+            "Bamf zieht Spickzettel zurück",
+            "Tipps für Migrationsdiskussionen"
           ],
-          "omittedContext": "Keine Erwähnung der internen Distanzierung.",
-          "framingNote": "Fokus auf die Panne."
+          "omittedContext": "Keine Erwähnung der Distanzierung der Leitung.",
+          "framingNote": "Bericht über die Löschung."
         },
         {
           "sourceId": "n-tv",
@@ -352,12 +676,27 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "BAMF rät vom Begriff 'Flüchtling' ab",
-            "Dokument ohne Billigung der Leitung veröffentlicht",
-            "Nach Kritik offline genommen"
+            "Bamf nimmt Sprachtipps offline",
+            "Ohne Billigung der Leitung veröffentlicht"
           ],
-          "omittedContext": "Keine Erwähnung der inhaltlichen Details der Tipps.",
-          "framingNote": "Kritisch gegenüber der Behörde."
+          "omittedContext": "Keine Details zu den konkreten Tipps.",
+          "framingNote": "Kritische Berichterstattung über die Behörde."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Frieden unterm Weihnachtsbaum?: Bamf zieht „Spickzettel“ für Migrationsdiskussionen zurück",
+          "url": "https://www.handelsblatt.com/politik/deutschland/frieden-unterm-weihnachtsbaum-bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck/100280066.html",
+          "publishedAt": "2026-12-23T23:08:21.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bamf zieht Spickzettel zurück"
+          ],
+          "omittedContext": "Keine Erwähnung der Distanzierung der Leitung.",
+          "framingNote": "Sachliche Zusammenfassung."
         },
         {
           "sourceId": "welt",
@@ -370,43 +709,106 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "BAMF distanziert sich von 'Spickzettel'",
-            "Veröffentlichung ohne Kenntnis der Leitung",
-            "Löschung unverzüglich veranlasst"
+            "Bamf distanziert sich von Spickzettel",
+            "Ohne Kenntnis der Leitung veröffentlicht"
           ],
-          "omittedContext": "Keine Erwähnung der inhaltlichen Kritikpunkte.",
-          "framingNote": "Fokus auf die interne Aufarbeitung."
+          "omittedContext": "Keine Details zu den konkreten Tipps.",
+          "framingNote": "Fokus auf die interne Distanzierung."
         }
       ]
     },
     {
-      "id": "story_cd7bc64e84d7",
-      "title": "Bestätigung von Catherine Pollard als Übergangs-UN-Generalsekretärin",
-      "summary": "Die UN-Vollversammlung hat die Diplomatin Catherine Pollard als kommissarische Generalsekretärin bestätigt. Da sich der Sicherheitsrat nicht auf einen Nachfolger für António Guterres einigen konnte, wurde Pollard als Übergangslösung gewählt. Sie ist die erste Frau in diesem Amt.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 20,
-      "centerPercent": 20,
-      "rightPercent": 60,
+      "id": "story_04594fda96e9",
+      "title": "Ernennung eines vorbestraften Büroleiters durch AfD-Minister",
+      "summary": "Der Justizminister von Sachsen-Anhalt, Bennet Brämer, steht in der Kritik, weil er einen rechtskräftig verurteilten Gewalttäter als Büroleiter eingestellt hat. Der Richterbund fordert eine Erklärung und warnt, dass dies gegen den Grundsatz der Bestenauslese verstoßen könnte.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
+      "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:08:57.000Z",
+      "latestPublishedAt": "2026-12-24T03:07:00.000Z",
       "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Rechtsextremer Gewalttäter als Büroleiter: Richterbund fordert Erklärung von AfD-Justizminister Bennet Brämer",
+          "url": "https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67",
+          "publishedAt": "2026-12-24T03:07:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Justizminister Brämer stellt verurteilten Gewalttäter als Büroleiter ein",
+            "Richterbund fordert Erklärung"
+          ],
+          "omittedContext": "Keine Details zur Person des Büroleiters.",
+          "framingNote": "Kritische Einordnung der Personalentscheidung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Sachsen-Anhalt: Richterbund fordert Erklärung von AfD-Justizminister",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe",
+          "publishedAt": "2026-12-24T00:31:50.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Minister Brämer hat vorbestraften Rechtsextremen zum Büroleiter ernannt",
+            "Richterbund sorgt sich um Ämtervergabe"
+          ],
+          "omittedContext": "Keine Erwähnung des Grundsatzes der Bestenauslese.",
+          "framingNote": "Sachliche Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_957b858e3eea",
+      "title": "Übergangs-Generalsekretärin der Vereinten Nationen",
+      "summary": "Die UN-Vollversammlung hat die Diplomatin Catherine Pollard zur kommissarischen Generalsekretärin ernannt. Da sich der Sicherheitsrat nicht auf einen Nachfolger für António Guterres einigen konnte, wurde diese Übergangslösung gewählt. Pollard ist die erste Frau in diesem Amt.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 20,
+      "rightPercent": 40,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T01:53:59.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "UN-Generalsekretärin: Catherine Pollard wird erste Frau an der Spitze der Vereinten Nationen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres",
+          "publishedAt": "2026-12-24T01:53:59.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Catherine Pollard zur Übergangsleiterin ernannt",
+            "Erste Frau an der Spitze der UN"
+          ],
+          "omittedContext": "Keine Erwähnung der Gründe für das Scheitern der Nachfolgesuche.",
+          "framingNote": "Sachliche Meldung."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt",
           "url": "https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-108.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
+          "publishedAt": "2026-12-24T01:43:40.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard als kommissarische Generalsekretärin bestätigt",
-            "Bestätigung durch UNO-Vollversammlung"
+            "Diplomatin Pollard als kommissarische Generalsekretärin bestätigt"
           ],
           "omittedContext": "Keine Erwähnung, dass sie die erste Frau ist.",
-          "framingNote": "Sachliche Kurzmeldung."
+          "framingNote": "Kurze Meldung."
         },
         {
           "sourceId": "handelsblatt",
@@ -419,12 +821,11 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard als Übergangs-Generalsekretärin bestätigt",
-            "Erste Frau im Amt",
-            "Sicherheitsrat konnte sich nicht auf Nachfolge einigen"
+            "Pollard bestätigt",
+            "Erste Frau im Amt"
           ],
-          "omittedContext": "Keine Erwähnung der Dauer der Übergangslösung.",
-          "framingNote": "Fokus auf die historische Bedeutung."
+          "omittedContext": "Keine Details zum Scheitern im Sicherheitsrat.",
+          "framingNote": "Betont die historische Bedeutung."
         },
         {
           "sourceId": "spiegel",
@@ -437,11 +838,10 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard als Übergangslösung bestätigt",
-            "Sicherheitsrat scheiterte bei Nachfolge",
-            "Historisch einmaliger Vorgang"
+            "Nachfolge scheitert am Sicherheitsrat",
+            "Pollard als Übergangslösung"
           ],
-          "omittedContext": "Keine Erwähnung ihrer Herkunft.",
+          "omittedContext": "Keine Erwähnung, dass sie die erste Frau ist.",
           "framingNote": "Fokus auf das Scheitern des Sicherheitsrats."
         },
         {
@@ -455,56 +855,37 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Catherine Pollard als vorläufige Generalsekretärin bestätigt",
-            "Monatelange Versuche des Sicherheitsrats zur Einigung"
+            "Pollard als vorläufige Generalsekretärin bestätigt"
           ],
           "omittedContext": "Keine Erwähnung, dass sie die erste Frau ist.",
-          "framingNote": "Fokus auf den Prozess."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "United Nations: Erste Frau im Amt – Pollard als Übergangs-Generalsekretärin bestätigt",
-          "url": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html",
-          "publishedAt": "2026-12-23T20:47:13.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Pollard als Übergangs-Generalsekretärin bestätigt",
-            "Erste Frau im Amt"
-          ],
-          "omittedContext": "Keine Erwähnung der monatelangen Verhandlungen.",
-          "framingNote": "Fokus auf die Person."
+          "framingNote": "Sachliche Zusammenfassung."
         }
       ]
     },
     {
-      "id": "story_c97ef963d98b",
+      "id": "story_4d868e9af9b4",
       "title": "Ermittlungen zu Anschlagsplänen in Brasilien",
-      "summary": "Die brasilianische Polizei ermittelt gegen eine extremistische Gruppe, die Anschläge rund um die Amtseinführung von Präsident Lula geplant haben soll. Zu den mutmaßlichen Zielen gehörten der Kongress, der Präsidentenpalast und Flughäfen. Es kam bereits zu Festnahmen und Durchsuchungen.",
-      "articleCount": 4,
-      "sourceCount": 4,
+      "summary": "Die brasilianische Polizei ermittelt gegen eine extremistische Gruppe, die Anschläge auf die Amtseinführung von Präsident Lula geplant haben soll. Zu den mutmaßlichen Zielen gehörten der Kongress, der Präsidentenpalast und Flughäfen. Es kam bereits zu Festnahmen und Durchsuchungen.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "centerPercent": 67,
+      "rightPercent": 33,
       "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-24T00:08:57.000Z",
+      "latestPublishedAt": "2026-12-24T01:43:40.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Südamerika - Polizei in Brasilien ermittelt zu mutmaßlichen geplanten Angriffen auf Amtseinführung von Präsident Lula",
           "url": "https://www.deutschlandfunk.de/polizei-in-brasilien-ermittelt-zu-mutmasslichen-geplanten-angriffen-auf-amtseinfuehrung-von-praeside-104.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
+          "publishedAt": "2026-12-24T01:43:40.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Polizei ermittelt zu geplanten Angriffen auf Lulas Amtseinführung",
-            "Brasilien"
+            "Polizei ermittelt zu geplanten Angriffen auf Amtseinführung von Lula"
           ],
           "omittedContext": "Keine Details zu den Zielen oder Festnahmen.",
           "framingNote": "Kurze Meldung."
@@ -520,12 +901,12 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Extremistische Gruppe plante Anschläge auf Kongress, Präsidentenpalast und Flughäfen",
-            "Festnahmen und Durchsuchungen",
-            "Mutmaßlicher Brandanschlag auf Obersten Gerichtshof geplant"
+            "Extremistische Gruppe plante Anschläge",
+            "Ziele: Kongress, Präsidentenpalast, Flughäfen",
+            "Festnahmen und Durchsuchungen"
           ],
-          "omittedContext": "Keine Erwähnung des Datums der Amtseinführung.",
-          "framingNote": "Fokus auf die Schwere der Anschlagspläne."
+          "omittedContext": "Keine Erwähnung des geplanten Brandanschlags auf den Obersten Gerichtshof.",
+          "framingNote": "Detaillierter Bericht über die Sicherheitslage."
         },
         {
           "sourceId": "faz",
@@ -538,160 +919,11 @@
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Extremisten planten Anschläge zur Vereidigung",
-            "Ermittlungen gegen Verdächtige"
+            "Extremisten planten Anschläge zur Amtseinführung",
+            "Festnahmen"
           ],
-          "omittedContext": "Keine Details zu den spezifischen Zielen.",
-          "framingNote": "Fokus auf die Ermittlungen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Ermittlungen gegen Extremisten: Brasilien: Anschläge um Lulas Amtseinführung geplant",
-          "url": "https://www.handelsblatt.com/politik/international/ermittlungen-gegen-extremisten-brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant/100280057.html",
-          "publishedAt": "2026-12-23T21:25:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Anschläge in Brasília geplant",
-            "Ziele waren Kongress, Präsidentenpalast und Flughäfen"
-          ],
-          "omittedContext": "Keine Erwähnung der Festnahmen.",
-          "framingNote": "Fokus auf die geografischen Ziele."
-        }
-      ]
-    },
-    {
-      "id": "story_f892b50b7e28",
-      "title": "Verdacht auf russische Sabotage bei Explosionen in Serbien",
-      "summary": "Westliche Geheimdienste vermuten russische Sabotage hinter schweren Explosionen in einer serbischen Munitionsfabrik, bei denen 20 Menschen starben. Es gibt Hinweise auf einen gezielten Drohnenangriff, der dem russischen Militärgeheimdienst GRU zugeschrieben wird. Die Versorgungslage für die europäische Rüstungsindustrie bleibt aufgrund der zerstörten Kapazitäten angespannt.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:08:57.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rüstung - Nach zerstörter Sprengstoff-Fabrik in Serbien: Polnisches Unternehmen Nitro-Chem kann TNT-Produktion nicht steigern",
-          "url": "https://www.deutschlandfunk.de/nach-zerstoerter-sprengstoff-fabrik-in-serbien-polnisches-unternehmen-nitro-chem-kann-tnt-produktion-102.html",
-          "publishedAt": "2026-12-24T00:08:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zerstörte Sprengstoff-Fabrik in Serbien",
-            "Polnisches Unternehmen Nitro-Chem kann Produktion nicht steigern",
-            "Versorgungslage für europäische Rüstungsindustrie schwierig"
-          ],
-          "omittedContext": "Keine Erwähnung des Sabotage-Verdachts.",
-          "framingNote": "Fokus auf die wirtschaftlichen Folgen für die Rüstungsindustrie."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-          "url": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
-          "publishedAt": "2026-12-23T23:32:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Drohnen als Auslöser für Explosionen vermutet",
-            "Hinweise auf russische Sabotage",
-            "Verdacht auf russischen Militärgeheimdienst GRU"
-          ],
-          "omittedContext": "Keine Erwähnung der Opferzahlen.",
-          "framingNote": "Fokus auf die geheimdienstlichen Erkenntnisse."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Ukraine-Krieg: Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/100280071.html",
-          "publishedAt": "2026-12-23T23:12:48.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "20 Menschen bei Explosionen in serbischer Sprengstofffabrik gestorben",
-            "Mehr als 1700 verletzt",
-            "Geheimdienste vermuten russische Sabotage"
-          ],
-          "omittedContext": "Keine Erwähnung der Drohnen-Theorie.",
-          "framingNote": "Fokus auf das menschliche Leid und den Sabotage-Verdacht."
-        }
-      ]
-    },
-    {
-      "id": "story_b8808e49880b",
-      "title": "OpenAI-Chef fordert KI-Regulierungsbehörde",
-      "summary": "Sam Altman, der Chef von OpenAI, hat sich für die Gründung einer US-Behörde zur Regulierung von Künstlicher Intelligenz ausgesprochen. Angesichts der rasanten Entwicklung und potenzieller Risiken hält er staatliche Grenzen für notwendig. Die Forderung wird von verschiedenen Medien aufgegriffen.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T00:13:44.000Z",
-      "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
-          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html",
-          "publishedAt": "2026-12-24T00:13:44.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sam Altman fordert US-Behörde zur KI-Regulierung",
-            "Warnungen vor außer Kontrolle geratener Technologie"
-          ],
-          "omittedContext": "Keine Erwähnung der spezifischen regulatorischen Maßnahmen.",
-          "framingNote": "Fokus auf die Forderung nach staatlicher Kontrolle."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
-          "url": "https://www.zeit.de/news/2026-12/24/openai-chef-will-us-behoerde-zur-ki-regulierung",
-          "publishedAt": "2026-12-23T23:59:17.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "OpenAI-Chef will US-Behörde zur KI-Regulierung"
-          ],
-          "omittedContext": "Keine inhaltlichen Details.",
-          "framingNote": "Kurze Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
-          "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280076.html",
-          "publishedAt": "2026-12-23T23:59:17.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "OpenAI fordert Behörde zur KI-Regulierung",
-            "Technologie könnte außer Kontrolle geraten"
-          ],
-          "omittedContext": "Keine Erwähnung von Sam Altman als Person.",
-          "framingNote": "Fokus auf die Unternehmensposition."
+          "omittedContext": "Keine Details zu den Zielen.",
+          "framingNote": "Sachliche Zusammenfassung."
         }
       ]
     }
