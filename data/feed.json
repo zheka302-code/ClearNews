@@ -1,280 +1,452 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T09:42:57.312Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-24T12:42:53.393Z",
+  "storyCount": 7,
   "stories": [
     {
-      "id": "story_07b5a684c5fe",
-      "title": "Kritik an Personalentscheidung des AfD-Justizministers in Sachsen-Anhalt",
-      "summary": "Der Deutsche Richterbund fordert vom Justizminister Sachsen-Anhalts, Brämer, Aufklärung über die Einstellung eines vorbestraften Straftäters als Büroleiter. Die Personalie wird als Alarmsignal für die Justiz gewertet. Die Debatte findet vor dem Hintergrund einer angespannten politischen Lage im Bundesland statt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-24T09:39:57.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-          "publishedAt": "2026-12-24T09:39:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sachsen-Anhalts Justizminister Brämer ist Mitglied der AfD",
-            "Ein verurteilter Straftäter wurde als Büroleiter eingestellt",
-            "Der Richterbund fordert Aufklärung"
-          ],
-          "omittedContext": "Es wird nicht explizit erwähnt, welche rechtlichen Konsequenzen oder Befugnisse der Richterbund in diesem Fall tatsächlich hat.",
-          "framingNote": "Die Berichterstattung ist kritisch und ordnet die Personalie als sicherheitspolitisches oder institutionelles Risiko ein."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister",
-          "url": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html",
-          "publishedAt": "2026-12-24T09:39:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Deutsche Richterbund verlangt Aufklärung von Justizminister Brämer",
-            "Der Büroleiter ist vorbestraft"
-          ],
-          "omittedContext": "Die Hintergründe zur Person des Büroleiters oder die Art der Vorstrafe werden nicht näher spezifiziert.",
-          "framingNote": "Sachlich-distanzierte Berichterstattung über die Forderung einer Interessenvertretung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Bundespolitik +++: Richterbund fordert Erklärung von AfD-Justizminister",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-richterbund-fordert-stellungnahme-von-afd-justizminister/100137034.html",
-          "publishedAt": "2026-12-24T08:50:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Richterbund fordert Erklärung von AfD-Justizminister"
-          ],
-          "omittedContext": "Der Artikel ist ein Newsblog-Eintrag und bietet keine tiefergehende Analyse der Personalie.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung in einem Ticker-Format."
-        }
-      ]
-    },
-    {
-      "id": "story_5451704d7442",
-      "title": "Weihnachtsansprache von Bundespräsident Steinmeier",
-      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache vor Ende seiner Amtszeit den Wert gesellschaftlichen Engagements für die Demokratie betont. Er rief dazu auf, sich weiterhin für das Gemeinwohl einzusetzen. Der Präsident würdigte die Vielfalt der Gesellschaft und rief zu Dankbarkeit auf.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "id": "story_20f8357b89d6",
+      "title": "Verbot von Meta-KI-Brillen in den Niederlanden",
+      "summary": "Ein Amsterdamer Gericht hat den Verkauf von Metas KI-Kamerabrillen in den Niederlanden untersagt. Die Richter begründeten das Urteil mit einer unzumutbaren Bedrohung der Privatsphäre durch heimliche Aufnahmen. Bei Verstößen drohen dem Unternehmen hohe tägliche Bußgelder.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 20,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
+      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
-          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html",
-          "publishedAt": "2026-12-24T09:39:22.000Z",
+          "title": "Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden",
+          "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
+          "publishedAt": "2026-12-24T12:36:56.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Steinmeier würdigt gesellschaftliches Engagement",
-            "Es ist seine letzte Weihnachtsansprache als Staatsoberhaupt",
-            "Amtszeit endet im März"
+            "Gericht in Amsterdam hat Verkauf verboten",
+            "Betrifft Kamerabrille von Meta"
           ],
-          "omittedContext": "Es fehlen Details zu den konkreten Beispielen für das Engagement, die der Bundespräsident möglicherweise genannt hat.",
-          "framingNote": "Neutraler, informativer Ton mit Fokus auf den politischen Abschied."
+          "omittedContext": "Die genaue Höhe der angedrohten Bußgelder wird nicht genannt.",
+          "framingNote": "Sachliche Kurzmeldung."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundespräsident: Steinmeier würdigt in Weihnachtsansprache Vielfalt und ruft zu Dankbarkeit auf",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html",
-          "publishedAt": "2026-12-24T09:30:59.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+          "url": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe",
+          "publishedAt": "2026-12-24T12:21:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Steinmeier dankt Menschen, die sich für das Gemeinwohl einsetzen",
-            "Aufruf zum Engagement unabhängig von der Regierung"
+            "Verkauf von KI-Brillen in den Niederlanden verboten",
+            "Begründung: unzumutbare Bedrohung für Privatsphäre",
+            "Meta drohen hohe Bußgelder"
           ],
-          "omittedContext": "Der Kontext der 'letzten Ansprache' wird hier nicht explizit hervorgehoben.",
-          "framingNote": "Fokus auf die inhaltliche Botschaft der Rede."
-        }
-      ]
-    },
-    {
-      "id": "story_4feaba2fc460",
-      "title": "Schneestürme in den USA beeinträchtigen Reiseverkehr",
-      "summary": "Winterstürme mit Schnee und Starkregen führen in den USA an Weihnachten zu massiven Behinderungen im Flug- und Straßenverkehr. Millionen Menschen sind von Flugausfällen und Verspätungen betroffen. Die Wetterlage sorgt für erhebliche Störungen der Reisepläne.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-          "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html",
-          "publishedAt": "2026-12-24T09:39:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Winterstürme in den USA",
-            "Flugausfälle und Behinderungen im Straßenverkehr"
-          ],
-          "omittedContext": "Es werden keine spezifischen Zahlen zu den betroffenen Flügen genannt.",
-          "framingNote": "Sachliche Berichterstattung über die Auswirkungen des Wetters."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "USA: Schneestürme durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/schneestuerme-in-den-usa-tausende-fluege-zu-weihnachten-verspaetet-oder-gestrichen-accg-201804177.html",
-          "publishedAt": "2026-12-24T09:33:17.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Rund 8600 Flüge verspätet",
-            "425 Verbindungen gestrichen"
-          ],
-          "omittedContext": "Der Artikel konzentriert sich rein auf die statistischen Auswirkungen auf den Flugverkehr.",
-          "framingNote": "Datenorientierte Berichterstattung."
-        }
-      ]
-    },
-    {
-      "id": "story_39b2baff7cf1",
-      "title": "Rettung von Bergleuten in Bolivien nach Unwetter",
-      "summary": "Nach heftigen Regenfällen und Schlammlawinen in Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet. In der Region kam es durch das Klimaphänomen El Niño zu verheerenden Unwettern. Die Rettungsaktion endete für die meisten Verschütteten glücklich.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru",
-          "url": "https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html",
-          "publishedAt": "2026-12-24T09:39:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "26 Bergleute in Bolivien gerettet",
-            "Nach Überflutungen in Goldmine eingeschlossen"
-          ],
-          "omittedContext": "Der Artikel erwähnt zusätzlich eine Schlammlawine in Peru, ohne diese detailliert von dem bolivianischen Vorfall abzugrenzen.",
-          "framingNote": "Kurze, zusammenfassende Meldung."
+          "omittedContext": "Keine Details zur technischen Funktionsweise der Brillen.",
+          "framingNote": "Fokus auf die rechtliche Konsequenz für den Konzern."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Bolivien: 26 Bergleute nach Sturzflut aus Goldbergwerk gerettet",
-          "url": "https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet-a-7d9a062a-f5a4-4ed9-9260-bdcdf0c8c0f2",
-          "publishedAt": "2026-12-24T09:28:00.000Z",
+          "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0",
+          "publishedAt": "2026-12-24T12:10:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Grubenunglück in Bolivien",
-            "Hintergrund ist das Klimaphänomen El Niño"
+            "Verbot durch niederländische Richter",
+            "Bußgeld bei Verstoß: 100.000 Euro pro Tag"
           ],
-          "omittedContext": "Keine Erwähnung der genauen Anzahl der Geretteten im Vergleich zu anderen Opfern.",
-          "framingNote": "Einordnende Berichterstattung mit Fokus auf die klimatischen Ursachen."
+          "omittedContext": "Keine Erwähnung, ob Meta bereits Berufung eingelegt hat.",
+          "framingNote": "Betont die Höhe der finanziellen Sanktionen."
         },
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "In Bolivien werden 26 eingeschlossene Bergleute aus einer Goldmine gerettet",
-          "url": "https://www.nzz.ch/panorama/bolivien-34-bergarbeiter-sind-in-einer-mine-eingeschlossen-ld.10100637",
-          "publishedAt": "2026-12-24T08:53:54.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
+          "publishedAt": "2026-12-24T12:07:02.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "26 Bergleute gerettet",
-            "Heftige Regenfälle führten zu Überflutungen"
+            "Gericht verbietet Verkauf von KI-Brillen in den Niederlanden"
           ],
-          "omittedContext": "Keine Erwähnung des Klimaphänomens El Niño.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Keine Begründung oder Details zum Urteil.",
+          "framingNote": "Kurze Nachricht im Rahmen eines Business-Tickers."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+          "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html",
+          "publishedAt": "2026-12-24T11:50:03.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Verkauf von KI-Brillen in den Niederlanden verboten",
+            "Begründung: Gefahr heimlicher Aufnahmen",
+            "Urteil könnte Signalwirkung haben"
+          ],
+          "omittedContext": "Keine Angabe zur konkreten Bußgeldhöhe.",
+          "framingNote": "Analytischer Blick auf die mögliche Signalwirkung des Urteils."
         }
       ]
     },
     {
-      "id": "story_419e5306a95b",
-      "title": "Angriffe auf Beschäftigte im Bahnverkehr",
-      "summary": "Die Bundespolizei verzeichnet für das laufende Jahr bis Oktober über 3.100 Angriffe auf Beschäftigte im Bahnverkehr. Die Zahlen liegen über dem Vorjahresniveau. Das Thema bleibt aufgrund gewaltsamer Vorfälle in der Vergangenheit von hoher Relevanz.",
-      "articleCount": 2,
-      "sourceCount": 2,
+      "id": "story_4e78b683d558",
+      "title": "Forderungen nach Verlängerung der Waffenruhe in der Ukraine",
+      "summary": "Nach Beginn einer zweitägigen Waffenruhe im Ukraine-Krieg fordern mehrere europäische Staatschefs, darunter Bundeskanzler Merz, eine Ausweitung der Feuerpause. Auch der ukrainische Präsident Selenskyj sprach sich für eine Verlängerung um zwei Wochen aus. Russland reagierte bisher zurückhaltend auf diese Forderungen.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-24T12:38:58.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+          "publishedAt": "2026-12-24T12:38:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweitägige Waffenruhe in der Ukraine",
+            "EU-Staatschefs fordern Verlängerung auf mindestens zwei Wochen",
+            "Bundeskanzler Merz unterstützt Forderung"
+          ],
+          "omittedContext": "Keine Informationen zur Reaktion Russlands.",
+          "framingNote": "Fokus auf die diplomatische Initiative der EU."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Krieg in der Ukraine - Europäische Staaten fordern Ausweitung der Waffenruhe - Russland und Ukraine sprechen bereits von Bruch",
+          "url": "https://www.deutschlandfunk.de/europaeische-staaten-fordern-ausweitung-der-waffenruhe-russland-und-ukraine-sprechen-bereits-von-bru-100.html",
+          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Waffenruhe in der Nacht gestartet",
+            "Selenskyj fordert Verlängerung um zwei Wochen",
+            "Berichte über Bruch der Waffenruhe"
+          ],
+          "omittedContext": "Keine Details zu den gemeldeten Verstößen.",
+          "framingNote": "Neutraler Bericht mit Einbezug der aktuellen Lage vor Ort."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+          "url": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html",
+          "publishedAt": "2026-12-24T12:04:56.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Weihnachts-Waffenruhe bis Freitag geplant",
+            "Selenskyj will Verlängerung",
+            "Kreml bremst"
+          ],
+          "omittedContext": "Keine explizite Nennung der EU-Staatschefs.",
+          "framingNote": "Wirtschaftsorientierte Einordnung der politischen Lage."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
+          "publishedAt": "2026-12-24T12:00:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz für Ausweitung der Weihnachtswaffenruhe",
+            "Selenskyj schlägt Verlängerung vor",
+            "Russland meldet einzelne Verstöße"
+          ],
+          "omittedContext": "Keine Details zum Umfang der Verstöße.",
+          "framingNote": "Ticker-Format mit Fokus auf aktuelle Entwicklungen."
+        }
+      ]
+    },
+    {
+      "id": "story_84f97e1ae8d6",
+      "title": "Selbstmordattentat in Pakistan",
+      "summary": "Bei einem Selbstmordattentat während einer Trauerfeier im Nordwesten Pakistans sind mindestens 27 Menschen ums Leben gekommen. Die Hintergründe der Tat sind noch unklar, ebenso wie die genaue Verantwortlichkeit. Die Region ist derzeit Schauplatz politischer Spannungen zwischen der Zentralregierung und lokalen Kräften.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-24T09:39:22.000Z",
+      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Konflikt mit Afghanistan - Mindestens 27 Tote nach mutmaßlichem Selbstmordattentat in Pakistan",
+          "url": "https://www.deutschlandfunk.de/mindestens-27-tote-nach-mutmasslichem-selbstmordattentat-in-pakistan-102.html",
+          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 27 Tote",
+            "Ort: Nordwesten Pakistans",
+            "Mutmaßliches Selbstmordattentat"
+          ],
+          "omittedContext": "Keine Informationen zum politischen Kontext der Region.",
+          "framingNote": "Kurze, sachliche Meldung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+          "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+          "publishedAt": "2026-12-24T11:51:01.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Attentäter zündete Sprengstoffweste während Trauerfeier",
+            "Todeszahlen schwanken"
+          ],
+          "omittedContext": "Keine Nennung der Opferzahl.",
+          "framingNote": "Fokus auf den Tathergang."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Streit mit Afghanistan als Grund: Mindestens 27 Tote bei Anschlag auf Trauergesellschaft in Pakistan",
+          "url": "https://www.n-tv.de/politik/Mindestens-27-Tote-bei-Anschlag-auf-Trauergesellschaft-in-Pakistan-id31677651.html",
+          "publishedAt": "2026-12-24T11:48:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 27 Tote",
+            "Streit um Provinz Khyber Pakhtunkhwa als Hintergrund",
+            "Zentralregierung entzieht Region politische Hoheit"
+          ],
+          "omittedContext": "Keine Details zur Identität des Attentäters.",
+          "framingNote": "Kontextualisiert den Anschlag mit dem politischen Konflikt."
+        }
+      ]
+    },
+    {
+      "id": "story_da0c61a75cce",
+      "title": "Thomas Gottschalks Gesundheitsupdate",
+      "summary": "Ein Jahr nach der öffentlichen Bekanntgabe seiner Krebserkrankung hat sich Thomas Gottschalk in einem Video an seine Fans gewandt. Er bezeichnete das Jahr 2026 als ein Jahr der Arzttermine und Physiotherapien. Trotz der gesundheitlichen Herausforderungen blickt der Moderator optimistisch in die Zukunft.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T12:39:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Thomas Gottschalk nennt 2026 »Jahr der Arzttermine und Physiotherapien«",
+          "url": "https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438",
+          "publishedAt": "2026-12-24T12:39:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Gottschalk gab vor einem Jahr Krebserkrankung bekannt",
+            "Bezeichnet 2026 als Jahr der Arzttermine und Physiotherapien",
+            "Blickt optimistisch nach vorn"
+          ],
+          "omittedContext": "Keine Details zum aktuellen medizinischen Befund.",
+          "framingNote": "Persönlich-emotionaler Fokus."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Gottschalk über 2026: „War ein Jahr der Arzttermine“",
+          "url": "https://www.focus.de/kultur/gottschalk-ueber-2026-war-ein-jahr-der-arzttermine_52187e6a-7692-4f9f-b618-9ab2baffaa4a.html",
+          "publishedAt": "2026-12-24T12:29:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Gottschalk nannte 2026 Jahr der Arzttermine und Physiotherapien",
+            "Video auf Instagram veröffentlicht"
+          ],
+          "omittedContext": "Keine Erwähnung der Krebserkrankung als Hintergrund.",
+          "framingNote": "Kurze Zusammenfassung der Aussage."
+        }
+      ]
+    },
+    {
+      "id": "story_336c4f945f4f",
+      "title": "Angriffe auf Bahnpersonal",
+      "summary": "Die Bundespolizei verzeichnet einen deutlichen Anstieg bei Angriffen auf Beschäftigte im Bahnverkehr. Bis Oktober dieses Jahres wurden bereits mehr als 3.100 Fälle von Körperverletzung und Bedrohung registriert. Die Zahlen liegen damit über denen des Vorjahreszeitraums.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum",
           "url": "https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html",
-          "publishedAt": "2026-12-24T09:39:22.000Z",
+          "publishedAt": "2026-12-24T12:36:56.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
             "Mehr als 3.100 Angriffe bis Oktober",
-            "Zunahme gegenüber Vorjahreszeitraum"
+            "Anstieg gegenüber Vorjahreszeitraum"
           ],
-          "omittedContext": "Keine Erwähnung der Hintergründe für die Zunahme.",
-          "framingNote": "Statistikbasierte Meldung."
+          "omittedContext": "Keine Details zur Art der Angriffe oder Tätergruppen.",
+          "framingNote": "Sachliche Wiedergabe der Polizeistatistik."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Deutsche Bahn, Flixtrain und Co: Mehr als 3100 Angriffe auf Bahn-Beschäftigte gezählt",
+          "url": "https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5",
+          "publishedAt": "2026-12-24T11:49:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr als 3.100 Angriffe gezählt",
+            "Fälle von Körperverletzung und Bedrohung"
+          ],
+          "omittedContext": "Keine Erwähnung der genauen zeitlichen Einordnung der Zunahme.",
+          "framingNote": "Fokus auf die Schwere der Delikte."
+        }
+      ]
+    },
+    {
+      "id": "story_5b0c16a9fb46",
+      "title": "Diskussion um Ansiedlung von Rüstungsfirmen in NRW",
+      "summary": "Die nordrhein-westfälische Landesregierung führt Gespräche mit Rüstungskonzernen über mögliche Produktionsstandorte im Bundesland. Im Gespräch ist unter anderem das ehemalige Ford-Gelände in Köln-Niehl. Die Konzerne Lockheed Martin und Rafael werden als potenzielle Interessenten genannt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T12:36:56.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände",
+          "url": "https://www.deutschlandfunk.de/bericht-nrw-spricht-mit-ruestungskonzernen-ueber-ansiedlung-auf-ford-gelaende-102.html",
+          "publishedAt": "2026-12-24T12:36:56.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "NRW-Regierung führt Gespräche mit Rüstungskonzernen",
+            "Ford-Gelände als möglicher Standort"
+          ],
+          "omittedContext": "Keine Nennung der Firmennamen.",
+          "framingNote": "Bericht über wirtschaftspolitische Gespräche."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-          "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-          "publishedAt": "2026-12-24T08:48:06.000Z",
+          "title": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html",
+          "publishedAt": "2026-12-24T12:31:14.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Mehr Angriffe als im Vorjahreszeitraum",
-            "Bezugnahme auf den Tod eines Zugbegleiters im Februar"
+            "Lockheed Martin und Rafael als Interessenten",
+            "Ford-Gelände in Köln-Niehl im Gespräch"
           ],
-          "omittedContext": "Keine explizite Nennung der Gesamtzahl von 3.100.",
-          "framingNote": "Berichterstattung mit emotionalem Bezug zu einem früheren Vorfall."
+          "omittedContext": "Keine Details zum Stand der Verhandlungen.",
+          "framingNote": "Fokus auf die beteiligten Unternehmen."
+        }
+      ]
+    },
+    {
+      "id": "story_9738b8c31e3c",
+      "title": "Handballer Mathis Häseler verpasst WM",
+      "summary": "Der deutsche Handball-Nationalspieler Mathis Häseler wird aufgrund einer Fußverletzung nicht an der kommenden Weltmeisterschaft im eigenen Land teilnehmen können. Eine notwendige Operation macht den Einsatz unmöglich. Die Nachricht wurde am Heiligabend bekannt gegeben.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-24T12:36:32.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Operation notwendig: Handballer Häseler verpasst Heim-WM wegen Fußverletzung",
+          "url": "https://www.zeit.de/news/2026-12/24/handballer-haeseler-verpasst-heim-wm-wegen-fussverletzung",
+          "publishedAt": "2026-12-24T12:36:32.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Häseler verpasst Heim-WM",
+            "Grund: Fußverletzung",
+            "Operation notwendig"
+          ],
+          "omittedContext": "Keine Details zur Schwere der Verletzung.",
+          "framingNote": "Kurze Sportmeldung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Handball-Heimturnier: Verletzung sorgt für WM-Aus von Nationalspieler Häseler",
+          "url": "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-mathis-haeseler-fehlt-deutschland-nach-verletzung-accg-201804366.html",
+          "publishedAt": "2026-12-24T12:20:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mathis Häseler fällt für WM aus",
+            "Verletzung am Fuß"
+          ],
+          "omittedContext": "Keine Erwähnung der notwendigen Operation.",
+          "framingNote": "Sportliche Einordnung des Ausfalls."
         }
       ]
     }
