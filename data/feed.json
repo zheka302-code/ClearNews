@@ -1,453 +1,581 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T12:36:35.699Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-25T15:33:47.866Z",
+  "storyCount": 8,
   "stories": [
     {
-      "id": "story_ef34ea71b1a2",
-      "title": "Abschuss eines Flugobjekts über Finnland",
-      "summary": "Finnland hat ein unbemanntes Flugobjekt abgeschossen, bei dem es sich nach Angaben von Präsident Stubb höchstwahrscheinlich um einen russischen Marschflugkörper handelt. Der Vorfall wird als ernst eingestuft, jedoch wurde keine unmittelbare militärische Bedrohung für das Land festgestellt. Infolge des Vorfalls wurde der russische Botschafter einbestellt.",
-      "articleCount": 7,
-      "sourceCount": 7,
-      "leftPercent": 29,
-      "centerPercent": 28,
-      "rightPercent": 43,
+      "id": "story_7ba8507228b4",
+      "title": "Finnland schießt mutmaßlich russischen Marschflugkörper ab",
+      "summary": "Über Finnland wurde ein Flugobjekt abgeschossen, das laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper war. Der russische Botschafter wurde in Helsinki einbestellt, während die Nato-Partner auf den Vorfall reagieren. Es gibt keine Hinweise auf eine gezielte Handlung gegen Finnland.",
+      "articleCount": 8,
+      "sourceCount": 8,
+      "leftPercent": 25,
+      "centerPercent": 38,
+      "rightPercent": 37,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T12:32:47.000Z",
+      "latestPublishedAt": "2026-12-25T14:49:07.000Z",
       "articles": [
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-          "publishedAt": "2026-12-25T12:32:47.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-finnland-marschflugkoerper-li.3597521",
+          "publishedAt": "2026-12-25T14:49:07.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Flugobjekt über Finnland abgeschossen",
-            "Präsident Stubb nennt es höchstwahrscheinlich russische Rakete",
-            "Rakete war mit Sprengstoff bestückt"
+            "Flugobjekt wurde am Mittwoch abgeschossen",
+            "Finnlands Regierungschef Stubb sieht keine gezielte Handlung gegen Finnland"
           ],
-          "omittedContext": "Details zur genauen Flugbahn oder dem Ort des Abschusses fehlen.",
-          "framingNote": "Sachlich-berichtend, fokussiert auf die offizielle Stellungnahme der finnischen Regierung."
+          "omittedContext": "Die genaue Flugbahn und der Ursprung des Objekts werden nicht detailliert erläutert.",
+          "framingNote": "Sachlich-berichtend mit Fokus auf die offizielle Einschätzung der finnischen Regierung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Finnland schiesst russische Rakete ab – Nato reagiert",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
+          "publishedAt": "2026-12-25T14:38:31.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Finnland schoss russische Rakete ab",
+            "Nato reagiert auf den Vorfall"
+          ],
+          "omittedContext": "Keine Details zur Reaktion der Nato oder zum aktuellen Status der Ermittlungen.",
+          "framingNote": "Live-Ticker-Stil, der den Vorfall in den Kontext des Ukraine-Krieges einbettet."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
           "title": "Finnland: Abgeschossene Rakete \"vermutlich\" russisch",
           "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
-          "publishedAt": "2026-12-25T12:29:00.000Z",
+          "publishedAt": "2026-12-25T14:37:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Finnland schoss unbekanntes Flugobjekt ab",
-            "Vermutlich russische Rakete mit Sprengstoff"
+            "Flugobjekt enthielt Sprengstoff",
+            "Präsident Stubb bestätigte Details"
           ],
-          "omittedContext": "Keine Erwähnung der internationalen Reaktionen oder der NATO-Einbindung.",
-          "framingNote": "Kurz und prägnant, konzentriert sich auf die Identifizierung des Objekts."
+          "omittedContext": "Die diplomatischen Konsequenzen über die Einbestellung hinaus fehlen.",
+          "framingNote": "Kurze, prägnante Zusammenfassung der Ereignisse."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Finnland - Russlands Botschafter einbestellt - Präsident Stubb spricht von russischem Marschflugkörper",
+          "url": "https://www.deutschlandfunk.de/russlands-botschafter-einbestellt-praesident-stubb-spricht-von-russischem-marschflugkoerper-100.html",
+          "publishedAt": "2026-12-25T14:34:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Luftzwischenfall ereignete sich vor zwei Tagen",
+            "Außenministerin Valtonen bestellte russischen Botschafter ein"
+          ],
+          "omittedContext": "Die genaue Art des Marschflugkörpers wird nicht spezifiziert.",
+          "framingNote": "Neutraler Nachrichtenüberblick."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Russland warnte Finnland vor Flugkörper",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-abgeschossenes-flugobjekt-war-vermutlich-rakete-faz-110683325.html",
+          "publishedAt": "2026-12-25T14:22:46.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Stubb bezeichnet Objekt als vermutlich Marschflugkörper",
+            "Russland warnte vorab vor Flugkörper"
+          ],
+          "omittedContext": "Die Hintergründe der russischen Warnung bleiben unklar.",
+          "framingNote": "Liveblog-Format, das verschiedene Aspekte des Ukraine-Krieges bündelt."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
           "title": "Marschflugkörper aus Russland: Finnland geht nach Abschuss von russischem Marschflugkörper aus",
           "url": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
-          "publishedAt": "2026-12-25T12:27:28.000Z",
+          "publishedAt": "2026-12-25T14:12:07.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Behörden gehen von russischem Marschflugkörper aus",
-            "Russischer Botschafter wurde einbestellt"
+            "Russische Flugsicherung schickte Warnung",
+            "Objekt wurde über Finnland abgeschossen"
           ],
-          "omittedContext": "Keine Details zur Art des Sprengstoffs oder zum Zeitpunkt des Abschusses.",
-          "framingNote": "Fokussiert auf die diplomatischen Konsequenzen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Flugkörper über Finnland abgeschossen – er soll aus Russland stammen",
-          "url": "https://www.spiegel.de/ausland/flugkoerper-ueber-finnland-abgeschossen-er-soll-aus-russland-stammen-a-818c6f18-88d0-404f-af45-d6a16a9c49e9",
-          "publishedAt": "2026-12-25T11:49:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Abschuss erfolgte vor zwei Tagen",
-            "Objekt war unbemannt",
-            "Sprengstoff war enthalten"
-          ],
-          "omittedContext": "Keine Erwähnung der Einbestellung des Botschafters.",
-          "framingNote": "Betont die zeitliche Komponente und die technische Beschaffenheit."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Finnland hat mit „sehr hoher Wahrscheinlichkeit“ russischen Marschflugkörper abgeschossen",
-          "url": "https://www.welt.de/politik/article6b2e508e5a25007e0a36b017/laut-praesident-stubb-finnland-hat-mit-sehr-hoher-wahrscheinlichkeit-russischen-marschflugkoerper-abgeschossen.html",
-          "publishedAt": "2026-12-25T11:33:52.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Präsident Stubb nennt Vorfall äußerst ernst",
-            "Keine unmittelbare militärische Bedrohung für Finnland"
-          ],
-          "omittedContext": "Keine Details zur Herkunft des Objekts über die Vermutung hinaus.",
-          "framingNote": "Relativiert die Bedrohungslage durch Zitate des Präsidenten."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Finnischer Präsident: Stubb: Finnland hat russische Rakete abgeschossen",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
-          "publishedAt": "2026-12-25T11:20:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Finnland hat russische Rakete abgeschossen"
-          ],
-          "omittedContext": "Sehr knappe Zusammenfassung ohne weitere Details.",
-          "framingNote": "Ticker-Stil, ordnet das Ereignis in den Kontext des Ukraine-Krieges ein."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Stubb: Abgeschossenes Flugobjekt war „vermutlich“ Marschflugkörper",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-abgeschossenes-flugobjekt-war-vermutlich-rakete-faz-110683325.html",
-          "publishedAt": "2026-12-25T11:16:12.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Keine gezielte Handlung gegen Finnland laut Stubb",
-            "Objekt war vermutlich Marschflugkörper"
-          ],
-          "omittedContext": "Keine Erwähnung der Sprengstoffladung.",
-          "framingNote": "Einordnung in einen Liveblog-Kontext."
-        }
-      ]
-    },
-    {
-      "id": "story_83941b737cb3",
-      "title": "Weihnachtsbotschaft von Papst Leo XIV.",
-      "summary": "Papst Leo XIV. hat am ersten Weihnachtsfeiertag den Segen Urbi et Orbi gespendet. In seiner Ansprache mahnte er zu mehr Menschlichkeit und prangerte das Leid von Kindern in Kriegsgebieten wie der Ukraine, Gaza und dem Sudan an. Zudem warnte er vor den Gefahren der Künstlichen Intelligenz.",
-      "articleCount": 7,
-      "sourceCount": 7,
-      "leftPercent": 14,
-      "centerPercent": 43,
-      "rightPercent": 43,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Vatikan - Papst Leo XIV. spendet Weihnachtssegen",
-          "url": "https://www.deutschlandfunk.de/papst-leo-xiv-spendet-weihnachtssegen-100.html",
-          "publishedAt": "2026-12-25T12:30:30.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Papst Leo XIV. spendete Urbi et Orbi",
-            "Doppelrolle als Ortsbischof von Rom und Oberhaupt der Weltkirche"
-          ],
-          "omittedContext": "Keine Erwähnung der spezifischen Krisenregionen.",
-          "framingNote": "Traditionell-religiöse Rahmung."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Papst spendet Segen „Urbi et Orbi“ – und prangert Leid von Kindern im Gazastreifen an",
-          "url": "https://www.welt.de/politik/article6b2e575f5042b65dcb1c5936/weihnachtsbotschaft-papst-spendet-segen-urbi-et-orbi-und-prangert-leid-von-kindern-im-gazastreifen-an.html",
-          "publishedAt": "2026-12-25T12:24:31.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Appell für Kinder in Ukraine, Gazastreifen und Sudan",
-            "Thematisierung von Krieg, Kälte und Hunger"
-          ],
-          "omittedContext": "Keine Erwähnung der KI-Warnung.",
-          "framingNote": "Fokussiert auf humanitäre Aspekte und Leid."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
-          "url": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5",
-          "publishedAt": "2026-12-25T12:20:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Mahnung zu mehr Menschlichkeit",
-            "Fokus auf Kinder in Ukraine, Gaza und Sudan"
-          ],
-          "omittedContext": "Keine Erwähnung des Segens Urbi et Orbi.",
-          "framingNote": "Betont die moralische Pflicht der Menschheit."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Papst Leo XIV. prangert Leid von Kindern in Kriegen an",
-          "url": "https://www.zdfheute.de/panorama/papst-leo-weihnachtspredigt-ki-gefahren-100.html",
-          "publishedAt": "2026-12-25T12:06:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Besorgnis über Leid von Kindern in Kriegsgebieten",
-            "Thematisierung der Finsternis der Konflikte"
-          ],
-          "omittedContext": "Keine Erwähnung der spezifischen Länder.",
-          "framingNote": "Fokussiert auf die Predigtinhalte."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Segen „Urbi et orbi“: Papst mahnt ein Erwachen des Gewissens an",
-          "url": "https://www.faz.net/aktuell/politik/ausland/papst-mahnt-ein-erwachen-des-gewissens-an-accg-201805303.html",
-          "publishedAt": "2026-12-25T12:03:51.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Warnung vor Gefahren der Künstlichen Intelligenz",
-            "Aufforderung an Menschen, sich zu erheben"
-          ],
-          "omittedContext": "Keine Erwähnung der humanitären Hilfe oder spezifischer Kriegsgebiete.",
-          "framingNote": "Hervorhebung der technikkritischen Aspekte."
+          "omittedContext": "Keine Informationen über die Reaktion der russischen Seite auf den Abschuss.",
+          "framingNote": "Fokussiert auf die technische und diplomatische Komponente."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-          "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-          "publishedAt": "2026-12-25T11:45:40.000Z",
+          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+          "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+          "publishedAt": "2026-12-25T14:09:48.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Menschlichkeit als Maßstab statt Effizienz",
-            "Bedrohung durch Kriege und Unrecht"
+            "Abschuss erfolgte am Mittwoch",
+            "Rakete war mit Sprengstoff bestückt"
           ],
-          "omittedContext": "Keine Erwähnung der spezifischen Krisenorte.",
-          "framingNote": "Analytische Betrachtung der Predigt."
+          "omittedContext": "Keine Angaben zu möglichen Trümmerteilen oder deren Untersuchung.",
+          "framingNote": "Standard-Nachrichtenmeldung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Katholische Kirche: Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-          "url": "https://www.handelsblatt.com/politik/international/katholische-kirche-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen/100280236.html",
-          "publishedAt": "2026-12-25T11:43:01.000Z",
+          "title": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
+          "url": "https://www.handelsblatt.com/politik/international/zwischenfall-am-mittwoch-finnland-schiesst-russische-rakete-ab-nato-reagiert/100280241.html",
+          "publishedAt": "2026-12-25T14:06:30.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Segen Urbi et Orbi vor Zehntausenden Gläubigen",
-            "Fokus auf Kinder in Ukraine, Gaza und Sudan"
+            "Ermittlungsstand ruft Nato-Partner auf den Plan",
+            "Flugobjekt war mutmaßlich russischer Marschflugkörper"
           ],
-          "omittedContext": "Keine Erwähnung der KI-Warnung.",
-          "framingNote": "Berichtend über den feierlichen Rahmen."
+          "omittedContext": "Die spezifischen Reaktionen der Nato-Partner werden nicht genannt.",
+          "framingNote": "Betont die sicherheitspolitische Relevanz."
         }
       ]
     },
     {
-      "id": "story_448c606d2d01",
-      "title": "Explosionen in Wohngebäuden in Deutschland",
-      "summary": "An Heiligabend kam es zu zwei schweren Explosionen in Wohngebäuden in Jülich und Bockau. In beiden Fällen wurden Menschen verletzt oder vermisst, wobei die Ursachen der Vorfälle derzeit noch unklar sind. Die Ermittlungen zu den Hintergründen laufen.",
+      "id": "story_139a2c329f49",
+      "title": "Tod der Sängerin Judith Lefeber",
+      "summary": "Die ehemalige DSDS-Kandidatin und Musicaldarstellerin Judith Lefeber ist im Alter von 45 Jahren verstorben. Sie wurde durch die erste Staffel der Castingshow bekannt und war später als Musicaldarstellerin tätig. Medien berichten übereinstimmend über ihren Tod.",
       "articleCount": 3,
       "sourceCount": 3,
-      "leftPercent": 34,
+      "leftPercent": 0,
       "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T12:15:00.000Z",
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-25T15:28:50.000Z",
       "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Sängerin wurde nur 45 Jahre alt: Ex-DSDS-Star Judith Lefeber ist tot",
+          "url": "https://www.n-tv.de/leute/Ex-DSDS-Star-Judith-Lefeber-ist-tot-id31679131.html",
+          "publishedAt": "2026-12-25T15:28:50.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Judith Lefeber wurde 45 Jahre alt",
+            "Bekannt durch erste DSDS-Staffel",
+            "Spätere Karriere als Musicaldarstellerin"
+          ],
+          "omittedContext": "Todesursache wird nicht genannt.",
+          "framingNote": "Respektvoll, fokussiert auf ihre Karriere."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Ex-DSDS-Teilnehmerin Judith Lefeber stirbt mit 45 Jahren",
+          "url": "https://www.welt.de/vermischtes/article6b2e7cdb9705b01f515bc860/saengerin-ex-dsds-teilnehmerin-judith-lefeber-stirbt-mit-45-jahren.html",
+          "publishedAt": "2026-12-25T15:24:02.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Judith Lefeber verstarb mit 45 Jahren",
+            "Spielte Aida im Musical von Elton John und Tim Rice"
+          ],
+          "omittedContext": "Keine Angaben zu den Umständen ihres Todes.",
+          "framingNote": "Sachliche Nachricht über den Tod einer bekannten Persönlichkeit."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Judith Lefeber: Frühere DSDS-Kandidatin mit 45 Jahren gestorben",
+          "url": "https://www.focus.de/kultur/stars/fruehere-dsds-kandidatin-judith-lefeber-mit-45-jahren-gestorben_9c94b3dc-9ab8-47dd-9ce3-96f5dc066b26.html",
+          "publishedAt": "2026-12-25T14:17:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Judith Lefeber ist gestorben",
+            "Ehemalige DSDS-Kandidatin"
+          ],
+          "omittedContext": "Keine biografischen Details oder Hintergründe.",
+          "framingNote": "Kurze Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_209f07d60fa9",
+      "title": "Explosionen in Wohngebäuden",
+      "summary": "An Heiligabend kam es zu zwei schweren Explosionen in Wohngebäuden in Jülich und Bockau. In Bockau wurden mindestens zehn Personen verletzt, während in Jülich eine Person vermisst wird. Die Polizei untersucht in beiden Fällen die Ursachen, wobei in Sachsen Pyrotechnik gefunden wurde.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T14:50:18.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Unglück in Jülich: Explosion an Heiligabend: Junger Mann vermisst",
+          "url": "https://www.zeit.de/news/2026-12/25/explosion-an-heiligabend-person-weiter-vermisst",
+          "publishedAt": "2026-12-25T14:50:18.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Jülich an Heiligabend",
+            "Junger Mann vermisst"
+          ],
+          "omittedContext": "Keine Angaben zur Ursache der Explosion.",
+          "framingNote": "Kurze Eilmeldung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Zehn Verletzte durch Explosion in Wohnhaus in Sachsen – Polizei findet Pyrotechnik",
+          "url": "https://www.welt.de/vermischtes/article6b2e7a0aa11b8fcd31848ce5/bockau-zehn-verletzte-durch-explosion-in-wohnhaus-in-sachsen-polizei-findet-pyrotechnik.html",
+          "publishedAt": "2026-12-25T14:39:13.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Bockau, Sachsen",
+            "Mindestens zehn Verletzte",
+            "Polizei fand Pyrotechnik"
+          ],
+          "omittedContext": "Keine Informationen über den Zustand der schwerverletzten Personen.",
+          "framingNote": "Fokus auf polizeiliche Ermittlungen."
+        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
           "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-          "publishedAt": "2026-12-25T12:15:00.000Z",
+          "publishedAt": "2026-12-25T14:11:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Explosion in Wohnhaus in Jülich",
-            "Eine Person vermisst",
-            "Haus einsturzgefährdet"
+            "Explosion in Jülich",
+            "Haus einsturzgefährdet",
+            "Eine Person vermisst"
           ],
-          "omittedContext": "Keine Informationen zu Verletztenzahlen.",
-          "framingNote": "Sachlich-berichtend über den Notfall."
+          "omittedContext": "Keine Informationen über die Anzahl der Bewohner im Haus.",
+          "framingNote": "Sachliche Berichterstattung."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
           "title": "Sachsen: Mindestens zehn Verletzte bei Explosion in Wohnhaus im Erzgebirge",
           "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/sachsen-zehn-verletzte-bei-explosion-in-wohnhaus-accg-201805337.html",
-          "publishedAt": "2026-12-25T12:02:59.000Z",
+          "publishedAt": "2026-12-25T14:07:49.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Explosion in Wohnhaus in Sachsen",
-            "Mindestens zehn Bewohner verletzt"
+            "Explosion in Bockau",
+            "Zwei Männer schwer verletzt",
+            "Kinder unter den Verletzten"
           ],
-          "omittedContext": "Keine Angabe zum genauen Ort in Sachsen.",
-          "framingNote": "Fokussiert auf die Anzahl der Verletzten."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Bockau: Explosion im Keller - zehn Menschen verletzt",
-          "url": "https://www.spiegel.de/panorama/bockau-explosion-im-keller-zehn-menschen-verletzt-a-cd91675d-bc6b-422a-8397-9b43880f3e61",
-          "publishedAt": "2026-12-25T11:04:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion im Keller eines Wohnhauses in Bockau",
-            "Zehn Menschen verletzt",
-            "Ein Mann besonders schwer getroffen"
-          ],
-          "omittedContext": "Keine Informationen zur Ursache.",
-          "framingNote": "Detaillierte Schilderung des Unglücks."
+          "omittedContext": "Keine Bestätigung, ob Pyrotechnik die alleinige Ursache war.",
+          "framingNote": "Bericht mit Fokus auf die Opfer."
         }
       ]
     },
     {
-      "id": "story_cba6f87443dd",
-      "title": "Koalitionsverhandlungen in Berlin",
-      "summary": "Die Verhandlungen zwischen Linken, Grünen und SPD über eine neue Regierungskoalition in Berlin dauern an. Die mögliche neue Regierungschefin Elif Eralp weist auf schwierige Haushaltsfragen hin und schließt Sparmaßnahmen sowie Steuererhöhungen nicht aus. Ein Koalitionsvertrag soll Anfang Januar vorgestellt werden.",
+      "id": "story_f04a775ab15d",
+      "title": "Waffenruhe in der Ukraine",
+      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe in der Ukraine berichten beide Kriegsparteien von Verstößen und Gefechten. Während Familien in Charkiw eine Atempause erleben, meldet der ukrainische Generalstab hunderte Beschüsse durch russische Truppen. Die Angaben beider Seiten lassen sich unabhängig kaum verifizieren.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 33,
       "centerPercent": 67,
       "rightPercent": 0,
       "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
+      "latestPublishedAt": "2026-12-25T15:11:00.000Z",
       "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
+          "url": "https://www.spiegel.de/ausland/ukraine-zweitaegige-waffenruhe-bringt-familien-in-charkiw-kurze-atempause-a-998bece8-9a1f-4f51-9852-71c9ee9aaac1",
+          "publishedAt": "2026-12-25T15:11:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweitägige Waffenruhe",
+            "Familien in Charkiw erleben Atempause"
+          ],
+          "omittedContext": "Keine Details zu den Verstößen an anderen Frontabschnitten.",
+          "framingNote": "Emotionaler Fokus auf die Zivilbevölkerung."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Mögliche neue Regierende Bürgermeisterin - Eralp (Die Linke) stimmt Berliner auf eventuelle Sparprogramme und Steuererhöhungen ein",
-          "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html",
-          "publishedAt": "2026-12-25T12:30:30.000Z",
+          "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
+          "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
+          "publishedAt": "2026-12-25T14:34:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Eralp stimmt Bürger auf Sparprogramme ein",
-            "Steuererhöhungen möglich"
+            "Russland beschoss Stellungen über 600 Mal",
+            "Beide Seiten werfen sich Verstöße vor"
           ],
-          "omittedContext": "Keine Erwähnung der beteiligten Parteien.",
-          "framingNote": "Fokussiert auf die finanzpolitischen Konsequenzen."
+          "omittedContext": "Keine Informationen über die Auswirkungen auf die Zivilbevölkerung.",
+          "framingNote": "Neutral, militärisch-analytisch."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe",
-          "publishedAt": "2026-12-25T11:40:29.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Kiew und Moskau werfen sich gegenseitig Waffenruhe-Bruch vor",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-militaer-gefechte-waffenruhe-weihnachten-100.html",
+          "publishedAt": "2026-12-25T14:06:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Linke, Grüne und SPD verhandeln",
-            "Keine Einigung über Haushalt"
+            "Waffenruhe über Weihnachten vereinbart",
+            "Beide Seiten melden Angriffe"
           ],
-          "omittedContext": "Keine Erwähnung von Sparplänen.",
-          "framingNote": "Sachlicher Bericht über den Verhandlungsstand."
+          "omittedContext": "Keine Details zur Dauer oder den Bedingungen der Waffenruhe.",
+          "framingNote": "Kurze Zusammenfassung der Lage."
+        }
+      ]
+    },
+    {
+      "id": "story_48a9d67030dc",
+      "title": "Tod des südafrikanischen Sprinters Clarence Munyai",
+      "summary": "Der südafrikanische Leichtathlet und Olympia-Teilnehmer Clarence Munyai ist im Alter von 28 Jahren an Heiligabend gestorben. Munyai war für seine Erfolge mit der 4x100-Meter-Staffel bekannt. Die Todesnachricht wurde von verschiedenen Medien bestätigt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-25T14:19:21.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Südafrikanischer Sprinter stirbt im Alter von 28 Jahren an Heiligabend",
+          "url": "https://www.welt.de/sport/article6b2e75d723319f4a2a3112dd/clarence-munyai-suedafrikanischer-sprinter-stirbt-im-alter-von-28-jahren-an-heiligabend.html",
+          "publishedAt": "2026-12-25T14:19:21.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Clarence Munyai starb mit 28 Jahren",
+            "Olympia-Teilnehmer"
+          ],
+          "omittedContext": "Keine Angaben zur Todesursache.",
+          "framingNote": "Kurze Nachricht über den Tod eines Sportlers."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Koalitionsgespräche in Berlin: Elif Eralp sieht bei Verhandlungen noch \"dicke Brocken\"",
-          "url": "https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html",
-          "publishedAt": "2026-12-25T11:04:03.000Z",
+          "title": "Munyai wurde nur 28 Jahre alt: Südafrikas Rekordsprinter stirbt an Heiligabend",
+          "url": "https://www.n-tv.de/sport/Suedafrikas-Rekordsprinter-stirbt-an-Heiligabend-id31679067.html",
+          "publishedAt": "2026-12-25T14:15:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Koalitionsvertrag soll Anfang Januar vorgestellt werden",
-            "Eralp sieht noch dicke Brocken"
+            "Clarence Munyai starb an Heiligabend",
+            "Gewann WM-Gold mit der Staffel (später aberkannt)"
           ],
-          "omittedContext": "Keine Details zu den inhaltlichen Streitpunkten.",
-          "framingNote": "Fokussiert auf den Zeitplan."
+          "omittedContext": "Keine Details zu den Umständen seines Todes.",
+          "framingNote": "Sportbiografischer Rückblick."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Clarence Munyai: Südafrikanischer Sprinter stirbt mit 28 an Heiligabend",
+          "url": "https://www.focus.de/sport/clarence-munyai-suedafrikanischer-sprinter-stirbt-mit-28-an-heiligabend_f57f9fb3-bbff-47db-9f19-b0dd55aa06a0.html",
+          "publishedAt": "2026-12-25T14:07:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Clarence Munyai starb mit 28 Jahren",
+            "Südafrikanischer Sprinter"
+          ],
+          "omittedContext": "Keine weiteren Details.",
+          "framingNote": "Kurze Meldung."
         }
       ]
     },
     {
-      "id": "story_bc4e1dbb729c",
-      "title": "Waffenruhe und Gefechte in der Ukraine",
-      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe zwischen Russland und der Ukraine gibt es Berichte über zahlreiche Verstöße und Gefechte. Beide Kriegsparteien werfen sich gegenseitig Angriffe vor, wobei aus der Ukraine auch Tote und Verletzte gemeldet werden. Die Angaben sind unabhängig schwer zu verifizieren.",
+      "id": "story_e9a4f5253a5c",
+      "title": "Heidi Klum feiert Weihnachten",
+      "summary": "Das Model Heidi Klum hat Einblicke in ihr Weihnachtsfest in New York gegeben. Sie teilte auf sozialen Medien Bilder, die sie unter anderem in festlicher Kleidung und bei einem Essen zeigen. Die Berichte betonen die private Natur der Feierlichkeiten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T15:29:42.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Kaviar und Rentier-Pyjama: Heidi Klum lässt Fans an ihrem Weihnachtsfest teilhaben",
+          "url": "https://www.n-tv.de/leute/Heidi-Klum-laesst-Fans-an-ihrem-Weihnachtsfest-teilhaben-id31679099.html",
+          "publishedAt": "2026-12-25T15:29:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Heidi Klum feiert Weihnachten in New York",
+            "Teilt Einblicke auf Instagram"
+          ],
+          "omittedContext": "Keine Informationen über die Gäste.",
+          "framingNote": "Unterhaltungsjournalismus."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Kaviar, Pailletten und Pyjama: So feiert Heidi Klum Weihnachten in New York",
+          "url": "https://www.focus.de/kultur/stars/kaviar-pailletten-und-pyjama-so-feiert-heidi-klum-weihnachten-in-new-york_9ec67c46-9bee-4770-9ca0-843cd8b0372e.html",
+          "publishedAt": "2026-12-25T14:23:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Heidi Klum verbrachte Weihnachten in New York",
+            "Zeigte Kaviar und Pailletten auf Instagram"
+          ],
+          "omittedContext": "Keine weiteren Details zum Fest.",
+          "framingNote": "Boulevard-Stil."
+        }
+      ]
+    },
+    {
+      "id": "story_cdaafd045ee1",
+      "title": "Überschwemmungen in der Demokratischen Republik Kongo",
+      "summary": "Bei schweren Überschwemmungen in der Hauptstadt Kinshasa sind mindestens 115 Menschen ums Leben gekommen. Behörden befürchten aufgrund der Zerstörungen einen Cholera-Ausbruch. Die Katastrophe wurde durch sintflutartige Regenfälle ausgelöst.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
+      "latestPublishedAt": "2026-12-25T14:34:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
-          "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
-          "publishedAt": "2026-12-25T12:30:30.000Z",
+          "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
+          "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
+          "publishedAt": "2026-12-25T14:34:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zweitägige Waffenruhe vereinbart",
-            "Russland beschoss Stellungen über 600 Mal",
-            "Beide Seiten werfen sich Verstöße vor"
+            "115 Tote bei Überschwemmungen in Kinshasa",
+            "Ereignete sich diese Woche"
           ],
-          "omittedContext": "Keine Erwähnung von Toten.",
-          "framingNote": "Neutral, betont die Schwierigkeit der Verifizierung."
+          "omittedContext": "Keine Angaben zur Anzahl der Vermissten.",
+          "framingNote": "Kurze Nachricht."
         },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Cholera-Ausbruch droht: Überschwemmungen fordern mindestens 115 Leben in der DR Kongo",
+          "url": "https://www.n-tv.de/panorama/Ueberschwemmungen-fordern-mindestens-115-Leben-in-der-DR-Kongo-id31679050.html",
+          "publishedAt": "2026-12-25T14:27:43.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 115 Tote",
+            "Cholera-Ausbruch droht",
+            "Sintflutartige Regenfälle als Ursache"
+          ],
+          "omittedContext": "Keine Informationen über Hilfsmaßnahmen.",
+          "framingNote": "Fokus auf die humanitäre Gefahr."
+        }
+      ]
+    },
+    {
+      "id": "story_f2e02c120acc",
+      "title": "Papst Leo XIV. spendet Weihnachtssegen",
+      "summary": "Papst Leo XIV. hat am ersten Weihnachtsfeiertag den Segen Urbi et Orbi gespendet. In seiner Ansprache thematisierte er das Leid von Kindern in Konfliktgebieten und rief zum Frieden auf. Die Zeremonie fand im Vatikan statt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T14:57:35.000Z",
+      "articles": [
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-          "publishedAt": "2026-12-25T12:16:07.000Z",
+          "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+          "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+          "publishedAt": "2026-12-25T14:57:35.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Hunderte Verstöße gegen Feuerpause",
-            "Tote und Verletzte aus der Ukraine gemeldet"
+            "Papst Leo XIV. spendete Segen Urbi et Orbi",
+            "Erinnerte an Leid von Kindern in Konflikten"
           ],
-          "omittedContext": "Keine Details zu den russischen Vorwürfen.",
-          "framingNote": "Fokussiert auf die humanitären Folgen der Verstöße."
+          "omittedContext": "Keine Details zu den spezifischen Konflikten, die er ansprach.",
+          "framingNote": "Religiös-politischer Bericht."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vatikan - Papst Leo XIV. spendet Weihnachtssegen",
+          "url": "https://www.deutschlandfunk.de/papst-leo-xiv-spendet-weihnachtssegen-100.html",
+          "publishedAt": "2026-12-25T14:34:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Papst Leo XIV. spendete Weihnachtssegen im Vatikan",
+            "Verband Segen mit Fürbitte um Frieden"
+          ],
+          "omittedContext": "Keine weiteren Details zur Ansprache.",
+          "framingNote": "Sachliche Berichterstattung."
         }
       ]
     }
