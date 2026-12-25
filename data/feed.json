@@ -1,36 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T00:36:39.518Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-25T03:41:58.267Z",
+  "storyCount": 11,
   "stories": [
     {
-      "id": "story_fd8f9c637b16",
+      "id": "story_e0aaebae98f4",
       "title": "Waffenruhe im Ukraine-Krieg",
-      "summary": "Die über die Weihnachtsfeiertage vereinbarte zweitägige Waffenruhe zwischen der Ukraine und Russland wird nach Angaben beider Seiten weitgehend eingehalten. Zwar wurden vereinzelte Verstöße gemeldet, doch äußerten sich die Staatsführungen in Kiew und Moskau überwiegend beschwichtigend. Mehrere EU-Regierungschefs sowie der ukrainische Präsident fordern eine Verlängerung der Feuerpause.",
+      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe in der Ukraine kam es in der Nacht vereinzelt zu Luftalarm und Verstößen. Während beide Kriegsparteien die Lage als weitgehend ruhig beschreiben, gibt es Forderungen nach einer Verlängerung der Feuerpause. Die offizielle Warn-App meldete Alarme in mehreren Regionen, darunter Mykolajiw und Donezk.",
       "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 50,
-      "centerPercent": 33,
-      "rightPercent": 17,
+      "sourceCount": 4,
+      "leftPercent": 33,
+      "centerPercent": 17,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T00:33:55.000Z",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
-          "url": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html",
-          "publishedAt": "2026-12-25T00:33:55.000Z",
+          "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
+          "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-waffenruhe-wird-weitgehend-eingehalten-100.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die zweitägige Waffenruhe wird nach Angaben beider Seiten weitgehend eingehalten.",
-            "Das Abkommen gilt für den Ukraine-Krieg."
+            "Zweitägige Waffenruhe vereinbart",
+            "Vereinzelt Luftalarm in der Nacht",
+            "Betroffene Regionen: Mykolajiw, Dnipropetrowsk, Donezk, Saporischschja"
           ],
-          "omittedContext": "Es fehlen Details darüber, wer die genaue Initiative für diese spezifische Waffenruhe ergriffen hat.",
-          "framingNote": "Sachlich-neutraler Bericht über den aktuellen Status der Waffenruhe."
+          "omittedContext": "Die Hintergründe der Verhandlungen zur Waffenruhe und die genauen Bedingungen der Vereinbarung werden nicht detailliert erläutert.",
+          "framingNote": "Sachlich-berichtend, Fokus auf die aktuelle Sicherheitslage."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+          "url": "https://www.zeit.de/news/2026-12/25/vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine",
+          "publishedAt": "2026-12-25T03:09:55.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vereinzelte Luftalarme trotz Waffenruhe"
+          ],
+          "omittedContext": "Keine Angaben zu den betroffenen Regionen oder den Reaktionen der Konfliktparteien.",
+          "framingNote": "Kurzmeldung, neutral."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine/100280183.html",
+          "publishedAt": "2026-12-25T03:09:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Putin und Selenskyj bestätigen weitgehend ruhige Lage",
+            "Einzelne Verstöße gegen die Feuerpause"
+          ],
+          "omittedContext": "Die strategischen Motive hinter der Waffenruhe bleiben unerwähnt.",
+          "framingNote": "Neutral, informativ."
         },
         {
           "sourceId": "zeit",
@@ -43,11 +77,29 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Selenskyj beschreibt die Frontlage als ruhig.",
-            "Russland meldete geringfügige Verstöße."
+            "Selenskyj beschreibt Lage als ruhig",
+            "Russland meldet geringfügige Verstöße"
           ],
-          "omittedContext": "Die langfristigen Aussichten oder Bedingungen für eine dauerhafte Beilegung des Konflikts werden nicht beleuchtet.",
-          "framingNote": "Newsticker-artiger Liveblog-Eintrag, der sich auf aktuelle Frontmeldungen konzentriert."
+          "omittedContext": "Keine Details zu den konkreten Vorfällen oder den betroffenen Gebieten.",
+          "framingNote": "Fokus auf die Aussagen der Staatschefs."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Ukraine-Krieg +++: Putin – Haben keinen Vorschlag für längere Waffenruhe erhalten",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html",
+          "publishedAt": "2026-12-24T20:00:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Putin hat keinen Vorschlag für längere Waffenruhe erhalten",
+            "Selenskyj schlägt Verlängerung vor",
+            "Merz fordert Ausweitung der Waffenruhe"
+          ],
+          "omittedContext": "Die politische Dynamik hinter der Forderung nach Verlängerung wird nur oberflächlich behandelt.",
+          "framingNote": "Newsblog-Stil, fragmentarisch."
         },
         {
           "sourceId": "nzz",
@@ -60,191 +112,289 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Moskau und Kiew haben sich auf drei Waffenruhen über Weihnachten und Neujahr geeinigt.",
-            "Die erste Feuerpause hält mehrheitlich."
+            "Drei Waffenruhen über Weihnachten und Neujahr vereinbart",
+            "Erste Feuerpause hält mehrheitlich"
           ],
-          "omittedContext": "Die genauen politischen Hintergründe der Verhandlungen zwischen den Kriegsparteien werden nicht vertieft.",
-          "framingNote": "Einordnende Schweizer Analyse der diplomatischen und militärischen Situation."
-        },
+          "omittedContext": "Die genauen Mechanismen zur Überwachung der Waffenruhe fehlen.",
+          "framingNote": "Analytisch, ordnet das Ereignis in einen größeren Kontext ein."
+        }
+      ]
+    },
+    {
+      "id": "story_ee43af6417bd",
+      "title": "Papst Leo XIV. feiert Christmette im Vatikan",
+      "summary": "Papst Leo XIV. hat an Heiligabend die Christmette im Petersdom gefeiert und dabei zu Frieden, Nächstenliebe und Hoffnung aufgerufen. In seiner Predigt betonte er die Bedeutung des Dienstes an der Menschheit, insbesondere in Krisenzeiten. Er verzichtete auf direkte politische Appelle, zog jedoch Parallelen zur aktuellen Weltlage.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 17,
+      "centerPercent": 33,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T01:03:00.000Z",
+      "articles": [
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521",
-          "publishedAt": "2026-12-24T18:50:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Papst Leo XIV. feiert Christmette im Vatikan",
+          "url": "https://www.zdfheute.de/video/zdfheute-xpress/papst-leo-xiv-christmette-heiligabend-vatikan-100.html",
+          "publishedAt": "2026-12-25T01:03:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Es sind 48 Stunden Waffenruhe vereinbart.",
-            "Präsident Selenskij will die Feuerpause bis in die erste Januarwoche verlängern."
+            "Papst Leo XIV. feierte Christmette",
+            "Ort: Petersdom"
           ],
-          "omittedContext": "Reaktionen der russischen Seite auf den Vorschlag zur Verlängerung fehlen im Text weitgehend.",
-          "framingNote": "Kompakter, informativer Tagesbericht mit Schwerpunkt auf der ukrainischen Perspektive."
+          "omittedContext": "Inhaltliche Details der Predigt werden nicht genannt.",
+          "framingNote": "Kurze, neutrale Meldung."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-          "publishedAt": "2026-12-24T16:31:03.000Z",
+          "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+          "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+          "publishedAt": "2026-12-25T01:00:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Die Waffenruhe ist auf zwei Tage angelegt.",
-            "Mehrere EU-Regierungschefs fordern eine Verlängerung."
+            "Papst Leo XIV. rief zu Frieden auf",
+            "Keine direkten politischen Appelle in der Predigt"
           ],
-          "omittedContext": "Die Namen der konkreten EU-Regierungschefs, die die Verlängerung fordern, werden nicht genannt.",
-          "framingNote": "Standard-Nachrichtenmeldung im öffentlich-rechtlichen Stil."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-          "url": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f",
-          "publishedAt": "2026-12-24T16:18:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Es sind insgesamt drei Waffenruhen über die Feiertage geplant.",
-            "Präsident Selenskyj beschwichtigt trotz erster Verstöße."
-          ],
-          "omittedContext": "Die konkrete Art und Schwere der gemeldeten Verstöße wird nicht näher erläutert.",
-          "framingNote": "Fokus auf die Einordnung der politischen Kommunikation durch den ukrainischen Präsidenten."
-        }
-      ]
-    },
-    {
-      "id": "story_8b06fef724de",
-      "title": "US-Gesetz zu Chipexporten und Handelsspannungen mit China",
-      "summary": "US-Präsident Trump hat angekündigt, ein vom Kongress gebilligtes Gesetz zu verschärften Exportkontrollen für Hochleistungschips und KI-Technologien zu unterzeichnen. Das Vorhaben, das unter anderem den Export nach China einschränken soll, stößt international auf Kritik und ruft in Peking Drohungen mit Gegenmaßnahmen hervor. Gleichzeitig reagierten die Finanzmärkte auf die Entwicklungen im Handelsverhältnis.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T00:33:55.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
-          "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-          "publishedAt": "2026-12-25T00:33:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump hat seine Unterschrift unter das Exportkontrollgesetz für Hochleistungschips angekündigt.",
-            "Das Gesetz wurde zuvor von der EU kritisiert."
-          ],
-          "omittedContext": "Welche konkreten technischen Leistungsgrenzen die Chips definieren, wird nicht genannt.",
-          "framingNote": "Kurze, faktenorientierte Meldung ohne tiefere ökonomische Analyse."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-          "url": "https://www.welt.de/politik/ausland/article6b2da77da11b8fcd31848431/nach-nvidia-skandal-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen.html",
-          "publishedAt": "2026-12-24T23:34:11.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Kongress hat den Weg für strengere Exportregeln geebnet.",
-            "China droht im Zuge der Gesetzgebung mit Gegenmaßnahmen."
-          ],
-          "omittedContext": "Es wird nicht im Detail ausgeführt, welche Gegenmaßnahmen China genau plant.",
-          "framingNote": "Wirtschaftspolitisch kritischer Bericht mit Fokus auf internationale Spannungen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-          "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
-          "publishedAt": "2026-12-24T23:19:16.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Kongress billigte den Entwurf einstimmig.",
-            "Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden."
-          ],
-          "omittedContext": "Die Auswirkungen auf europäische Tech-Unternehmen werden nur am Rande erwähnt.",
-          "framingNote": "Wirtschaftsjournalistischer Text mit Verweis auf Nachrichtenagenturen."
+          "omittedContext": "Die spezifischen Bezüge zur Weltlage werden nicht weiter ausgeführt.",
+          "framingNote": "Neutral, journalistisch."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
-          "publishedAt": "2026-12-24T23:11:53.000Z",
+          "title": "Weihnachten im Vatikan: Papst Leo XIV. ermutigt zu Hoffnung auf Frieden in schwierigen Zeiten",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi",
+          "publishedAt": "2026-12-24T23:19:27.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Das Gesetzespaket soll Chipexportkontrollen nach China erschweren.",
-            "Trump zeigt sich skeptisch, will das Dokument aber unterzeichnen."
+            "Aufruf zu Nächstenliebe, Demut und Hingabe",
+            "Jeder Mensch als Geschenk gesehen"
           ],
-          "omittedContext": "Die Rolle des sogenannten Nvidia-Skandals wird als Auslöser genannt, aber nicht im Detail erklärt.",
-          "framingNote": "Ausführliche Einordnung des innen- und außenpolitischen Zwiespalts von US-Präsident Trump."
+          "omittedContext": "Keine Einordnung der päpstlichen Botschaft in den aktuellen politischen Kontext.",
+          "framingNote": "Fokus auf die spirituelle Botschaft."
         },
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
-          "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html",
-          "publishedAt": "2026-12-24T21:00:21.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Möge dieser Friede von Weihnachten sich in der ganzen Welt ausbreiten“",
+          "url": "https://www.welt.de/politik/ausland/article6b2da3035a25007e0a36a9d3/papst-leo-xiv-bei-christmette-moege-dieser-friede-von-weihnachten-sich-in-der-ganzen-welt-ausbreiten.html",
+          "publishedAt": "2026-12-24T23:10:27.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Der Export von Hochleistungschips soll strenger reguliert werden.",
-            "Peking droht mit Vergeltung; auch US-Verbündete wären betroffen."
+            "Predigt stellt Dienst an der Menschheit ins Zentrum",
+            "Fokus auf verwundete und gedemütigte Menschen"
           ],
-          "omittedContext": "Die spezifischen Folgen für die Verbündeten in Europa oder Asien bleiben unklar.",
-          "framingNote": "Nachrichtlicher Bericht mit starker Betonung der internationalen Eskalationsgefahr."
+          "omittedContext": "Keine Erwähnung der konkreten Krisenherde, auf die sich der Papst beziehen könnte.",
+          "framingNote": "Empathisch, wertschätzend."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+          "url": "https://www.focus.de/panorama/welt/papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten_2cc2fab7-f551-4ae6-99da-113adf7d2d5e.html",
+          "publishedAt": "2026-12-24T22:09:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Botschaft der Hoffnung",
+            "Frieden auch in schwierigen Zeiten möglich"
+          ],
+          "omittedContext": "Keine Details zum Ablauf der Zeremonie.",
+          "framingNote": "Fokus auf die optimistische Botschaft."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Christmette im Petersdom: Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+          "url": "https://www.handelsblatt.com/politik/international/christmette-im-petersdom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten/100280164.html",
+          "publishedAt": "2026-12-24T22:03:07.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Botschaft der Hoffnung",
+            "Frieden als individuelle Aufgabe"
+          ],
+          "omittedContext": "Keine Einordnung der Rolle des Papstes in der aktuellen Weltpolitik.",
+          "framingNote": "Neutral, informativ."
         }
       ]
     },
     {
-      "id": "story_87ac7ad1ba36",
-      "title": "Massenüberschwemmungen in Kinshasa",
-      "summary": "In der kongolesischen Hauptstadt Kinshasa sind nach heftigen Regenfällen und Überschwemmungen in dieser Woche mindestens 115 Menschen ums Leben gekommen. Tausende Haushalte sind von den Naturkatastrophen und Erdrutschen betroffen. Neben der akuten Zerstörung wächst bei den Behörden und Hilfsorganisationen die große Sorge vor dem Ausbruch von Krankheiten wie Cholera.",
-      "articleCount": 3,
-      "sourceCount": 3,
+      "id": "story_dbd10c3b57a5",
+      "title": "US-Politik gegenüber Kuba",
+      "summary": "US-Präsident Trump erhöht den Druck auf Kuba und schließt ein militärisches Eingreifen nicht explizit aus. Die US-Regierung prüft derzeit Optionen für einen möglichen Regimewechsel, während Außenminister Marco Rubio Gespräche mit Havanna führt. Trump betont zudem, dass Kuba keine Waffen besitzen dürfe, die den USA schaden könnten.",
+      "articleCount": 6,
+      "sourceCount": 6,
       "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-25T00:24:30.000Z",
+      "centerPercent": 17,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
+          "url": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump schließt militärisches Eingreifen nicht aus"
+          ],
+          "omittedContext": "Keine Details zu den Gründen für die Verschärfung der Haltung.",
+          "framingNote": "Neutral, sachlich."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "USA: USA erhöhen den Druck auf Kuba",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852",
+          "publishedAt": "2026-12-25T03:30:16.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump schließt Eingreifen nicht aus",
+            "Außenminister Rubio führt Gespräche"
+          ],
+          "omittedContext": "Die diplomatischen Hintergründe der Gespräche werden nicht erläutert.",
+          "framingNote": "Fokus auf die Drohkulisse."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Trump erhöht den Druck auf Kuba – und schließt Militäreinsatz nicht aus",
+          "url": "https://www.welt.de/politik/ausland/article6b2dcf435a25007e0a36aa6c/kuba-krise-werden-sehen-was-passiert-trump-erhoeht-den-druck-und-schliesst-militaereinsatz-nicht-aus.html",
+          "publishedAt": "2026-12-25T02:30:29.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Kuba durch Ölblockade geschwächt",
+            "Trump erhöht Druck"
+          ],
+          "omittedContext": "Die Auswirkungen der Ölblockade auf die Bevölkerung werden nicht thematisiert.",
+          "framingNote": "Analytisch, kritisch."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Regimekonflikt: USA wollen binnen Wochen über Militäreinsatz in Kuba entscheiden",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio",
+          "publishedAt": "2026-12-25T02:21:36.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA erwägen Regimewechsel",
+            "Entscheidung binnen Wochen möglich"
+          ],
+          "omittedContext": "Die völkerrechtliche Dimension eines möglichen Eingreifens fehlt.",
+          "framingNote": "Fokus auf die Eskalationsgefahr."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: NBC: Trumps will in „kommenden Wochen“ über Militäreinsatz in Kuba entscheiden",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-nbc-trumps-will-in-kommenden-wochen-ueber-militaereinsatz-in-kuba-entscheiden-faz-19444916.html",
+          "publishedAt": "2026-12-25T02:04:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Entscheidung über Militäreinsatz in kommenden Wochen"
+          ],
+          "omittedContext": "Keine Details zur aktuellen Lage auf Kuba.",
+          "framingNote": "Liveticker-Stil."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Newsblog USA +++: Trump erhöht Druck auf Kuba – Warnung vor Waffenbesitz",
+          "url": "https://www.handelsblatt.com/politik/international/usa-trump-erhoeht-druck-auf-kuba-warnung-vor-waffenbesitz/29669594.html",
+          "publishedAt": "2026-12-24T20:00:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump erhöht Druck auf Kuba",
+            "Warnung vor Waffenbesitz"
+          ],
+          "omittedContext": "Keine Einordnung der Warnung in den Kontext internationaler Verträge.",
+          "framingNote": "Kurzmeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_8eeeea6b81f4",
+      "title": "Überschwemmungen in Kinshasa",
+      "summary": "Bei schweren Überschwemmungen und Erdrutschen in der kongolesischen Hauptstadt Kinshasa sind mindestens 115 Menschen ums Leben gekommen. Die Behörden warnen angesichts der Zerstörungen vor einem Cholera-Ausbruch. Tausende Haushalte sind von den Folgen der sintflutartigen Regenfälle betroffen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
           "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
-          "publishedAt": "2026-12-25T00:24:30.000Z",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens 115 Menschen starben bei Überschwemmungen in Kinshasa."
+            "115 Tote",
+            "Überschwemmungen in Kinshasa"
           ],
-          "omittedContext": "Ursachen für die extremen Regenfälle und klimatische Hintergründe werden nicht beleuchtet.",
-          "framingNote": "Kurze Agenturmeldung ohne Kontextualisierung."
+          "omittedContext": "Keine Informationen zu Hilfsmaßnahmen.",
+          "framingNote": "Sachlich, informativ."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Angst vor Cholera: 115 Tote bei Überschwemmungen in der DR Kongo",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/ueberschwemmungen-in-der-dr-kongo-115-tote-in-kinshasa-accg-201804807.html",
+          "publishedAt": "2026-12-25T01:12:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "115 Tote",
+            "Behörden warnen vor Cholera"
+          ],
+          "omittedContext": "Keine Details zur Infrastruktur der Stadt.",
+          "framingNote": "Fokus auf die gesundheitlichen Risiken."
         },
         {
           "sourceId": "tagesschau",
@@ -257,11 +407,11 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens 115 Tote in den vergangenen Tagen in Kinshasa.",
-            "Neben neuen Unwettern wächst die Sorge vor Krankheiten."
+            "115 Tote",
+            "Sorge vor Krankheiten"
           ],
-          "omittedContext": "Konkrete Hilfsmaßnahmen der Regierung oder internationaler Organisationen werden nicht genannt.",
-          "framingNote": "Klassischer Nachrichtenbeitrag des öffentlich-rechtlichen Rundfunks."
+          "omittedContext": "Keine Angaben zur Dauer der Regenfälle.",
+          "framingNote": "Neutral, berichtend."
         },
         {
           "sourceId": "spiegel",
@@ -274,207 +424,181 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Heftige Regenfälle und Erdrutsche verwüsteten Kinshasa.",
-            "Die Behörden warnen vor der Gefahr eines Choleraausbruchs."
+            "115 Tote",
+            "Tausende Haushalte betroffen"
           ],
-          "omittedContext": "Die infrastrukturellen Schwächen der Millionenstadt werden nicht vertieft.",
-          "framingNote": "Fokussierter Nachrichtenartikel mit starker Betonung der humanitären Krise."
+          "omittedContext": "Keine Erwähnung von internationalen Hilfsangeboten.",
+          "framingNote": "Sachlich, deskriptiv."
         }
       ]
     },
     {
-      "id": "story_3c71bd0338f1",
-      "title": "Mutter und Kind aus Syrien am Flughafen München gestrandet",
-      "summary": "Eine kurdische Frau und ihre vierjährige Tochter aus Syrien sitzen seit rund fünf Wochen im Transitbereich des Flughafens München fest, da ihnen die Einreise zu ihrem Ehemann beziehungsweise Vater verwehrt wurde. Der UN-Kinderrechtsausschuss und das UN-Flüchtlingskommissariat fordern Deutschland nun nachdrücklich auf, die Abschiebung auszusetzen und die Einreise zu ermöglichen. Die Bundesrepublik steht vor der Umsetzung dieser Eilentscheidung.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "id": "story_65d9d6fd79cd",
+      "title": "Außeneinsatz an der ISS",
+      "summary": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen mehrstündigen Außeneinsatz absolviert, um einen defekten Kühlkreislauf zu reparieren. Die Arbeiten dauerten über sechs Stunden, konnten das Problem jedoch nicht vollständig beheben. Die Mission fand trotz des Feiertags statt.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T00:33:55.000Z",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
-          "url": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
-          "publishedAt": "2026-12-25T00:33:55.000Z",
+          "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
+          "url": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der UNO-Kinderrechtsausschuss fordert die Einreise für Mutter und Kind nach Deutschland.",
-            "Die kurdische Frau und ihr Kind sind seit Wochen am Flughafen München gestrandet."
+            "Außeneinsatz an Heiligabend",
+            "Reparatur der ISS"
           ],
-          "omittedContext": "Die genauen rechtlichen Gründe für die Einreiseverweigerung seitens der deutschen Grenzbehörden werden nicht detailliert juristisch aufgeschlüsselt.",
-          "framingNote": "Meldung aus der Perspektive des internationalen Kinderschutzes und der Menschenrechte."
+          "omittedContext": "Keine Details zum technischen Defekt.",
+          "framingNote": "Neutral, informativ."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "München: Mutter und vierjährige Tochter sitzen seit rund fünf Wochen am Flughafen fest",
-          "url": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2",
-          "publishedAt": "2026-12-24T17:39:00.000Z",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Internationale Raumstation: ISS-Astronauten verbringen Heiligabend mit Außenreparatur",
+          "url": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-anil-menon-joshua-kutryk-nasa-reparatur",
+          "publishedAt": "2026-12-25T02:42:01.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Die Betroffenen sitzen seit rund fünf Wochen im Transitbereich fest.",
-            "Ein UN-Gremium fordert die Aussetzung der Abschiebung."
+            "Defekter Kühlkreislauf",
+            "Einsatzdauer über sechs Stunden"
           ],
-          "omittedContext": "Der genaue aktuelle juristische Status des Antrags auf Familienzusammenführung bleibt offen.",
-          "framingNote": "Sachlicher, berichterstattender Text mit Fokus auf das menschliche Schicksal."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Syrerin und Tochter harren seit Wochen im Flughafen aus – UN fordern sofortige Einreise",
-          "url": "https://www.welt.de/politik/deutschland/article6b2d40b85a25007e0a36a793/muenchen-syrerin-und-tochter-harren-seit-wochen-im-flughafen-aus-un-fordern-sofortige-einreise.html",
-          "publishedAt": "2026-12-24T16:54:17.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Mutter und Tochter landeten am 14. November ohne gültige Papiere per Linienflug in München.",
-            "Deutschland muss die Eilentscheidung der Vereinten Nationen offenbar umsetzen."
-          ],
-          "omittedContext": "Die Hintergründe des Fehlens gültiger Papiere bei der Einreise werden nicht abschließend geklärt.",
-          "framingNote": "Etwas drastischer formulierte Darstellung mit Fokus auf den Handlungsdruck für Deutschland."
-        }
-      ]
-    },
-    {
-      "id": "story_004162ed5a40",
-      "title": "Geplante Mega-Übernahme in der Tabakbranche",
-      "summary": "In der internationalen Tabakbranche bahnt sich eine milliardenschwere Übernahme an. Der Marlboro-Hersteller Altria und Japan Tobacco haben ein Angebot im Volumen von umgerechnet rund 36 Milliarden Euro für den Gauloises-Hersteller Imperial Brands vorgelegt. Der Verwaltungsrat von Imperial Brands tendiert nach vorheriger Ablehnung nun dazu, die Offerte zu empfehlen, während die Bieter bis Januar Zeit für ein verbindliches Angebot haben.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T00:33:55.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
-          "url": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
-          "publishedAt": "2026-12-25T00:33:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Übernahmevolumen beläuft sich auf umgerechnet rund 36 Milliarden Euro.\nDie Macher von Marlboro und Camel wollen den Gauloises-Hersteller übernehmen."
-          ],
-          "omittedContext": "Wettbewerbsrechtliche Hürden oder mögliche Auflagenkartelle werden nicht besprochen.",
-          "framingNote": "Wirtschaftlicher Nachrichtenfokus auf die Konsolidierung der Branche."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Tabakbranche: Fünfte Offerte für Gauloises – Mega-Deal rückt näher",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html",
-          "publishedAt": "2026-12-24T23:48:56.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Verwaltungsrat von Imperial Brands tendiert dazu, die Offerte zu empfehlen.\nDie Bieter haben bis zum 15. Januar Zeit für ein verbindliches Angebot."
-          ],
-          "omittedContext": "Die Reaktionen von Verbraucherschützern oder Gesundheitsorganisationen auf den Zusammenschluss fehlen.",
-          "framingNote": "Finanzmarkt-orientierter Bericht mit detaillierten Fristen und Unternehmensinterna."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46",
-          "publishedAt": "2026-12-24T19:26:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Marlboro-Konzern will die Gauloises-Mutter kaufen.\nZuvor hatte der Zielkonzern Offerten mehrmals abgelehnt."
-          ],
-          "omittedContext": "Die strategischen Motive für den plötzlichen Sinneswandel des Managements werden nur knapp angerissen.",
-          "framingNote": "Wirtschaftsmagazin-Stil mit prägnanter Zusammenfassung des Übernahmepokers."
-        }
-      ]
-    },
-    {
-      "id": "story_06f4665c8d82",
-      "title": "Explosion in Jülich sorgt für Großeinsatz",
-      "summary": "Bei einer heftigen Explosion an Heiligabend in einem Einfamilienhaus im rheinischen Jülich ist ein Gebäude erheblich zerstört worden. Mindestens eine Bewohnerin beziehungsweise ein Bewohner wurde verletzt geborgen. Rettungskräfte und Feuerwehr suchen unter den Trümmern intensiv nach weiteren vermissten Personen, wobei unklar ist, ob sich diese zum Zeitpunkt des Unglücks im Gebäude befanden.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-24T19:23:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Einfamilienhaus in Jülich: Frau verletzt bei Explosion an Heiligabend – Person vermisst",
-          "url": "https://www.focus.de/panorama/einfamilienhaus-in-juelich-frau-verletzt-bei-explosion-an-heiligabend-person-vermisst_86a37ecc-48eb-4616-ae5f-20d844a92c33.html",
-          "publishedAt": "2026-12-24T19:23:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in einem Einfamilienhaus in Jülich an Heiligabend.\nMindestens eine Bewohnerin verletzt, eine Person vermisst."
-          ],
-          "omittedContext": "Die konkrete Brand- oder Explosionsursache ist im Text völlig unklar.",
-          "framingNote": "Kurze Newsmeldung über ein lokales Unglück an den Feiertagen."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Eine Person in Jülich vermisst: Explosion verwüstet Einfamilienhaus an Heiligabend",
-          "url": "https://www.n-tv.de/panorama/Explosion-verwuestet-Einfamilienhaus-an-Heiligabend-id31678081.html",
-          "publishedAt": "2026-12-24T17:29:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Einsatzkräfte suchen nach einem Vermissten unter den Trümmern.\nDas Haus im rheinischen Jülich wurde durch die Wucht der Explosion zerstört."
-          ],
-          "omittedContext": "Aussagen von Nachbarn oder Behörden zur Schadenshöhe oder Gasversorgung fehlen.",
-          "framingNote": "Eilmeldung-Charakter mit Schwerpunkt auf dem andauernden Rettungseinsatz."
+          "omittedContext": "Keine Angaben zum weiteren Vorgehen.",
+          "framingNote": "Sachlich, technisch."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "In der Nähe von Köln: Mindestens ein Verletzter bei Explosion in Jülich",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-juelich-einfamilienhaus-zerstoert-zwei-menschen-vermisst-accg-201804632.html",
-          "publishedAt": "2026-12-24T16:23:24.000Z",
+          "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+          "url": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html",
+          "publishedAt": "2026-12-25T01:19:09.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Nach einer Explosion ist ein Einfamilienhaus im Kreis Düren erheblich zerstört.\nZwei Menschen werden noch vermisst."
+            "Einsatzdauer 6 Stunden und 20 Minuten",
+            "Problem nicht vollständig behoben"
           ],
-          "omittedContext": "Ob es sich um einen technischen Defekt oder Fremdverschulden handelt, wird nicht erwähnt.",
-          "framingNote": "Sachlicher Regionalbericht im Nachrichtenstil."
+          "omittedContext": "Keine Informationen zur Sicherheit der Astronauten.",
+          "framingNote": "Neutral, berichtend."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten/100280174.html",
+          "publishedAt": "2026-12-25T01:08:34.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Einsatzdauer 6 Stunden und 20 Minuten",
+            "Problem nicht vollständig behoben"
+          ],
+          "omittedContext": "Keine Details zur Bedeutung des Kühlkreislaufs.",
+          "framingNote": "Neutral, informativ."
         }
       ]
     },
     {
-      "id": "story_96d928e4da4f",
-      "title": "Debatte um AfD-Personalie und Justiz in Sachsen-Anhalt",
-      "summary": "Die Personalpolitik des neuen AfD-geführten Justizministeriums in Sachsen-Anhalt sorgt für heftige politische und juristische Reaktionen. Der Deutsche Richterbund warnt vor einer politisch gelenkten Strafverfolgung und äußerte scharfe Bedenken, nachdem Medien über die Einstellung eines verurteilten Straftäters als Büroleiter berichteten. Das Ministerium weist jeglichen politischen Druck zurück und betont, dass bei Stellenbesetzungen ausschließlich der Grundsatz der Bestenauslese gelte.",
+      "id": "story_ecd1f3a22b76",
+      "title": "US-Exportkontrollgesetz für KI-Chips",
+      "summary": "US-Präsident Trump hat angekündigt, ein neues Gesetz zu unterzeichnen, das die Exportkontrollen für Hochleistungschips verschärft. Der Kongress hat den Entwurf einstimmig gebilligt, um den KI-Wettstreit mit China zu regulieren. Peking hat bereits mit Gegenmaßnahmen gedroht, darunter mögliche Exportbeschränkungen für Seltene Erden.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
+          "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump will Exportkontrollgesetz unterschreiben"
+          ],
+          "omittedContext": "Keine Erwähnung der chinesischen Reaktion.",
+          "framingNote": "Neutral, wirtschaftsorientiert."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+          "publishedAt": "2026-12-24T23:19:16.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gesetz einstimmig gebilligt",
+            "China droht mit Exportbeschränkungen für Seltene Erden"
+          ],
+          "omittedContext": "Keine Details zu den betroffenen Unternehmen.",
+          "framingNote": "Fokus auf die geopolitische Spannung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und China: Trump will Gesetzespaket zu Chipexportkontrollen unterzeichnen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/ki-chip-export-usa-china-nvidia-asml",
+          "publishedAt": "2026-12-24T23:11:53.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump ist skeptisch, will aber unterschreiben",
+            "Hintergrund: Nvidia-Skandal"
+          ],
+          "omittedContext": "Keine Details zum Nvidia-Skandal.",
+          "framingNote": "Analytisch, politisch."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
+          "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html",
+          "publishedAt": "2026-12-24T21:00:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Export von Hochleistungschips strenger reguliert",
+            "Verbündete der USA wären betroffen"
+          ],
+          "omittedContext": "Keine Angaben zu den Auswirkungen auf die europäische Industrie.",
+          "framingNote": "Fokus auf die globale Reichweite der Regeln."
+        }
+      ]
+    },
+    {
+      "id": "story_6cade1e023a4",
+      "title": "Kritik an AfD-Justizpolitik in Sachsen-Anhalt",
+      "summary": "Der Deutsche Richterbund warnt vor einer politisch gelenkten Strafverfolgung im AfD-regierten Sachsen-Anhalt. Anlass ist die Einstellung eines verurteilten Straftäters als Büroleiter durch den AfD-Justizminister. Das Ministerium weist den Vorwurf der Einflussnahme zurück und beruft sich auf das Prinzip der Bestenauslese.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
@@ -486,7 +610,7 @@
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Sachsen-Anhalt: AfD-Justizministerium dementiert Sorge vor Einflussnahme auf Justiz",
+          "title": "Sachsen-Anhalt: AfD-Justizministerium bestreitet Einflussnahme auf Justiz",
           "url": "https://www.zeit.de/politik/deutschland/2026-12/justizministerium-sachsen-anhalt-afd-bennet-braemer-richterbund-felix-alexander-cassel-bestenauslese",
           "publishedAt": "2026-12-25T00:29:18.000Z",
           "bias": "center_left",
@@ -494,10 +618,11 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Richter in Sachsen-Anhalt fürchten Einflussnahme auf Justizposten.\nDas Ministerium schließt politischen Druck aus."
+            "Richter fürchten Einflussnahme",
+            "Justizministerium schließt politischen Druck aus"
           ],
-          "omittedContext": "Der konkrete Auslöser der aktuellen Berichterstattung über die Personalie wird nicht detailliert benannt.",
-          "framingNote": "Politischer Nachrichtenbeitrag mit Fokus auf die Reaktion des Ministeriums."
+          "omittedContext": "Keine Details zur Person des Büroleiters.",
+          "framingNote": "Neutral, berichtend."
         },
         {
           "sourceId": "welt",
@@ -510,10 +635,11 @@
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Der Deutsche Richterbund warnt vor politisch gelenkter Strafverfolgung.\nDas Ministerium verweist auf den verfassungsrechtlichen Grundsatz der Bestenauslese."
+            "Richterbund warnt vor politisch gelenkter Strafverfolgung",
+            "Justizministerium beruft sich auf Bestenauslese"
           ],
-          "omittedContext": "Die Hintergründe der umstrittenen Personalie des Büroleiters werden hier kaum vertieft.",
-          "framingNote": "Ausgewogener Bericht, der die Warnungen des Richterbundes und die Gegendarstellung des Ministeriums gegenüberstellt."
+          "omittedContext": "Keine Erwähnung der rechtlichen Konsequenzen.",
+          "framingNote": "Kritisch, Fokus auf die Warnung des Richterbundes."
         },
         {
           "sourceId": "tagesschau",
@@ -526,10 +652,253 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Der Justizminister Brämer wird für die Einstellung eines verurteilten Straftäters als Büroleiter kritisiert.\nFür den Richterbund ist dies ein Alarmsignal, das Bundesmaßnahmen erfordern könnte."
+            "Justizminister Brämer stellte verurteilten Straftäter ein",
+            "Richterbund sieht Alarmsignal"
           ],
-          "omittedContext": "Eine direkte Stellungnahme des betroffenen Ministers selbst wird in diesem Ausschnitt nicht zitiert.",
-          "framingNote": "Kritischerer journalistischer Bericht, der konkrete Personaldetails in den Vordergrund stellt."
+          "omittedContext": "Keine Stellungnahme des Justizministers selbst.",
+          "framingNote": "Fokus auf die Kontroverse um die Personalie."
+        }
+      ]
+    },
+    {
+      "id": "story_9b434f3b8fcf",
+      "title": "Übernahmepläne in der Tabakbranche",
+      "summary": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von rund 36 Milliarden Euro an. Die Konzerne Altria und Japan Tobacco haben ein Angebot für den Gauloises-Hersteller Imperial Brands abgegeben. Der Verwaltungsrat von Imperial Brands tendiert dazu, die Offerte zu empfehlen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
+          "url": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Übernahmevolumen ca. 36 Milliarden Euro",
+            "Macher von Marlboro und Camel involviert"
+          ],
+          "omittedContext": "Keine Details zu den Marktanteilen der beteiligten Unternehmen.",
+          "framingNote": "Wirtschaftsorientiert, sachlich."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Tabakbranche: Fünfte Offerte für Gauloises – Mega-Deal rückt näher",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html",
+          "publishedAt": "2026-12-24T23:48:56.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Fünfte Offerte für Gauloises",
+            "Frist für verbindliches Angebot bis 15. Januar"
+          ],
+          "omittedContext": "Keine Erwähnung der kartellrechtlichen Hürden.",
+          "framingNote": "Fokus auf den Prozess der Übernahme."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46",
+          "publishedAt": "2026-12-24T19:26:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Nummer zwei möchte Nummer fünf übernehmen",
+            "Zuvor mehrmals abgelehnt"
+          ],
+          "omittedContext": "Keine Angaben zur Zukunft der Marken.",
+          "framingNote": "Analytisch, wirtschaftlich."
+        }
+      ]
+    },
+    {
+      "id": "story_88cdcacdefe6",
+      "title": "Unwetter in den USA",
+      "summary": "Schwere Schneestürme und Unwetter beeinträchtigen an Weihnachten den Reiseverkehr in den USA massiv. Tausende Flüge sind verspätet oder ausgefallen, und an der Ostküste kam es zu Sturzfluten. Die Behörden mussten teilweise Menschen und Haustiere aus Hochwassergebieten retten.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 25,
+      "rightPercent": 75,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-25T03:31:52.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
+          "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-102.html",
+          "publishedAt": "2026-12-25T03:31:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Schneestürme beeinträchtigen Reiseverkehr"
+          ],
+          "omittedContext": "Keine Details zu den betroffenen Regionen.",
+          "framingNote": "Neutral, berichtend."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Wetterchaos trifft US-Ostküste an Weihnachten – Flugzeug kommt von Rollbahn ab",
+          "url": "https://www.welt.de/vermischtes/article6b2dc22e5a25007e0a36aa37/weihnachtsverkehr-wetterchaos-trifft-us-ostkueste-an-weihnachten-flugzeug-kommt-von-rollbahn-ab.html",
+          "publishedAt": "2026-12-25T01:26:39.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Starkregen, Sturzfluten und Windböen",
+            "Flugzeug in Minneapolis geriet ins Rutschen"
+          ],
+          "omittedContext": "Keine Angaben zur Dauer der Unwetter.",
+          "framingNote": "Fokus auf das Wetterchaos."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-an-weihnachten-sturzfluten-und-sturm-treffen-die-us-ostkueste-accg-201804818.html",
+          "publishedAt": "2026-12-25T01:25:38.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Feuerwehr rettet Menschen und Haustiere",
+            "Ostküste besonders betroffen"
+          ],
+          "omittedContext": "Keine Informationen zu Verletzten.",
+          "framingNote": "Fokus auf die Rettungsmaßnahmen."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "In den USA werden an Heiligabend Überschwemmungen und Sturm befürchtet",
+          "url": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
+          "publishedAt": "2026-12-24T19:37:49.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende Flüge ausgefallen",
+            "Reisestärkster Tag der Weihnachtszeit"
+          ],
+          "omittedContext": "Keine Details zu den meteorologischen Ursachen.",
+          "framingNote": "Neutral, informativ."
+        }
+      ]
+    },
+    {
+      "id": "story_3ffc9f54989f",
+      "title": "Erhöhung der Abfallgebühren",
+      "summary": "Viele Kommunen in Deutschland, unter anderem in Nordrhein-Westfalen, haben zum Jahreswechsel Erhöhungen der Abfallgebühren angekündigt. Die Kosten für Müllabfuhr, Straßenreinigung und Abwasser steigen für die Bürger. Dies führt zu einer allgemeinen Verteuerung der Wohnkosten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:31:35.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Nordrhein-Westfalen: Wohnen wird teurer - Abfallgebühren steigen",
+          "url": "https://www.n-tv.de/regionales/nordrhein-westfalen/Wohnen-wird-teurer-Abfallgebuehren-steigen-id31678291.html",
+          "publishedAt": "2026-12-25T03:31:35.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Abfallgebühren steigen",
+            "Betrifft Müllabfuhr, Straßenreinigung und Abwasser"
+          ],
+          "omittedContext": "Keine Angaben zur Höhe der prozentualen Erhöhung.",
+          "framingNote": "Verbraucherorientiert."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Mehr Abgaben: Wohnen wird teurer - Abfallgebühren steigen",
+          "url": "https://www.zeit.de/news/2026-12/25/wohnen-wird-teurer-abfallgebuehren-steigen",
+          "publishedAt": "2026-12-25T03:30:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Abfallgebühren steigen"
+          ],
+          "omittedContext": "Keine Details zu den betroffenen Regionen.",
+          "framingNote": "Kurzmeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_c63b3e15f8ba",
+      "title": "Explosion in Wohnhaus",
+      "summary": "Bei einer Explosion im Keller eines Wohnhauses im sächsischen Bockau wurden zehn Personen verletzt, darunter Kinder. Eine Person schwebt in Lebensgefahr. Die Ursache der Explosion ist Gegenstand polizeilicher Ermittlungen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T03:26:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Explosion in Wohnhaus – Zehn Personen verletzt",
+          "url": "https://www.focus.de/panorama/welt/explosion-in-wohnhaus-zehn-personen-verletzt_58c7881a-a5fc-4c76-8e76-2e6cb2bfcf18.html",
+          "publishedAt": "2026-12-25T03:26:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion im Keller",
+            "Zehn Verletzte",
+            "Eine Person in Lebensgefahr"
+          ],
+          "omittedContext": "Keine Informationen zur Ursache der Explosion.",
+          "framingNote": "Sachlich, berichtend."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Sachsen: Explosion in Wohnhaus – Zehn Personen verletzt",
+          "url": "https://www.n-tv.de/regionales/sachsen/Explosion-in-Wohnhaus-Zehn-Personen-verletzt-id31678252.html",
+          "publishedAt": "2026-12-25T02:49:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Bockau",
+            "Zehn Verletzte"
+          ],
+          "omittedContext": "Keine Angaben zum Alter der Verletzten.",
+          "framingNote": "Neutral, informativ."
         }
       ]
     }
