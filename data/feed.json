@@ -1,581 +1,315 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T15:33:47.866Z",
-  "storyCount": 8,
+  "generatedAt": "2026-12-25T18:32:55.499Z",
+  "storyCount": 6,
   "stories": [
     {
-      "id": "story_7ba8507228b4",
-      "title": "Finnland schießt mutmaßlich russischen Marschflugkörper ab",
-      "summary": "Über Finnland wurde ein Flugobjekt abgeschossen, das laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper war. Der russische Botschafter wurde in Helsinki einbestellt, während die Nato-Partner auf den Vorfall reagieren. Es gibt keine Hinweise auf eine gezielte Handlung gegen Finnland.",
-      "articleCount": 8,
-      "sourceCount": 8,
-      "leftPercent": 25,
-      "centerPercent": 38,
-      "rightPercent": 37,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T14:49:07.000Z",
-      "articles": [
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-finnland-marschflugkoerper-li.3597521",
-          "publishedAt": "2026-12-25T14:49:07.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Flugobjekt wurde am Mittwoch abgeschossen",
-            "Finnlands Regierungschef Stubb sieht keine gezielte Handlung gegen Finnland"
-          ],
-          "omittedContext": "Die genaue Flugbahn und der Ursprung des Objekts werden nicht detailliert erläutert.",
-          "framingNote": "Sachlich-berichtend mit Fokus auf die offizielle Einschätzung der finnischen Regierung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Finnland schiesst russische Rakete ab – Nato reagiert",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
-          "publishedAt": "2026-12-25T14:38:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Finnland schoss russische Rakete ab",
-            "Nato reagiert auf den Vorfall"
-          ],
-          "omittedContext": "Keine Details zur Reaktion der Nato oder zum aktuellen Status der Ermittlungen.",
-          "framingNote": "Live-Ticker-Stil, der den Vorfall in den Kontext des Ukraine-Krieges einbettet."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Finnland: Abgeschossene Rakete \"vermutlich\" russisch",
-          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
-          "publishedAt": "2026-12-25T14:37:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Flugobjekt enthielt Sprengstoff",
-            "Präsident Stubb bestätigte Details"
-          ],
-          "omittedContext": "Die diplomatischen Konsequenzen über die Einbestellung hinaus fehlen.",
-          "framingNote": "Kurze, prägnante Zusammenfassung der Ereignisse."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Finnland - Russlands Botschafter einbestellt - Präsident Stubb spricht von russischem Marschflugkörper",
-          "url": "https://www.deutschlandfunk.de/russlands-botschafter-einbestellt-praesident-stubb-spricht-von-russischem-marschflugkoerper-100.html",
-          "publishedAt": "2026-12-25T14:34:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Luftzwischenfall ereignete sich vor zwei Tagen",
-            "Außenministerin Valtonen bestellte russischen Botschafter ein"
-          ],
-          "omittedContext": "Die genaue Art des Marschflugkörpers wird nicht spezifiziert.",
-          "framingNote": "Neutraler Nachrichtenüberblick."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Russland warnte Finnland vor Flugkörper",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-abgeschossenes-flugobjekt-war-vermutlich-rakete-faz-110683325.html",
-          "publishedAt": "2026-12-25T14:22:46.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Stubb bezeichnet Objekt als vermutlich Marschflugkörper",
-            "Russland warnte vorab vor Flugkörper"
-          ],
-          "omittedContext": "Die Hintergründe der russischen Warnung bleiben unklar.",
-          "framingNote": "Liveblog-Format, das verschiedene Aspekte des Ukraine-Krieges bündelt."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Marschflugkörper aus Russland: Finnland geht nach Abschuss von russischem Marschflugkörper aus",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
-          "publishedAt": "2026-12-25T14:12:07.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russische Flugsicherung schickte Warnung",
-            "Objekt wurde über Finnland abgeschossen"
-          ],
-          "omittedContext": "Keine Informationen über die Reaktion der russischen Seite auf den Abschuss.",
-          "framingNote": "Fokussiert auf die technische und diplomatische Komponente."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-          "publishedAt": "2026-12-25T14:09:48.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Abschuss erfolgte am Mittwoch",
-            "Rakete war mit Sprengstoff bestückt"
-          ],
-          "omittedContext": "Keine Angaben zu möglichen Trümmerteilen oder deren Untersuchung.",
-          "framingNote": "Standard-Nachrichtenmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-          "url": "https://www.handelsblatt.com/politik/international/zwischenfall-am-mittwoch-finnland-schiesst-russische-rakete-ab-nato-reagiert/100280241.html",
-          "publishedAt": "2026-12-25T14:06:30.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittlungsstand ruft Nato-Partner auf den Plan",
-            "Flugobjekt war mutmaßlich russischer Marschflugkörper"
-          ],
-          "omittedContext": "Die spezifischen Reaktionen der Nato-Partner werden nicht genannt.",
-          "framingNote": "Betont die sicherheitspolitische Relevanz."
-        }
-      ]
-    },
-    {
-      "id": "story_139a2c329f49",
-      "title": "Tod der Sängerin Judith Lefeber",
-      "summary": "Die ehemalige DSDS-Kandidatin und Musicaldarstellerin Judith Lefeber ist im Alter von 45 Jahren verstorben. Sie wurde durch die erste Staffel der Castingshow bekannt und war später als Musicaldarstellerin tätig. Medien berichten übereinstimmend über ihren Tod.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-25T15:28:50.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Sängerin wurde nur 45 Jahre alt: Ex-DSDS-Star Judith Lefeber ist tot",
-          "url": "https://www.n-tv.de/leute/Ex-DSDS-Star-Judith-Lefeber-ist-tot-id31679131.html",
-          "publishedAt": "2026-12-25T15:28:50.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Judith Lefeber wurde 45 Jahre alt",
-            "Bekannt durch erste DSDS-Staffel",
-            "Spätere Karriere als Musicaldarstellerin"
-          ],
-          "omittedContext": "Todesursache wird nicht genannt.",
-          "framingNote": "Respektvoll, fokussiert auf ihre Karriere."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Ex-DSDS-Teilnehmerin Judith Lefeber stirbt mit 45 Jahren",
-          "url": "https://www.welt.de/vermischtes/article6b2e7cdb9705b01f515bc860/saengerin-ex-dsds-teilnehmerin-judith-lefeber-stirbt-mit-45-jahren.html",
-          "publishedAt": "2026-12-25T15:24:02.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Judith Lefeber verstarb mit 45 Jahren",
-            "Spielte Aida im Musical von Elton John und Tim Rice"
-          ],
-          "omittedContext": "Keine Angaben zu den Umständen ihres Todes.",
-          "framingNote": "Sachliche Nachricht über den Tod einer bekannten Persönlichkeit."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Judith Lefeber: Frühere DSDS-Kandidatin mit 45 Jahren gestorben",
-          "url": "https://www.focus.de/kultur/stars/fruehere-dsds-kandidatin-judith-lefeber-mit-45-jahren-gestorben_9c94b3dc-9ab8-47dd-9ce3-96f5dc066b26.html",
-          "publishedAt": "2026-12-25T14:17:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Judith Lefeber ist gestorben",
-            "Ehemalige DSDS-Kandidatin"
-          ],
-          "omittedContext": "Keine biografischen Details oder Hintergründe.",
-          "framingNote": "Kurze Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_209f07d60fa9",
-      "title": "Explosionen in Wohngebäuden",
-      "summary": "An Heiligabend kam es zu zwei schweren Explosionen in Wohngebäuden in Jülich und Bockau. In Bockau wurden mindestens zehn Personen verletzt, während in Jülich eine Person vermisst wird. Die Polizei untersucht in beiden Fällen die Ursachen, wobei in Sachsen Pyrotechnik gefunden wurde.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T14:50:18.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Unglück in Jülich: Explosion an Heiligabend: Junger Mann vermisst",
-          "url": "https://www.zeit.de/news/2026-12/25/explosion-an-heiligabend-person-weiter-vermisst",
-          "publishedAt": "2026-12-25T14:50:18.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in Jülich an Heiligabend",
-            "Junger Mann vermisst"
-          ],
-          "omittedContext": "Keine Angaben zur Ursache der Explosion.",
-          "framingNote": "Kurze Eilmeldung."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Zehn Verletzte durch Explosion in Wohnhaus in Sachsen – Polizei findet Pyrotechnik",
-          "url": "https://www.welt.de/vermischtes/article6b2e7a0aa11b8fcd31848ce5/bockau-zehn-verletzte-durch-explosion-in-wohnhaus-in-sachsen-polizei-findet-pyrotechnik.html",
-          "publishedAt": "2026-12-25T14:39:13.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in Bockau, Sachsen",
-            "Mindestens zehn Verletzte",
-            "Polizei fand Pyrotechnik"
-          ],
-          "omittedContext": "Keine Informationen über den Zustand der schwerverletzten Personen.",
-          "framingNote": "Fokus auf polizeiliche Ermittlungen."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-          "publishedAt": "2026-12-25T14:11:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in Jülich",
-            "Haus einsturzgefährdet",
-            "Eine Person vermisst"
-          ],
-          "omittedContext": "Keine Informationen über die Anzahl der Bewohner im Haus.",
-          "framingNote": "Sachliche Berichterstattung."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Sachsen: Mindestens zehn Verletzte bei Explosion in Wohnhaus im Erzgebirge",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/sachsen-zehn-verletzte-bei-explosion-in-wohnhaus-accg-201805337.html",
-          "publishedAt": "2026-12-25T14:07:49.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosion in Bockau",
-            "Zwei Männer schwer verletzt",
-            "Kinder unter den Verletzten"
-          ],
-          "omittedContext": "Keine Bestätigung, ob Pyrotechnik die alleinige Ursache war.",
-          "framingNote": "Bericht mit Fokus auf die Opfer."
-        }
-      ]
-    },
-    {
-      "id": "story_f04a775ab15d",
-      "title": "Waffenruhe in der Ukraine",
-      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe in der Ukraine berichten beide Kriegsparteien von Verstößen und Gefechten. Während Familien in Charkiw eine Atempause erleben, meldet der ukrainische Generalstab hunderte Beschüsse durch russische Truppen. Die Angaben beider Seiten lassen sich unabhängig kaum verifizieren.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-25T15:11:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
-          "url": "https://www.spiegel.de/ausland/ukraine-zweitaegige-waffenruhe-bringt-familien-in-charkiw-kurze-atempause-a-998bece8-9a1f-4f51-9852-71c9ee9aaac1",
-          "publishedAt": "2026-12-25T15:11:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Zweitägige Waffenruhe",
-            "Familien in Charkiw erleben Atempause"
-          ],
-          "omittedContext": "Keine Details zu den Verstößen an anderen Frontabschnitten.",
-          "framingNote": "Emotionaler Fokus auf die Zivilbevölkerung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
-          "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
-          "publishedAt": "2026-12-25T14:34:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland beschoss Stellungen über 600 Mal",
-            "Beide Seiten werfen sich Verstöße vor"
-          ],
-          "omittedContext": "Keine Informationen über die Auswirkungen auf die Zivilbevölkerung.",
-          "framingNote": "Neutral, militärisch-analytisch."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Kiew und Moskau werfen sich gegenseitig Waffenruhe-Bruch vor",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-militaer-gefechte-waffenruhe-weihnachten-100.html",
-          "publishedAt": "2026-12-25T14:06:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Waffenruhe über Weihnachten vereinbart",
-            "Beide Seiten melden Angriffe"
-          ],
-          "omittedContext": "Keine Details zur Dauer oder den Bedingungen der Waffenruhe.",
-          "framingNote": "Kurze Zusammenfassung der Lage."
-        }
-      ]
-    },
-    {
-      "id": "story_48a9d67030dc",
-      "title": "Tod des südafrikanischen Sprinters Clarence Munyai",
-      "summary": "Der südafrikanische Leichtathlet und Olympia-Teilnehmer Clarence Munyai ist im Alter von 28 Jahren an Heiligabend gestorben. Munyai war für seine Erfolge mit der 4x100-Meter-Staffel bekannt. Die Todesnachricht wurde von verschiedenen Medien bestätigt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-25T14:19:21.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Südafrikanischer Sprinter stirbt im Alter von 28 Jahren an Heiligabend",
-          "url": "https://www.welt.de/sport/article6b2e75d723319f4a2a3112dd/clarence-munyai-suedafrikanischer-sprinter-stirbt-im-alter-von-28-jahren-an-heiligabend.html",
-          "publishedAt": "2026-12-25T14:19:21.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Clarence Munyai starb mit 28 Jahren",
-            "Olympia-Teilnehmer"
-          ],
-          "omittedContext": "Keine Angaben zur Todesursache.",
-          "framingNote": "Kurze Nachricht über den Tod eines Sportlers."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Munyai wurde nur 28 Jahre alt: Südafrikas Rekordsprinter stirbt an Heiligabend",
-          "url": "https://www.n-tv.de/sport/Suedafrikas-Rekordsprinter-stirbt-an-Heiligabend-id31679067.html",
-          "publishedAt": "2026-12-25T14:15:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Clarence Munyai starb an Heiligabend",
-            "Gewann WM-Gold mit der Staffel (später aberkannt)"
-          ],
-          "omittedContext": "Keine Details zu den Umständen seines Todes.",
-          "framingNote": "Sportbiografischer Rückblick."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Clarence Munyai: Südafrikanischer Sprinter stirbt mit 28 an Heiligabend",
-          "url": "https://www.focus.de/sport/clarence-munyai-suedafrikanischer-sprinter-stirbt-mit-28-an-heiligabend_f57f9fb3-bbff-47db-9f19-b0dd55aa06a0.html",
-          "publishedAt": "2026-12-25T14:07:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Clarence Munyai starb mit 28 Jahren",
-            "Südafrikanischer Sprinter"
-          ],
-          "omittedContext": "Keine weiteren Details.",
-          "framingNote": "Kurze Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_e9a4f5253a5c",
-      "title": "Heidi Klum feiert Weihnachten",
-      "summary": "Das Model Heidi Klum hat Einblicke in ihr Weihnachtsfest in New York gegeben. Sie teilte auf sozialen Medien Bilder, die sie unter anderem in festlicher Kleidung und bei einem Essen zeigen. Die Berichte betonen die private Natur der Feierlichkeiten.",
+      "id": "story_56132d03844e",
+      "title": "König Charles warnt in Weihnachtsansprache vor Gefahren künstlicher Intelligenz",
+      "summary": "Der britische König Charles III. hat in seiner fünften Weihnachtsansprache vor den Risiken neuer Technologien wie künstlicher Intelligenz für die Menschlichkeit gewarnt. Er verwies dabei auf das Potenzial für großen Schaden, das mit solchen Entwicklungen einhergeht. Auch internationale Medien und Sender griffen die mahnenden Worte des Monarchen auf.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T15:29:42.000Z",
+      "latestPublishedAt": "2026-12-25T18:30:00.000Z",
       "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Kaviar und Rentier-Pyjama: Heidi Klum lässt Fans an ihrem Weihnachtsfest teilhaben",
-          "url": "https://www.n-tv.de/leute/Heidi-Klum-laesst-Fans-an-ihrem-Weihnachtsfest-teilhaben-id31679099.html",
-          "publishedAt": "2026-12-25T15:29:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Heidi Klum feiert Weihnachten in New York",
-            "Teilt Einblicke auf Instagram"
-          ],
-          "omittedContext": "Keine Informationen über die Gäste.",
-          "framingNote": "Unterhaltungsjournalismus."
-        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Kaviar, Pailletten und Pyjama: So feiert Heidi Klum Weihnachten in New York",
-          "url": "https://www.focus.de/kultur/stars/kaviar-pailletten-und-pyjama-so-feiert-heidi-klum-weihnachten-in-new-york_9ec67c46-9bee-4770-9ca0-843cd8b0372e.html",
-          "publishedAt": "2026-12-25T14:23:00.000Z",
+          "title": "„Potenzial für großen Schaden“: König Charles warnt in Weihnachtsansprache vor neuer Technik",
+          "url": "https://www.focus.de/kultur/royals/potenzial-fuer-grossen-schaden-koenig-charles-warnt-in-weihnachtsansprache-vor-neuer-technik_cea4a4d2-481f-41e2-99ab-2fcdc3c29df9.html",
+          "publishedAt": "2026-12-25T18:30:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Heidi Klum verbrachte Weihnachten in New York",
-            "Zeigte Kaviar und Pailletten auf Instagram"
+            "König Charles hielt seine Weihnachtsansprache zum fünften als Monarch.",
+            "Er warnte vor einer neuen Technik und dem Potenzial für großen Schaden.",
+            "In der Ansprache ging es um Verunsicherung der Menschen und einen Bezug zu einem Satz aus dem Jahr 1932."
           ],
-          "omittedContext": "Keine weiteren Details zum Fest.",
-          "framingNote": "Boulevard-Stil."
-        }
-      ]
-    },
-    {
-      "id": "story_cdaafd045ee1",
-      "title": "Überschwemmungen in der Demokratischen Republik Kongo",
-      "summary": "Bei schweren Überschwemmungen in der Hauptstadt Kinshasa sind mindestens 115 Menschen ums Leben gekommen. Behörden befürchten aufgrund der Zerstörungen einen Cholera-Ausbruch. Die Katastrophe wurde durch sintflutartige Regenfälle ausgelöst.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T14:34:58.000Z",
-      "articles": [
+          "omittedContext": "Es wird nicht detailliert erklärt, welcher konkrete Satz aus dem Jahr 1932 gemeint ist oder welche spezifischen KI-Anwendungen der König im Detail kritisiert.",
+          "framingNote": "Der Artikel rahmt die königliche Botschaft stark über die emotionale und mahnende Komponente bezüglich moderner Technologie."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
-          "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
-          "publishedAt": "2026-12-25T14:34:58.000Z",
+          "title": "Vereinigtes Königreich - König Charles warnt vor Folgen von künstliches Intelligenz auf Menschlichkeit",
+          "url": "https://www.deutschlandfunk.de/koenig-charles-warnt-vor-folgen-von-kuenstliches-intelligenz-auf-menschlichkeit-100.html",
+          "publishedAt": "2026-12-25T18:14:40.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "115 Tote bei Überschwemmungen in Kinshasa",
-            "Ereignete sich diese Woche"
+            "Der britische König Charles III. hielt eine Weihnachtsansprache.",
+            "Er warnte vor den Folgen technologischer Entwicklungen für die Menschlichkeit."
           ],
-          "omittedContext": "Keine Angaben zur Anzahl der Vermissten.",
-          "framingNote": "Kurze Nachricht."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Cholera-Ausbruch droht: Überschwemmungen fordern mindestens 115 Leben in der DR Kongo",
-          "url": "https://www.n-tv.de/panorama/Ueberschwemmungen-fordern-mindestens-115-Leben-in-der-DR-Kongo-id31679050.html",
-          "publishedAt": "2026-12-25T14:27:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 115 Tote",
-            "Cholera-Ausbruch droht",
-            "Sintflutartige Regenfälle als Ursache"
-          ],
-          "omittedContext": "Keine Informationen über Hilfsmaßnahmen.",
-          "framingNote": "Fokus auf die humanitäre Gefahr."
+          "omittedContext": "Hintergründe zur Entstehung der Rede oder Reaktionen der britischen Öffentlichkeit auf die Warnung fehlen.",
+          "framingNote": "Der Beitrag berichtet sachlich-distanziert und reduziert die Rede auf die Kernbotschaft zur Technologie."
         }
       ]
     },
     {
-      "id": "story_f2e02c120acc",
-      "title": "Papst Leo XIV. spendet Weihnachtssegen",
-      "summary": "Papst Leo XIV. hat am ersten Weihnachtsfeiertag den Segen Urbi et Orbi gespendet. In seiner Ansprache thematisierte er das Leid von Kindern in Konfliktgebieten und rief zum Frieden auf. Die Zeremonie fand im Vatikan statt.",
+      "id": "story_c263845526cd",
+      "title": "Finnland bestellt russischen Botschafter nach Abschuss eines Marschflugkörpers ein",
+      "summary": "Nach dem Abschuss eines mutmaßlich aus Russland stammenden Marschflugkörpers über finnischem Gebiet hat die finnische Regierung diplomatische Schritte eingeleitet. Außenministerin Elina Valtonen bestellte den russischen Botschafter ein, um eine Erklärung für die Luftraumverletzung zu fordern. Der finnische Grenzschutz bestätigte die Herkunft des Projektils aus Russland.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T14:57:35.000Z",
+      "latestPublishedAt": "2026-12-25T18:14:40.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nordeuropa - Finnland bestellt nach Marschflugkörper-Abschuss Russlands Botschafter ein",
+          "url": "https://www.deutschlandfunk.de/finnland-bestellt-nach-marschflugkoerper-abschuss-russlands-botschafter-ein-100.html",
+          "publishedAt": "2026-12-25T18:14:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Finnlands Außenministerin Valtonen bestellte den russischen Botschafter ein.",
+            "Auslöser war ein Zwischenfall mit einem mutmaßlichen russischen Marschflugkörper vor zwei Tagen.",
+            "Helsinki fordert eine Erklärung für die schwerwiegende Verletzung des finnischen Luftraums."
+          ],
+          "omittedContext": "Es bleibt offen, ob das Objekt gezielt abgeschossen wurde oder ob es sich um einen Absturz handelte, zudem fehlen Details zu diplomatischen Gegenreaktionen Moskaus.",
+          "framingNote": "Die Darstellung fokussiert sich auf die diplomatische Eskalation und die scharfe Verurteilung durch das finnische Außenministerium."
+        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-          "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-          "publishedAt": "2026-12-25T14:57:35.000Z",
+          "title": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+          "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+          "publishedAt": "2026-12-25T18:09:04.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Papst Leo XIV. spendete Segen Urbi et Orbi",
-            "Erinnerte an Leid von Kindern in Konflikten"
+            "Der finnische Grenzschutz bestätigt, dass der abgeschossene Marschflugkörper aus Russland stammt.",
+            "Präsident Stubb bezeichnete den Vorfall als äußerst ernst, betonte jedoch, das Land sei militärisch nicht bedroht gewesen."
           ],
-          "omittedContext": "Keine Details zu den spezifischen Konflikten, die er ansprach.",
-          "framingNote": "Religiös-politischer Bericht."
-        },
+          "omittedContext": "Technische Details zum Typ des Marschflugkörpers oder zur genauen Flugbahn werden nicht genannt.",
+          "framingNote": "Der Bericht ist sachlich und ordnet die militärische Einschätzung direkt durch Zitate des Präsidenten ein."
+        }
+      ]
+    },
+    {
+      "id": "story_5df66ed270b9",
+      "title": "Tragischer Unfall am Bahnhof Hünfeld: Frau verliert beide Unterschenkel",
+      "summary": "Am Bahnhof im hessischen Hünfeld kam es zu einem schweren Unfall, bei dem eine Passagierin unter einen abfahrenden Flixtrain geriet. Die Frau hatte offenbar noch versucht, den Zug zu erreichen. Infolgedessen verlor sie beide Unterschenkel und wurde lebensgefährlich verletzt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T18:23:00.000Z",
+      "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Vatikan - Papst Leo XIV. spendet Weihnachtssegen",
-          "url": "https://www.deutschlandfunk.de/papst-leo-xiv-spendet-weihnachtssegen-100.html",
-          "publishedAt": "2026-12-25T14:34:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Flixtrain: Frau verliert beide Unterschenkel bei Unfall in Hünfeld in Hessen",
+          "url": "https://www.spiegel.de/panorama/gesellschaft/flixtrain-frau-verliert-beide-unterschenkel-bei-unfall-in-huenfeld-in-hessen-a-b95cd963-014f-4612-be47-e28035aef1a5",
+          "publishedAt": "2026-12-25T18:23:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Papst Leo XIV. spendete Weihnachtssegen im Vatikan",
-            "Verband Segen mit Fürbitte um Frieden"
+            "Der Unfall ereignete sich am Bahnhof Hünfeld in Hessen.",
+            "Eine Passagierin versuchte offenbar, einen abfahrenden Flixtrain zu erreichen.",
+            "Die Frau geriet unter den Zug und verlor beide Unterschenkel."
           ],
-          "omittedContext": "Keine weiteren Details zur Ansprache.",
-          "framingNote": "Sachliche Berichterstattung."
+          "omittedContext": "Es fehlen Angaben darüber, ob Sicherheitsvorkehrungen am Bahnsteig versagt haben oder ob Gleispersonal den Vorfall bemerkte.",
+          "framingNote": "Der Text schildert den Vorfall drastisch und betont das tragische Resultat des Versuchs, einen fahrenden Zug zu besteigen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Notfall am Bahnhof: Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
+          "url": "https://www.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel",
+          "publishedAt": "2026-12-25T17:58:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Unfall mit einem Flixtrain ereignete sich an einem Notfallort.",
+            "Eine Frau verlor bei dem Vorfall beide Unterschenkel."
+          ],
+          "omittedContext": "Der kurze Artikel lässt jegliche Hintergründe zum Unfallhergang oder zur Identität der Betroffenen aus.",
+          "framingNote": "Sehr knappe Meldung, die sich rein auf die Bestätigung der schweren Verletzungen beschränkt."
+        }
+      ]
+    },
+    {
+      "id": "story_54ab16605eb0",
+      "title": "Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+      "summary": "Der CDU-Politiker Jens Spahn hat seinen zuvor gestellten Strafantrag gegen den Rapper Ski Aggu wegen Verleumdung zurückgezogen. Der Musiker hatte den früheren Bundesgesundheitsminister in einem Livestream in Verbindung mit Drogen gebracht. Die juristischen Schritte gegen die Äußerungen werden somit nicht weiter verfolgt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T18:20:39.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Strafantrag zurückgezogen: Jens Spahn geht nicht weiter gegen Ski Aggu vor",
+          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/strafantrag-zurueckgezogen-jens-spahn-geht-nicht-weiter-gegen-ski-aggu-vor-accg-201805601.html",
+          "publishedAt": "2026-12-25T18:20:39.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Jens Spahn hat den Strafantrag gegen Rapper Ski Aggu zurückgezogen.",
+            "Der Rapper hatte Spahn in einem Livestream mit Drogen in Verbindung gebracht.",
+            "Der ursprüngliche Vorwurf lautete Verleumdung."
+          ],
+          "omittedContext": "Gründe für die plötzliche Rücknahme des Strafantrags durch den Politiker werden nicht genannt.",
+          "framingNote": "Der Artikel berichtet nüchtern über das Ende des juristischen Streits zwischen Politiker und Musiker."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Drogen-Vorwürfe von Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen vor",
+          "url": "https://www.focus.de/politik/deutschland/drogen-vorwuerfe-von-ski-aggu-jens-spahn-geht-nicht-weiter-gegen-aeusserungen-vor_0d81bf29-66d4-4830-9cd4-f75b732a42a3.html",
+          "publishedAt": "2026-12-25T17:46:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "CDU-Politiker Jens Spahn zieht Strafantrag gegen Ski Aggu zurück.",
+            "Der Hintergrund war ein Video mit Drogen-Vorwürfen gegen den Ex-Minister."
+          ],
+          "omittedContext": "Reaktionen von Ski Aggu auf die Einstellung des Verfahrens fehlen völlig.",
+          "framingNote": "Fokus liegt auf der knappen Bekanntgabe des juristischen Rückzugs."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Video mit Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
+          "url": "https://www.zeit.de/news/2026-12/25/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor",
+          "publishedAt": "2026-12-25T17:41:40.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Jens Spahn geht nicht weiter gegen Äußerungen von Rapper Ski Aggu vor.",
+            "Es ging um ein Video mit Vorwürfen."
+          ],
+          "omittedContext": "Hintergründe zu den getätigten Äußerungen im Livestream werden nicht näher erläutert.",
+          "framingNote": "Minimalistische Eilmeldung ohne journalistische Einordnung."
+        }
+      ]
+    },
+    {
+      "id": "story_bfdce6353114",
+      "title": "Explosion in einem Einfamilienhaus in Jülich: Eine Person vermisst",
+      "summary": "In Jülich kam es an Heiligabend zu einer heftigen Explosion in einem Wohnhaus, die schwere Schäden verursachte. Dabei wurde mindestens eine Person verletzt, während nach einer weiteren Person intensiv gesucht wurde. Mittlerweile gehen die Rettungskräfte jedoch vom Tod des Vermissten aus.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T17:25:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Explosion in Einfamilienhaus – Vermisster wahrscheinlich tot",
+          "url": "https://www.spiegel.de/panorama/justiz/explosion-in-einfamilienhaus-vermisster-wahrscheinlich-tot-a-ab654c9f-d97d-45b7-94fd-101e9bba47ad",
+          "publishedAt": "2026-12-25T17:25:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach einer Explosion in einem Haus in Jülich wird ein junger Mann vermisst.",
+            "Der Landrat hat die Unglücksstelle besichtigt und äußert eine pessimistische Vermutung über das Schicksal des Vermissten."
+          ],
+          "omittedContext": "Die genaue Ursache für die Explosion in dem Einfamilienhaus wird in diesem Bericht nicht genannt.",
+          "framingNote": "Der Artikel betont die Traurigkeit der Situation über Feiertage und die Einschätzung der Behörden."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Nordrhein-Westfalen: Eine Person wird nach Explosion in Einfamilienhaus in Jülich vermisst",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/juelich-eine-person-wird-nach-explosion-in-haus-vermisst-accg-201805259.html",
+          "publishedAt": "2026-12-25T17:01:31.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "An Heiligabend ereignete sich eine Explosion in einem Einfamilienhaus in Jülich in Nordrhein-Westfalen.",
+            "Eine Person wurde verletzt, eine weitere Person wird vermisst.",
+            "Die Rettung der vermissten Person gilt als unwahrscheinlich."
+          ],
+          "omittedContext": "Konkrete Hinweise zur Schadenshöhe oder zur Detonationsursache fehlen im Bericht.",
+          "framingNote": "Sachlicher Polizeibericht-Stil mit Fokus auf die Rettungsmaßnahmen und die ernste Lage vor Ort."
+        }
+      ]
+    },
+    {
+      "id": "story_0b85daaeae62",
+      "title": "Königin Camilla verpasst royalen Weihnachtsgottesdienst krankheitsbedingt",
+      "summary": "Die britische Königin Camilla hat am ersten Weihnachtsfeiertag den traditionellen Gottesdienst der königlichen Familie verpasst. Grund für ihr Fernbleiben ist eine Erkrankung. Neben ihr blieben auch andere prominente Mitglieder der royalen Familie der Veranstaltung fern.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T17:52:00.000Z",
+      "articles": [
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Weihnachtsgottesdienst ohne Queen Camilla",
+          "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
+          "publishedAt": "2026-12-25T17:52:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Es gab einen königlichen Weihnachtsgottesdienst ohne die Königin.",
+            "Weitere Prominente und Sportler nahmen an anderen Events wie der Helene-Fischer-Show teil."
+          ],
+          "omittedContext": "Der Artikel vermischt verschiedene Promi-Meldungen, ohne vertiefte Informationen zur Art der Erkrankung von Camilla zu liefern.",
+          "framingNote": "Boulevard-orientierte Kurzmeldung, die royale News mit Fernseh-Prominenz verknüpft."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Großbritannien: Königin Camilla fehlt krank beim royalen Weihnachtsgottesdienst",
+          "url": "https://www.spiegel.de/panorama/leute/grossbritannien-koenigin-camilla-fehlt-krank-beim-royalen-weihnachtsgottesdienst-a-33dada71-3a37-447b-b8a6-f0042c569fb4",
+          "publishedAt": "2026-12-25T17:40:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Königin Camilla fehlte krankheitsbedingt beim traditionellen Weihnachtsgottesdienst der britischen Royals.",
+            "Auch andere prominente Mitglieder der Familie waren abwesend."
+          ],
+          "omittedContext": "Es wird nicht spezifiziert, an welcher konkreten Krankheit Camilla leidet.",
+          "framingNote": "Kompakter und respektvoller Bericht über das Ausbleiben der Königin."
         }
       ]
     }

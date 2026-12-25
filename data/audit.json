@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "runId": "87d7c971-0cd2-4c56-bfda-dc1796983abe",
-  "startedAt": "2026-12-25T15:33:21.514Z",
-  "finishedAt": "2026-12-25T15:33:47.868Z",
-  "durationMs": 26354,
+  "runId": "cc2f3b1f-3bc4-4f59-b4ca-99df692c4539",
+  "startedAt": "2026-12-25T18:32:39.397Z",
+  "finishedAt": "2026-12-25T18:32:55.501Z",
+  "durationMs": 16104,
   "status": "partial",
-  "model": "gemini-3.1-flash-lite",
+  "model": "gemini-3.5-flash-lite",
   "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 8,
+  "storyCount": 6,
   "failedFeeds": [
     {
       "sourceId": "dw",
       "sourceName": "Deutsche Welle",
       "url": "https://dw.com/de/s/rss",
-      "error": "The operation was aborted due to timeout"
+      "error": "HTTP 404"
     },
     {
       "sourceId": "tagesschau-faktenfinder",
@@ -60,7 +60,7 @@
     }
   ],
   "warnings": [
-    "422 Artikel wurden wegen des Limits von 200 verworfen.",
+    "433 Artikel wurden wegen des Limits von 200 verworfen.",
     "8 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null
