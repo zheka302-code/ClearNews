@@ -1,324 +1,453 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:39:51.818Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-25T12:36:35.699Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_8143c59203f8",
-      "title": "Verstöße gegen die Weihnachtswaffenruhe in der Ukraine",
-      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe melden sowohl die Ukraine als auch Russland gegenseitige Angriffe und Gefechte. Der ukrainische Generalstab berichtet von hunderten Beschüssen, während Russland der Ukraine ebenfalls Verstöße vorwirft. Die Angaben über die Einhaltung der Feuerpause sind von unabhängiger Seite nur schwer zu verifizieren.",
-      "articleCount": 9,
-      "sourceCount": 9,
+      "id": "story_ef34ea71b1a2",
+      "title": "Abschuss eines Flugobjekts über Finnland",
+      "summary": "Finnland hat ein unbemanntes Flugobjekt abgeschossen, bei dem es sich nach Angaben von Präsident Stubb höchstwahrscheinlich um einen russischen Marschflugkörper handelt. Der Vorfall wird als ernst eingestuft, jedoch wurde keine unmittelbare militärische Bedrohung für das Land festgestellt. Infolge des Vorfalls wurde der russische Botschafter einbestellt.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 29,
+      "centerPercent": 28,
+      "rightPercent": 43,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T12:32:47.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+          "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+          "publishedAt": "2026-12-25T12:32:47.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Flugobjekt über Finnland abgeschossen",
+            "Präsident Stubb nennt es höchstwahrscheinlich russische Rakete",
+            "Rakete war mit Sprengstoff bestückt"
+          ],
+          "omittedContext": "Details zur genauen Flugbahn oder dem Ort des Abschusses fehlen.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf die offizielle Stellungnahme der finnischen Regierung."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Finnland: Abgeschossene Rakete \"vermutlich\" russisch",
+          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+          "publishedAt": "2026-12-25T12:29:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Finnland schoss unbekanntes Flugobjekt ab",
+            "Vermutlich russische Rakete mit Sprengstoff"
+          ],
+          "omittedContext": "Keine Erwähnung der internationalen Reaktionen oder der NATO-Einbindung.",
+          "framingNote": "Kurz und prägnant, konzentriert sich auf die Identifizierung des Objekts."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Marschflugkörper aus Russland: Finnland geht nach Abschuss von russischem Marschflugkörper aus",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
+          "publishedAt": "2026-12-25T12:27:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Behörden gehen von russischem Marschflugkörper aus",
+            "Russischer Botschafter wurde einbestellt"
+          ],
+          "omittedContext": "Keine Details zur Art des Sprengstoffs oder zum Zeitpunkt des Abschusses.",
+          "framingNote": "Fokussiert auf die diplomatischen Konsequenzen."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Flugkörper über Finnland abgeschossen – er soll aus Russland stammen",
+          "url": "https://www.spiegel.de/ausland/flugkoerper-ueber-finnland-abgeschossen-er-soll-aus-russland-stammen-a-818c6f18-88d0-404f-af45-d6a16a9c49e9",
+          "publishedAt": "2026-12-25T11:49:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Abschuss erfolgte vor zwei Tagen",
+            "Objekt war unbemannt",
+            "Sprengstoff war enthalten"
+          ],
+          "omittedContext": "Keine Erwähnung der Einbestellung des Botschafters.",
+          "framingNote": "Betont die zeitliche Komponente und die technische Beschaffenheit."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Finnland hat mit „sehr hoher Wahrscheinlichkeit“ russischen Marschflugkörper abgeschossen",
+          "url": "https://www.welt.de/politik/article6b2e508e5a25007e0a36b017/laut-praesident-stubb-finnland-hat-mit-sehr-hoher-wahrscheinlichkeit-russischen-marschflugkoerper-abgeschossen.html",
+          "publishedAt": "2026-12-25T11:33:52.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Präsident Stubb nennt Vorfall äußerst ernst",
+            "Keine unmittelbare militärische Bedrohung für Finnland"
+          ],
+          "omittedContext": "Keine Details zur Herkunft des Objekts über die Vermutung hinaus.",
+          "framingNote": "Relativiert die Bedrohungslage durch Zitate des Präsidenten."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Finnischer Präsident: Stubb: Finnland hat russische Rakete abgeschossen",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
+          "publishedAt": "2026-12-25T11:20:52.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Finnland hat russische Rakete abgeschossen"
+          ],
+          "omittedContext": "Sehr knappe Zusammenfassung ohne weitere Details.",
+          "framingNote": "Ticker-Stil, ordnet das Ereignis in den Kontext des Ukraine-Krieges ein."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Stubb: Abgeschossenes Flugobjekt war „vermutlich“ Marschflugkörper",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-abgeschossenes-flugobjekt-war-vermutlich-rakete-faz-110683325.html",
+          "publishedAt": "2026-12-25T11:16:12.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Keine gezielte Handlung gegen Finnland laut Stubb",
+            "Objekt war vermutlich Marschflugkörper"
+          ],
+          "omittedContext": "Keine Erwähnung der Sprengstoffladung.",
+          "framingNote": "Einordnung in einen Liveblog-Kontext."
+        }
+      ]
+    },
+    {
+      "id": "story_83941b737cb3",
+      "title": "Weihnachtsbotschaft von Papst Leo XIV.",
+      "summary": "Papst Leo XIV. hat am ersten Weihnachtsfeiertag den Segen Urbi et Orbi gespendet. In seiner Ansprache mahnte er zu mehr Menschlichkeit und prangerte das Leid von Kindern in Kriegsgebieten wie der Ukraine, Gaza und dem Sudan an. Zudem warnte er vor den Gefahren der Künstlichen Intelligenz.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 14,
+      "centerPercent": 43,
+      "rightPercent": 43,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vatikan - Papst Leo XIV. spendet Weihnachtssegen",
+          "url": "https://www.deutschlandfunk.de/papst-leo-xiv-spendet-weihnachtssegen-100.html",
+          "publishedAt": "2026-12-25T12:30:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Papst Leo XIV. spendete Urbi et Orbi",
+            "Doppelrolle als Ortsbischof von Rom und Oberhaupt der Weltkirche"
+          ],
+          "omittedContext": "Keine Erwähnung der spezifischen Krisenregionen.",
+          "framingNote": "Traditionell-religiöse Rahmung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Papst spendet Segen „Urbi et Orbi“ – und prangert Leid von Kindern im Gazastreifen an",
+          "url": "https://www.welt.de/politik/article6b2e575f5042b65dcb1c5936/weihnachtsbotschaft-papst-spendet-segen-urbi-et-orbi-und-prangert-leid-von-kindern-im-gazastreifen-an.html",
+          "publishedAt": "2026-12-25T12:24:31.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Appell für Kinder in Ukraine, Gazastreifen und Sudan",
+            "Thematisierung von Krieg, Kälte und Hunger"
+          ],
+          "omittedContext": "Keine Erwähnung der KI-Warnung.",
+          "framingNote": "Fokussiert auf humanitäre Aspekte und Leid."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
+          "url": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5",
+          "publishedAt": "2026-12-25T12:20:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Mahnung zu mehr Menschlichkeit",
+            "Fokus auf Kinder in Ukraine, Gaza und Sudan"
+          ],
+          "omittedContext": "Keine Erwähnung des Segens Urbi et Orbi.",
+          "framingNote": "Betont die moralische Pflicht der Menschheit."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Papst Leo XIV. prangert Leid von Kindern in Kriegen an",
+          "url": "https://www.zdfheute.de/panorama/papst-leo-weihnachtspredigt-ki-gefahren-100.html",
+          "publishedAt": "2026-12-25T12:06:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Besorgnis über Leid von Kindern in Kriegsgebieten",
+            "Thematisierung der Finsternis der Konflikte"
+          ],
+          "omittedContext": "Keine Erwähnung der spezifischen Länder.",
+          "framingNote": "Fokussiert auf die Predigtinhalte."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Segen „Urbi et orbi“: Papst mahnt ein Erwachen des Gewissens an",
+          "url": "https://www.faz.net/aktuell/politik/ausland/papst-mahnt-ein-erwachen-des-gewissens-an-accg-201805303.html",
+          "publishedAt": "2026-12-25T12:03:51.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Warnung vor Gefahren der Künstlichen Intelligenz",
+            "Aufforderung an Menschen, sich zu erheben"
+          ],
+          "omittedContext": "Keine Erwähnung der humanitären Hilfe oder spezifischer Kriegsgebiete.",
+          "framingNote": "Hervorhebung der technikkritischen Aspekte."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+          "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+          "publishedAt": "2026-12-25T11:45:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Menschlichkeit als Maßstab statt Effizienz",
+            "Bedrohung durch Kriege und Unrecht"
+          ],
+          "omittedContext": "Keine Erwähnung der spezifischen Krisenorte.",
+          "framingNote": "Analytische Betrachtung der Predigt."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Katholische Kirche: Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
+          "url": "https://www.handelsblatt.com/politik/international/katholische-kirche-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen/100280236.html",
+          "publishedAt": "2026-12-25T11:43:01.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Segen Urbi et Orbi vor Zehntausenden Gläubigen",
+            "Fokus auf Kinder in Ukraine, Gaza und Sudan"
+          ],
+          "omittedContext": "Keine Erwähnung der KI-Warnung.",
+          "framingNote": "Berichtend über den feierlichen Rahmen."
+        }
+      ]
+    },
+    {
+      "id": "story_448c606d2d01",
+      "title": "Explosionen in Wohngebäuden in Deutschland",
+      "summary": "An Heiligabend kam es zu zwei schweren Explosionen in Wohngebäuden in Jülich und Bockau. In beiden Fällen wurden Menschen verletzt oder vermisst, wobei die Ursachen der Vorfälle derzeit noch unklar sind. Die Ermittlungen zu den Hintergründen laufen.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T09:33:40.000Z",
+      "latestPublishedAt": "2026-12-25T12:15:00.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+          "publishedAt": "2026-12-25T12:15:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Wohnhaus in Jülich",
+            "Eine Person vermisst",
+            "Haus einsturzgefährdet"
+          ],
+          "omittedContext": "Keine Informationen zu Verletztenzahlen.",
+          "framingNote": "Sachlich-berichtend über den Notfall."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Sachsen: Mindestens zehn Verletzte bei Explosion in Wohnhaus im Erzgebirge",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/sachsen-zehn-verletzte-bei-explosion-in-wohnhaus-accg-201805337.html",
+          "publishedAt": "2026-12-25T12:02:59.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Wohnhaus in Sachsen",
+            "Mindestens zehn Bewohner verletzt"
+          ],
+          "omittedContext": "Keine Angabe zum genauen Ort in Sachsen.",
+          "framingNote": "Fokussiert auf die Anzahl der Verletzten."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bockau: Explosion im Keller - zehn Menschen verletzt",
+          "url": "https://www.spiegel.de/panorama/bockau-explosion-im-keller-zehn-menschen-verletzt-a-cd91675d-bc6b-422a-8397-9b43880f3e61",
+          "publishedAt": "2026-12-25T11:04:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion im Keller eines Wohnhauses in Bockau",
+            "Zehn Menschen verletzt",
+            "Ein Mann besonders schwer getroffen"
+          ],
+          "omittedContext": "Keine Informationen zur Ursache.",
+          "framingNote": "Detaillierte Schilderung des Unglücks."
+        }
+      ]
+    },
+    {
+      "id": "story_cba6f87443dd",
+      "title": "Koalitionsverhandlungen in Berlin",
+      "summary": "Die Verhandlungen zwischen Linken, Grünen und SPD über eine neue Regierungskoalition in Berlin dauern an. Die mögliche neue Regierungschefin Elif Eralp weist auf schwierige Haushaltsfragen hin und schließt Sparmaßnahmen sowie Steuererhöhungen nicht aus. Ein Koalitionsvertrag soll Anfang Januar vorgestellt werden.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Mögliche neue Regierende Bürgermeisterin - Eralp (Die Linke) stimmt Berliner auf eventuelle Sparprogramme und Steuererhöhungen ein",
+          "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html",
+          "publishedAt": "2026-12-25T12:30:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eralp stimmt Bürger auf Sparprogramme ein",
+            "Steuererhöhungen möglich"
+          ],
+          "omittedContext": "Keine Erwähnung der beteiligten Parteien.",
+          "framingNote": "Fokussiert auf die finanzpolitischen Konsequenzen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe",
+          "publishedAt": "2026-12-25T11:40:29.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Linke, Grüne und SPD verhandeln",
+            "Keine Einigung über Haushalt"
+          ],
+          "omittedContext": "Keine Erwähnung von Sparplänen.",
+          "framingNote": "Sachlicher Bericht über den Verhandlungsstand."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Koalitionsgespräche in Berlin: Elif Eralp sieht bei Verhandlungen noch \"dicke Brocken\"",
+          "url": "https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html",
+          "publishedAt": "2026-12-25T11:04:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Koalitionsvertrag soll Anfang Januar vorgestellt werden",
+            "Eralp sieht noch dicke Brocken"
+          ],
+          "omittedContext": "Keine Details zu den inhaltlichen Streitpunkten.",
+          "framingNote": "Fokussiert auf den Zeitplan."
+        }
+      ]
+    },
+    {
+      "id": "story_bc4e1dbb729c",
+      "title": "Waffenruhe und Gefechte in der Ukraine",
+      "summary": "Trotz einer vereinbarten zweitägigen Waffenruhe zwischen Russland und der Ukraine gibt es Berichte über zahlreiche Verstöße und Gefechte. Beide Kriegsparteien werfen sich gegenseitig Angriffe vor, wobei aus der Ukraine auch Tote und Verletzte gemeldet werden. Die Angaben sind unabhängig schwer zu verifizieren.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T12:30:30.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
           "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
-          "publishedAt": "2026-12-25T09:33:40.000Z",
+          "publishedAt": "2026-12-25T12:30:30.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
             "Zweitägige Waffenruhe vereinbart",
-            "Russland soll Stellungen über 600 Mal beschossen haben",
+            "Russland beschoss Stellungen über 600 Mal",
             "Beide Seiten werfen sich Verstöße vor"
           ],
-          "omittedContext": "Die Hintergründe der Verhandlungen zur Waffenruhe und die genaue geografische Verteilung der Gefechte bleiben unklar.",
-          "framingNote": "Sachlich-distanzierte Berichterstattung mit Hinweis auf die schwierige Überprüfbarkeit der Angaben."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Krim-Brücke wieder in Betrieb: Kiew meldet zahlreiche Verstöße gegen Waffenruhe",
-          "url": "https://www.n-tv.de/politik/Kiew-meldet-zahlreiche-Verstoesse-gegen-Waffenruhe-id31678549.html",
-          "publishedAt": "2026-12-25T09:32:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Weihnachtswaffenruhe seit Donnerstag",
-            "Kiew meldet Dutzende Angriffsversuche",
-            "Krim-Brücke wieder in Betrieb"
-          ],
-          "omittedContext": "Die strategische Bedeutung der Krim-Brücke für den aktuellen Kriegsverlauf wird nicht weiter ausgeführt.",
-          "framingNote": "Fokus auf die militärische Lage und die Wiederinbetriebnahme der Infrastruktur."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
-          "url": "https://www.spiegel.de/ausland/ukraine-krieg-kyjiw-meldet-zahlreiche-angriffe-zu-weihnachten-a-33ca19f4-d42b-4aef-be8f-f9fdb621f0b9",
-          "publishedAt": "2026-12-25T09:31:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "101 Angriffsversuche seit Donnerstag",
-            "Krim-Brücke für Autoverkehr geöffnet",
-            "Beide Kriegsparteien bezichtigen sich gegenseitig der Angriffe"
-          ],
-          "omittedContext": "Die langfristigen Auswirkungen der Waffenruhe auf den Konflikt werden nicht thematisiert.",
-          "framingNote": "Neutraler Bericht mit Fokus auf die gegenseitigen Vorwürfe."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-militaer-gefechte-waffenruhe-weihnachten-100.html",
-          "publishedAt": "2026-12-25T09:21:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Waffenruhe über die Weihnachtstage vereinbart",
-            "Hunderte ukrainische Stellungen beschossen"
-          ],
-          "omittedContext": "Keine Informationen über die Reaktion der internationalen Gemeinschaft auf die Verstöße.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung der militärischen Lage."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Ukrainekrieg: Ukraine und Russland werfen sich Verstöße gegen Waffenruhe vor",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-charkiw-gxe",
-          "publishedAt": "2026-12-25T09:20:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Geltende Weihnachtswaffenruhe",
-            "Gegenseitige Vorwürfe über Angriffe"
-          ],
-          "omittedContext": "Es fehlen Details zu den konkreten Frontabschnitten, an denen die Kämpfe stattfinden.",
-          "framingNote": "Kurze, neutrale Meldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Ukraine-Krieg +++: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-ukrainisches-militaer-meldet-viele-gefechte-trotz-waffenruhe/27982126.html",
-          "publishedAt": "2026-12-25T08:51:54.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ukrainisches Militär meldet Gefechte",
-            "Autoverkehr auf Krim-Brücke rollt wieder",
-            "Putin hat keinen Vorschlag für längere Waffenruhe erhalten"
-          ],
-          "omittedContext": "Die politische Einordnung der Forderung von Merz nach einer Ausweitung der Waffenruhe fehlt.",
-          "framingNote": "Ticker-Stil mit Fokus auf aktuelle Entwicklungen."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-li.3597521",
-          "publishedAt": "2026-12-25T08:50:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ukrainischer Generalstab meldet Beschuss",
-            "Feuerpause wurde nicht eingehalten"
-          ],
-          "omittedContext": "Die russische Perspektive auf die Waffenruhe wird nur indirekt durch die Erwähnung der ukrainischen Vorwürfe beleuchtet.",
-          "framingNote": "Fokus auf die ukrainische Sichtweise."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Ukrainisches Militär meldet zahlreiche Gefechte trotz Waffenruhe",
-          "url": "https://www.welt.de/politik/article6b2e2712a11b8fcd3184878c/ueber-100-angriffsversuche-ukrainisches-militaer-meldet-zahlreiche-gefechte-trotz-waffenruhe.html",
-          "publishedAt": "2026-12-25T08:41:18.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Erste von drei Feiertags-Waffenruhen endet in der Nacht",
-            "Frontlänge über 1000 Kilometer"
-          ],
-          "omittedContext": "Die Bedeutung der 'drei Feiertags-Waffenruhen' wird nicht weiter erläutert.",
-          "framingNote": "Sachliche Berichterstattung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "ERKLÄRT - Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
-          "url": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
-          "publishedAt": "2026-12-25T08:28:34.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Einigung auf drei Waffenruhen über Weihnachten und Neujahr",
-            "Ukrainisches Militär meldet Gefechte"
-          ],
-          "omittedContext": "Die diplomatischen Kanäle, über die diese Waffenruhen ausgehandelt wurden, bleiben unerwähnt.",
-          "framingNote": "Erklärender Journalismus."
-        }
-      ]
-    },
-    {
-      "id": "story_d33a203853d0",
-      "title": "Unwetter und Reisechaos in den USA",
-      "summary": "Schwere Winterstürme und Sturzfluten beeinträchtigen den Reiseverkehr in den USA während der Weihnachtstage massiv. Tausende Flüge mussten aufgrund der Wetterlage verspätet starten oder wurden komplett gestrichen. Millionen Reisende sind von den Behinderungen betroffen.",
-      "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T09:33:51.000Z",
-      "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "US-Ostküste: Sturzfluten und Stürme sorgen für Reisechaos in den USA",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-an-weihnachten-sturzfluten-und-sturm-treffen-die-us-ostkueste-accg-201804818.html",
-          "publishedAt": "2026-12-25T09:33:51.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "7400 Flüge verspätet",
-            "Über 700 Flüge ausgefallen",
-            "Betroffen sind US-Ostküste und Mittlerer Westen"
-          ],
-          "omittedContext": "Die meteorologischen Ursachen der Stürme werden nicht im Detail erklärt.",
-          "framingNote": "Fokus auf die Auswirkungen für Reisende."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "USA - Winterstürme behindern Reiseverkehr an Weihnachten",
-          "url": "https://www.deutschlandfunk.de/winterstuerme-behindern-reiseverkehr-an-weihnachten-100.html",
-          "publishedAt": "2026-12-25T09:33:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schwere Unwetter in den USA",
-            "Beeinträchtigung des Reiseverkehrs an Weihnachten"
-          ],
-          "omittedContext": "Es fehlen konkrete Zahlen zu den Flugausfällen.",
-          "framingNote": "Kurze, sachliche Zusammenfassung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-          "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-102.html",
-          "publishedAt": "2026-12-25T09:33:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schneestürme in den USA",
-            "Reisepläne von Millionen Menschen durchkreuzt"
-          ],
-          "omittedContext": "Keine Informationen zu den betroffenen Regionen.",
-          "framingNote": "Fokus auf das Ausmaß der Störung."
-        }
-      ]
-    },
-    {
-      "id": "story_efd70e5a63cb",
-      "title": "Überschwemmungen und Erdrutsche in Südamerika",
-      "summary": "Südamerika kämpft mit den verheerenden Folgen von schweren Überschwemmungen und Erdrutschen, die teilweise durch das Wetterphänomen El Niño verstärkt werden. In Peru und der Demokratischen Republik Kongo sind zahlreiche Todesopfer zu beklagen. Die Lage in den betroffenen Regionen bleibt aufgrund anhaltender Regenfälle angespannt.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 25,
-      "centerPercent": 75,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-25T09:33:40.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt",
-          "url": "https://www.deutschlandfunk.de/zahl-der-toten-nach-erdrutsch-in-peru-gestiegen-hochwasserlage-in-suedamerika-weiter-angespannt-100.html",
-          "publishedAt": "2026-12-25T09:33:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "64 Tote nach Erdrutsch in Peru",
-            "Hochwasserlage in Südamerika angespannt"
-          ],
-          "omittedContext": "Die Verbindung zwischen dem El-Niño-Phänomen und den konkreten Ereignissen wird nur oberflächlich hergestellt.",
-          "framingNote": "Sachliche Berichterstattung über die Opferzahlen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
-          "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
-          "publishedAt": "2026-12-25T09:33:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "115 Tote bei Überschwemmungen in Kinshasa",
-            "Ereignisse fanden diese Woche statt"
-          ],
-          "omittedContext": "Die städtebaulichen oder klimatischen Gründe für die Anfälligkeit Kinshasas fehlen.",
-          "framingNote": "Fokus auf die hohe Opferzahl."
+          "omittedContext": "Keine Erwähnung von Toten.",
+          "framingNote": "Neutral, betont die Schwierigkeit der Verifizierung."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-          "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-          "publishedAt": "2026-12-25T08:33:08.000Z",
+          "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+          "publishedAt": "2026-12-25T12:16:07.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Notstand in Paraguay ausgerufen",
-            "Zahlreiche Tote in mehreren Ländern"
+            "Hunderte Verstöße gegen Feuerpause",
+            "Tote und Verletzte aus der Ukraine gemeldet"
           ],
-          "omittedContext": "Die langfristigen Folgen für die Infrastruktur werden nicht thematisiert.",
-          "framingNote": "Bericht über die regionale Ausbreitung der Katastrophe."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Mehr als 100 Tote nach schweren Überschwemmungen in Kinshasa",
-          "url": "https://www.zeit.de/video/2026-12/mehr-als-100-tote-nach-schweren-ueberschwemmungen-in-kinshasa",
-          "publishedAt": "2026-12-25T09:07:59.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mehr als 100 Tote in Kinshasa",
-            "Sintflutartige Regenfälle"
-          ],
-          "omittedContext": "Keine Informationen über Hilfsmaßnahmen.",
-          "framingNote": "Kurze Meldung mit Fokus auf die humanitäre Katastrophe."
+          "omittedContext": "Keine Details zu den russischen Vorwürfen.",
+          "framingNote": "Fokussiert auf die humanitären Folgen der Verstöße."
         }
       ]
     }
