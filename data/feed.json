@@ -1,315 +1,573 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T18:32:55.499Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-25T21:28:38.457Z",
+  "storyCount": 9,
   "stories": [
     {
-      "id": "story_56132d03844e",
-      "title": "König Charles warnt in Weihnachtsansprache vor Gefahren künstlicher Intelligenz",
-      "summary": "Der britische König Charles III. hat in seiner fünften Weihnachtsansprache vor den Risiken neuer Technologien wie künstlicher Intelligenz für die Menschlichkeit gewarnt. Er verwies dabei auf das Potenzial für großen Schaden, das mit solchen Entwicklungen einhergeht. Auch internationale Medien und Sender griffen die mahnenden Worte des Monarchen auf.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
+      "id": "story_a0fea7741510",
+      "title": "Russisches Militärflugzeug und Marschflugkörper über Finnland",
+      "summary": "Ein russisches Militärflugzeug soll den finnischen Luftraum verletzt haben, während zudem ein mutmaßlich russischer Marschflugkörper über dem Land abgeschossen wurde. Internationale Verbündete verurteilten das Vorgehen Russlands scharf als gefährlich und rücksichtslos. Die russische Flugsicherung soll vor dem Abschuss des Flugobjekts eine Warnung ausgesendet haben.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T18:30:00.000Z",
+      "latestPublishedAt": "2026-12-25T21:25:00.000Z",
       "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "„Potenzial für großen Schaden“: König Charles warnt in Weihnachtsansprache vor neuer Technik",
-          "url": "https://www.focus.de/kultur/royals/potenzial-fuer-grossen-schaden-koenig-charles-warnt-in-weihnachtsansprache-vor-neuer-technik_cea4a4d2-481f-41e2-99ab-2fcdc3c29df9.html",
-          "publishedAt": "2026-12-25T18:30:00.000Z",
+          "title": "Russisches Militärflugzeug dringt in finnischen Luftraum ein",
+          "url": "https://www.focus.de/panorama/welt/russisches-militaerflugzeug-dringt-in-finnischen-luftraum-ein_1da9d191-fa33-49d5-943b-fb8fd04e6255.html",
+          "publishedAt": "2026-12-25T21:25:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "König Charles hielt seine Weihnachtsansprache zum fünften als Monarch.",
-            "Er warnte vor einer neuen Technik und dem Potenzial für großen Schaden.",
-            "In der Ansprache ging es um Verunsicherung der Menschen und einen Bezug zu einem Satz aus dem Jahr 1932."
+            "Russisches Militärflugzeug soll finnischen Luftraum verletzt haben",
+            "Information stammt von Finnlands Verteidigungsminister Antti Häkkänen"
           ],
-          "omittedContext": "Es wird nicht detailliert erklärt, welcher konkrete Satz aus dem Jahr 1932 gemeint ist oder welche spezifischen KI-Anwendungen der König im Detail kritisiert.",
-          "framingNote": "Der Artikel rahmt die königliche Botschaft stark über die emotionale und mahnende Komponente bezüglich moderner Technologie."
+          "omittedContext": "Der Zusammenhang zum zeitgleichen Abschuss eines Marschflugkörpers wird nicht explizit als Teil desselben Vorfallkomplexes eingeordnet.",
+          "framingNote": "Sachliche Berichterstattung über eine offizielle Regierungsmitteilung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vereinigtes Königreich - König Charles warnt vor Folgen von künstliches Intelligenz auf Menschlichkeit",
-          "url": "https://www.deutschlandfunk.de/koenig-charles-warnt-vor-folgen-von-kuenstliches-intelligenz-auf-menschlichkeit-100.html",
-          "publishedAt": "2026-12-25T18:14:40.000Z",
+          "title": "Internationale Sicherheit - \"Rücksichtslos\", \"gefährlich\", \"inakzeptabel\": Reaktionen nach Marschflugkörper-Abschuss über Finnland",
+          "url": "https://www.deutschlandfunk.de/ruecksichtslos-gefaehrlich-inakzeptabel-reaktionen-nach-marschflugkoerper-abschuss-ueber-finnland-100.html",
+          "publishedAt": "2026-12-25T21:18:30.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der britische König Charles III. hielt eine Weihnachtsansprache.",
-            "Er warnte vor den Folgen technologischer Entwicklungen für die Menschlichkeit."
+            "Abschuss eines mutmaßlich russischen Marschflugkörpers über Finnland",
+            "Sprecher der Bundesregierung Kornelius verurteilt den Vorfall"
           ],
-          "omittedContext": "Hintergründe zur Entstehung der Rede oder Reaktionen der britischen Öffentlichkeit auf die Warnung fehlen.",
-          "framingNote": "Der Beitrag berichtet sachlich-distanziert und reduziert die Rede auf die Kernbotschaft zur Technologie."
-        }
-      ]
-    },
-    {
-      "id": "story_c263845526cd",
-      "title": "Finnland bestellt russischen Botschafter nach Abschuss eines Marschflugkörpers ein",
-      "summary": "Nach dem Abschuss eines mutmaßlich aus Russland stammenden Marschflugkörpers über finnischem Gebiet hat die finnische Regierung diplomatische Schritte eingeleitet. Außenministerin Elina Valtonen bestellte den russischen Botschafter ein, um eine Erklärung für die Luftraumverletzung zu fordern. Der finnische Grenzschutz bestätigte die Herkunft des Projektils aus Russland.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T18:14:40.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nordeuropa - Finnland bestellt nach Marschflugkörper-Abschuss Russlands Botschafter ein",
-          "url": "https://www.deutschlandfunk.de/finnland-bestellt-nach-marschflugkoerper-abschuss-russlands-botschafter-ein-100.html",
-          "publishedAt": "2026-12-25T18:14:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Finnlands Außenministerin Valtonen bestellte den russischen Botschafter ein.",
-            "Auslöser war ein Zwischenfall mit einem mutmaßlichen russischen Marschflugkörper vor zwei Tagen.",
-            "Helsinki fordert eine Erklärung für die schwerwiegende Verletzung des finnischen Luftraums."
-          ],
-          "omittedContext": "Es bleibt offen, ob das Objekt gezielt abgeschossen wurde oder ob es sich um einen Absturz handelte, zudem fehlen Details zu diplomatischen Gegenreaktionen Moskaus.",
-          "framingNote": "Die Darstellung fokussiert sich auf die diplomatische Eskalation und die scharfe Verurteilung durch das finnische Außenministerium."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-          "publishedAt": "2026-12-25T18:09:04.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der finnische Grenzschutz bestätigt, dass der abgeschossene Marschflugkörper aus Russland stammt.",
-            "Präsident Stubb bezeichnete den Vorfall als äußerst ernst, betonte jedoch, das Land sei militärisch nicht bedroht gewesen."
-          ],
-          "omittedContext": "Technische Details zum Typ des Marschflugkörpers oder zur genauen Flugbahn werden nicht genannt.",
-          "framingNote": "Der Bericht ist sachlich und ordnet die militärische Einschätzung direkt durch Zitate des Präsidenten ein."
-        }
-      ]
-    },
-    {
-      "id": "story_5df66ed270b9",
-      "title": "Tragischer Unfall am Bahnhof Hünfeld: Frau verliert beide Unterschenkel",
-      "summary": "Am Bahnhof im hessischen Hünfeld kam es zu einem schweren Unfall, bei dem eine Passagierin unter einen abfahrenden Flixtrain geriet. Die Frau hatte offenbar noch versucht, den Zug zu erreichen. Infolgedessen verlor sie beide Unterschenkel und wurde lebensgefährlich verletzt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 100,
-      "centerPercent": 0,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T18:23:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Flixtrain: Frau verliert beide Unterschenkel bei Unfall in Hünfeld in Hessen",
-          "url": "https://www.spiegel.de/panorama/gesellschaft/flixtrain-frau-verliert-beide-unterschenkel-bei-unfall-in-huenfeld-in-hessen-a-b95cd963-014f-4612-be47-e28035aef1a5",
-          "publishedAt": "2026-12-25T18:23:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Unfall ereignete sich am Bahnhof Hünfeld in Hessen.",
-            "Eine Passagierin versuchte offenbar, einen abfahrenden Flixtrain zu erreichen.",
-            "Die Frau geriet unter den Zug und verlor beide Unterschenkel."
-          ],
-          "omittedContext": "Es fehlen Angaben darüber, ob Sicherheitsvorkehrungen am Bahnsteig versagt haben oder ob Gleispersonal den Vorfall bemerkte.",
-          "framingNote": "Der Text schildert den Vorfall drastisch und betont das tragische Resultat des Versuchs, einen fahrenden Zug zu besteigen."
+          "omittedContext": "Details zur genauen Flugroute oder dem Zeitpunkt der Luftraumverletzung durch das Flugzeug fehlen.",
+          "framingNote": "Fokussiert auf die diplomatische Einordnung und internationale Verurteilung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Notfall am Bahnhof: Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
-          "url": "https://www.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel",
-          "publishedAt": "2026-12-25T17:58:47.000Z",
+          "title": "Marschflugkörper aus Russland: Finnland hat wohl russischen Marschflugkörper abgeschossen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/marschflugkoerper-russland-finnland-abgeschoss-typ-ch-101-gxe",
+          "publishedAt": "2026-12-25T19:36:31.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Ein Unfall mit einem Flixtrain ereignete sich an einem Notfallort.",
-            "Eine Frau verlor bei dem Vorfall beide Unterschenkel."
+            "Abgeschossenes Flugobjekt über Finnland ist ein russischer Marschflugkörper",
+            "Russische Flugsicherung gab vorab eine Warnung ab"
           ],
-          "omittedContext": "Der kurze Artikel lässt jegliche Hintergründe zum Unfallhergang oder zur Identität der Betroffenen aus.",
-          "framingNote": "Sehr knappe Meldung, die sich rein auf die Bestätigung der schweren Verletzungen beschränkt."
+          "omittedContext": "Die politische Einordnung der NATO-Verbündeten wird hier nicht thematisiert.",
+          "framingNote": "Konzentriert sich auf die technischen Details und die russische Vorwarnung."
         }
       ]
     },
     {
-      "id": "story_54ab16605eb0",
-      "title": "Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
-      "summary": "Der CDU-Politiker Jens Spahn hat seinen zuvor gestellten Strafantrag gegen den Rapper Ski Aggu wegen Verleumdung zurückgezogen. Der Musiker hatte den früheren Bundesgesundheitsminister in einem Livestream in Verbindung mit Drogen gebracht. Die juristischen Schritte gegen die Äußerungen werden somit nicht weiter verfolgt.",
+      "id": "story_c986ebff4d95",
+      "title": "Wintereinbruch in den Alpen führt zu Lawinengefahr und Straßensperrungen",
+      "summary": "Starke Schneefälle in den Alpen haben in Tirol und anderen Regionen zu massiven Verkehrsbehinderungen und Straßensperrungen geführt. Behörden warnten vor einer hohen Lawinengefahr, die bereits zu ersten Unfällen und abgeschnittenen Orten führte. Die Rettungskräfte sind aufgrund der Wetterlage in den betroffenen Gebieten in erhöhter Alarmbereitschaft.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 25,
+      "rightPercent": 75,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-25T21:18:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab",
+          "url": "https://www.deutschlandfunk.de/starke-schneefaelle-schneiden-orte-in-tirol-von-aussenwelt-ab-100.html",
+          "publishedAt": "2026-12-25T21:18:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Starke Schneefälle in Tirol",
+            "Orte von der Außenwelt abgeschnitten"
+          ],
+          "omittedContext": "Genaue Angaben zur Lawinengefahr oder betroffenen Straßen fehlen.",
+          "framingNote": "Kurze, informative Zusammenfassung der Wetterfolgen."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Akute Lawinengefahr – mehrere Orte nach starkem Schneefall von Außenwelt abgeschnitten",
+          "url": "https://www.welt.de/vermischtes/article6b2edb6da11b8fcd318490d3/oesterreich-akute-lawinengefahr-mehrere-orte-nach-starkem-schneefall-von-aussenwelt-abgeschnitten.html",
+          "publishedAt": "2026-12-25T21:18:25.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Akute Lawinengefahr in Tirol und Osttirol",
+            "Vater und Sohn bei Lawinenabgang am Dachstein leicht verletzt"
+          ],
+          "omittedContext": "Die Gesamtzahl der betroffenen Orte wird nicht spezifiziert.",
+          "framingNote": "Fokus auf Sicherheitswarnungen und konkrete Unfallberichte."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Österreich: Gesperrte Straßen und große Lawinengefahr nach heftigem Schneefall",
+          "url": "https://www.faz.net/aktuell/gesellschaft/oesterreich-gesperrte-strassen-und-grosse-lawinengefahr-nach-heftigem-schneefall-accg-201805653.html",
+          "publishedAt": "2026-12-25T21:16:14.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bis zu einem Meter Neuschnee in Teilen der Alpen",
+            "Große Lawinengefahr"
+          ],
+          "omittedContext": "Keine Erwähnung von spezifischen Personenschäden.",
+          "framingNote": "Sachliche meteorologische Einordnung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Extreme Schneefälle sorgen für abgeschnittene Orte in Tirol",
+          "url": "https://www.focus.de/panorama/welt/extreme-schneefaelle-sorgen-fuer-abgeschnittene-orte-in-tirol_7630b2b1-f220-4e86-83b8-c2ea5d31efcd.html",
+          "publishedAt": "2026-12-25T21:15:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Extreme Schneefälle in Tirol",
+            "Lawinen in Oberösterreich ausgelöst"
+          ],
+          "omittedContext": "Keine Details zu Rettungsmaßnahmen.",
+          "framingNote": "Betont die Schwere der Wetterlage."
+        }
+      ]
+    },
+    {
+      "id": "story_c2205101f674",
+      "title": "Politischer Dialog zwischen Israels Regierung und Opposition",
+      "summary": "Der neue israelische Ministerpräsident Gadi Eisenkot hat regelmäßige Treffen mit seinem Vorgänger und Oppositionsführer Benjamin Netanjahu angekündigt. Ziel dieser Gespräche ist die Wiederbelebung einer Tradition zur Informationsweitergabe in einer politisch angespannten Lage. Trotz der Spannungen zwischen Regierung und Opposition soll so eine Deeskalation erreicht werden.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-25T21:18:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
+          "url": "https://www.deutschlandfunk.de/eisenkot-kuendigt-regelmaessige-treffen-mit-netanjahu-an-102.html",
+          "publishedAt": "2026-12-25T21:18:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ministerpräsident Eisenkot kündigt Treffen mit Netanjahu an",
+            "Keine Details zum ersten Gespräch bekannt"
+          ],
+          "omittedContext": "Hintergrund der Spannungen wird nur angedeutet.",
+          "framingNote": "Neutraler Bericht über eine politische Ankündigung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Inmitten von Unruhen in Israel: Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
+          "url": "https://www.n-tv.de/politik/Eisenkot-kuendigt-regelmaessige-Treffen-mit-Netanjahu-an-id31679279.html",
+          "publishedAt": "2026-12-25T20:20:25.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Netanjahu spricht Eisenkot die Legitimität ab",
+            "Eisenkot will Tradition der Treffen wiederbeleben"
+          ],
+          "omittedContext": "Keine Details zum Inhalt der geplanten Gespräche.",
+          "framingNote": "Betont die politische Konfrontation."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
+          "publishedAt": "2026-12-25T20:12:40.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eisenkot will Informationsgespräche einführen",
+            "Erstes Gespräch mit Netanjahu bereits erfolgt"
+          ],
+          "omittedContext": "Keine Erwähnung der Legitimitätsdebatte.",
+          "framingNote": "Fokus auf die diplomatische Geste."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Israel: Gadi Eisenkot trifft Benjamin Netanyahu – regelmäßige Gespräche angekündigt",
+          "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c",
+          "publishedAt": "2026-12-25T19:04:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Netanjahu ruft zu Demonstrationen gegen Eisenkot auf",
+            "Eisenkot bemüht sich um Deeskalation"
+          ],
+          "omittedContext": "Keine Details zum Format der Treffen.",
+          "framingNote": "Konzentriert sich auf die innenpolitische Zuspitzung."
+        }
+      ]
+    },
+    {
+      "id": "story_619ce87da83b",
+      "title": "Tödlicher Unfall am Geiseltalsee",
+      "summary": "In Sachsen-Anhalt ist ein mit drei Personen besetztes Auto in den Geiseltalsee geraten und versunken. Ein rund 85-jähriger Mann kam bei dem Unfall ums Leben, während die anderen Insassen verletzt wurden. Die Fahrerin gab an, den Anweisungen ihres Navigationsgeräts gefolgt zu sein.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 33,
       "centerPercent": 0,
       "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T18:20:39.000Z",
+      "latestPublishedAt": "2026-12-25T19:42:00.000Z",
       "articles": [
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Strafantrag zurückgezogen: Jens Spahn geht nicht weiter gegen Ski Aggu vor",
-          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/strafantrag-zurueckgezogen-jens-spahn-geht-nicht-weiter-gegen-ski-aggu-vor-accg-201805601.html",
-          "publishedAt": "2026-12-25T18:20:39.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Geiseltalsee: Auto landet im See – ein Toter, zwei Verletzte in Sachsen-Anhalt",
+          "url": "https://www.spiegel.de/panorama/justiz/geiseltalsee-auto-landet-im-see-ein-toter-zwei-verletzte-in-sachsen-anhalt-a-3a32b21d-09ab-4325-83c9-b34e5eb647e3",
+          "publishedAt": "2026-12-25T19:42:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Jens Spahn hat den Strafantrag gegen Rapper Ski Aggu zurückgezogen.",
-            "Der Rapper hatte Spahn in einem Livestream mit Drogen in Verbindung gebracht.",
-            "Der ursprüngliche Vorwurf lautete Verleumdung."
+            "Auto im Geiseltalsee versunken",
+            "Vater der Fahrerin verstorben, Mutter reanimiert",
+            "Fahrerin folgte Navi"
           ],
-          "omittedContext": "Gründe für die plötzliche Rücknahme des Strafantrags durch den Politiker werden nicht genannt.",
-          "framingNote": "Der Artikel berichtet nüchtern über das Ende des juristischen Streits zwischen Politiker und Musiker."
+          "omittedContext": "Keine Angaben zum genauen Unfallort am See.",
+          "framingNote": "Bericht über ein tragisches Unglück."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Frau folgt Navi und steuert Auto in See – Beifahrer stirbt",
+          "url": "https://www.welt.de/vermischtes/article6b2ebb76a11b8fcd31848fe8/sachsen-anhalt-frau-folgt-navi-und-steuert-auto-in-see-beifahrer-stirbt.html",
+          "publishedAt": "2026-12-25T19:15:21.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "85-jähriger Mann verstorben",
+            "60-jährige Fahrerin berichtet von Navi-Anweisungen"
+          ],
+          "omittedContext": "Keine Erwähnung der Reanimation der Mutter.",
+          "framingNote": "Fokus auf den Unfallhergang."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Drogen-Vorwürfe von Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen vor",
-          "url": "https://www.focus.de/politik/deutschland/drogen-vorwuerfe-von-ski-aggu-jens-spahn-geht-nicht-weiter-gegen-aeusserungen-vor_0d81bf29-66d4-4830-9cd4-f75b732a42a3.html",
-          "publishedAt": "2026-12-25T17:46:00.000Z",
+          "title": "Auto von Familie landet im Geiseltalsee – ein Toter",
+          "url": "https://www.focus.de/panorama/welt/auto-von-familie-landet-im-geiseltalsee-ein-toter_a9521bed-f81e-4be7-a48d-e0c1c82827a0.html",
+          "publishedAt": "2026-12-25T18:56:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "CDU-Politiker Jens Spahn zieht Strafantrag gegen Ski Aggu zurück.",
-            "Der Hintergrund war ein Video mit Drogen-Vorwürfen gegen den Ex-Minister."
+            "Auto mit drei Personen besetzt",
+            "Unfall bei Mücheln"
           ],
-          "omittedContext": "Reaktionen von Ski Aggu auf die Einstellung des Verfahrens fehlen völlig.",
-          "framingNote": "Fokus liegt auf der knappen Bekanntgabe des juristischen Rückzugs."
+          "omittedContext": "Keine Erwähnung der Navi-Problematik.",
+          "framingNote": "Kurze Polizeimeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_249551e90aba",
+      "title": "Ukraine-Krieg: Ende der Waffenruhe",
+      "summary": "Die zwischen der Ukraine und Russland vereinbarte zweitägige Waffenruhe über Weihnachten ist abgelaufen. Während große Raketenangriffe während der Feuerpause ausblieben, blieb die Lage entlang der Fronten weiterhin angespannt. Die Kämpfe dauern seit Februar 2022 an.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T21:18:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Zweitägige Waffenruhe abgelaufen",
+          "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-abgelaufen-102.html",
+          "publishedAt": "2026-12-25T21:18:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweitägige Waffenruhe abgelaufen"
+          ],
+          "omittedContext": "Keine Details zum Verlauf der Waffenruhe.",
+          "framingNote": "Kurze Nachricht."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Video mit Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
-          "url": "https://www.zeit.de/news/2026-12/25/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor",
-          "publishedAt": "2026-12-25T17:41:40.000Z",
+          "title": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
+          "url": "https://www.zeit.de/news/2026-12/25/vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine",
+          "publishedAt": "2026-12-25T21:04:45.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Jens Spahn geht nicht weiter gegen Äußerungen von Rapper Ski Aggu vor.",
-            "Es ging um ein Video mit Vorwürfen."
+            "Weihnachts-Waffenruhe beendet"
           ],
-          "omittedContext": "Hintergründe zu den getätigten Äußerungen im Livestream werden nicht näher erläutert.",
-          "framingNote": "Minimalistische Eilmeldung ohne journalistische Einordnung."
+          "omittedContext": "Keine weiteren Informationen.",
+          "framingNote": "Kurzmeldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachts-waffenruhe-in-der-ukraine-beendet/100280183.html",
+          "publishedAt": "2026-12-25T21:04:45.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Große Raketenüberfälle blieben aus",
+            "Lage an Fronten weiterhin aktiv"
+          ],
+          "omittedContext": "Keine Angaben zur Dauer der Waffenruhe.",
+          "framingNote": "Analytischer Blick auf das Frontgeschehen."
         }
       ]
     },
     {
-      "id": "story_bfdce6353114",
-      "title": "Explosion in einem Einfamilienhaus in Jülich: Eine Person vermisst",
-      "summary": "In Jülich kam es an Heiligabend zu einer heftigen Explosion in einem Wohnhaus, die schwere Schäden verursachte. Dabei wurde mindestens eine Person verletzt, während nach einer weiteren Person intensiv gesucht wurde. Mittlerweile gehen die Rettungskräfte jedoch vom Tod des Vermissten aus.",
+      "id": "story_9f537218a697",
+      "title": "Explosion in serbischer Sprengstofffabrik",
+      "summary": "Nach einer tödlichen Explosion in einer Sprengstofffabrik nahe Belgrad gibt es Spekulationen über eine mögliche Beteiligung russischer Spione. Der serbische Präsidentschaftskandidat Radomir Saičić warnte jedoch vor vorschnellen Anschuldigungen gegen Russland. US-Präsident Trump kündigte in diesem Zusammenhang »Enthüllungen« an.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-25T21:06:38.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Explosion in Serbien: Wahlfavorit in Serbien stellt Vorwürfe gegen Russland in Frage",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru",
+          "publishedAt": "2026-12-25T21:06:38.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosion in Serbien",
+            "Präsidentschaftskandidat warnt vor Vorwürfen gegen Russland"
+          ],
+          "omittedContext": "Keine Details zur Fabrik oder den Opfern.",
+          "framingNote": "Politische Einordnung der Ereignisse."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
+          "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142",
+          "publishedAt": "2026-12-25T20:51:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Medien berichten von russischen Spionen als Urheber",
+            "Saicic lehnt Spekulationen ab"
+          ],
+          "omittedContext": "Keine Angaben zu den Opfern der Explosion.",
+          "framingNote": "Fokus auf die internationale Dimension und Spionagevorwürfe."
+        }
+      ]
+    },
+    {
+      "id": "story_235382ff1bd1",
+      "title": "Hilary Swank zum dritten Mal Mutter",
+      "summary": "Die zweifache Oscarpreisträgerin Hilary Swank hat im Alter von 52 Jahren ihr drittes Kind zur Welt gebracht. Die Schauspielerin ist bereits Mutter von Zwillingen, die sie im Alter von 48 Jahren bekam. Die Nachricht über den Familienzuwachs wurde öffentlich bestätigt.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 0,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T17:25:00.000Z",
+      "latestPublishedAt": "2026-12-25T21:11:00.000Z",
       "articles": [
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Explosion in Einfamilienhaus – Vermisster wahrscheinlich tot",
-          "url": "https://www.spiegel.de/panorama/justiz/explosion-in-einfamilienhaus-vermisster-wahrscheinlich-tot-a-ab654c9f-d97d-45b7-94fd-101e9bba47ad",
-          "publishedAt": "2026-12-25T17:25:00.000Z",
+          "title": "Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52",
+          "url": "https://www.spiegel.de/panorama/leute/hilary-swank-oscarpreistraegerin-ist-wieder-mutter-geworden-mit-52-a-4812cf7f-864b-42cb-a4f8-db812a9b74a8",
+          "publishedAt": "2026-12-25T21:11:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Nach einer Explosion in einem Haus in Jülich wird ein junger Mann vermisst.",
-            "Der Landrat hat die Unglücksstelle besichtigt und äußert eine pessimistische Vermutung über das Schicksal des Vermissten."
+            "Hilary Swank ist 52 Jahre alt",
+            "Drittes Kind geboren"
           ],
-          "omittedContext": "Die genaue Ursache für die Explosion in dem Einfamilienhaus wird in diesem Bericht nicht genannt.",
-          "framingNote": "Der Artikel betont die Traurigkeit der Situation über Feiertage und die Einschätzung der Behörden."
+          "omittedContext": "Keine Namen der Kinder genannt.",
+          "framingNote": "Unterhaltungsnachricht."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Nordrhein-Westfalen: Eine Person wird nach Explosion in Einfamilienhaus in Jülich vermisst",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/juelich-eine-person-wird-nach-explosion-in-haus-vermisst-accg-201805259.html",
-          "publishedAt": "2026-12-25T17:01:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Hilary Swank wird mit 52 Jahren zum dritten Mal Mutter",
+          "url": "https://www.welt.de/vermischtes/article6b2ed5a0a11b8fcd3184909f/us-schauspielerin-hilary-swank-wird-mit-52-jahren-zum-dritten-mal-mutter.html",
+          "publishedAt": "2026-12-25T20:52:07.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "An Heiligabend ereignete sich eine Explosion in einem Einfamilienhaus in Jülich in Nordrhein-Westfalen.",
-            "Eine Person wurde verletzt, eine weitere Person wird vermisst.",
-            "Die Rettung der vermissten Person gilt als unwahrscheinlich."
+            "Zwillinge heißen Aya und Ohm",
+            "Geburt der Zwillinge mit 48 Jahren"
           ],
-          "omittedContext": "Konkrete Hinweise zur Schadenshöhe oder zur Detonationsursache fehlen im Bericht.",
-          "framingNote": "Sachlicher Polizeibericht-Stil mit Fokus auf die Rettungsmaßnahmen und die ernste Lage vor Ort."
+          "omittedContext": "Keine Details zum aktuellen Kind.",
+          "framingNote": "Personenbezogene Unterhaltungsnachricht."
         }
       ]
     },
     {
-      "id": "story_0b85daaeae62",
-      "title": "Königin Camilla verpasst royalen Weihnachtsgottesdienst krankheitsbedingt",
-      "summary": "Die britische Königin Camilla hat am ersten Weihnachtsfeiertag den traditionellen Gottesdienst der königlichen Familie verpasst. Grund für ihr Fernbleiben ist eine Erkrankung. Neben ihr blieben auch andere prominente Mitglieder der royalen Familie der Veranstaltung fern.",
+      "id": "story_4b2d7afd98fb",
+      "title": "Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+      "summary": "Der CDU-Politiker Jens Spahn hat seinen Strafantrag gegen den Rapper Ski Aggu zurückgezogen, nachdem es zu einer außergerichtlichen Einigung kam. Der Rapper hatte Spahn zuvor in einem Twitch-Livestream mit Drogenkonsum in Verbindung gebracht, was er später als Satire bezeichnete. Der Rechtsstreit ist damit beendet.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
       "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T17:52:00.000Z",
+      "latestPublishedAt": "2026-12-25T19:08:58.000Z",
       "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Weihnachtsgottesdienst ohne Queen Camilla",
-          "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
-          "publishedAt": "2026-12-25T17:52:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Es gab einen königlichen Weihnachtsgottesdienst ohne die Königin.",
-            "Weitere Prominente und Sportler nahmen an anderen Events wie der Helene-Fischer-Show teil."
-          ],
-          "omittedContext": "Der Artikel vermischt verschiedene Promi-Meldungen, ohne vertiefte Informationen zur Art der Erkrankung von Camilla zu liefern.",
-          "framingNote": "Boulevard-orientierte Kurzmeldung, die royale News mit Fernseh-Prominenz verknüpft."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Großbritannien: Königin Camilla fehlt krank beim royalen Weihnachtsgottesdienst",
-          "url": "https://www.spiegel.de/panorama/leute/grossbritannien-koenigin-camilla-fehlt-krank-beim-royalen-weihnachtsgottesdienst-a-33dada71-3a37-447b-b8a6-f0042c569fb4",
-          "publishedAt": "2026-12-25T17:40:00.000Z",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-strafantrag-zurueckgezogen",
+          "publishedAt": "2026-12-25T19:08:58.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Königin Camilla fehlte krankheitsbedingt beim traditionellen Weihnachtsgottesdienst der britischen Royals.",
-            "Auch andere prominente Mitglieder der Familie waren abwesend."
+            "Strafantrag wegen Drogenvorwürfen",
+            "Außergerichtliche Einigung"
           ],
-          "omittedContext": "Es wird nicht spezifiziert, an welcher konkreten Krankheit Camilla leidet.",
-          "framingNote": "Kompakter und respektvoller Bericht über das Ausbleiben der Königin."
+          "omittedContext": "Keine Details zur Art der Einigung.",
+          "framingNote": "Bericht über eine juristische Beilegung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Außergerichtliche Einigung: Jens Spahn zieht Strafantrag gegen Ski Aggu zurück",
+          "url": "https://www.n-tv.de/politik/Jens-Spahn-zieht-Strafantrag-gegen-Ski-Aggu-zurueck-id31679290.html",
+          "publishedAt": "2026-12-25T19:03:08.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ski Aggu bezeichnete Aussage als Satire",
+            "Spahn kündigte ursprünglich Anzeige an"
+          ],
+          "omittedContext": "Keine Details zum Inhalt der Einigung.",
+          "framingNote": "Fokus auf den Konfliktverlauf."
+        }
+      ]
+    },
+    {
+      "id": "story_78703cdfbf80",
+      "title": "Opferzahlen nach Schlammlawine in Peru gestiegen",
+      "summary": "Nach einer verheerenden Schlammlawine in den peruanischen Anden ist die Zahl der Todesopfer auf 70 bis 73 gestiegen. Dutzende weitere Menschen werden noch vermisst, während starke Regenfälle die Rettungsarbeiten in der Region massiv erschweren. Die Hochwasserlage in weiten Teilen Südamerikas bleibt aufgrund des El-Niño-Phänomens angespannt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-25T21:18:30.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt",
+          "url": "https://www.deutschlandfunk.de/zahl-der-toten-nach-erdrutsch-in-peru-gestiegen-hochwasserlage-in-suedamerika-weiter-angespannt-112.html",
+          "publishedAt": "2026-12-25T21:18:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "70 Tote nach Erdrutsch in Peru",
+            "Hochwasserlage in Südamerika angespannt"
+          ],
+          "omittedContext": "Keine Angaben zu Vermissten.",
+          "framingNote": "Bericht über eine Naturkatastrophe."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "60 weitere vermisst: Opferzahl nach Schlammlawine in Peru steigt auf 73",
+          "url": "https://www.n-tv.de/panorama/Opferzahl-nach-Schlammlawine-in-Peru-steigt-auf-70-id31679321.html",
+          "publishedAt": "2026-12-25T20:21:55.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "73 Tote",
+            "60 Vermisste",
+            "Starke Regenfälle behindern Rettung"
+          ],
+          "omittedContext": "Keine Erwähnung von El Niño.",
+          "framingNote": "Fokus auf die aktuelle Opferbilanz."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Katastrophe in den Anden: Schlammlawine in Peru: Zahl der Toten steigt auf 70",
+          "url": "https://www.zeit.de/news/2026-12/25/schlammlawine-in-peru-zahl-der-toten-steigt-auf-64",
+          "publishedAt": "2026-12-25T19:05:37.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "70 Tote",
+            "Katastrophe in den Anden"
+          ],
+          "omittedContext": "Keine Details zu den Rettungsarbeiten.",
+          "framingNote": "Kurzmeldung."
         }
       ]
     }
