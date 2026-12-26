@@ -1,37 +1,88 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T03:35:10.680Z",
-  "storyCount": 8,
+  "generatedAt": "2026-12-26T06:35:29.995Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_2d6b95135fed",
-      "title": "Ende der Weihnachts-Waffenruhe in der Ukraine und neue Angriffe",
-      "summary": "Die von den USA vermittelte und zweitägige Weihnachts-Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet worden. Kurz nach ihrem Auslaufen wurden aus Kiew und anderen Regionen erneut Explosionen und Raketenangriffe gemeldet. Zuvor hatte die Feuerpause den Menschen in weiten Teilen des Landes eine relative Atempause verschafft.",
-      "articleCount": 8,
-      "sourceCount": 7,
-      "leftPercent": 38,
-      "centerPercent": 50,
-      "rightPercent": 12,
+      "id": "story_be4c839f583b",
+      "title": "Wiederaufnahme der Kampfhandlungen in der Ukraine",
+      "summary": "Nach dem Ablauf einer zweitägigen Waffenruhe wurden erneut Luftangriffe auf Kiew gemeldet. Der Bürgermeister der ukrainischen Hauptstadt berichtete von Explosionen durch ballistische Raketen. Die internationale Gemeinschaft verurteilt die anhaltende militärische Aggression Russlands.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T03:09:29.000Z",
+      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Laut Bürgermeister Klitschko wieder Angriffe auf Kiew",
           "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-laut-buergermeister-klitschko-wieder-angriffe-auf-kiew-100.html",
-          "publishedAt": "2026-12-26T03:09:29.000Z",
+          "publishedAt": "2026-12-26T06:33:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die zweitägige Feuerpause zwischen Russland und der Ukraine ist beendet.",
-            "In Kiew gibt es laut Bürgermeister Klitschko Explosionen.",
-            "Die Hauptstadt wird nach Angaben mit ballistischen Raketen angegriffen."
+            "Zweitägige Feuerpause beendet",
+            "Luftalarm in weiten Teilen der Ukraine",
+            "Bürgermeister Klitschko meldet Angriffe auf Kiew"
           ],
-          "omittedContext": "Es werden keine Details zur genauen Dauer der Umsetzung oder den Gesamtauswirkungen der Waffenruhe genannt.",
-          "framingNote": "Der Artikel berichtet sachlich und direkt aus Sicht der lokalen ukrainischen Behördenmeldungen."
+          "omittedContext": "Details zur Herkunft oder den Zielen der ballistischen Raketen fehlen.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf die unmittelbare Sicherheitslage."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Nach Ende der Waffenruhe: Klitschko meldet neue Raketenangriffe auf Kiew",
+          "url": "https://www.n-tv.de/politik/Klitschko-meldet-neue-Raketenangriffe-auf-Kiew-id31679585.html",
+          "publishedAt": "2026-12-26T06:08:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Waffenruhe dauerte zwei Tage",
+            "Angriffe begannen knapp eine Stunde nach Fristablauf"
+          ],
+          "omittedContext": "Keine Informationen über Opferzahlen oder konkrete Schäden.",
+          "framingNote": "Betont die kurze Atempause für die Bevölkerung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Luftalarm und Angriff auf Kiew nach Ende der Weihnachts-Waffenruhe",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+          "publishedAt": "2026-12-26T05:16:39.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Krieg dauert seit fast fünf Jahren an",
+            "Luftalarm nach Ende der Waffenruhe"
+          ],
+          "omittedContext": "Keine Details zu den aktuellen militärischen Frontverläufen.",
+          "framingNote": "Ticker-Format, ordnet das Ereignis in den langfristigen Konflikt ein."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-26T05:07:12.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Explosionen in Kiew gemeldet",
+            "Andrij Melnyk wirft AfD Unterstützung von Putins Zielen vor"
+          ],
+          "omittedContext": "Die Verbindung zwischen den Angriffen und der politischen Debatte um die AfD wirkt inhaltlich disparat.",
+          "framingNote": "Kombiniert aktuelle Kriegsnachrichten mit innenpolitischer Kritik."
         },
         {
           "sourceId": "handelsblatt",
@@ -44,684 +95,271 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Die Weihnachts-Waffenruhe dauerte zwei Tage.",
-            "Nach ihrem Ende gehen die Angriffe im ukrainischen Hinterland wieder los.",
-            "In Kiew gibt es Verletzte durch den erneuten Beschuss."
+            "Zweitägige Weihnachts-Waffenruhe beendet",
+            "Verletzte in Kiew gemeldet"
           ],
-          "omittedContext": "Hintergründe zu den Verhandlungen oder den genauen Vermittlern der Waffenruhe fehlen in diesem Bericht.",
-          "framingNote": "Konzentriert sich kompakt auf die unmittelbaren Folgen des Fristablaufs für die Zivilbevölkerung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-          "publishedAt": "2026-12-26T02:50:56.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die kurze Waffenruhe ist vorbei.",
-            "Russische Raketen schlagen wieder in Kiew ein.",
-            "Zuvor gab es ein weitgehend friedliches Weihnachtsfest in einigen Regionen."
-          ],
-          "omittedContext": "Die militärischen Details des Beschusses werden nur oberflächlich angerissen.",
-          "framingNote": "Empathische Rahmung, die den Kontrast zwischen dem friedlichen Fest und dem plötzlichen Wiederbeginn der Bombenangriffe betont."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe endet – Kiew wieder unter Beschuss",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-weihnachten-kiew-russland-beschuss-li.3597521",
-          "publishedAt": "2026-12-26T02:44:01.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Weihnachts-Waffenruhe ist beendet.",
-            "Kiew steht wieder unter Beschuss.",
-            "Bürgermeister Vitali Klitschko rief die Bevölkerung auf, Schutz zu suchen."
-          ],
-          "omittedContext": "Es wird keine umfassende Bilanz der gesamten zweitägigen Feuerpause gezogen.",
-          "framingNote": "Setzt den Fokus auf die unmittelbaren Warnungen der Stadtführung von Kiew."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-26T00:45:53.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die zweitägige Waffenruhe ist offiziell beendet.",
-            "Aus Kyjiw werden nach dem Ende Explosionen gemeldet.",
-            "UN-Botschafter Andrij Melnyk äußerte sich kritisch zur AfD."
-          ],
-          "omittedContext": "Die Aussagen von Melnyk zur deutschen Innenpolitik stehen in keinem direkten inhaltlichen Zusammenhang zur militärischen Lage in der Ukraine.",
-          "framingNote": "Dient als kompakter Nachrichteneintrag in einem Liveblog, der verschiedene tagesaktuelle Meldungen bündelt."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Weihnachts-Waffenruhe in der Ukraine beendet",
-          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-          "publishedAt": "2026-12-25T23:30:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Weihnachts-Waffenruhe ist vorbei.",
-            "Rund eine Stunde nach dem Ende meldet Kiew Angriffe mit ballistischen Raketen.",
-            "Die Feuerpause dauerte zuvor zwei Tage."
-          ],
-          "omittedContext": "Reaktionen der russischen Seite auf die Vorwürfe oder das Ende der Feuerpause fehlen.",
-          "framingNote": "Neutraler und kompakter Bericht über das unmittelbare Ablaufen der Frist."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-          "url": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862",
-          "publishedAt": "2026-12-25T23:05:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Die US-vermittelte Waffenruhe ist offiziell beendet.",
-            "Etwa eine Stunde nach Ende meldete Klitschko Raketenangriffe auf Kyjiw."
-          ],
-          "omittedContext": "Ausmaß und Schäden der neuen Angriffe werden nicht im Detail quantifiziert.",
-          "framingNote": "Fokussiert sich auf den Bruch der von den USA vermittelten Feuerpause."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-          "publishedAt": "2026-12-25T21:40:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die befristete Weihnachts-Waffenruhe ist am Abend ausgelaufen.",
-            "Die Feuerpause brachte dem Hinterland relative Ruhe.",
-            "Viele Menschen erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen."
-          ],
-          "omittedContext": "Der Artikel bleibt vage bezüglich konkreter militärischer Vorfälle unmittelbar nach Ablauf der Frist.",
-          "framingNote": "Betont stark die psychologische Entlastung der Bevölkerung während der zweitägigen Ruhe."
+          "omittedContext": "Keine Angaben zur Schwere der Verletzungen.",
+          "framingNote": "Fokussiert auf die Auswirkungen im ukrainischen Hinterland."
         }
       ]
     },
     {
-      "id": "story_c012be1cbeec",
-      "title": "Finnland meldet erneute russische Luftraumverletzung",
-      "summary": "Nach dem Abschuss eines mutmaßlichen russischen Marschflugkörpers hat Finnland einen weiteren Zwischenfall verzeichnet. Demnach drang ein russisches Militärflugzeug in den Luftraum des NATO-Landes ein. Verbündete verurteilten das Vorgehen Moskaus als gefährlich und inakzeptabel.",
-      "articleCount": 7,
-      "sourceCount": 7,
-      "leftPercent": 29,
-      "centerPercent": 43,
-      "rightPercent": 28,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T03:09:29.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Internationale Sicherheit - \"Gefährlich\" und \"inakzeptabel\": Reaktionen nach Abschuss von Marschflugkörper über Finnland",
-          "url": "https://www.deutschlandfunk.de/gefaehrlich-und-inakzeptabel-reaktionen-nach-abschuss-von-marschflugkoerper-ueber-finnland-100.html",
-          "publishedAt": "2026-12-26T03:09:29.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Marschflugkörper wurde über Finnland abgeschossen.",
-            "Internationale Verbündete verurteilten den Vorfall als gefährlich und inakzeptabel.",
-            "Regierungssprecher Kornelius forderte ein Ende von Russlands rücksichtslosem Vorgehen."
-          ],
-          "omittedContext": "Es wird nicht im Detail auf die technischen Parameter des abgeschossenen Flugkörpers eingegangen.",
-          "framingNote": "Fokussiert sich stark auf die diplomatischen Reaktionen und die Verurteilung durch deutsche Regierungsvertreter."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Finnland meldet Luftraumverletzung durch Russland",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-          "publishedAt": "2026-12-26T02:51:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein russisches Flugzeug drang in den Luftraum des NATO-Staates Finnland ein.",
-            "Zwei Tage zuvor war bereits ein russischer Marschflugkörper abgeschossen worden.",
-            "Das finnische Außenministerium untersucht den Vorfall."
-          ],
-          "omittedContext": "Konsequenzen oder Reaktionen der NATO als Bündnis werden nicht vertieft.",
-          "framingNote": "Sachliche und direkte Berichterstattung aus Sicht der finnischen Behördenmeldungen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
-          "url": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280269.html",
-          "publishedAt": "2026-12-26T02:02:54.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßliche Rakete über dem Zentrum abgeschossen.",
-            "Es gab einen weiteren Zwischenfall mit einer mutmaßlichen Luftraumverletzung."
-          ],
-          "omittedContext": "Die Motive oder Hintergründe des Kremls für diese Flugbewegungen werden nicht beleuchtet.",
-          "framingNote": "Kompakter Wirtschaftsnachrichten-Stil, der die sicherheitspolitischen Entwicklungen kurz zusammenfasst."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Finnland: Russisches Militärflugzeug drang offenbar in Finnlands Luftraum ein",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen",
-          "publishedAt": "2026-12-26T01:18:15.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein russisches Militärflugzeug drang offenbar in den finnischen Luftraum ein.",
-            "Erst am Mittwoch wurde ein russischer Marschflugkörper über finnischem Gebiet abgeschossen."
-          ],
-          "omittedContext": "Reaktionen aus Moskau zu den Vorwürfen fehlen gänzlich.",
-          "framingNote": "Kombiniert den aktuellen Vorfall direkt mit dem vorherigen Raketenabschuss zur Einordnung der Eskalation."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Finnland: Weitere Luftraumverletzung nach Raketenabschuss",
-          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
-          "publishedAt": "2026-12-26T01:06:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Finnland meldet nach dem Marschflugkörper-Abschuss einen weiteren Zwischenfall.",
-            "Ein russisches Militärflugzeug soll in den Luftraum eingedrungen sein."
-          ],
-          "omittedContext": "Ausführliche Analysen zur Reaktion der finnischen Flugabwehr fehlen.",
-          "framingNote": "Nachrichtlich neutraler Bericht mit Schwerpunkt auf die Chronologie der finnischen Sicherheitsmeldungen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-          "url": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a",
-          "publishedAt": "2026-12-25T22:40:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Helsinki hat eine mögliche Luftraumverletzung durch ein russisches Militärflugzeug bekannt gegeben.",
-            "Der Vorfall folgt auf den vorherigen Abschuss eines Marschflugkörpers."
-          ],
-          "omittedContext": "Details über den genauen Abfangprozess des Militärflugzeugs werden nicht genannt.",
-          "framingNote": "Sachlicher Überblick über die anhaltende Beunruhigung in Skandinavien."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Russisches Militärflugzeug dringt in finnischen Luftraum ein",
-          "url": "https://www.focus.de/panorama/welt/russisches-militaerflugzeug-dringt-in-finnischen-luftraum-ein_1da9d191-fa33-49d5-943b-fb8fd04e6255.html",
-          "publishedAt": "2026-12-25T21:25:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Am Freitagabend soll ein russisches Militärflugzeug den finnischen Luftraum verletzt haben.",
-            "Dies teilte Finnlands Verteidigungsminister Antti Häkkänen mit."
-          ],
-          "omittedContext": "Es wird nicht erwähnt, wie lange das Flugzeug im finnischen Luftraum verweilte.",
-          "framingNote": "Fokussiert sich auf die offizielle Bestätigung durch den finnischen Verteidigungsminister."
-        }
-      ]
-    },
-    {
-      "id": "story_6e2247e30ec8",
-      "title": "Israels Premier Eisenkot plant regelmäßige Treffen mit Netanjahu",
-      "summary": "Angesichts anhaltender politischer Spannungen in Israel hat der neue Ministerpräsident Gadi Eisenkot angekündigt, den Dialog mit Oppositionsführer Benjamin Netanjahu durch regelmäßige Treffen zu intensivieren. Ein erstes Gespräch hat bereits stattgefunden. Netanjahu kritisiert die aktuelle Regierung indes weiter scharf und ruft seine Anhänger zu Protesten auf.",
+      "id": "story_a6abfc8d7df0",
+      "title": "Wirtschaftliche Lage und Industrieproduktion in Deutschland",
+      "summary": "Die deutsche Industrie verzeichnet einen anhaltenden Rückgang der Produktion. Wirtschaftsverbände und Gewerkschaften warnen vor einem Verlust von Arbeitsplätzen und fordern bessere Standortbedingungen. Zudem wird vor chinesischen Dumpingprodukten gewarnt.",
       "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 60,
-      "rightPercent": 20,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T03:09:29.000Z",
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 40,
+      "rightPercent": 60,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
-          "url": "https://www.deutschlandfunk.de/eisenkot-kuendigt-regelmaessige-treffen-mit-netanjahu-an-108.html",
-          "publishedAt": "2026-12-26T03:09:29.000Z",
+          "title": "Wirtschaft - BDI sieht Industrie weiterhin in schwieriger Lage",
+          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html",
+          "publishedAt": "2026-12-26T06:33:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Israels Ministerpräsident Eisenkot kündigte regelmäßige Treffen mit Oppositionsführer Netanjahu an.",
-            "Dies teilte Eisenkot nach einem ersten Gespräch mit Netanjahu mit.",
-            "Einzelheiten zu dem Gespräch wurden nicht bekannt gegeben."
+            "BDI fordert bessere Standortbedingungen",
+            "Warnung vor Arbeitsplatzverlusten"
           ],
-          "omittedContext": "Die Hintergründe der politischen Spannungen zwischen Regierung und Opposition werden nicht näher erläutert.",
-          "framingNote": "Kurzer, neutraler Agenturbericht ohne emotionale Ausschmückungen."
+          "omittedContext": "Keine konkreten Zahlen zum Produktionsrückgang.",
+          "framingNote": "Fokussiert auf die Forderungen des Industrieverbandes."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
-          "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
-          "publishedAt": "2026-12-26T01:00:00.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt",
+          "url": "https://www.deutschlandfunk.de/wieder-proteste-von-regierungsgegnern-in-tel-aviv-angekuendigt-100.html",
+          "publishedAt": "2026-12-26T06:33:13.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Eisenkot und Netanjahu wollen sich künftig regelmäßig treffen.",
-            "Netanjahu greift die amtierende Regierung scharf an."
+            "Produktion sinkt zum fünften Mal in Folge",
+            "Betriebe schließen"
           ],
-          "omittedContext": "Es fehlen konkrete Aussagen darüber, ob diese Treffen zu einer Beruhigung der innenpolitischen Lage beitragen können.",
-          "framingNote": "Fokussiert auf den Kontrast zwischen dem Gesprächsangebot und der anhaltenden harten Kritik der Opposition."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Israel: Gadi Eisenkot trifft Netanjahu und verspricht regelmäßige Gespräche",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-benjamin-netanjahu-treffen",
-          "publishedAt": "2026-12-26T00:05:43.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Eisenkot möchte Informationsgespräche mit dem Oppositionsführer wieder einführen.",
-            "Ein erstes Gespräch mit Benjamin Netanjahu hat stattgefunden."
-          ],
-          "omittedContext": "Über die inhaltlichen Streitpunkte des Gesprächs wird nichts Näheres berichtet.",
-          "framingNote": "Konzentriert sich sachlich auf die Wiederbelebung des politischen Dialogs."
+          "omittedContext": "Keine Nennung der betroffenen Branchen.",
+          "framingNote": "Alarmistisch, betont die Zuspitzung der Lage."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Machtkampf: Eisenkot will Netanjahu regelmäßig treffen",
-          "url": "https://www.handelsblatt.com/politik/international/machtkampf-eisenkot-will-netanjahu-regelmaessig-treffen/100280233.html",
-          "publishedAt": "2026-12-25T22:13:08.000Z",
+          "title": "Industrie: Industrie: Lage spitzt sich zu - Produktion geht zurück",
+          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html",
+          "publishedAt": "2026-12-26T03:30:06.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Eisenkot will Netanjahu regelmäßig treffen.",
-            "Netanjahu ruft seine Anhänger gleichzeitig zum Sturz der Regierung auf."
+            "Produktion sinkt zum fünften Mal in Folge",
+            "Betriebe schließen"
           ],
-          "omittedContext": "Die Ursachen für den Machtkampf werden nur knapp angedeutet.",
-          "framingNote": "Hebt den Konflikt und die Ambivalenz zwischen Gesprächsangebot und regierungsfeindlichen Aufrufen hervor."
+          "omittedContext": "Keine Analyse der Ursachen für den Produktionsrückgang.",
+          "framingNote": "Kurz und prägnant, wirtschaftsorientiert."
         },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Fahimi warnt vor Billigimporten aus China – und wirft Bundesregierung Planlosigkeit vor",
+          "url": "https://www.welt.de/politik/deutschland/article6b2f348aa11b8fcd31849218/dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-und-wirft-bundesregierung-planlosigkeit-vor.html",
+          "publishedAt": "2026-12-26T03:51:38.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Yasmin Fahimi kritisiert Bundesregierung",
+            "Forderung nach Joint Ventures mit Großinvestoren"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Dumpingprodukten.",
+          "framingNote": "Kritisch gegenüber der Regierungspolitik."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Wirtschaftspolitik: DGB-Chefin warnt vor chinesischen Dumpingprodukten",
+          "url": "https://www.handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
+          "publishedAt": "2026-12-26T03:20:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "DGB-Chefin warnt vor chinesischen Dumpingprodukten",
+            "Kritik am EU-Budget-Streit"
+          ],
+          "omittedContext": "Keine Erläuterung, warum der EU-Budget-Streit die Industrie betrifft.",
+          "framingNote": "Gewerkschaftlich geprägte Perspektive."
+        }
+      ]
+    },
+    {
+      "id": "story_0b179876c088",
+      "title": "Politische Debatte um Kandidatensperre bei Volksverhetzung",
+      "summary": "Die Bundesregierung plant eine Verschärfung des Wahlrechts, um Parlamentarier bei Verurteilungen wegen Volksverhetzung von der Kandidatur auszuschließen. Justizministerin Hubig verteidigt den Entwurf als Beitrag zur wehrhaften Demokratie. Kritiker diskutieren die rechtlichen Hürden für einen solchen Entzug des passiven Wahlrechts.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T04:28:17.000Z",
+      "articles": [
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Inmitten von Unruhen in Israel: Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
-          "url": "https://www.n-tv.de/politik/Eisenkot-kuendigt-regelmaessige-Treffen-mit-Netanjahu-an-id31679279.html",
-          "publishedAt": "2026-12-25T20:20:25.000Z",
+          "title": "Entzug des passiven Wahlrechts: Hubig setzt auf Kandidaten-Sperre bei Volksverhetzung",
+          "url": "https://www.n-tv.de/politik/Hubig-setzt-auf-Kandidaten-Sperre-bei-Volksverhetzung-id31679553.html",
+          "publishedAt": "2026-12-26T04:28:17.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Natanjahu spricht dem neu gewählten Eisenkot die Legitimität ab.",
-            "Eisenkot kündigt die Wiederbelebung regelmäßiger Treffen an, um die Spannungen anzugehen."
+            "Sperre bei Verurteilung von mindestens einem Jahr",
+            "Sperre gilt für fünf Jahre"
           ],
-          "omittedContext": "Detaillierte Reaktionen anderer Koalitionspartner werden nicht erwähnt.",
-          "framingNote": "Betont die tiefen Gräben zwischen der neuen Regierung und dem früheren Ministerpräsidenten."
+          "omittedContext": "Keine Erwähnung der verfassungsrechtlichen Bedenken.",
+          "framingNote": "Sachlich, fokussiert auf die Gesetzespläne."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundestag: Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung/100280281.html",
+          "publishedAt": "2026-12-26T03:30:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Entscheidung soll durch Gericht erfolgen",
+            "Justizministerin spricht von wehrhafter Demokratie"
+          ],
+          "omittedContext": "Keine Details zur parlamentarischen Mehrheitsfähigkeit des Entwurfs.",
+          "framingNote": "Neutral, betont den rechtlichen Rahmen."
         }
       ]
     },
     {
-      "id": "story_c650df667b23",
-      "title": "Heftige Schneefälle und Lawinengefahr in Österreich",
-      "summary": "Extreme Schneefälle mit Neuschneemengen von bis zu einem Meter haben in Teilen der österreichischen Alpen zu erheblichen Verkehrsbehinderungen und hoher Lawinengefahr geführt. Mehrere Orte in Tirol und Oberösterreich sind zeitweise von der Außenwelt abgeschnitten. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
+      "id": "story_2d30e816b5a5",
+      "title": "Sichtungen eines US-Kriegsschiffs vor Kuba",
+      "summary": "Touristen haben ein US-Kriegsschiff vor der Küste Kubas gefilmt, was vor dem Hintergrund zunehmender Spannungen zwischen Washington und Havanna für Besorgnis sorgt. Berichte deuten auf eine aggressive Rhetorik der US-Regierung gegenüber dem Inselstaat hin. Die Situation wird als Teil einer wachsenden geopolitischen Anspannung wahrgenommen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T03:09:29.000Z",
+      "latestPublishedAt": "2026-12-26T06:22:00.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab",
-          "url": "https://www.deutschlandfunk.de/starke-schneefaelle-schneiden-orte-in-tirol-von-aussenwelt-ab-104.html",
-          "publishedAt": "2026-12-26T03:09:29.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Starke Schneefälle haben einige Orte in Tirol von der Außenwelt abgeschnitten.",
-            "In Österreich herrscht winterliche Ausnahmesituation."
-          ],
-          "omittedContext": "Genaue Angaben zu evakuierten Personen oder konkreten Straßensperren fehlen.",
-          "framingNote": "Kurzer Meldungsstil über die Auswirkungen des Winterwetters in Österreich."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-          "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-          "publishedAt": "2026-12-25T23:53:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bis zu ein Meter Neuschnee in Österreich.",
-            "Hohe Lawinengefahr führt zu abgeschnittenen Orten.",
-            "Zwei verschüttete Skifahrer am Dachstein wurden gerettet."
-          ],
-          "omittedContext": "Wirtschaftliche oder touristische Langzeitfolgen der Straßensperren werden nicht erörtert.",
-          "framingNote": "Nachrichtlich ausgewogener Bericht mit Fokus auf die konkreten Rettungseinsätze."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Schneefälle: Warndienst rechnet mit weiteren Lawinen in Österreich",
-          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schneefaelle-lawinengefahr-tirol-osttirol-dachstein",
-          "publishedAt": "2026-12-25T23:29:11.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat",
+          "url": "https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda",
+          "publishedAt": "2026-12-26T06:22:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Starke Schneefälle schneiden mehrere Orte in Österreich von der Außenwelt ab.",
-            "Zwei Skifahrer wurden am Dachstein teilverschüttet.",
-            "Warndienst rechnet mit weiteren Lawinen."
+            "Kreuzfahrtpassagiere filmten Kriegsschiff",
+            "Spannungen zwischen Washington und Havanna nehmen zu"
           ],
-          "omittedContext": "Die genaue Dauer der Wetterwarnungen wird nicht genannt.",
-          "framingNote": "Sachliche Darstellung der akuten Gefahrenlage durch den Lawinenwarndienst."
+          "omittedContext": "Keine Bestätigung durch offizielle militärische Stellen.",
+          "framingNote": "Fokussiert auf die Beobachtung durch Zivilisten."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Angriff auf karibische Insel?: US-Kriegsschiff vor Kuba gesichtet",
+          "url": "https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html",
+          "publishedAt": "2026-12-26T06:10:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Präsident Trump droht mit Angriff auf Kuba",
+            "US-Kriegsschiff vor der Küste gesichtet"
+          ],
+          "omittedContext": "Die Behauptung eines Angriffs auf Venezuela im Januar wird nicht weiter belegt.",
+          "framingNote": "Alarmistisch, ordnet das Ereignis in eine aggressive Außenpolitik ein."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Österreich: Gesperrte Straßen und große Lawinengefahr nach heftigem Schneefall",
-          "url": "https://www.faz.net/aktuell/gesellschaft/oesterreich-gesperrte-strassen-und-grosse-lawinengefahr-nach-heftigem-schneefall-accg-201805653.html",
-          "publishedAt": "2026-12-25T21:16:14.000Z",
+          "title": "USA unter Trump: US-Kriegsschiff vor Kuba gesichtet – Sorge vor Militärschlag wächst",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-kriegsschiff-vor-kuba-gesichtet-sorge-vor-militaerschlag-waechst-faz-19444916.html",
+          "publishedAt": "2026-12-26T05:13:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Der Winter hat große Neuschneemengen bis zu einem Meter in die Alpen gebracht.",
-            "Straßen mussten zeitweise gesperrt werden.",
-            "Die Lawinengefahr ist groß."
+            "US-Kriegsschiff vor Kuba gesichtet",
+            "Sorge vor Militärschlag wächst"
           ],
-          "omittedContext": "Es wird kein regionaler Überblick über alle betroffenen Bezirke gegeben.",
-          "framingNote": "Fokussiert sich auf die wetterbedingten Einschränkungen im Straßenverkehr."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Extreme Schneefälle sorgen für abgeschnittene Orte in Tirol",
-          "url": "https://www.focus.de/panorama/welt/extreme-schneefaelle-sorgen-fuer-abgeschnittene-orte-in-tirol_7630b2b1-f220-4e86-83b8-c2ea5d31efcd.html",
-          "publishedAt": "2026-12-25T21:15:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Extreme Schneefälle schneiden Orte in Tirol ab.",
-            "In Oberösterreich wurden Lawinen ausgelöst."
-          ],
-          "omittedContext": "Es fehlen Details zur konkreten Versorgung der abgeschnittenen Bevölkerung.",
-          "framingNote": "Kompakter Überblick über die schwersten Auswirkungen des Wintereinbruchs in den betroffenen Bundesländern."
+          "omittedContext": "Keine Details zu den militärischen Kapazitäten vor Ort.",
+          "framingNote": "Ticker-Format, ordnet das Ereignis in die US-Politik unter Trump ein."
         }
       ]
     },
     {
-      "id": "story_fb125e4e868a",
-      "title": "König Charles III. hält Weihnachtsansprache mit Fokus auf Technologie und KI",
-      "summary": "In seiner Weihnachtsansprache hat der britische König Charles III. vor den Gefahren neuer technologischer Entwicklungen, insbesondere künstlicher Intelligenz, für die menschliche Natur gewarnt. Zudem erinnerte er an historische Bezüge und rief zu Besonnenheit auf. Auf familiäre Spannungen ging der Monarch in seiner Rede nicht ein.",
+      "id": "story_f9f23d455765",
+      "title": "Wetterbedingte Einschränkungen in Tirol",
+      "summary": "Starke Schneefälle haben in Österreich zu einer kritischen Lage geführt. Mehrere Orte in Tirol sind von der Außenwelt abgeschnitten. Zudem wurden Lawinenabgänge gemeldet, bei denen Personen verschüttet wurden.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T03:09:29.000Z",
+      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vereinigtes Königreich - König Charles warnt vor Folgen von künstliches Intelligenz auf Menschlichkeit",
-          "url": "https://www.deutschlandfunk.de/koenig-charles-warnt-vor-folgen-von-kuenstliches-intelligenz-auf-menschlichkeit-106.html",
-          "publishedAt": "2026-12-26T03:09:29.000Z",
+          "title": "Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab",
+          "url": "https://www.deutschlandfunk.de/starke-schneefaelle-schneiden-orte-in-tirol-von-aussenwelt-ab-104.html",
+          "publishedAt": "2026-12-26T06:33:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "König Charles III. hielt seine Weihnachtsansprache.",
-            "Er warnte vor den Folgen technologischer Entwicklungen und künstlicher Intelligenz für die Menschlichkeit."
+            "Starke Schneefälle in Österreich",
+            "Orte in Tirol von Außenwelt abgeschnitten"
           ],
-          "omittedContext": "Reaktionen von Technologie-Experten oder Regierungsvertretern auf die Warnung werden nicht aufgeführt.",
-          "framingNote": "Kurzer Agenturbericht, der den Kern der königlichen Rede zusammenfasst."
+          "omittedContext": "Keine Angaben zur Dauer der Blockade.",
+          "framingNote": "Sachlich-berichtend."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Über Harry sagt er nichts: König Charles warnt in Weihnachtsansprache vor Risiken neuer Technik",
-          "url": "https://www.n-tv.de/leute/Koenig-Charles-warnt-in-Weihnachtsansprache-vor-Risiken-neuer-Technik-id31679429.html",
-          "publishedAt": "2026-12-26T01:48:35.000Z",
+          "title": "Hohe Lawinengefahr: Schneefall schneidet Orte in Tirol von Außenwelt ab",
+          "url": "https://www.n-tv.de/panorama/Schneefall-schneidet-Orte-in-Tirol-von-Aussenwelt-ab-id31679520.html",
+          "publishedAt": "2026-12-26T03:38:37.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "König Charles wandte sich zum fünften Mal an Weihnachten als Monarch an die Öffentlichkeit.",
-            "Er thematisierte Risiken neuer Technik und bezog sich auf einen Satz aus dem Jahr 1932.",
-            "Familiäre Spannungen wurden in der Ansprache nicht erwähnt."
+            "Lawinengefahr in Oberösterreich",
+            "Vater und Sohn am Dachstein verschüttet"
           ],
-          "omittedContext": "Der genaue historische Kontext des zitierten Satzes von 1932 wird nicht weiter vertieft.",
-          "framingNote": "Verknüpft die inhaltlichen Schwerpunkte der Rede geschickt mit der Beobachtung, dass brisante Familienthemen ausgespart blieben."
-        }
-      ]
-    },
-    {
-      "id": "story_0efa35601c0c",
-      "title": "Schwere Unwetter und Stürme in den USA führen zu massiven Stromausfällen",
-      "summary": "Nach heftigen Stürmen an der US-Ostküste müssen Zehntausende Haushalte auch an den Feiertagen ohne Strom auskommen. Mehr als tausend Flüge wurden gestrichen. Meteorologen warnen bereits vor einem nachfolgenden Tiefdruckgebiet und weiteren Unwettern.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 0,
-      "rightPercent": 67,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T01:46:56.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA: Unwetter und Schneefall stören US-Flugverkehr und Feiertagspläne",
-          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo",
-          "publishedAt": "2026-12-26T01:46:56.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Stürme haben vor allem an der US-Ostküste Stromausfälle verursacht.",
-            "Mehr als tausend Flüge wurden gestrichen.",
-            "Einer Kaltfront folgt ein neues Tiefdruckgebiet."
-          ],
-          "omittedContext": "Die genaue Gesamtzahl der betroffenen Personen oder Schäden in Dollar wird nicht beziffert.",
-          "framingNote": "Sachlicher Überblick über die wetterbedingten Störungen im Reise- und Versorgungsverkehr."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Unwetter: Nach heftigen Stürmen – 115.000 US-Haushalte zu Weihnachten ohne Strom",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-zu-weihnachten-115-000-us-haushalte-ohne-strom-accg-201805709.html",
-          "publishedAt": "2026-12-26T01:08:27.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Nach heftigen Stürmen sind 115.000 US-Haushalte an Weihnachten ohne Strom.",
-            "Schäden bleiben bestehen, während sich ein neuer Sturm anbahnt."
-          ],
-          "omittedContext": "Konkrete Bundesstaaten, die am stärksten betroffen sind, werden nur am Rande erwähnt.",
-          "framingNote": "Betont die anhaltende Belastung für die Bevölkerung während der Feiertage."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Unwetter in den USA: Viele Haushalte zu Weihnachten ohne Strom",
-          "url": "https://www.nzz.ch/panorama/unwetter-in-den-usa-viele-haushalte-zu-weihnachten-ohne-strom-ld.10101702",
-          "publishedAt": "2026-12-26T01:07:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zehntausende US-Amerikaner verbringen den ersten Weihnachtstag ohne Strom.",
-            "Eine neue Wetterfront kündigt sich an."
-          ],
-          "omittedContext": "Ursachen der Sturmbildung im Detail werden ausgelassen.",
-          "framingNote": "Kurzer, nüchterner Bericht über die anhaltenden Nachwirkungen des Unwetters."
-        }
-      ]
-    },
-    {
-      "id": "story_0b89edf2e83c",
-      "title": "Serbischer Präsidentschaftskandidat Saicic warnt vor Vorwürfen gegen Russland nach Explosion",
-      "summary": "Nach einer tödlichen Explosion in einer Sprengstofffabrik nahe Belgrad hat der serbische Präsidentschaftskandidat Radomir Saicic vor voreiligen Anschuldigungen gegen Russland gewarnt. Er kritisierte entsprechende Spekulationen als unverantwortlich. Zuvor hatten Medienberichte von einer möglichen Verwicklung russischer Agenten gesprochen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 67,
-      "centerPercent": 33,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-25T23:01:20.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Explosion in Serbien: Wahlfavorit in Serbien stellt Vorwürfe gegen Russland infrage",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-munitionsfabrik-serbien-radomir-saicic-russland-gru",
-          "publishedAt": "2026-12-25T23:01:20.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der serbische Präsidentschaftskandidat Radomir Saičić warnt vor Anschuldigungen gegen Russland nach einer Explosion.",
-            "Donald Trump kündigte Enthüllungen an."
-          ],
-          "omittedContext": "Der genaue Zusammenhang zwischen der lokalen Explosion und der angekündigten Äußerung von Donald Trump bleibt unklar.",
-          "framingNote": "Verbindet internationale Spekulationen mit der lokalen serbischen Sichtweise."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Unmoralische\" Spekulationen: Serbiens Wahlfavorit kritisiert Explosionsvorwürfe gegen Russland",
-          "url": "https://www.n-tv.de/politik/Serbiens-Wahlfavorit-kritisiert-Explosionsvorwuerfe-gegen-Russland-id31679327.html",
-          "publishedAt": "2026-12-25T21:51:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Saicic kritisiert Explosionsvorwürfe gegen Russland als \"unmoralisch\", unverantwortlich und oberflächlich.",
-            "Er warnt vor Schäden für die bilateralen Beziehungen."
-          ],
-          "omittedContext": "Es fehlen Belege oder Details zu den eigentlichen Ursachen der Fabrikexplosion.",
-          "framingNote": "Fokussiert sich auf die diplomatischen Sorgen und die scharfe Wortwahl des serbischen Politikers."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
-          "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142",
-          "publishedAt": "2026-12-25T20:51:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Medien brachten russische Spione mit der Explosion in einer serbischen Sprengstofffabrik in Verbindung.",
-            "Präsidentschaftskandidat Saicic lehnt Spekulationen über die Urheber ab."
-          ],
-          "omittedContext": "Ermittlungsergebnisse der serbischen Behörden zur Explosionsursache werden nicht genannt.",
-          "framingNote": "Sachlicher Bericht über das Spannungsfeld zwischen westlichen Medienberichten und der serbischen Politik."
-        }
-      ]
-    },
-    {
-      "id": "story_255312b38027",
-      "title": "Hollywood-Star Hilary Swank ist mit 52 Jahren erneut Mutter geworden",
-      "summary": "Die zweifache Oscarpreisträgerin Hilary Swank hat im Alter von 52 Jahren ihr drittes Kind zur Welt gebracht. Nach der Geburt von Zwillingen ist sie nun erneut Mutter geworden. Sie und das Baby seien nach Angaben der Schauspielerin inzwischen wieder zu Hause.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-25T21:39:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Hilary Swank ist mit 52 Jahren erneut Mutter geworden",
-          "url": "https://www.focus.de/kultur/stars/hilary-swank-ist-mit-52-jahren-erneut-mutter-geworden_b97e7e72-bf7f-4fd0-8bfc-8e84829af65c.html",
-          "publishedAt": "2026-12-25T21:39:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Hilary Swank ist mit 52 Jahren erneut Mutter geworden.",
-            "Sie teilte mit, dass sie und das Baby „endlich zu Hause“ seien."
-          ],
-          "omittedContext": "Das genaue Geburtsdatum oder das Geschlecht des Kindes werden nicht erwähnt.",
-          "framingNote": "Freundlicher und unaufgeregter Boulevard- bzw. People-Bericht."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52",
-          "url": "https://www.spiegel.de/panorama/leute/hilary-swank-oscarpreistraegerin-ist-wieder-mutter-geworden-mit-52-a-4812cf7f-864b-42cb-a4f8-db812a9b74a8",
-          "publishedAt": "2026-12-25T21:11:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Die 52-jährige Oscarpreisträgerin hat ihr drittes Kind zur Welt gebracht.",
-            "Sie ist bereits Mutter von Zwillingen."
-          ],
-          "omittedContext": "Hintergründe zu ihrer Familienplanung oder Karrierepausen fehlen.",
-          "framingNote": "Kompakter und informativer Promi-News-Beitrag."
+          "omittedContext": "Keine Informationen über die aktuelle Wetterprognose.",
+          "framingNote": "Fokussiert auf die Gefahrenlage für Personen."
         }
       ]
     }
