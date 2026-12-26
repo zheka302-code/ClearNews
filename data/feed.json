@@ -1,333 +1,509 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T09:28:18.461Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-26T12:32:14.750Z",
+  "storyCount": 7,
   "stories": [
     {
-      "id": "story_b6c012335b7f",
-      "title": "Wirtschaftskrise und Abwanderungssorgen in der deutschen Industrie",
-      "summary": "Die deutsche Industrie sieht sich weiterhin mit einer sinkenden Produktion konfrontiert, die laut Verbänden den fünften Monat in Folge rückläufig ist. Der Bundesverband der Deutschen Industrie (BDI) warnt vor einer Existenzkrise und drohender Abwanderung von Produktionsstätten. Auch im öffentlich-rechtlichen Rundfunk sowie in weiteren Medien wird über die schwierigen Standortbedingungen und den Verlust von Arbeitsplätzen diskutiert.",
+      "id": "story_a382e18bc72c",
+      "title": "Todesfall von DSDS-Kandidatin Judith Lefeber",
+      "summary": "Die aus der ersten Staffel der Castingshow DSDS bekannte Sängerin Judith Lefeber ist Anfang Dezember im Alter von 45 Jahren gestorben. Bekannte Wegbegleiter wie Dieter Bohlen, Thomas Stein und Daniel Lopes zeigten sich tief betroffen von ihrem Tod. Lefeber war damals freiwillig aus der Sendung ausgestiegen und hatte später eine Karriere als Musicaldarstellerin verfolgt.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T09:25:52.000Z",
+      "latestPublishedAt": "2026-12-26T12:27:40.000Z",
       "articles": [
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
-          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
-          "publishedAt": "2026-12-26T09:25:52.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Tief betroffen\": Dieter Bohlen richtet emotionale Worte an Judith Lefeber",
+          "url": "https://www.n-tv.de/leute/Dieter-Bohlen-richtet-emotionale-Worte-an-Judith-Lefeber-id31680067.html",
+          "publishedAt": "2026-12-26T12:27:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Die Produktion in der deutschen Industrie sinkt zum fünften Mal in Folge.",
-            "Immer mehr Betriebe schließen am Standort Deutschland."
+            "Dieter Bohlen reagierte schockiert auf den Tod von Judith Lefeber",
+            "Er teilte ein emotionales Video mit einer persönlichen Nachricht"
           ],
-          "omittedContext": "Es werden keine konkreten wirtschaftspolitischen Gegenmaßnahmen oder Stellungnahmen der Bundesregierung genannt.",
-          "framingNote": "Das Handelsblatt beleuchtet das Thema stark alarmistisch und stellt die fundamentale Frage nach der Zukunft des Standorts."
+          "omittedContext": "Es werden keine Details zur Todesursache oder den genauen Umständen genannt.",
+          "framingNote": "Der Artikel rahmt das Thema sehr persönlich und emotional über die Reaktion von Dieter Bohlen."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
-          "publishedAt": "2026-12-26T09:20:21.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "DSDS: Kandidatin der Premierenstaffel Judith Lefeber ist gestorben",
+          "url": "https://www.spiegel.de/panorama/leute/dsds-kandidatin-der-premierenstaffel-judith-lefeber-ist-gestorben-a-fc9e5890-632b-463f-a703-ee6b15cf7a40",
+          "publishedAt": "2026-12-26T12:27:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Der BDI sieht die deutsche Industrie in einer Existenzkrise.",
-            "Die Industrieproduktion ist zum fünften Mal in Folge zurückgegangen."
+            "Judith Lefeber war Kandidatin der DSDS-Premierenstaffel",
+            "Sie verließ die Show damals freiwillig und trat später in Musicals auf",
+            "Sie ist bereits Anfang Dezember gestorben"
           ],
-          "omittedContext": "Welche konkreten Branchen am stärksten betroffen sind, wird nicht im Detail ausgeführt.",
-          "framingNote": "ZEIT Online zitiert drastisch mit den Worten des BDI und fokussiert sich auf die Unumkehrbarkeit des Produktionsverlusts."
+          "omittedContext": "Die genaue Todesursache und der Ort ihres Versterbens werden nicht erwähnt.",
+          "framingNote": "Der Artikel beleuchtet sachlich den Lebensweg und die Karriere der verstorbenen Sängerin."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Dieter Bohlen trauert um Judith Lefeber (†45): „Bricht einem das Herz“",
+          "url": "https://www.focus.de/kultur/stars/dieter-bohlen-trauert-um-judith-lefeber-45-bricht-einem-das-herz_22172a43-168a-4bc4-a0f5-91ff7aa3151b.html",
+          "publishedAt": "2026-12-26T11:45:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Judith Lefeber ist im Alter von 45 Jahren gestorben",
+            "Dieter Bohlen, Thomas Stein und Daniel Lopes erinnern sich an sie",
+            "Lefeber stieg 2003 freiwillig aus der Castingshow aus"
+          ],
+          "omittedContext": "Hintergründe zur Todesursache bleiben unerwähnt.",
+          "framingNote": "Der Artikel stellt die Reaktionen und Erinnerungen ehemaliger Weggefährten und Juroren in den Vordergrund."
+        }
+      ]
+    },
+    {
+      "id": "story_3d9a574b2311",
+      "title": "Ebola-Epidemie im Kongo fordert über 7000 Menschenleben",
+      "summary": "Die Ebola-Epidemie in der Demokratischen Republik Kongo dauert bereits mehr als ein halbes Jahr an. Inzwischen wurden rund 14.000 Infektionen und mehr als 7.000 Todesfälle registriert, womit rund die Hälfte der Infizierten stirbt. Laut Medienberichten gibt es für den spezifischen Erregertyp bislang keine Impfstoffe.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T12:29:50.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Jeder zweite Infizierte stirbt: Ebola-Epidemie im Kongo tötet 7000 Menschen",
+          "url": "https://www.n-tv.de/panorama/Ebola-Epidemie-im-Kongo-toetet-7000-Menschen-id31679836.html",
+          "publishedAt": "2026-12-26T12:29:50.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Epidemie im Kongo dauert seit mehr als einem halben Jahr",
+            "Es gibt rund 14.000 dokumentierte Infektionen",
+            "Etwa die Hälfte der Infizierten stirbt"
+          ],
+          "omittedContext": "Es fehlen genauere Angaben zu medizinischen Gegenmaßnahmen oder internationalen Hilfen vor Ort.",
+          "framingNote": "Der Artikel betont die Dringlichkeit und die hohe Letalitätsrate der Epidemie."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Wirtschaft - BDI sieht Industrie weiterhin in schwieriger Lage",
-          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html",
-          "publishedAt": "2026-12-26T09:06:14.000Z",
+          "title": "Viruskrankheit - Zahl der Ebola-Toten im Kongo steigt auf mehr als 7.000",
+          "url": "https://www.deutschlandfunk.de/zahl-der-ebola-toten-im-kongo-steigt-auf-mehr-als-7-000-100.html",
+          "publishedAt": "2026-12-26T12:11:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der BDI fordert bessere Standortbedingungen.",
-            "Es wird vor einem weiteren Verlust von Arbeitsplätzen gewarnt."
+            "Die Zahl der Ebola-Toten im Kongo ist auf über 7.000 gestiegen",
+            "Es handelt sich um einen anhaltenden Ausbruch in der Demokratischen Republik Kongo"
           ],
-          "omittedContext": "Es fehlen tiefgehende Analysen zu globalen Einflüssen auf die deutsche Industrierezession.",
-          "framingNote": "Deutschlandfunk berichtet sachlich und zusammenfassend über die Forderungen des Industrieverbands."
-        }
-      ]
-    },
-    {
-      "id": "story_4d2a4451b431",
-      "title": "Erneute russische Angriffe auf ukrainische Energieinfrastruktur nach Waffenruhe",
-      "summary": "Unmittelbar nach dem Ende einer zweitägigen Weihnachtswaffenruhe hat Russland seine Angriffe auf die Ukraine wieder aufgenommen. Dabei wurden unter anderem Kiew und wichtige Teile der Energieversorgung Ziel von Raketen und Drohnen. Bei den Attacken gab es nach ersten Meldungen mindestens ein Todesopfer sowie mehrere Verletzte.",
-      "articleCount": 7,
-      "sourceCount": 7,
-      "leftPercent": 43,
-      "centerPercent": 29,
-      "rightPercent": 28,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T09:18:59.000Z",
-      "articles": [
+          "omittedContext": "Details zu Infektionszahlen oder der medizinischen Versorgung werden nicht im Detail vertieft.",
+          "framingNote": "Der Artikel fasst die neuesten amtlichen Fallzahlen sachlich und kompakt zusammen."
+        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-          "publishedAt": "2026-12-26T09:18:59.000Z",
+          "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+          "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+          "publishedAt": "2026-12-26T12:10:16.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Nach Ende der Waffenruhe griff Russland die Ukraine erneut an.",
-            "In Kiew starb mindestens ein Mensch, weitere wurden verletzt."
+            "Mehr als 7.000 Tote bei dem aktuellen Ebola-Ausbruch registriert",
+            "Fast 14.000 bestätigte Fälle erfasst",
+            "Bislang gibt es für diesen Erregertyp keine Impfstoffe"
           ],
-          "omittedContext": "Die militärische Gesamtlage an der Front wird in dieser Meldung nicht umfassend analysiert.",
-          "framingNote": "Die Tagesschau berichtet nüchtern und ordnet das Ereignis direkt nach dem Ende der Waffenruhe ein."
+          "omittedContext": "Maßnahmen der WHO oder lokaler Behörden zur Eindämmung werden nicht genannt.",
+          "framingNote": "Der Nachrichtensender berichtet faktenorientiert über die kritische medizinische Lage im Kongo."
+        }
+      ]
+    },
+    {
+      "id": "story_ca8651479f3b",
+      "title": "Schneefälle und Lawinengefahr schneiden Orte in Tirol ab",
+      "summary": "Anhaltende heftige Schneefälle haben in Österreich zu massiven Verkehrsbehinderungen und erhöhter Lawinengefahr geführt. Mehrere Straßen in Tirol und Osttirol mussten gesperrt werden, wodurch einige Gemeinden wie Prägraten von der Außenwelt abgeschnitten wurden. Berichten zufolge wurden zudem bereits Skifahrer verschüttet.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-26T12:18:04.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Nach einem Felssturz und wegen Lawinengefahr – Orte in Tirol sind abgeschnitten",
+          "url": "https://www.welt.de/vermischtes/article6b2fad44a11b8fcd31849823/oesterreich-nach-einem-felssturz-und-wegen-lawinengefahr-orte-in-tirol-sind-abgeschnitten.html",
+          "publishedAt": "2026-12-26T12:18:04.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Straßen in Österreich wurden wegen Lawinengefahr gesperrt",
+            "Einige Orte sind nicht mehr mit dem Auto erreichbar",
+            "Zwei Skifahrer wurden bereits verschüttet"
+          ],
+          "omittedContext": "Die genauen Identitäten der verschütteten Skifahrer und deren aktueller Zustand werden nicht genannt.",
+          "framingNote": "Der Artikel fokussiert sich dramatisch auf die Verkehrsbehinderungen und die konkreten Gefahren für Wintersportler."
         },
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Russische Angriffe nach Ende der Weihnachts-Waffenruhe – ein Toter, Verletzte und Schäden am Stromsystem",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
-          "publishedAt": "2026-12-26T09:18:07.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Lawinengefahr: Mehrere Straßen in Tirol gesperrt",
+          "url": "https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+          "publishedAt": "2026-12-26T12:13:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Extreme Schneefälle in Österreich",
+            "Gemeinde Prägraten in Tirol von der Außenwelt abgeschnitten",
+            "Vielerorts gelten Warnstufen wegen Lawinengefahr"
+          ],
+          "omittedContext": "Es werden keine Prognosen zur Wetterbesserung oder den Räumungsarbeiten genannt.",
+          "framingNote": "Der Beitrag berichtet sachlich und regional fokussiert über die akute Wettersituation."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Lawinengefahr in Österreich - Mehrere Straßen in Tirol nach starkem Schneefall gesperrt",
+          "url": "https://www.deutschlandfunk.de/mehrere-strassen-in-tirol-nach-starkem-schneefall-gesperrt-100.html",
+          "publishedAt": "2026-12-26T12:11:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "In Österreich kam es zu starken Schneefällen",
+            "Straßensperrungen insbesondere in Tirol wegen Lawinengefahr"
+          ],
+          "omittedContext": "Ausmaß der Schäden oder betroffene Personenzahlen bleiben unerwähnt.",
+          "framingNote": "Der Kurzbericht ordnet die Wetterlage rein informativ ein."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Lawinengefahr in Österreich: Video zeigt Schnee-Chaos",
+          "url": "https://www.focus.de/wetter/lawinengefahr-in-oesterreich-video-zeigt-schnee-chaos_6fe32dc1-1e7c-43b0-b530-6abff04f5a27.html",
+          "publishedAt": "2026-12-26T11:22:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Russische Angriffe erfolgen nach Ende der Weihnachts-Waffenruhe.",
-            "Es gibt einen Toten, Verletzte und Schäden am Stromsystem."
+            "Starke Schneefälle in Teilen Österreichs",
+            "Straßen in Tirol und Osttirol wegen Lawinengefahr gesperrt",
+            "Ganze Orte vom Verkehr abgeschnitten"
           ],
-          "omittedContext": "Detaillierte militärische Hintergründe zur Dauer oder Einhaltung der vorangegangenen Waffenruhe fehlen im Ticker-Ausschnitt.",
-          "framingNote": "Die NZZ nutzt ein Live-Ticker-Format, um die kontinuierlichen Entwicklungen des seit fünf Jahren andauernden Krieges zu dokumentieren."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-26T09:14:07.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland attackiert ukrainische Energie-Infrastruktur unmittelbar nach der Feuerpause.",
-            "Ein Heizkraftwerk in Kyjiw wurde Ziel von Raketen."
-          ],
-          "omittedContext": "Das Ausmaß des Stromausfalls in anderen Stadtteilen bleibt unklar.",
-          "framingNote": "ZEIT Online setzt den Schwerpunkt auf den gezielten Angriff auf die Energie-Infrastruktur."
-        },
+          "omittedContext": "Langfristige Auswirkungen auf den Tourismus werden nicht beleuchtet.",
+          "framingNote": "Der Artikel setzt stark auf visuelle Begleitung und betont das winterliche Chaos."
+        }
+      ]
+    },
+    {
+      "id": "story_b19d1fadc5cf",
+      "title": "Fortsetzung der russischen Angriffe nach Ende der Feuerpause in der Ukraine",
+      "summary": "Unmittelbar nach dem Ablauf einer zweitägigen Weihnachtswaffenruhe hat Russland seine Angriffe auf die Ukraine wieder aufgenommen. Unter anderem wurde die Hauptstadt Kiew erneut mit Raketen attackiert, was zu Strom- und Wasserausfällen sowie mindestens einem Todesopfer führte. Die militärische Lage an der Front geht damit in eine neue, entscheidende Phase über.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-26T12:11:13.000Z",
+      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote",
           "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html",
-          "publishedAt": "2026-12-26T09:06:14.000Z",
+          "publishedAt": "2026-12-26T12:11:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Es gibt mindestens eine Tote und gut ein Dutzend Verletzte.",
-            "Die Hauptstadt Kiew wurde erneut attackiert."
+            "Ende der zweitägigen Weihnachtswaffenruhe",
+            "Mindestens eine Tote und ein Dutzend Verletzte bei russischen Angriffen",
+            "Hauptstadt Kiew erneut attackiert"
           ],
-          "omittedContext": "Über die genauen Abwehrerfolge der ukrainischen Luftabwehr wird keine präzise Angabe gemacht.",
-          "framingNote": "Der Deutschlandfunk fasst die aktuellen Folgen der Angriffe knapp und faktenorientiert zusammen."
+          "omittedContext": "Der genaue militärische Status der Frontverläufe außerhalb der angegriffenen Städte wird nicht im Detail analysiert.",
+          "framingNote": "Der Artikel beleuchtet die direkten humanitären Folgen unmittelbar nach dem Ende der Waffenruhe."
         },
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Russische Luftangriffe nach Feuerpause treffen Stromsystem der Ukraine",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-stromsystem-angriffe-russland-li.3597521",
-          "publishedAt": "2026-12-26T08:55:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russische Luftangriffe treffen nach Feuerpause das Stromsystem der Ukraine.",
-            "Schäden werden aus Kiew und weiteren Regionen gemeldet."
-          ],
-          "omittedContext": "Die genaue Anzahl beschädigter Umspannwerke oder Kraftwerke wird nicht beziffert.",
-          "framingNote": "Die Süddeutsche Zeitung betont die Erschwernisse für die Reparaturteams durch wiederholte Angriffe."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Klitschko: Kiew unter Raketenbeschuss",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ende-der-weihnachtswaffenruhe-russland-greift-kiew-mit-raketen-an-faz-110683325.html",
-          "publishedAt": "2026-12-26T08:55:00.000Z",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Russische Angriffe gehen nach Ende der Weihnachts-Waffenruhe weiter – ein Toter und Schäden am Stromsystem",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+          "publishedAt": "2026-12-26T11:37:25.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Angriffe nach Ende der Weihnachtswaffenruhe beschädigen Energieinfrastruktur schwer.",
-            "Finnland meldet nach Raketenabschuss weitere russische Luftraumverletzung."
+            "Russische Angriffe gehen nach Weihnachts-Waffenruhe weiter",
+            "Ein Totesopfer und Schäden am Stromsystem gemeldet",
+            "Krieg dauert bereits fast fünf Jahre an"
           ],
-          "omittedContext": "Der genaue Verlauf und die Reaktion auf die finnische Luftraumverletzung werden nicht im Detail erläutert.",
-          "framingNote": "FAZ.NET verknüpft in seinem Liveblog das Geschehen in der Ukraine mit sicherheitspolitischen Vorfällen in Finnland."
+          "omittedContext": "Hintergründe zu diplomatischen Initiativen für einen dauerhaften Frieden fehlen.",
+          "framingNote": "Als Live-Ticker konzipiert, liefert der Beitrag stündlich aktualisierte Statusmeldungen zum Kriegsgeschehen."
         },
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
-          "url": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/",
-          "publishedAt": "2026-12-26T08:52:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Ukraine-Krieg: Nach Weihnachtspause schießt Russland wieder mit Raketen",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nach-weihnachtspause-schiesst-russland-wieder-mit-raketen/100280260.html",
+          "publishedAt": "2026-12-26T11:36:37.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Eine Frau wird bei Angriffen nach der Weihnachtswaffenruhe getötet.",
-            "In Kiew fällt vielerorts das Wasser aus."
+            "48-stündige Feuerpause zu Weihnachten beendet",
+            "Raketen schlagen in Kiew ein",
+            "Wasser und Strom nach Beschuss ausgefallen"
           ],
-          "omittedContext": "Die exakten Schäden an weiteren zivilen Einrichtungen außerhalb der Wasser- und Stromversorgung werden nicht beziffert.",
-          "framingNote": "Die tageszeitung (taz) schildert die humanitären Folgen in Kiew und die rasche Wiederaufnahme der Kampfhandlungen."
+          "omittedContext": "Konkrete Angaben zur Dauer der Instandsetzung der Infrastruktur sind noch nicht möglich.",
+          "framingNote": "Der Artikel beschreibt die abrupte Rückkehr zum Kriegszustand nach den Feiertagen."
         }
       ]
     },
     {
-      "id": "story_bd9600da6424",
-      "title": "Tödlicher Angriff der Terror-Miliz Boko Haram im Tschad",
-      "summary": "Bei einem heftigen Angriff der islamistischen Dschihadistengruppe Boko Haram im Tschad sind Dutzende Soldaten getötet worden. Die Attacke richtete sich gegen eine Militärpatrouille nahe der Grenze zum Niger. In nachfolgenden Gefechten wurden zudem zahlreiche Mitglieder der Miliz getötet.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-26T09:06:14.000Z",
+      "id": "story_89b28a1a8ce7",
+      "title": "Syrische Mutter und Tochter nach Wochen am Flughafen München abgereucht",
+      "summary": "Eine syrische Staatsbürgerin und ihre vierjährige Tochter, die nach Einreiseversuchen wochenlang im Transitbereich des Flughafens München festsaßen, haben Deutschland offenbar verlassen. Berichten zufolge wurden sie in einen Flug nach Damaskus zurückgebracht. Die Maßnahme stieß bei Organisationen und Parteien wie SPD und Linken auf scharfe Kritik.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T12:11:13.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
-          "url": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html",
-          "publishedAt": "2026-12-26T09:06:14.000Z",
+          "title": "Flughafen München - Mutter und Tochter aus Syrien haben vermutlich Deutschland verlassen",
+          "url": "https://www.deutschlandfunk.de/mutter-und-tochter-aus-syrien-haben-vermutlich-deutschland-verlassen-100.html",
+          "publishedAt": "2026-12-26T12:11:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Terror-Miliz Boko Haram greift eine Armee-Patrouille an.",
-            "56 Soldaten wurden getötet."
+            "Mutter und Tochter aus Syrien saßen wochenlang im Transitbereich des Flughafens München fest",
+            "Sie haben Deutschland vermutlich verlassen"
           ],
-          "omittedContext": "Hintergründe zur strategischen Ausrichtung der Mission oder Gegenmaßnahmen der Regierung werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk bringt eine Kurzmeldung mit den offiziellen Opferzahlen heraus."
+          "omittedContext": "Die juristischen Hintergründe der Einreiseverweigerung werden nicht vertieft.",
+          "framingNote": "Der Bericht informiert kurz und sachlich über den Ausgang des wochenlangen Aufenthalts."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-          "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-          "publishedAt": "2026-12-26T08:38:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "München: Mutter und Tochter lebten wochenlang im Flughafen – nun wurden sie offenbar nach Syrien zurückgeschickt",
+          "url": "https://www.spiegel.de/panorama/justiz/muenchen-mutter-und-tochter-lebten-wochenlang-im-flughafen-nun-wurden-sie-offenbar-nach-syrien-zurueckgeschickt-a-fe83d2cc-0234-4881-8a50-fdd542b7c39d",
+          "publishedAt": "2026-12-26T12:06:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Bei einem Angriff von Boko Haram im Tschad sterben 56 Soldaten.",
-            "Gefechte ereigneten sich nahe der Grenze zum Niger."
+            "Sechs Wochen Aufenthalt im Münchner Flughafen",
+            "Frau und vierjähriges Kind wollten zum Vater einreisen",
+            "Wurden offenbar in ein Flugzeug nach Damaskus gesetzt"
           ],
-          "omittedContext": "Die Gesamtzahl der getöteten Milizionäre wird nicht exakt beziffert.",
-          "framingNote": "Die Tagesschau liefert Hintergründe zu den anschließenden Gefechten an der Grenze."
+          "omittedContext": "Die genauen Beweggründe der Bundespolizei oder der Ausländerbehörde werden nicht detailliert dargelegt.",
+          "framingNote": "Der Artikel betont die Härte der Maßnahme und die Tatsache, dass die Familie getrennt blieb."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Boko Haram: Islamisten töten 56 Soldaten im Tschad",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/boko-haram-angriff-militaer-tschadsee-tschad-niger-iswap-gxe",
-          "publishedAt": "2026-12-26T08:12:15.000Z",
+          "title": "Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe",
+          "publishedAt": "2026-12-26T12:02:17.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Islamisten töten 56 Soldaten im Tschad.",
-            "Die Miliz hat zuletzt ihre Angriffe in der Region verstärkt."
+            "Nach sechs Wochen am Flughafen München ausgewiesen",
+            "SPD und Linke kritisieren die Abschiebung"
           ],
-          "omittedContext": "Die genauen Umstände des Angriffs oder verwendete Waffen bleiben unerwähnt.",
-          "framingNote": "ZEIT Online fokussiert sich auf die Opferzahlen und die Eskalation der Milizen-Aktivität."
+          "omittedContext": "Details zum konkreten rechtlichen Status oder Asylantrag fehlen weitgehend.",
+          "framingNote": "Der Fokus liegt auf der politischen Kritik an der erzwungenen Ausreise."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Mutter und Tochter aus Syrien haben Deutschland verlassen",
+          "url": "https://www.focus.de/politik/deutschland/mutter-und-tochter-aus-syrien-haben-deutschland-verlassen_556f7b07-1da3-454a-9b9d-3fa504fb6a47.html",
+          "publishedAt": "2026-12-26T11:26:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mutter und Tochter aus Syrien haben Deutschland verlassen",
+            "Aufenthalt im Transitbereich dauerte sechs Wochen"
+          ],
+          "omittedContext": "Reaktionen der Bundesregierung oder beteiligter Behörden werden nicht angeführt.",
+          "framingNote": "Der Artikel hält sich streng an die Informationen von Hilfsorganisationen wie Pro Asyl."
         }
       ]
     },
     {
-      "id": "story_b8ab4c0ed72b",
-      "title": "Schusswaffenangriff in Wellnessanlage in Bad Saarow",
-      "summary": "In einer Therme im brandenburgischen Bad Saarow ist ein 25-jähriger Mann aus Berlin durch Schüsse schwer verletzt worden. Die Tat löste einen Großeinsatz von Polizei und Rettungskräften aus. Nach den unbekannten Tätern, die Zeugenberichten zufolge in Bademänteln flohen, wird wegen eines versuchten Tötungsdelikts gefahndet.",
+      "id": "story_d199a3f6c188",
+      "title": "Gepäckchaos und technische Pannen am Flughafen Düsseldorf",
+      "summary": "Der zweite Weihnachtsfeiertag am Flughafen Düsseldorf war von erheblichen Verzögerungen geprägt. Grund dafür war eine technische Störung in der Gepäckförderanlage, die zu langen Warteschlangen führte. Viele Passagiere mussten ihre Flüge in der Folge ohne ihr aufgegebenes Gepäck antreten.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 33,
       "centerPercent": 0,
       "rightPercent": 67,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T09:15:00.000Z",
+      "latestPublishedAt": "2026-12-26T12:04:04.000Z",
       "articles": [
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Bad Saarow: Schüsse in Therme – Unbekannte flüchten in Bademänteln",
-          "url": "https://www.spiegel.de/panorama/justiz/bad-saarow-schuesse-in-therme-unbekannte-fluechten-in-bademaenteln-a-c85ac604-2344-42f1-b5d9-c1d28b51d04a",
-          "publishedAt": "2026-12-26T09:15:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Reiseverzögerungen: Wartechaos am Düsseldorfer Flughafen – Gepäckaufgabe zeitweise gestört",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wartechaos-am-duesseldorfer-flughafen-gepaeckaufgabe-zeitweise-gestoert-accg-201806208.html",
+          "publishedAt": "2026-12-26T12:04:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Ein 25-jähriger Mann ist durch Schüsse schwer verletzt worden.",
-            "Die mutmaßlichen Täter flüchteten in Bademänteln."
+            "Wartechaos am Düsseldorfer Flughafen am zweiten Weihnachtsfeiertag",
+            "Gepäckaufgabe zeitweise gestört"
           ],
-          "omittedContext": "Ein mögliches Motiv oder Hintergründe der Beteiligten werden zum jetzigen Zeitpunkt noch ermittelt.",
-          "framingNote": "Der SPIEGEL hebt die ungewöhnliche Fluchtbekleidung und die Einordnung als versuchtes Tötungsdelikt hervor."
+          "omittedContext": "Es wird keine genaue Angabe zur Dauer der Störung gemacht.",
+          "framingNote": "Der Artikel beschreibt das Problem aus der Perspektive der gestörten Abläufe für Reisende."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Unbekannte schießen in Wellnessanlage auf Gast – mögliche Täter flüchten in Bademänteln",
-          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2f82a1a11b8fcd3184950a/bad-saarow-unbekannte-schiessen-in-wellnessanlage-auf-gast-moegliche-taeter-fluechten-in-bademaenteln.html",
-          "publishedAt": "2026-12-26T09:14:49.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Flughafen Düsseldorf: Wartechaos am Düsseldorfer Flughafen nach Störung der Gepäckaufgabe",
+          "url": "https://www.zeit.de/mobilitaet/2026-12/flughafen-duesseldorf-stoerung-gepaeck-check-in-bundespolizei-gxe",
+          "publishedAt": "2026-12-26T11:58:02.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Schüsse auf einen Gast in einer Wellnessanlage in Brandenburg.",
-            "Der Verletzte stammte aus Berlin und wurde medizinisch versorgt."
+            "Panne bei der Gepäckbeförderung in Düsseldorf",
+            "Erhebliche Verzögerungen für Passagiere",
+            "Viele Fluggäste reisten ohne Gepäck ab"
           ],
-          "omittedContext": "Es ist unklar, ob es sich um eine gezielte Abrechnung oder eine Zufallstat handelt.",
-          "framingNote": "WELT berichtet sachlich über den Großeinsatz und die Fahndung nach den Flüchtigen."
+          "omittedContext": "Hintergründe zur technischen Ursache des Defekts bleiben unklar.",
+          "framingNote": "Der Beitrag fokussiert sich auf die Unannehmlichkeiten für die betroffenen Fluggäste."
         },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Mann in Therme angeschossen – Männer flüchten in Bademänteln",
-          "url": "https://www.focus.de/panorama/welt/mann-in-therme-angeschossen-maenner-fluechten-in-bademaenteln_f3b0ca6d-f32a-4953-ba0a-520230d4e705.html",
-          "publishedAt": "2026-12-26T08:55:00.000Z",
+          "title": "Gepäckchaos am Flughafen Düsseldorf sorgt für lange Schlange",
+          "url": "https://www.focus.de/panorama/gepaeckchaos-am-flughafen-duesseldorf-sorgt-fuer-lange-schlange_63273327-f2bb-499d-a89c-2417932da686.html",
+          "publishedAt": "2026-12-26T11:47:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Der Vorfall ereignete sich am Freitagabend in Bad Saarow.",
-            "Mehrere Schüsse verletzten den 25-Jährigen schwer."
+            "Technische Störung in der Gepäckanlage am Flughafen Düsseldorf",
+            "Lange Wartezeiten und lange Schlangen für Passagiere"
           ],
-          "omittedContext": "Angaben über die Identität der flüchtenden Männer liegen der Polizei noch nicht vor.",
-          "framingNote": "Focus betont Details wie den Ort des Geschehens und die Flucht in Bademänteln."
+          "omittedContext": "Angaben zur Anzahl der betroffenen Flüge fehlen.",
+          "framingNote": "Der Artikel meldet das Alltagsgeschehen prägnant und lösungsorientiert."
+        }
+      ]
+    },
+    {
+      "id": "story_6451ece7d319",
+      "title": "Mutmaßliches US-Kriegsschiff vor der Küste Kubas gesichtet",
+      "summary": "Vor der Küste Kubas wurde ein Schiff der US-Marine gesichtet, was inmitten der angespannten bilateralen Beziehungen Spekulationen über mögliche US-Militärmaßnahmen nährt. Das US-Militär hat Berichte über die Präsenz des Schiffes bislang weder bestätigt noch dementiert und hält sich bedeckt. Während Beobachter besorgt auf die Situation blicken, treiben die Bevölkerung vor Ort andere Alltagssorgen um.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-26T12:11:13.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+          "url": "https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-100.html",
+          "publishedAt": "2026-12-26T12:11:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Kriegsschiff vor der Küste Kubas gesichtet",
+            "US-Militär hält sich bedeckt und hat den Bericht weder bestätigt noch dementiert",
+            "Unklarheit über Pläne der US-Regierung gegen Kuba"
+          ],
+          "omittedContext": "Reaktionen der kubanischen Regierung auf das Schiff werden nicht genannt.",
+          "framingNote": "Der Artikel betont die Informationssperre und Zurückhaltung des US-Militärs."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
+          "publishedAt": "2026-12-26T12:03:26.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Landungsschiff der US-Marine vor Kuba gesichtet",
+            "Touristen machten die Beobachtung",
+            "US-Militär schweigt zu den Gründen"
+          ],
+          "omittedContext": "Konkrete Belege für feindselige Absichten der USA werden nicht erbracht.",
+          "framingNote": "Der Text beschreibt das Ereignis aus der Sicht von Augenzeugen und Beobachtern."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+          "publishedAt": "2026-12-26T11:27:32.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Präsident Trump deutete wiederholt Militärschlag an",
+            "Schiff der US-Marine vor der Küste gesichtet",
+            "Einwohner in Kuba haben primär andere Alltagssorgen"
+          ],
+          "omittedContext": "Details zur genauen Klassifizierung des Schiffes oder dessen Bewaffnung fehlen.",
+          "framingNote": "Der Artikel stellt den Kontrast zwischen geopolitischen Drohungen und den Sorgen der Zivilbevölkerung dar."
         }
       ]
     }
