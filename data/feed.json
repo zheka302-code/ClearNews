@@ -1,365 +1,333 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T06:35:29.995Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-26T09:28:18.461Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_be4c839f583b",
-      "title": "Wiederaufnahme der Kampfhandlungen in der Ukraine",
-      "summary": "Nach dem Ablauf einer zweitägigen Waffenruhe wurden erneut Luftangriffe auf Kiew gemeldet. Der Bürgermeister der ukrainischen Hauptstadt berichtete von Explosionen durch ballistische Raketen. Die internationale Gemeinschaft verurteilt die anhaltende militärische Aggression Russlands.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Laut Bürgermeister Klitschko wieder Angriffe auf Kiew",
-          "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-laut-buergermeister-klitschko-wieder-angriffe-auf-kiew-100.html",
-          "publishedAt": "2026-12-26T06:33:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zweitägige Feuerpause beendet",
-            "Luftalarm in weiten Teilen der Ukraine",
-            "Bürgermeister Klitschko meldet Angriffe auf Kiew"
-          ],
-          "omittedContext": "Details zur Herkunft oder den Zielen der ballistischen Raketen fehlen.",
-          "framingNote": "Sachlich-berichtend, fokussiert auf die unmittelbare Sicherheitslage."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Nach Ende der Waffenruhe: Klitschko meldet neue Raketenangriffe auf Kiew",
-          "url": "https://www.n-tv.de/politik/Klitschko-meldet-neue-Raketenangriffe-auf-Kiew-id31679585.html",
-          "publishedAt": "2026-12-26T06:08:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Waffenruhe dauerte zwei Tage",
-            "Angriffe begannen knapp eine Stunde nach Fristablauf"
-          ],
-          "omittedContext": "Keine Informationen über Opferzahlen oder konkrete Schäden.",
-          "framingNote": "Betont die kurze Atempause für die Bevölkerung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Luftalarm und Angriff auf Kiew nach Ende der Weihnachts-Waffenruhe",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
-          "publishedAt": "2026-12-26T05:16:39.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Krieg dauert seit fast fünf Jahren an",
-            "Luftalarm nach Ende der Waffenruhe"
-          ],
-          "omittedContext": "Keine Details zu den aktuellen militärischen Frontverläufen.",
-          "framingNote": "Ticker-Format, ordnet das Ereignis in den langfristigen Konflikt ein."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-26T05:07:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosionen in Kiew gemeldet",
-            "Andrij Melnyk wirft AfD Unterstützung von Putins Zielen vor"
-          ],
-          "omittedContext": "Die Verbindung zwischen den Angriffen und der politischen Debatte um die AfD wirkt inhaltlich disparat.",
-          "framingNote": "Kombiniert aktuelle Kriegsnachrichten mit innenpolitischer Kritik."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Die Lage im Überblick: Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
-          "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe/100280260.html",
-          "publishedAt": "2026-12-26T03:08:55.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zweitägige Weihnachts-Waffenruhe beendet",
-            "Verletzte in Kiew gemeldet"
-          ],
-          "omittedContext": "Keine Angaben zur Schwere der Verletzungen.",
-          "framingNote": "Fokussiert auf die Auswirkungen im ukrainischen Hinterland."
-        }
-      ]
-    },
-    {
-      "id": "story_a6abfc8d7df0",
-      "title": "Wirtschaftliche Lage und Industrieproduktion in Deutschland",
-      "summary": "Die deutsche Industrie verzeichnet einen anhaltenden Rückgang der Produktion. Wirtschaftsverbände und Gewerkschaften warnen vor einem Verlust von Arbeitsplätzen und fordern bessere Standortbedingungen. Zudem wird vor chinesischen Dumpingprodukten gewarnt.",
-      "articleCount": 5,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 40,
-      "rightPercent": 60,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Wirtschaft - BDI sieht Industrie weiterhin in schwieriger Lage",
-          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html",
-          "publishedAt": "2026-12-26T06:33:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "BDI fordert bessere Standortbedingungen",
-            "Warnung vor Arbeitsplatzverlusten"
-          ],
-          "omittedContext": "Keine konkreten Zahlen zum Produktionsrückgang.",
-          "framingNote": "Fokussiert auf die Forderungen des Industrieverbandes."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt",
-          "url": "https://www.deutschlandfunk.de/wieder-proteste-von-regierungsgegnern-in-tel-aviv-angekuendigt-100.html",
-          "publishedAt": "2026-12-26T06:33:13.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Produktion sinkt zum fünften Mal in Folge",
-            "Betriebe schließen"
-          ],
-          "omittedContext": "Keine Nennung der betroffenen Branchen.",
-          "framingNote": "Alarmistisch, betont die Zuspitzung der Lage."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Industrie: Industrie: Lage spitzt sich zu - Produktion geht zurück",
-          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html",
-          "publishedAt": "2026-12-26T03:30:06.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Produktion sinkt zum fünften Mal in Folge",
-            "Betriebe schließen"
-          ],
-          "omittedContext": "Keine Analyse der Ursachen für den Produktionsrückgang.",
-          "framingNote": "Kurz und prägnant, wirtschaftsorientiert."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Fahimi warnt vor Billigimporten aus China – und wirft Bundesregierung Planlosigkeit vor",
-          "url": "https://www.welt.de/politik/deutschland/article6b2f348aa11b8fcd31849218/dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-und-wirft-bundesregierung-planlosigkeit-vor.html",
-          "publishedAt": "2026-12-26T03:51:38.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Yasmin Fahimi kritisiert Bundesregierung",
-            "Forderung nach Joint Ventures mit Großinvestoren"
-          ],
-          "omittedContext": "Keine Details zu den konkreten Dumpingprodukten.",
-          "framingNote": "Kritisch gegenüber der Regierungspolitik."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Wirtschaftspolitik: DGB-Chefin warnt vor chinesischen Dumpingprodukten",
-          "url": "https://www.handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
-          "publishedAt": "2026-12-26T03:20:05.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "DGB-Chefin warnt vor chinesischen Dumpingprodukten",
-            "Kritik am EU-Budget-Streit"
-          ],
-          "omittedContext": "Keine Erläuterung, warum der EU-Budget-Streit die Industrie betrifft.",
-          "framingNote": "Gewerkschaftlich geprägte Perspektive."
-        }
-      ]
-    },
-    {
-      "id": "story_0b179876c088",
-      "title": "Politische Debatte um Kandidatensperre bei Volksverhetzung",
-      "summary": "Die Bundesregierung plant eine Verschärfung des Wahlrechts, um Parlamentarier bei Verurteilungen wegen Volksverhetzung von der Kandidatur auszuschließen. Justizministerin Hubig verteidigt den Entwurf als Beitrag zur wehrhaften Demokratie. Kritiker diskutieren die rechtlichen Hürden für einen solchen Entzug des passiven Wahlrechts.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T04:28:17.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Entzug des passiven Wahlrechts: Hubig setzt auf Kandidaten-Sperre bei Volksverhetzung",
-          "url": "https://www.n-tv.de/politik/Hubig-setzt-auf-Kandidaten-Sperre-bei-Volksverhetzung-id31679553.html",
-          "publishedAt": "2026-12-26T04:28:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Sperre bei Verurteilung von mindestens einem Jahr",
-            "Sperre gilt für fünf Jahre"
-          ],
-          "omittedContext": "Keine Erwähnung der verfassungsrechtlichen Bedenken.",
-          "framingNote": "Sachlich, fokussiert auf die Gesetzespläne."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundestag: Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung/100280281.html",
-          "publishedAt": "2026-12-26T03:30:05.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Entscheidung soll durch Gericht erfolgen",
-            "Justizministerin spricht von wehrhafter Demokratie"
-          ],
-          "omittedContext": "Keine Details zur parlamentarischen Mehrheitsfähigkeit des Entwurfs.",
-          "framingNote": "Neutral, betont den rechtlichen Rahmen."
-        }
-      ]
-    },
-    {
-      "id": "story_2d30e816b5a5",
-      "title": "Sichtungen eines US-Kriegsschiffs vor Kuba",
-      "summary": "Touristen haben ein US-Kriegsschiff vor der Küste Kubas gefilmt, was vor dem Hintergrund zunehmender Spannungen zwischen Washington und Havanna für Besorgnis sorgt. Berichte deuten auf eine aggressive Rhetorik der US-Regierung gegenüber dem Inselstaat hin. Die Situation wird als Teil einer wachsenden geopolitischen Anspannung wahrgenommen.",
+      "id": "story_b6c012335b7f",
+      "title": "Wirtschaftskrise und Abwanderungssorgen in der deutschen Industrie",
+      "summary": "Die deutsche Industrie sieht sich weiterhin mit einer sinkenden Produktion konfrontiert, die laut Verbänden den fünften Monat in Folge rückläufig ist. Der Bundesverband der Deutschen Industrie (BDI) warnt vor einer Existenzkrise und drohender Abwanderung von Produktionsstätten. Auch im öffentlich-rechtlichen Rundfunk sowie in weiteren Medien wird über die schwierigen Standortbedingungen und den Verlust von Arbeitsplätzen diskutiert.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T06:22:00.000Z",
+      "latestPublishedAt": "2026-12-26T09:25:52.000Z",
       "articles": [
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat",
-          "url": "https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda",
-          "publishedAt": "2026-12-26T06:22:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Kreuzfahrtpassagiere filmten Kriegsschiff",
-            "Spannungen zwischen Washington und Havanna nehmen zu"
-          ],
-          "omittedContext": "Keine Bestätigung durch offizielle militärische Stellen.",
-          "framingNote": "Fokussiert auf die Beobachtung durch Zivilisten."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Angriff auf karibische Insel?: US-Kriegsschiff vor Kuba gesichtet",
-          "url": "https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html",
-          "publishedAt": "2026-12-26T06:10:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Präsident Trump droht mit Angriff auf Kuba",
-            "US-Kriegsschiff vor der Küste gesichtet"
-          ],
-          "omittedContext": "Die Behauptung eines Angriffs auf Venezuela im Januar wird nicht weiter belegt.",
-          "framingNote": "Alarmistisch, ordnet das Ereignis in eine aggressive Außenpolitik ein."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "USA unter Trump: US-Kriegsschiff vor Kuba gesichtet – Sorge vor Militärschlag wächst",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-kriegsschiff-vor-kuba-gesichtet-sorge-vor-militaerschlag-waechst-faz-19444916.html",
-          "publishedAt": "2026-12-26T05:13:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
+          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
+          "publishedAt": "2026-12-26T09:25:52.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "US-Kriegsschiff vor Kuba gesichtet",
-            "Sorge vor Militärschlag wächst"
+            "Die Produktion in der deutschen Industrie sinkt zum fünften Mal in Folge.",
+            "Immer mehr Betriebe schließen am Standort Deutschland."
           ],
-          "omittedContext": "Keine Details zu den militärischen Kapazitäten vor Ort.",
-          "framingNote": "Ticker-Format, ordnet das Ereignis in die US-Politik unter Trump ein."
-        }
-      ]
-    },
-    {
-      "id": "story_f9f23d455765",
-      "title": "Wetterbedingte Einschränkungen in Tirol",
-      "summary": "Starke Schneefälle haben in Österreich zu einer kritischen Lage geführt. Mehrere Orte in Tirol sind von der Außenwelt abgeschnitten. Zudem wurden Lawinenabgänge gemeldet, bei denen Personen verschüttet wurden.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T06:33:13.000Z",
-      "articles": [
+          "omittedContext": "Es werden keine konkreten wirtschaftspolitischen Gegenmaßnahmen oder Stellungnahmen der Bundesregierung genannt.",
+          "framingNote": "Das Handelsblatt beleuchtet das Thema stark alarmistisch und stellt die fundamentale Frage nach der Zukunft des Standorts."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
+          "publishedAt": "2026-12-26T09:20:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der BDI sieht die deutsche Industrie in einer Existenzkrise.",
+            "Die Industrieproduktion ist zum fünften Mal in Folge zurückgegangen."
+          ],
+          "omittedContext": "Welche konkreten Branchen am stärksten betroffen sind, wird nicht im Detail ausgeführt.",
+          "framingNote": "ZEIT Online zitiert drastisch mit den Worten des BDI und fokussiert sich auf die Unumkehrbarkeit des Produktionsverlusts."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab",
-          "url": "https://www.deutschlandfunk.de/starke-schneefaelle-schneiden-orte-in-tirol-von-aussenwelt-ab-104.html",
-          "publishedAt": "2026-12-26T06:33:13.000Z",
+          "title": "Wirtschaft - BDI sieht Industrie weiterhin in schwieriger Lage",
+          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html",
+          "publishedAt": "2026-12-26T09:06:14.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Starke Schneefälle in Österreich",
-            "Orte in Tirol von Außenwelt abgeschnitten"
+            "Der BDI fordert bessere Standortbedingungen.",
+            "Es wird vor einem weiteren Verlust von Arbeitsplätzen gewarnt."
           ],
-          "omittedContext": "Keine Angaben zur Dauer der Blockade.",
-          "framingNote": "Sachlich-berichtend."
-        },
+          "omittedContext": "Es fehlen tiefgehende Analysen zu globalen Einflüssen auf die deutsche Industrierezession.",
+          "framingNote": "Deutschlandfunk berichtet sachlich und zusammenfassend über die Forderungen des Industrieverbands."
+        }
+      ]
+    },
+    {
+      "id": "story_4d2a4451b431",
+      "title": "Erneute russische Angriffe auf ukrainische Energieinfrastruktur nach Waffenruhe",
+      "summary": "Unmittelbar nach dem Ende einer zweitägigen Weihnachtswaffenruhe hat Russland seine Angriffe auf die Ukraine wieder aufgenommen. Dabei wurden unter anderem Kiew und wichtige Teile der Energieversorgung Ziel von Raketen und Drohnen. Bei den Attacken gab es nach ersten Meldungen mindestens ein Todesopfer sowie mehrere Verletzte.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 43,
+      "centerPercent": 29,
+      "rightPercent": 28,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T09:18:59.000Z",
+      "articles": [
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Hohe Lawinengefahr: Schneefall schneidet Orte in Tirol von Außenwelt ab",
-          "url": "https://www.n-tv.de/panorama/Schneefall-schneidet-Orte-in-Tirol-von-Aussenwelt-ab-id31679520.html",
-          "publishedAt": "2026-12-26T03:38:37.000Z",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+          "publishedAt": "2026-12-26T09:18:59.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Lawinengefahr in Oberösterreich",
-            "Vater und Sohn am Dachstein verschüttet"
+            "Nach Ende der Waffenruhe griff Russland die Ukraine erneut an.",
+            "In Kiew starb mindestens ein Mensch, weitere wurden verletzt."
           ],
-          "omittedContext": "Keine Informationen über die aktuelle Wetterprognose.",
-          "framingNote": "Fokussiert auf die Gefahrenlage für Personen."
+          "omittedContext": "Die militärische Gesamtlage an der Front wird in dieser Meldung nicht umfassend analysiert.",
+          "framingNote": "Die Tagesschau berichtet nüchtern und ordnet das Ereignis direkt nach dem Ende der Waffenruhe ein."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Russische Angriffe nach Ende der Weihnachts-Waffenruhe – ein Toter, Verletzte und Schäden am Stromsystem",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+          "publishedAt": "2026-12-26T09:18:07.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russische Angriffe erfolgen nach Ende der Weihnachts-Waffenruhe.",
+            "Es gibt einen Toten, Verletzte und Schäden am Stromsystem."
+          ],
+          "omittedContext": "Detaillierte militärische Hintergründe zur Dauer oder Einhaltung der vorangegangenen Waffenruhe fehlen im Ticker-Ausschnitt.",
+          "framingNote": "Die NZZ nutzt ein Live-Ticker-Format, um die kontinuierlichen Entwicklungen des seit fünf Jahren andauernden Krieges zu dokumentieren."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-26T09:14:07.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland attackiert ukrainische Energie-Infrastruktur unmittelbar nach der Feuerpause.",
+            "Ein Heizkraftwerk in Kyjiw wurde Ziel von Raketen."
+          ],
+          "omittedContext": "Das Ausmaß des Stromausfalls in anderen Stadtteilen bleibt unklar.",
+          "framingNote": "ZEIT Online setzt den Schwerpunkt auf den gezielten Angriff auf die Energie-Infrastruktur."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote",
+          "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html",
+          "publishedAt": "2026-12-26T09:06:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Es gibt mindestens eine Tote und gut ein Dutzend Verletzte.",
+            "Die Hauptstadt Kiew wurde erneut attackiert."
+          ],
+          "omittedContext": "Über die genauen Abwehrerfolge der ukrainischen Luftabwehr wird keine präzise Angabe gemacht.",
+          "framingNote": "Der Deutschlandfunk fasst die aktuellen Folgen der Angriffe knapp und faktenorientiert zusammen."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Krieg in der Ukraine: Russische Luftangriffe nach Feuerpause treffen Stromsystem der Ukraine",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-stromsystem-angriffe-russland-li.3597521",
+          "publishedAt": "2026-12-26T08:55:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russische Luftangriffe treffen nach Feuerpause das Stromsystem der Ukraine.",
+            "Schäden werden aus Kiew und weiteren Regionen gemeldet."
+          ],
+          "omittedContext": "Die genaue Anzahl beschädigter Umspannwerke oder Kraftwerke wird nicht beziffert.",
+          "framingNote": "Die Süddeutsche Zeitung betont die Erschwernisse für die Reparaturteams durch wiederholte Angriffe."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Klitschko: Kiew unter Raketenbeschuss",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ende-der-weihnachtswaffenruhe-russland-greift-kiew-mit-raketen-an-faz-110683325.html",
+          "publishedAt": "2026-12-26T08:55:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Angriffe nach Ende der Weihnachtswaffenruhe beschädigen Energieinfrastruktur schwer.",
+            "Finnland meldet nach Raketenabschuss weitere russische Luftraumverletzung."
+          ],
+          "omittedContext": "Der genaue Verlauf und die Reaktion auf die finnische Luftraumverletzung werden nicht im Detail erläutert.",
+          "framingNote": "FAZ.NET verknüpft in seinem Liveblog das Geschehen in der Ukraine mit sicherheitspolitischen Vorfällen in Finnland."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
+          "url": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/",
+          "publishedAt": "2026-12-26T08:52:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eine Frau wird bei Angriffen nach der Weihnachtswaffenruhe getötet.",
+            "In Kiew fällt vielerorts das Wasser aus."
+          ],
+          "omittedContext": "Die exakten Schäden an weiteren zivilen Einrichtungen außerhalb der Wasser- und Stromversorgung werden nicht beziffert.",
+          "framingNote": "Die tageszeitung (taz) schildert die humanitären Folgen in Kiew und die rasche Wiederaufnahme der Kampfhandlungen."
+        }
+      ]
+    },
+    {
+      "id": "story_bd9600da6424",
+      "title": "Tödlicher Angriff der Terror-Miliz Boko Haram im Tschad",
+      "summary": "Bei einem heftigen Angriff der islamistischen Dschihadistengruppe Boko Haram im Tschad sind Dutzende Soldaten getötet worden. Die Attacke richtete sich gegen eine Militärpatrouille nahe der Grenze zum Niger. In nachfolgenden Gefechten wurden zudem zahlreiche Mitglieder der Miliz getötet.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-26T09:06:14.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
+          "url": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html",
+          "publishedAt": "2026-12-26T09:06:14.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Terror-Miliz Boko Haram greift eine Armee-Patrouille an.",
+            "56 Soldaten wurden getötet."
+          ],
+          "omittedContext": "Hintergründe zur strategischen Ausrichtung der Mission oder Gegenmaßnahmen der Regierung werden nicht genannt.",
+          "framingNote": "Der Deutschlandfunk bringt eine Kurzmeldung mit den offiziellen Opferzahlen heraus."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+          "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+          "publishedAt": "2026-12-26T08:38:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bei einem Angriff von Boko Haram im Tschad sterben 56 Soldaten.",
+            "Gefechte ereigneten sich nahe der Grenze zum Niger."
+          ],
+          "omittedContext": "Die Gesamtzahl der getöteten Milizionäre wird nicht exakt beziffert.",
+          "framingNote": "Die Tagesschau liefert Hintergründe zu den anschließenden Gefechten an der Grenze."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Boko Haram: Islamisten töten 56 Soldaten im Tschad",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/boko-haram-angriff-militaer-tschadsee-tschad-niger-iswap-gxe",
+          "publishedAt": "2026-12-26T08:12:15.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Islamisten töten 56 Soldaten im Tschad.",
+            "Die Miliz hat zuletzt ihre Angriffe in der Region verstärkt."
+          ],
+          "omittedContext": "Die genauen Umstände des Angriffs oder verwendete Waffen bleiben unerwähnt.",
+          "framingNote": "ZEIT Online fokussiert sich auf die Opferzahlen und die Eskalation der Milizen-Aktivität."
+        }
+      ]
+    },
+    {
+      "id": "story_b8ab4c0ed72b",
+      "title": "Schusswaffenangriff in Wellnessanlage in Bad Saarow",
+      "summary": "In einer Therme im brandenburgischen Bad Saarow ist ein 25-jähriger Mann aus Berlin durch Schüsse schwer verletzt worden. Die Tat löste einen Großeinsatz von Polizei und Rettungskräften aus. Nach den unbekannten Tätern, die Zeugenberichten zufolge in Bademänteln flohen, wird wegen eines versuchten Tötungsdelikts gefahndet.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T09:15:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bad Saarow: Schüsse in Therme – Unbekannte flüchten in Bademänteln",
+          "url": "https://www.spiegel.de/panorama/justiz/bad-saarow-schuesse-in-therme-unbekannte-fluechten-in-bademaenteln-a-c85ac604-2344-42f1-b5d9-c1d28b51d04a",
+          "publishedAt": "2026-12-26T09:15:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein 25-jähriger Mann ist durch Schüsse schwer verletzt worden.",
+            "Die mutmaßlichen Täter flüchteten in Bademänteln."
+          ],
+          "omittedContext": "Ein mögliches Motiv oder Hintergründe der Beteiligten werden zum jetzigen Zeitpunkt noch ermittelt.",
+          "framingNote": "Der SPIEGEL hebt die ungewöhnliche Fluchtbekleidung und die Einordnung als versuchtes Tötungsdelikt hervor."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Unbekannte schießen in Wellnessanlage auf Gast – mögliche Täter flüchten in Bademänteln",
+          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b2f82a1a11b8fcd3184950a/bad-saarow-unbekannte-schiessen-in-wellnessanlage-auf-gast-moegliche-taeter-fluechten-in-bademaenteln.html",
+          "publishedAt": "2026-12-26T09:14:49.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Schüsse auf einen Gast in einer Wellnessanlage in Brandenburg.",
+            "Der Verletzte stammte aus Berlin und wurde medizinisch versorgt."
+          ],
+          "omittedContext": "Es ist unklar, ob es sich um eine gezielte Abrechnung oder eine Zufallstat handelt.",
+          "framingNote": "WELT berichtet sachlich über den Großeinsatz und die Fahndung nach den Flüchtigen."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Mann in Therme angeschossen – Männer flüchten in Bademänteln",
+          "url": "https://www.focus.de/panorama/welt/mann-in-therme-angeschossen-maenner-fluechten-in-bademaenteln_f3b0ca6d-f32a-4953-ba0a-520230d4e705.html",
+          "publishedAt": "2026-12-26T08:55:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Vorfall ereignete sich am Freitagabend in Bad Saarow.",
+            "Mehrere Schüsse verletzten den 25-Jährigen schwer."
+          ],
+          "omittedContext": "Angaben über die Identität der flüchtenden Männer liegen der Polizei noch nicht vor.",
+          "framingNote": "Focus betont Details wie den Ort des Geschehens und die Flucht in Bademänteln."
         }
       ]
     }
