@@ -1,123 +1,91 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T15:24:28.356Z",
+  "generatedAt": "2026-12-26T18:28:20.405Z",
   "storyCount": 1,
   "stories": [
     {
-      "id": "story_b95c4a173850",
-      "title": "Abschiebung einer syrischen Mutter und ihrer Tochter nach Damaskus",
-      "summary": "Nach wochenlangem Ausharren im Transitbereich des Münchner Flughafens sind eine syrische Mutter und ihre vierjährige Tochter offenbar nach Damaskus zurückgebracht worden. Die Maßnahme, die trotz eines Appells des UN-Kinderrechtsausschusses stattfand, stößt bei SPD, Linken, Pro Asyl und weiteren Organisationen auf scharfe Kritik. Sie werten die Rückführung als unmenschlich und fehlerhaft, während Behörden und Bundespolizei den Vorgang vollzogen haben.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
+      "id": "story_558855d832d4",
+      "title": "Massenpanik bei Essensspenden in Nigeria",
+      "summary": "Bei weihnachtlichen Essens- und Spendenausgaben in Nigeria ist es zu verheerenden Gedrängen und Massenpaniken gekommen. Dabei kamen Dutzende Menschen ums Leben, darunter zahlreiche Frauen. Die betroffenen Ereignisse ereigneten sich unter anderem in den Regionen Calabar und im Norden des Landes.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 25,
       "centerPercent": 50,
-      "rightPercent": 33,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T15:15:00.000Z",
+      "latestPublishedAt": "2026-12-26T18:19:49.000Z",
       "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: Syrische Mutter und Tochter wohl aus Münchner Transitbereich abgeschoben",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-syrerinnen-wohl-aus-muenchner-fughafen-abgeschoben-faz-110093143.html",
-          "publishedAt": "2026-12-26T15:15:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Mutter und Tochter verbrachten sechs Wochen im Transitbereich des Flughafens München.",
-            "Die beiden sind mittlerweile wohl in Damaskus gelandet."
-          ],
-          "omittedContext": "Es fehlen genauere juristische Details zu den Gründen für die verweigerte Einreise und den genauen Ablauf der Rückführung.",
-          "framingNote": "Der Artikel ist als Liveblog formatiert und bettet die Nachricht sachlich in ein breiteres Nachrichten-Update ein."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nach Wochen am Münchner Flughafen - SPD und Linke kritisieren die Rückführung einer syrischen Mutter und Tochter",
-          "url": "https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-rueckfuehrung-einer-syrischen-mutter-und-tochter-100.html",
-          "publishedAt": "2026-12-26T15:04:52.000Z",
+          "title": "Nigeria - Rund 40 Tote bei Gedränge um Essensspenden",
+          "url": "https://www.deutschlandfunk.de/rund-40-tote-bei-gedraenge-um-essensspenden-100.html",
+          "publishedAt": "2026-12-26T18:19:49.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Bundespolizei hat die syrische Mutter und ihre Tochter nach Damaskus geschickt.",
-            "Die Frau wollte zu ihrem Ehemann einreisen.",
-            "SPD, Linke und Pro Asyl kritisieren die Rückführung."
+            "Etwa 40 Tote bei Gedränge",
+            "Ereignete sich an Weihnachten",
+            "Gedränge um Essensspenden"
           ],
-          "omittedContext": "Die rechtliche Argumentation der Bundespolizei oder des zuständigen Innenministeriums für die Einreiseverweigerung wird kaum beleuchtet.",
-          "framingNote": "Der Beitrag stellt die Kritik von Parteien und Organisationen an der behördlichen Entscheidung in den Vordergrund."
+          "omittedContext": "Es fehlen Details zur genauen Stadt, den Veranstaltern der Spende sowie den Hintergründen der massiven Armut, die zu dem Ansturm führte.",
+          "framingNote": "Der Deutschlandfunk berichtet in einer kurzen Kurzmeldung nüchtern und faktenorientiert über das Unglück."
         },
         {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Laut Pro Asyl \"Unmenschlichkeit\": Mutter und Tochter nach Wochen am Flughafen nach Syrien abgeschoben",
-          "url": "https://www.n-tv.de/politik/Mutter-und-Tochter-nach-Wochen-am-Flughafen-Muenchen-nach-Syrien-abgeschoben-id31680190.html",
-          "publishedAt": "2026-12-26T14:43:26.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der UN-Kinderrechtsausschuss hatte Deutschland aufgefordert, den Rücktransport auszusetzen.",
-            "Die Betroffenen sitzen im Flugzeug nach Damaskus.",
-            "Pro Asyl bezeichnete die Aktion als Unmenschlichkeit."
-          ],
-          "omittedContext": "Die Perspektive der Sicherheits- oder Ausländerbehörden auf den Fall wird nicht detailliert wiedergegeben.",
-          "framingNote": "Der Text ist emotional und wertend formuliert (Zitate von Pro Asyl, Fokus auf die Nichtbeachtung des UN-Appells)."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Flughafen-Transit in München: Mutter und Tochter vom Airport wohl wieder zurück in Syrien",
-          "url": "https://www.handelsblatt.com/politik/deutschland/flughafen-transit-in-muenchen-mutter-und-tochter-vom-airport-wohl-wieder-zurueck-in-syrien/100280307.html",
-          "publishedAt": "2026-12-26T14:24:21.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Mutter und ihre Tochter mussten wochenlang am Münchner Flughafen ausharren.",
-            "Nach rund eineinhalb Monaten haben sie Deutschland verlassen."
-          ],
-          "omittedContext": "Konkrete Reaktionen politischer Akteure werden in dieser Meldung ausgespart.",
-          "framingNote": "Die Darstellung ist kurz, nüchtern und sachorientiert."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-          "publishedAt": "2026-12-26T14:06:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Wochenlanger Kampf der Syrerin für die Einreise zu ihrem Ehemann blieb erfolglos.",
-            "Die Bundespolizei setzte die beiden in einen Flieger nach Damaskus."
-          ],
-          "omittedContext": "Reaktionen internationaler Gremien wie des UN-Kinderrechtsausschusses werden in dieser Kurzmeldung nicht erwähnt.",
-          "framingNote": "Der Bericht konzentriert sich rein auf das Kernereignis der Abschiebung nach dem wochenlangen Warten."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Rückführung an Weihnachten: Mutter und vierjährige Tochter wieder in Syrien",
-          "url": "https://www.sueddeutsche.de/muenchen/bundespolizei-syrien-abschiebung-un-kinderrechtsausschuss-muenchen-li.3601336",
-          "publishedAt": "2026-12-26T13:59:00.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe",
+          "url": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff",
+          "publishedAt": "2026-12-26T17:44:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Die Rückführung fand an Weihnachten beziehungsweise am zweiten Weihnachtsfeiertag statt.",
-            "Der UN-Kinderrechtsausschuss hatte noch an Heiligabend die Einreise gefordert."
+            "Etwa 40 Menschen starben",
+            "Massenandrang bei Spendenausgabe in Nigeria",
+            "Ereignis fand während der Feiertage statt"
           ],
-          "omittedContext": "Die Hintergründe, weshalb die Bundespolizei den Appell der UN ignorierte, werden nicht tiefgehend rechtlich analysiert.",
-          "framingNote": "Der Artikel hebt den zeitlichen Kontrast zwischen den Weihnachtsfeiertagen und der harten behördlichen Maßnahme hervor."
+          "omittedContext": "Der SPIEGEL nennt kaum organisatorische Details zum Ablauf der Spendenausgabe und beleuchtet die strukturellen Ursachen nur am Rande.",
+          "framingNote": "Der Artikel beleuchtet die Verzweiflung der Menschen, die versucht hatten, an Lebensmittel zu gelangen, sprachlich dramatisiert."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Stadt Calabar - Mindestens 19 Tote bei Gedränge in Nigeria wegen angeblicher Verteilung von kostenlosem Reis",
+          "url": "https://www.deutschlandfunk.de/mindestens-19-tote-bei-gedraenge-in-nigeria-wegen-angeblicher-verteilung-von-kostenlosem-reis-100.html",
+          "publishedAt": "2026-12-26T18:19:49.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 19 Tote in der Stadt Calabar",
+            "Gedränge wegen angeblicher Verteilung von kostenlosem Reis",
+            "Zahlreiche Menschen kamen ums Leben"
+          ],
+          "omittedContext": "Es wird offengelassen, wer die Verteilung des Reis angekündigt hatte und ob es offizielle Sicherheitsvorkehrungen gab.",
+          "framingNote": "Der Deutschlandfunk konzentriert sich auf die spezifischen Details der Stadt Calabar und bleibt im Nachrichtenton neutral."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Dutzende Menschen sterben bei Massenpaniken während weihnachtlicher Essensausgabe",
+          "url": "https://www.welt.de/vermischtes/article6b2fed0763317b0431e5b1cd/nigeria-dutzende-menschen-sterben-bei-massenpaniken-waehrend-weihnachtlicher-essensausgabe.html",
+          "publishedAt": "2026-12-26T17:26:49.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Massenpaniken bei weihnachtlicher Essensausgabe in Nigeria",
+            "Etwa 20 Frauen im Norden des Landes zu Tode getrampelt",
+            "Menschen stürmten das Gelände des Gouverneurs"
+          ],
+          "omittedContext": "Die genaue Gesamtanzahl der Verletzten wird nicht abschließend beziffert.",
+          "framingNote": "Die Welt betont das Eindringen in den Regierungsbereich und beschreibt das Geschehen emotional und drastisch."
         }
       ]
     }
