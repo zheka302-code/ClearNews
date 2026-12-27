@@ -1,479 +1,254 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T15:25:08.206Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-27T18:29:06.107Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_20507f3b846e",
-      "title": "Eskalation im Libanon nach Tötung von Hisbollah-Generalstabschef",
-      "summary": "Israel hat bei einem Luftangriff nahe Beirut den Generalstabschef der Hisbollah, Bilal Abu Issa, getötet. Die Hisbollah und der Iran warnten vor gefährlichen Konsequenzen für die Region, während Israel weitere Militäreinsätze ankündigte. Die Lage im Libanon bleibt angespannt, begleitet von Protesten und vorübergehenden Einschränkungen im Flugverkehr.",
-      "articleCount": 6,
-      "sourceCount": 6,
+      "id": "story_0fa80730767b",
+      "title": "Massenpanik bei Konzert in Kamerun",
+      "summary": "Bei einem Rap-Konzert in der kamerunischen Hauptstadt Jaunde kam es zu einer tödlichen Massenpanik. Behörden bestätigten mindestens 21 Todesopfer unter den Konzertbesuchern. Die genauen Umstände des Gedränges werden derzeit untersucht.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T15:10:13.000Z",
+      "latestPublishedAt": "2026-12-27T18:17:15.000Z",
       "articles": [
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Israel tötet den Generalstabschef des Hizbullah in der Nähe von Beirut – die Gefahr einer Eskalation steigt",
-          "url": "https://www.nzz.ch/international/israel-toetet-hizbullah-stabschef-in-der-naehe-von-beirut-ld.10102157",
-          "publishedAt": "2026-12-27T15:10:13.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Israel tötete den Generalstabschef der Hisbollah nahe Beirut.",
-            "Es ist der erste Angriff auf ein hochrangiges Hisbollah-Mitglied seit Monaten.",
-            "Es ist die erste solche Attacke unter Regierungschef Eisenkot."
-          ],
-          "omittedContext": "Die genauen Hintergründe oder der unmittelbare Auslöser für diesen spezifischen Angriff werden nicht detailliert erläutert.",
-          "framingNote": "Die NZZ rahmt das Ereignis als sicherheitspolitische Eskalation mit regionaler Tragweite."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
-          "url": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html",
-          "publishedAt": "2026-12-27T15:06:24.000Z",
+          "title": "Kamerun - Viele Tote und Verletzte bei Gedränge vor Konzert - Regierung spricht von Tragödie",
+          "url": "https://www.deutschlandfunk.de/viele-tote-und-verletzte-bei-gedraenge-vor-konzert-regierung-spricht-von-tragoedie-100.html",
+          "publishedAt": "2026-12-27T18:17:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Hisbollah warnt vor gefährlichen Konsequenzen.",
-            "Iran verurteilt die Tötung von Bilal Abu Issa als terroristischen Akt."
+            "Mindestens 21 Tote",
+            "Ort: Jaunde, Kamerun",
+            "Ursache: Gedränge vor einem Konzert"
           ],
-          "omittedContext": "Die militärische Reaktion Israels auf die Drohungen wird nicht weiter ausgeführt.",
-          "framingNote": "Der Deutschlandfunk konzentriert sich auf die diplomatischen und militärischen Reaktionen der Akteure."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
-          "publishedAt": "2026-12-27T14:53:53.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Israel tötete einen ranghohen Hisbollah-Kommandeur bei einem Luftangriff nahe Beirut.",
-            "Libanesische Medien melden weitere israelische Angriffe."
-          ],
-          "omittedContext": "Die langfristigen strategischen Ziele Israels in dieser Operation bleiben unklar.",
-          "framingNote": "ZEIT Online liefert eine knappe, sachliche Zusammenfassung der Ereignisse."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
-          "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
-          "publishedAt": "2026-12-27T15:02:14.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Straßenblockaden und Hisbollah-Proteste im Libanon.",
-            "Israelische Luftangriffe dauern an."
-          ],
-          "omittedContext": "Die Auswirkungen auf die libanesische Zivilbevölkerung werden nur oberflächlich gestreift.",
-          "framingNote": "Das Handelsblatt betont die wirtschaftliche und soziale Instabilität im Libanon."
-        },
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Hisbollah-Militärchef getötet: Neue Regierung, alte Ziele",
-          "url": "https://taz.de/Hisbollah-Militaerchef-getoetet/!6241045/",
-          "publishedAt": "2026-12-27T14:39:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Neue israelische Regierung tötet Hisbollah-Kommandeur.",
-            "Proteste gegen die libanesische Regierung könnten zunehmen."
-          ],
-          "omittedContext": "Die interne politische Lage in Israel wird nur als Rahmenbedingung genannt.",
-          "framingNote": "Die taz verknüpft das Ereignis mit der innenpolitischen Dynamik im Libanon."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Kampfjets im Libanon: Israels Premier Eisenkot kündigt weitere Militäreinsätze an",
-          "url": "https://www.n-tv.de/politik/Israels-Premier-Eisenkot-kuendigt-weitere-Militaereinsaetze-an-id31681321.html",
-          "publishedAt": "2026-12-27T14:00:27.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Israelische Luftwaffe flog Serie von Angriffen gegen den Libanon.",
-            "Premierminister Eisenkot kündigt entschlossenes Vorgehen an."
-          ],
-          "omittedContext": "Die Reaktion der internationalen Gemeinschaft auf die Angriffe fehlt.",
-          "framingNote": "n-tv fokussiert auf die neue israelische Regierungslinie unter Eisenkot."
-        }
-      ]
-    },
-    {
-      "id": "story_6c702b417689",
-      "title": "Ukraine setzt erstmals eigene ballistische Rakete gegen Russland ein",
-      "summary": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet eingesetzt und damit eine Rüstungsfabrik in Brjansk getroffen. Präsident Selenskyj bestätigte den Angriff, während Russland weiterhin Ziele in der Ukraine attackiert. Die militärische Lage bleibt durch den andauernden Krieg und die anhaltenden Angriffe auf die Infrastruktur hochgradig volatil.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 50,
-      "rightPercent": 25,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T15:19:49.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-          "publishedAt": "2026-12-27T15:19:49.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens vier Tote bei russischen Angriffen in der Ukraine.",
-            "Ukraine setzte erstmals selbst entwickelte ballistische Rakete auf russischem Gebiet ein."
-          ],
-          "omittedContext": "Die Details zur Raketentechnologie oder zum Ziel der Rakete werden nicht genannt.",
-          "framingNote": "Die Tagesschau berichtet neutral über die Eskalation der Kampfhandlungen."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Angriff mit ukrainischer Rakete: Selenskyj meldet historischen Treffer auf russischem Gebiet",
-          "url": "https://www.n-tv.de/politik/Selenskyj-meldet-historischen-Treffer-auf-russischem-Gebiet-id31681571.html",
-          "publishedAt": "2026-12-27T15:01:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff mit FP-7-Rakete auf Rüstungsfabrik in Brjansk.",
-            "Bisher nutzte Kiew vor allem Drohnen für Angriffe im russischen Hinterland."
-          ],
-          "omittedContext": "Die strategische Bedeutung des Einsatzes ballistischer Raketen für den Kriegsverlauf wird nicht vertieft.",
-          "framingNote": "n-tv hebt den technologischen Aspekt der ukrainischen Eigenentwicklung hervor."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Ukrainekrieg: Ukraine setzt erstmals eigene ballistische Rakete in Russland ein",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-ballistische-waffe-fire-point-brjansk-gxe",
-          "publishedAt": "2026-12-27T14:49:09.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Erster Einsatz einer ballistischen Rakete aus ukrainischer Produktion.",
-            "Rüstungsfabrik in Russland soll getroffen worden sein."
-          ],
-          "omittedContext": "Die russische Reaktion auf diesen spezifischen Angriff wird nicht erwähnt.",
-          "framingNote": "ZEIT Online konzentriert sich auf die militärische Neuerung."
+          "omittedContext": "Es fehlen Informationen über die Identität des Künstlers und die Sicherheitsvorkehrungen vor Ort.",
+          "framingNote": "Sachlich-berichtende Darstellung eines Unglücksfalls."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Selenski: Neue ballistische Rakete trifft Ziel in Russland",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
-          "publishedAt": "2026-12-27T14:03:42.000Z",
+          "title": "Mindestens 21 Personen kommen bei einem Gedränge vor einem Rap-Konzert in Kamerun ums Leben",
+          "url": "https://www.nzz.ch/panorama/mindestens-21-menschen-sterben-bei-einem-gedraenge-vor-einem-rap-konzert-in-kamerun-ld.10102169",
+          "publishedAt": "2026-12-27T17:21:43.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Selenskyj meldet Treffer durch neue ballistische Rakete in Russland.",
-            "Krieg dauert seit fast fünf Jahren an."
+            "Mindestens 21 Tote",
+            "Ort: Jaunde, Kamerun",
+            "Gerichtsmediziner befürchtet steigende Opferzahlen"
           ],
-          "omittedContext": "Die Auswirkungen auf die russische Verteidigungsstrategie bleiben unklar.",
-          "framingNote": "Die NZZ ordnet das Ereignis in den Kontext des langjährigen Krieges ein."
+          "omittedContext": "Keine Angaben zu den Hintergründen der Organisation des Konzerts.",
+          "framingNote": "Fokus auf die Tragik und die Befürchtung weiterer Opfer."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Besucher niedergetrampelt: Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
+          "url": "https://www.zeit.de/news/2026-12/27/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun",
+          "publishedAt": "2026-12-27T17:10:53.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 21 Tote",
+            "Ort: Jaunde, Kamerun"
+          ],
+          "omittedContext": "Der Artikel bietet keine weiterführenden Details zum Hergang.",
+          "framingNote": "Kurze, faktenbasierte Meldung."
         }
       ]
     },
     {
-      "id": "story_76cb5f14c8f9",
+      "id": "story_04a655f62546",
       "title": "Spannungen zwischen den USA und Kuba",
-      "summary": "US-Militärbewegungen in der Nähe von Kuba, darunter die Verlegung von Tankflugzeugen nach Florida und die Sichtung eines Kriegsschiffes, haben Spekulationen über eine mögliche US-Intervention angeheizt. Während US-Medien über Angriffspläne berichten, regt sich im US-Kongress parteiübergreifender Widerstand gegen ein solches Vorgehen. Die kubanische Regierung hat bereits mit drastischen Konsequenzen gedroht.",
+      "summary": "Es gibt Berichte über Truppenbewegungen der USA in Richtung Kuba, was zu internationaler Besorgnis führt. Sowohl US-Demokraten als auch Republikaner fordern eine Mitsprache des Kongresses bei einem möglichen Militäreinsatz. Experten und Politiker warnen vor einer Eskalation der diplomatischen Lage.",
       "articleCount": 4,
       "sourceCount": 4,
       "leftPercent": 25,
       "centerPercent": 25,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T15:06:24.000Z",
+      "latestPublishedAt": "2026-12-27T18:17:15.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
           "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
-          "publishedAt": "2026-12-27T15:06:24.000Z",
+          "publishedAt": "2026-12-27T18:17:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Armee verlegte Tankflugzeuge nach Florida.",
-            "US-Kriegsschiff vor Kuba gesichtet.",
-            "Republikaner und Demokraten kritisieren möglichen US-Einsatz."
+            "US-Armee verlegte Tankflugzeuge nach Florida",
+            "US-Kriegsschiff vor Kuba gesichtet",
+            "Kritik von Demokraten und Republikanern"
           ],
-          "omittedContext": "Die offizielle Begründung der US-Regierung für die Truppenbewegungen fehlt.",
-          "framingNote": "Der Deutschlandfunk berichtet sachlich über die militärischen Anzeichen und den politischen Widerstand."
+          "omittedContext": "Die konkrete Begründung für die US-Truppenbewegungen bleibt vage.",
+          "framingNote": "Neutraler Bericht über die politische Opposition gegen einen möglichen Einsatz."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "USA verstärken Militärpräsenz vor Kuba – US-Medien berichten über mögliche Angriffspläne",
-          "url": "https://www.welt.de/politik/ausland/article6b30cfd1a11b8fcd3184a4a4/us-armee-usa-verstaerken-militaerpraesenz-vor-kuba-us-medien-berichten-ueber-moegliche-angriffsplaene.html",
-          "publishedAt": "2026-12-27T14:02:17.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "USA verstärken Militärpräsenz vor Kuba.",
-            "Präsident Díaz-Canel droht mit 'Hölle auf Erden' bei Angriff."
-          ],
-          "omittedContext": "Die diplomatischen Hintergründe der Spannungen werden nicht erläutert.",
-          "framingNote": "Die WELT rahmt das Thema als drohende militärische Konfrontation."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Möglicher US-Angriff auf Kuba: US-Abgeordnete kritisieren Pläne für möglichen Angriff auf Kuba",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/us-praeventivschlag-kuba-bill-cassidy-jerry-moran-gxe",
-          "publishedAt": "2026-12-27T14:00:47.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
+          "url": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183",
+          "publishedAt": "2026-12-27T18:07:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "US-Militär nährt Spekulationen über Intervention in Kuba.",
-            "Deutliche Kritik im US-Kongress."
+            "Truppenbewegungen",
+            "Äußerungen von Donald Trump sorgen für Verunsicherung",
+            "Kongress fordert Mitsprache"
           ],
-          "omittedContext": "Die spezifischen Ziele oder Gründe für eine mögliche Intervention werden nicht genannt.",
-          "framingNote": "ZEIT Online fokussiert auf die innenpolitische Kritik in den USA."
+          "omittedContext": "Keine Details zu den spezifischen Zielen der US-Operation.",
+          "framingNote": "Analytische Einordnung der politischen Unsicherheit."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Kommentar: Trumps riskantes Kuba-Kalkül",
-          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
-          "publishedAt": "2026-12-27T14:48:11.000Z",
+          "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
+          "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+          "publishedAt": "2026-12-27T17:54:59.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Anzeichen für US-Militäroperation auf Kuba verdichten sich.",
-            "Autor kritisiert das Kalkül des US-Präsidenten."
+            "USA planen Angriff auf Kubas Drohnenflotte",
+            "Entsendung von Kriegsschiff und Tankflugzeugen",
+            "Demokraten warnen vor Eskalation"
           ],
-          "omittedContext": "Die konkreten Beweise für die Angriffspläne werden nicht detailliert belegt.",
-          "framingNote": "Das Handelsblatt kommentiert kritisch die außenpolitische Strategie der USA."
+          "omittedContext": "Die Quelle nennt keine offizielle Bestätigung der US-Regierung für die Angriffsplanung.",
+          "framingNote": "Dramatisierende Darstellung der militärischen Lage."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Die Ehre haben, Kuba zu nehmen“ – Trumps Drohung und die Geschäfte dahinter",
+          "url": "https://www.welt.de/wirtschaft/plus6b311671af4ae44d7fd0011f/kriegsgefahr-in-der-karibik-die-ehre-haben-kuba-zu-nehmen-trumps-drohung-und-die-geschaefte-dahinter.html",
+          "publishedAt": "2026-12-27T17:10:54.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump liebäugelt mit Angriff auf das Regime",
+            "Historischer Kontext: Kuba als US-Einflussgebiet"
+          ],
+          "omittedContext": "Der Artikel spekuliert stark über wirtschaftliche Motive hinter der politischen Drohung.",
+          "framingNote": "Kommentierende Einordnung mit Fokus auf wirtschaftliche Interessen."
         }
       ]
     },
     {
-      "id": "story_2a4026d16baa",
-      "title": "Debatte über Silvester-Böllerverbote",
-      "summary": "Die Bundesärztekammer fordert erneut, den Bundesländern ab 2027 eigenständige Verbote für Silvesterfeuerwerk zu ermöglichen. Da eine bundesweite Regelung politisch derzeit nicht durchsetzbar scheint, drängt Kammerpräsident Reinhardt auf eine Öffnungsklausel im Sprengstoffrecht. Ziel ist es, die Belastung durch Verletzungen und Umweltfolgen zu reduzieren.",
+      "id": "story_e66cdfb99748",
+      "title": "Mesut Özil wehrt sich gegen Falschmeldungen",
+      "summary": "Der ehemalige Fußballspieler Mesut Özil geht juristisch gegen verbreitete Falschmeldungen vor. Dabei geht es um angebliche Zitate, die er über den Fußballer Mohamed Salah und dessen Glaubensausübung getätigt haben soll. Özil stellt klar, dass diese Aussagen nicht von ihm stammen.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T15:06:24.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Silvesterfeuerwerk - Bundesärztekammer dringt auf Böllerverbote auf Landesebene",
-          "url": "https://www.deutschlandfunk.de/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene-100.html",
-          "publishedAt": "2026-12-27T15:06:24.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesärztekammer dringt auf Böllerverbote auf Landesebene.",
-            "Öffnungsklausel im Sprengstoffrecht des Bundes fehlt bisher."
-          ],
-          "omittedContext": "Die Position der Feuerwerksindustrie oder der Befürworter des Böllerns wird nicht dargestellt.",
-          "framingNote": "Der Deutschlandfunk berichtet neutral über die gesundheitspolitische Forderung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Feuerwerk an Silvester: Ärztekammer: Länder sollen ab 2027 Böller verbieten können",
-          "url": "https://www.zeit.de/news/2026-12/27/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene",
-          "publishedAt": "2026-12-27T15:04:17.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ärztekammer fordert, dass Länder ab 2027 Böller verbieten können."
-          ],
-          "omittedContext": "Die rechtlichen Hürden für eine solche Änderung werden nicht weiter ausgeführt.",
-          "framingNote": "ZEIT Online fasst die Forderung kurz zusammen."
-        }
-      ]
-    },
-    {
-      "id": "story_97ae7db1f840",
-      "title": "Tod der Eiskunstlauf-Trainerin Tatjana Tarassowa",
-      "summary": "Die legendäre russische Eiskunstlauf-Trainerin Tatjana Tarassowa ist im Alter von 79 Jahren gestorben. Sie gilt als eine der erfolgreichsten Trainerinnen der Sportgeschichte, die zahlreiche Olympiasieger und Weltmeister hervorbrachte. Ihr Tod löste weltweit Würdigungen in der Sportwelt aus.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 100,
       "centerPercent": 0,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T14:40:46.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Tatjana Tarassowa: Legendäre Eiskunstlauf-Trainerin Tarassowa ist gestorben",
-          "url": "https://www.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben",
-          "publishedAt": "2026-12-27T14:40:46.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tatjana Tarassowa ist im Alter von 79 Jahren gestorben.",
-            "Sie trainierte zahlreiche Olympiasieger und Weltmeister."
-          ],
-          "omittedContext": "Die genaue Todesursache wird nicht genannt.",
-          "framingNote": "ZEIT Online würdigt die Verstorbene als Legende."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Eiskunstlauf: Tatjana Tarassowa – russische Trainerin mit 79 Jahren tot",
-          "url": "https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d",
-          "publishedAt": "2026-12-27T14:23:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Tatjana Tarassowa wurde in die 'Hall of Fame' des Sports aufgenommen.",
-            "Sie war eine russische Trainerinnenlegende."
-          ],
-          "omittedContext": "Die politische Rolle der Trainerin im russischen Sportkontext wird nicht thematisiert.",
-          "framingNote": "Der SPIEGEL hebt ihre sportlichen Erfolge und ihre Aufnahme in die Hall of Fame hervor."
-        }
-      ]
-    },
-    {
-      "id": "story_5240836ab920",
-      "title": "Tod des Radpioniers Ernesto Colnago",
-      "summary": "Ernesto Colnago, der Gründer des gleichnamigen italienischen Radherstellers, ist im Alter von 94 Jahren gestorben. Er galt als Pionier der Fahrradmechanik und baute Räder für zahlreiche Radsport-Superstars. Sein Tod wurde von Größen des Sports, wie Tadej Pogačar, gewürdigt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T14:13:30.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Colnago wurde 94 Jahre alt: Pionier, der die Räder der Superstars baut, ist tot",
-          "url": "https://www.n-tv.de/sport/Pionier-der-die-Raeder-der-Superstars-baut-ist-tot-id31681236.html",
-          "publishedAt": "2026-12-27T14:13:30.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Ernesto Colnago wurde 94 Jahre alt.",
-            "Er eröffnete nach einem Unfall sein eigenes Geschäft."
-          ],
-          "omittedContext": "Die Zukunft des Unternehmens nach seinem Tod wird nicht erwähnt.",
-          "framingNote": "n-tv porträtiert ihn als Pionier und Mechanik-Experten."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Ernesto Colnago: Gründer des italienischen Radherstellers mit 94 Jahren gestorben",
-          "url": "https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900",
-          "publishedAt": "2026-12-27T14:08:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Tadej Pogačar gewann fünfmal die Tour de France auf Colnago-Rädern.",
-            "Pogačar würdigt ihn als Legende."
-          ],
-          "omittedContext": "Die Geschichte der Marke Colnago wird nur kurz angerissen.",
-          "framingNote": "Der SPIEGEL betont die Verbindung zu aktuellen Radsport-Erfolgen."
-        }
-      ]
-    },
-    {
-      "id": "story_158e7fdbfcc9",
-      "title": "Krise der chinesischen Autoindustrie",
-      "summary": "Die chinesische Automobilindustrie verzeichnet einen Gewinneinbruch von 28,5 Prozent, was auch europäische Hersteller wie VW, BMW und Mercedes unter Druck setzt. Trotz eines Exportbooms schwächelt die Nachfrage auf dem heimischen Markt, was zu einem intensiven Preiskampf führt. Die Krise verdeutlicht die Abhängigkeit der deutschen Autobauer vom chinesischen Markt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T15:00:00.000Z",
+      "latestPublishedAt": "2026-12-27T17:11:00.000Z",
       "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Mesut Özil wehrt sich gegen Fake-Zitate über Mohamed Salah",
+          "url": "https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3",
+          "publishedAt": "2026-12-27T17:11:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Özil schaltet Anwalt ein",
+            "Falschmeldung über Salah-Zitate"
+          ],
+          "omittedContext": "Keine Details dazu, wo die Falschmeldungen zuerst auftauchten.",
+          "framingNote": "Klarstellende Berichterstattung."
+        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Chinas Autoindustrie bricht um 28,5 Prozent ein: Warum das auch VW, BMW und Mercedes betrifft",
-          "url": "https://www.focus.de/auto/chinas-autoindustrie-bricht-um-28-5-prozent-ein-warum-das-auch-vw-bmw-und-mercedes-betrifft_3fe2397c-71a5-484c-a79f-4ec61782ccfb.html",
-          "publishedAt": "2026-12-27T15:00:00.000Z",
+          "title": "Mesut Özil wehrt sich nach Wirbel um Aussagen zu Salah: „Haltlose Meldungen“",
+          "url": "https://www.focus.de/sport/fussball/mesut-oezil-wehrt-sich-nach-wirbel-um-aussagen-zu-salah-haltlose-meldungen_12cb7f04-b9b3-47b2-b71e-bd63f3fb2bc1.html",
+          "publishedAt": "2026-12-27T17:03:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Chinas Autoindustrie verzeichnet 28,5 Prozent Gewinneinbruch.",
-            "Krise betrifft VW, BMW und Mercedes."
+            "Özil bezeichnet Meldungen als haltlos",
+            "Dementi bezüglich Salah-Aussagen"
           ],
-          "omittedContext": "Die spezifischen Maßnahmen der deutschen Hersteller zur Krisenbewältigung fehlen.",
-          "framingNote": "Focus rahmt das Thema als wirtschaftliche Bedrohung für deutsche Konzerne."
-        },
+          "omittedContext": "Keine Erwähnung der rechtlichen Schritte.",
+          "framingNote": "Kurze, sachliche Zusammenfassung des Dementis."
+        }
+      ]
+    },
+    {
+      "id": "story_5adf1624f8d0",
+      "title": "Gewalt und Unruhen in Israel",
+      "summary": "Nach erneuten Ausschreitungen in Tel Aviv haben israelische Regierungsvertreter ein hartes Durchgreifen gegen Gewalttäter angekündigt. Präsident Herzog und Premierminister Eisenkot verurteilten die Gewalt und riefen zur Verantwortung auf. Der Nationale Sicherheitsrat prüft Maßnahmen zum Schutz der Bevölkerung.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T18:17:15.000Z",
+      "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Gewinne von Chinas Autobauern brechen ein - trotz Exportboom",
-          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
-          "publishedAt": "2026-12-27T14:37:00.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+          "url": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html",
+          "publishedAt": "2026-12-27T18:17:15.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Chinesische Autobauer setzen verstärkt auf Export.",
-            "Nachfrage im Inland schwächelt.",
-            "Erbitterter Preiskampf verschärft die Krise."
+            "Eisenkot kündigt entschiedenes Vorgehen an",
+            "Proteste in Tel Aviv"
           ],
-          "omittedContext": "Die Auswirkungen auf die globale Lieferkette werden nicht thematisiert.",
-          "framingNote": "ZDFheute berichtet sachlich über die Marktdynamik in China."
+          "omittedContext": "Die Ursachen der Proteste werden nicht näher erläutert.",
+          "framingNote": "Bericht über die Regierungsreaktion."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+          "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+          "publishedAt": "2026-12-27T18:14:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eisenkot und Herzog verurteilen Gewalt",
+            "Nationale Sicherheitsrat prüft Maßnahmen",
+            "Fokus auf Schutz arabischer Israelis"
+          ],
+          "omittedContext": "Keine Informationen über die Dauer oder Auslöser der Ausschreitungen.",
+          "framingNote": "Fokus auf die offizielle Verurteilung der Gewalt."
         }
       ]
     }
