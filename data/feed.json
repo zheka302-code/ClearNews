@@ -1,386 +1,365 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T09:28:28.814Z",
-  "storyCount": 6,
+  "generatedAt": "2026-12-27T12:32:55.765Z",
+  "storyCount": 7,
   "stories": [
     {
-      "id": "story_9b822af469bb",
-      "title": "Tötung eines Hisbollah-Kommandounters im Libanon",
-      "summary": "Die israelische Armee hat bei einem Luftangriff im Libanon den Generalstabschef der Hisbollah-Miliz getötet. Die Hisbollah bestätigte den Tod von Bilal Abu Issa am Morgen. Nach den Aktionen wurde der internationale Flughafen in Beirut wieder geöffnet.",
+      "id": "story_af9dfcd43ba1",
+      "title": "Debatte um Silvester-Böllerverbote und Forderungen nach Landesöffnungsklauseln",
+      "summary": "Angesichts ausbleibender bundesweiter Regelungen fordern Organisationen wie die Bundesärztekammer und der Naturschutzbund (Nabu) rechtliche Änderungen, um den Bundesländern eigenständige Verbote von Silvesterböllern zu ermöglichen. Derweil bereiten sich Städte und Regionen mit unterschiedlichen lokalen Vorschriften auf den Jahreswechsel vor, während auch der Zoll vor gefährlichen illegalen Feuerwerkskörpern warnt. Die Diskussion beleuchtet den anhaltenden Konflikt zwischen Tradition, Umweltschutz, Sicherheit und den Belastungen für Rettungskräfte.",
       "articleCount": 3,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
       "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T09:19:00.000Z",
-      "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
-          "url": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
-          "publishedAt": "2026-12-27T09:19:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die israelische Armee tötete einen ranghohen Hisbollah-Kommandeur.",
-            "Es handelte sich um den Generalstabschef der libanesischen Hisbollah-Miliz.",
-            "Die Hisbollah bestätigte den Tod am Morgen."
-          ],
-          "omittedContext": "Hintergründe zur genauen Eskalationsspirale und den unmittelbaren Reaktionen anderer Staaten werden nicht genannt.",
-          "framingNote": "Fokus liegt rein auf der Bestätigung des Angriffs und der Identität des Kommandeurs."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Libanon - Flugverkehr nach Hisbollah-Aktionen wieder geöffnet",
-          "url": "https://www.deutschlandfunk.de/flugverkehr-nach-hisbollah-aktionen-wieder-geoeffnet-102.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Flugverkehr in Beirut wurde nach Hisbollah-Aktionen wieder geöffnet."
-          ],
-          "omittedContext": "Die genauen Ursachen für die vorherigen Schließungen oder Details zum militärischen Konflikt werden ausgespart.",
-          "framingNote": "Kurzmeldung mit Schwerpunkt auf der zivilen Infrastruktur nach den Ereignissen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nahost - Hisbollah bestätigt Tod ihres Generalstabschefs bei israelischem Angriff",
-          "url": "https://www.deutschlandfunk.de/hisbollah-bestaetigt-tod-ihres-generalstabschefs-bei-israelischem-angriff-102.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Hisbollah-Miliz bestätigte den Tod ihres Generalstabschefs Bilal Abu Issa.",
-            "Der Tod geschah bei einem israelischen Angriff."
-          ],
-          "omittedContext": "Ausmaß und Ort des Angriffs außerhalb der namentlichen Nennung des Generals bleiben ungenannt.",
-          "framingNote": "Sachliche Bestätigung der Angaben der Konfliktpartei."
-        }
-      ]
-    },
-    {
-      "id": "story_14304033a2a5",
-      "title": "US-Militärverlegungen in Florida und Spannungen mit Kuba",
-      "summary": "Die USA erhöhen den diplomatischen und militärischen Druck auf Kuba durch die Verlegung von Tankflugzeugen nach Florida und Sichtungen von Kriegsschiffen. Kubanische Stellen sprechen von Aggression und betonen ihre Vorbereitung auf einen möglichen Angriff. Auch US-Demokraten äußern warnende Stimmen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-27T09:11:12.000Z",
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida, zuvor bereits Kriegsschiff vor Kuba gesichtet",
-          "url": "https://www.deutschlandfunk.de/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-zuvor-bereits-kriegsschiff-vor-kuba-gesichtet-104.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
+          "title": "Silvesterfeuerwerk - Bundesärztekammer dringt auf Böllerverbote auf Landesebene",
+          "url": "https://www.deutschlandfunk.de/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene-100.html",
+          "publishedAt": "2026-12-27T12:15:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die US-Luftwaffe hat Tankflugzeuge nach Florida verlegt.",
-            "Die Flugzeuge befinden sich rund 140 Kilometer von Kuba entfernt.",
-            "Ein US-Kriegsschiff wurde vor dem Karibik-Staat gesichtet.",
-            "Kubas Präsident Díaz-Canel erklärte, das Land werde sich im Fall einer Attacke nicht ergeben."
+            "Bundesärztekammer-Präsident Reinhardt fordert Erlaubnis für Bundesländer, eigene Böllerverbote zu erlassen.",
+            "Im aktuellen Sprengstoffrecht des Bundes fehlt bislang die nötige Öffnungsklausel."
           ],
-          "omittedContext": "Die genauen Motive der US-Regierung für diese Truppenverlegungen werden nicht abschließend geklärt.",
-          "framingNote": "Beschreibt die Lage als militärische Drohgebärde der USA."
+          "omittedContext": "Es wird nicht genannt, welche konkreten Bundesländer oder Städte bereits konkrete Pläne für Verbote geäußert haben.",
+          "framingNote": "Die Quelle priorisiert die verbandspolitische Forderung der Ärzteschaft und den dringenden Appell an den Gesetzgeber."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-          "url": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html",
-          "publishedAt": "2026-12-27T08:57:06.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Böllerverbot an Silvester: Naturschutzbund will Öffnungsklausel für Länder bei Böllerverbot",
+          "url": "https://www.zeit.de/gesellschaft/2026-12/boellerverbot-silvester-nabu-sprengstoffrecht-alexander-dobrindt-gxe",
+          "publishedAt": "2026-12-27T11:59:15.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Die US-Luftwaffe verlegt Tankflugzeuge nach Florida.",
-            "Flugzeugträger wurden in die Nähe der Grenze verlegt.",
-            "Die Motive des US-Präsidenten sind unklar."
+            "Der Naturschutzbund (Nabu) plädiert für ein bundesweites Verbot privaten Feuerwerks.",
+            "Als Zwischenschritt hält der Nabu ein Verbot in einzelnen Bundesländern für denkbar."
           ],
-          "omittedContext": "Konkrete Reaktionen der kubanischen Regierung im Detail fehlen in dieser Meldung.",
-          "framingNote": "Betont die Sorgen vor einer Eskalation und die unklaren Motive der US-Führung."
+          "omittedContext": "Die rechtlichen Hürden auf Bundesebene für entsprechende Ausnahmeregelungen werden nicht näher vertieft.",
+          "framingNote": "Der Artikel rahmt das Thema primär aus Sicht des Natur- und Umweltschutzes."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-          "publishedAt": "2026-12-27T08:56:13.000Z",
+          "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+          "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+          "publishedAt": "2026-12-27T11:02:27.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Mehrere Tankflugzeuge und ein Kriegsschiff wurden nahe Kuba positioniert.",
-            "Von US-Demokraten kommen warnende Worte an den US-Präsidenten.",
-            "Kubas Regierung zeigt sich entschlossen."
+            "Bundesweit ist vorerst kein allgemeines Böllerverbot zu Silvester geplant.",
+            "Die Bundesärztekammer fordert eine Änderung des Sprengstoffrechts zugunsten der Länderkompetenz."
           ],
-          "omittedContext": "Der genaue Zeitpunkt des Beginns dieser Verlegungen wird nicht exakt datiert.",
-          "framingNote": "Beleuchtet auch die innenpolitischen US-Reaktionen (Demokraten) auf das Vorgehen."
+          "omittedContext": "Konkrete Zahlen zu Verletzten oder Bränden aus den Vorjahren fehlen in der Meldung.",
+          "framingNote": "Sachlich-nachrichtliche Zusammenfassung der Forderung der Ärztekammer im öffentlich-rechtlichen Stil."
+        }
+      ]
+    },
+    {
+      "id": "story_507daa41feba",
+      "title": "US-Kriegsschiff und Spannungen um mögliche Intervention in Kuba",
+      "summary": "In den Vereinigten Staaten formiert sichparteilübergreifender Widerstand von Republikanern und Demokraten gegen einen eventuellen US-Militäreinsatz gegen Kuba. Zuspitzungen wurden durch Sichtungen eines US-Kriegsschiffs vor der Küste sowie die Verlegung von Tankflugzeugen nach Florida ausgelöst. Beobachter und kubanische Stimmen betonen indessen eine Haltung des Widerstands gegen äußeren Druck.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
+          "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
+          "publishedAt": "2026-12-27T12:15:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kritische Stimmen aus Reihen von Republikanern und Demokraten warnen vor US-Einsatz.",
+            "Die US-Armee hat Tankflugzeuge nach Florida verlegt.",
+            "Ein US-Kriegsschiff wurde vor Kuba gesichtet."
+          ],
+          "omittedContext": "Die genauen Hintergründe oder offiziellen Begründungen seitens der US-Regierung für die Truppenbewegungen werden nicht genannt.",
+          "framingNote": "Der Bericht stützt sich auf Medienberichte (wie den „Guardian“) und beleuchtet die innenpolitische US-Kritik."
         },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
+          "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+          "publishedAt": "2026-12-27T11:29:33.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die USA planen laut Berichten einen Angriff auf Kubas Drohnenflotte.",
+            "Ein Kriegsschiff und Tankflugzeuge wurden entsandt.",
+            "US-Demokraten warnen vor einer Eskalation."
+          ],
+          "omittedContext": "Es wird offengelassen, wie die kubanische Regierung konkret militärisch auf die Drohungen reagieren kann.",
+          "framingNote": "Wirtschaftsjournalistisch fokussierter Text, der die geopolitischen Marktrisiken und die Zuspitzung betont."
+        }
+      ]
+    },
+    {
+      "id": "story_74cd8e992f73",
+      "title": "Tod des italienischen Radsport-Pioniers Ernesto Colnago",
+      "summary": "Der weltbekannte italienische Rahmenbauer und Radsport-Pionier Ernesto Colnago ist im Alter von 94 Jahren gestorben. Aus einer kleinen Werkstatt heraus prägte er jahrzehntelang den internationalen Radsport und stattete zahlreiche Champions wie Eddy Merckx und Tadej Pogacar aus. Wegbegleiter und Profisportler würdigten sein Lebenswerk mit bewegenden Worten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T12:22:59.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Von Merckx bis Pogacar – Der Mann hinter den Rädern der Champions ist tot",
+          "url": "https://www.welt.de/sport/article6b30fd48a11b8fcd3184a847/ernesto-colnago-94-merckx-bis-pogacar-der-mann-hinter-den-raedern-der-champions-ist-tot.html",
+          "publishedAt": "2026-12-27T12:22:59.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Ernesto Colnago starb im Alter von 94 Jahren.",
+            "Er schuf aus einer kleinen Werkstatt eine weltbekannte Fahrradmarke.",
+            "Tour-Sieger Pogacar erinnerte an den Pionier."
+          ],
+          "omittedContext": "Details zur genauen Todesursache oder zu Trauerfeierlichkeiten werden nicht genannt.",
+          "framingNote": "Emotionaler und würdigender Nachruf auf einen Branchenpionier."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "„Eine wahre Legende“: Radsport-Pionier Ernesto Colnago mit 94 Jahren gestorben",
+          "url": "https://www.faz.net/aktuell/sport/mehr-sport/ernesto-colnago-radsport-pionier-aus-italien-stirbt-mit-94-jahren-accg-201807463.html",
+          "publishedAt": "2026-12-27T11:32:11.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ernesto Colnago starb mit 94 Jahren.",
+            "Er arbeitete bereits mit 13 Jahren im Fahrradhandel und eröffnete später eine eigene Werkstatt.",
+            "Er gilt als Ikone des Radsports."
+          ],
+          "omittedContext": "Konkrete Meilensteine der technologischen Entwicklung seiner Rennräder bleiben unerwähnt.",
+          "framingNote": "Respektvoller Nachruf mit Fokus auf seine frühen Lebensjahre und den unternehmerischen Werdegang."
+        }
+      ]
+    },
+    {
+      "id": "story_b95d084b9689",
+      "title": "Ehemaliger Rad-Profi Michael Boogerd bekräftigt Doping-Haltung",
+      "summary": "Der frühere niederländische Radsport-Star Michael Boogerd hat in Interviews seine Einnahme verbotener Substanzen während seiner aktiven Karriere bekräftigt und erklärt, er würde es exakt wieder so machen. Obwohl er seinerzeit nie positiv getestet wurde, räumte er den Griff zu Epo, Bluttransfusionen und Cortison ein. Eine Reue für sein Handeln zeigt der ehemalige Etappensieger nicht.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T11:35:00.000Z",
+      "articles": [
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Havanna spricht von Aggression: US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba",
-          "url": "https://www.n-tv.de/politik/US-Armee-verlegt-fast-20-Tankflugzeuge-nach-Florida-nahe-Kuba-id31680890.html",
-          "publishedAt": "2026-12-27T08:28:19.000Z",
+          "title": "\"Jeder tat es\": Ehemaliger Rad-Star \"würde exakt so\" wieder dopen",
+          "url": "https://www.n-tv.de/sport/Ehemaliger-Rad-Star-wuerde-exakt-so-wieder-dopen-id31681147.html",
+          "publishedAt": "2026-12-27T11:35:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Die US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba.",
-            "Ein US-Kriegsschiff war zuvor vor Kubas Küste. Die Regierung in Havanna spricht von Aggression."
+            "Michael Boogerd gestand nach seiner Karriere die Einnahme verbotener Mittel.",
+            "Er war nie positiv auf Doping getestet worden.",
+            "Er äußert keine Reue und würde wieder dopen."
           ],
-          "omittedContext": "Reaktionen internationaler Partner außerhalb der USA und Kubas werden nicht erwähnt.",
-          "framingNote": "Nutzt starke Begriffe wie 'Aggression' und fokussiert auf die Kriegsbereitschaft Havannas."
+          "omittedContext": "Es fehlen Einordnungen von Anti-Doping-Agenturen oder Reaktionen des Radsportverbands auf die Aussagen.",
+          "framingNote": "Der Text bedient sich einer direkten, provokanten Zitat-Montage, um Boogerds Unbelehrbarkeit herauszustellen."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "„Exakt wieder so“: Ex-Radsport-Star Boogerd bereut nichts und würde erneut dopen",
+          "url": "https://www.focus.de/sport/radsport/exakt-wieder-so-ex-radsport-star-boogerd-bereut-nichts-und-wuerde-erneut-dopen_9cfcf88d-1b8c-4904-a1d8-3a7936e92a52.html",
+          "publishedAt": "2026-12-27T11:09:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Michael Boogerd gewann Tour-Etappen und Klassiker.",
+            "Ab 1997 griff er zu Epo, Bluttransfusionen und Cortison.",
+            "Er bereut seine Entscheidung bis heute nicht."
+          ],
+          "omittedContext": "Die genauen Hintergründe, wie seine Doping-Praktiken damals unentdeckt blieben, werden nicht beleuchtet.",
+          "framingNote": "Fokus auf die Kontroverse um die fehlende Schuldeinsicht des ehemaligen Sportlers."
         }
       ]
     },
     {
-      "id": "story_b0c1b11902f6",
-      "title": "Kritik an den Plänen für eine Sieben-Tage-Facharzttermin-Garantie",
-      "summary": "Bundesgesundheitsminister Linnemann strebt eine Garantie für Kassenpatienten an, in dringenden Fällen innerhalb von sieben Werktagen einen Facharzttermin zu erhalten. Der Spitzenverband der gesetzlichen Krankenkassen hält dieses Instrument jedoch für unzureichend. Die Kassen fordern weitergehende Reformen zur nachhaltigen Verkürzung von Wartezeiten.",
+      "id": "story_bb5702f32ecc",
+      "title": "Kritik an Baustellen-Management der Deutschen Bahn durch Bundesnetzagentur",
+      "summary": "Der Präsident der Bundesnetzagentur, Klaus Müller, hat das Baustellen-Management der Deutschen Bahn scharf kritisiert und von herrschendem „Chaos“ gesprochen. Als Beleg für die Mängel führte er an, dass im Fernverkehr zuletzt nur noch ein Bruchteil der Baumaßnahmen ordnungsgemäß angekündigt worden sei. Die Äußerungen werfen ein Schlaglicht auf die anhaltenden Probleme im deutschen Schienennetz.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T09:13:39.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-          "publishedAt": "2026-12-27T09:13:39.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gesundheitsminister Linnemann plant eine Frist von sieben Werktagen für dringende Facharzttermine.",
-            "Der Spitzenverband der gesetzlichen Krankenkassen hält dies für unzureichend.",
-            "Kassen unterbreiten neue eigene Vorschläge."
-          ],
-          "omittedContext": "Konkrete Inhalte der alternativen Vorschläge der Krankenkassen werden nicht ausgeführt.",
-          "framingNote": "Konzentriert sich auf den politischen Dissens zwischen Ministerium und Kassenverbänden."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch",
-          "url": "https://www.deutschlandfunk.de/kassen-sehen-sieben-tage-garantie-fuer-facharztbesuche-kritisch-100.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Spitzenverband der gesetzlichen Krankenkassen sieht die Sieben-Tage-Garantie kritisch.",
-            "Das Instrument wird nicht als ausreichend angesehen, um Wartezeiten nachhaltig zu verkürzen."
-          ],
-          "omittedContext": "Die genaue rechtliche Ausgestaltung oder der Zeitpunkt der Einführung der Maßnahme fehlen.",
-          "framingNote": "Neutraler Bericht über die Einschätzung des Kassen-Spitzenverbands."
-        }
-      ]
-    },
-    {
-      "id": "story_9dd52ba5d246",
-      "title": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
-      "summary": "Die Bundesnetzagentur wirft der Deutschen Bahn ein inakzeptables Baustellen-Management vor. Behördenchef Müller bemängelt, dass Baumaßnahmen zu spät angekündigt werden und im Fernverkehr zuletzt nur ein Bruchteil erfasst wurde. Er sprach von herrschendem „Chaos“.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
       "centerPercent": 50,
-      "rightPercent": 0,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T09:14:29.000Z",
+      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Deutsche Bahn: Bundesnetzagentur wirft Bahn schlechtes Baustellen-Management vor",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme-bundesnetzagentur-klaus-mueller-gxe",
-          "publishedAt": "2026-12-27T09:14:29.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Bundesnetzagentur kritisiert das Baustellen-Management der Deutschen Bahn.",
-            "Bauarbeiten werden laut Kritik zu spät angekündigt.",
-            "Der Behördenchef sprach von „Chaos“."
-          ],
-          "omittedContext": "Reaktionen oder Verteidigungsargumente der Deutschen Bahn auf diese massiven Vorwürfe fehlen.",
-          "framingNote": "Prägnante Wiedergabe der harten Kritik des Netzagentur-Präsidenten."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "\"Tatsächlich herrscht hier Chaos\" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
           "url": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
+          "publishedAt": "2026-12-27T12:15:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Bundesnetzagentur ist unzufrieden mit der Baustellen-Koordination der Bahn.",
-            "Zuletzt wurden im Fernverkehr nur 17 Prozent der Baumaßnahmen rechtzeitig angekündigt."
+            "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn.",
+            "Behördenchef Müller spricht von „Chaos“.",
+            "Im Fernverkehr seien zuletzt nur noch 17 Prozent der Baumaßnahmen angekündigt worden."
           ],
-          "omittedContext": "Welche konkreten Konsequenzen oder Fristen der Bahn drohen, wird nicht erwähnt.",
-          "framingNote": "Untermauert die Vorwürfe mit konkreten Prozentangaben aus dem Interview."
+          "omittedContext": "Eine direkte Stellungnahme oder Rechtfertigung seitens der Deutschen Bahn zu den Vorwürfen fehlt in dem Beitrag.",
+          "framingNote": "Kritischer, aufsichtsrechtlich orientierter Nachrichtenbeitrag."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "„Herrscht Chaos“: Netzagentur-Chef kritisiert Deutsche Bahn",
+          "url": "https://www.focus.de/finanzen/news/herrscht-chaos-netzagentur-chef-kritisiert-deutsche-bahn_4e1eea89-4c6d-4a66-8770-1af13234298d.html",
+          "publishedAt": "2026-12-27T11:29:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Klaus Müller, Chef der Bundesnetzagentur, kritisiert die Deutsche Bahn.",
+            "Er bemängelt das Baustellen-Management und attestiert „Chaos“."
+          ],
+          "omittedContext": "Konkrete Konsequenzen oder drohende Auflagen für die Bahn werden nicht genannt.",
+          "framingNote": "Zuspitzende Boulevard- oder Online-Meldung, die das Kernzitat in den Vordergrund stellt."
         }
       ]
     },
     {
-      "id": "story_74490fc3927a",
-      "title": "Präsidentschaftswahlen in Serbien zur Festigung des Machtwechsels",
-      "summary": "In Serbien hat die Bevölkerung einen neuen Staatspräsidenten gewählt. Als klarer Favorit gilt der von der Studentenbewegung aufgestellte Chemieprofessor Radomir Saičić. Seine Wahl soll den Machtwechsel nach der Niederlage der nationalkonservativen Partei des Langzeitherrschers Vucic weiter festigen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "id": "story_b1b4f251d902",
+      "title": "Hausexplosion in Jülich: Polizei findet Sprengstoff und ermittelt",
+      "summary": "Nach einer heftigen Explosion in einem Wohnhaus in Jülich an Heiligabend hat die Polizei bei Durchsuchungen Sprengstoff sichergestellt. Die Ermittler gehen dem Verdacht nach, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterialien hantiert haben könnte. Von dem jungen Mann fehlt nach wie vor jede Spur, während die Betroffenheit in der Region groß ist und Hilfsaktionen für betroffene Anwohner anlaufen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T09:11:12.000Z",
+      "latestPublishedAt": "2026-12-27T11:47:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Nach Hausexplosion: Polizei bestätigt Fund von Sprengstoff",
+          "url": "https://www.focus.de/panorama/welt/nach-hausexplosion-polizei-bestaetigt-fund-von-sprengstoff_c1526cbc-d53b-4ff2-996f-97444908678e.html",
+          "publishedAt": "2026-12-27T11:47:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Nach Hausexplosion in Jülich an Heiligabend bestätigte die Polizei den Fund von Sprengstoff.",
+            "Die Information wurde gegenüber dem WDR bestätigt."
+          ],
+          "omittedContext": "Es werden keine Angaben zum Verbleib des mutmasslichen Bewohners oder zu Verletzten gemacht.",
+          "framingNote": "Kurzer, faktenorientierter Polizeibericht."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
+          "url": "https://www.welt.de/vermischtes/article6b30f1ea74e1f287882e8fd5/juelich-nrw-hausexplosion-vermutlich-durch-sprengstoff-ausgeloest-nur-noch-wenig-hoffnung-fuer-18-jaehrigen.html",
+          "publishedAt": "2026-12-27T11:22:42.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittler vermuten, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterial hantierte.",
+            "Von dem jungen Mann fehlt jede Spur, es gibt nur noch wenig Hoffnung."
+          ],
+          "omittedContext": "Die genaue Herkunft der Substanzen und Details zum Schadensausmaß am Gebäude werden nicht detailliert aufgeschlüsselt.",
+          "framingNote": "Dramaturgisch dichtere Schilderung des vermutlichen Unglückshergangs."
+        }
+      ]
+    },
+    {
+      "id": "story_118a1e6a5662",
+      "title": "Kritik an geplanter Sieben-Tage-Fuarzttermin-Garantie durch Krankenkassen",
+      "summary": "Die von Bundesgesundheitsminister Andreas Linnemann angestrebte Sieben-Tage-Garantie für dringende fachärztliche Termine stößt bei den gesetzlichen Krankenkassen auf Kritik. Der Spitzenverband der Kassen bewertet das Vorhaben zwar als Schritt in die richtige Richtung, hält die Regelung jedoch für zu pauschal, um Wartezeiten nachhaltig zu verkürzen. Die Diskussion verdeutlicht die unterschiedlichen Ansichten zur Reformbedürftigkeit des deutschen Gesundheitssystems.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen",
-          "url": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
+          "title": "Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch",
+          "url": "https://www.deutschlandfunk.de/kassen-sehen-sieben-tage-garantie-fuer-facharztbesuche-kritisch-100.html",
+          "publishedAt": "2026-12-27T12:15:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Rund 6,4 Millionen Wahlberechtigte in Serbien sind zur Präsidentenwahl aufgerufen.",
-            "Chemieprofessor Saicic gilt als Favorit der Studentenbewegung.",
-            "Die Wahl soll den Machtwechsel nach der Niederlage der SNS-Partei von Vucic festigen."
+            "Spitzenverband der gesetzlichen Krankenkassen sieht Sieben-Tage-Garantie kritisch.",
+            "Maßnahme gilt laut Kassen nicht als ausreichend zur nachhaltigen Wartezeitverkürzung."
           ],
-          "omittedContext": "Details über den genauen Ablauf des Wahltages oder erste offizielle Ergebnisse liegen noch nicht vor.",
-          "framingNote": "Beleuchtet den demokratischen Wandel und die Rolle der Studentenbewegung positiv."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/radomir-saicic-praesident-wahl-serbien-studenten-liste",
-          "publishedAt": "2026-12-27T09:03:44.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Radomir Saičić ist der Kandidat der Studentenliste für das Amt des Präsidenten.",
-            "Bei einem Sieg warten große Aufgaben auf ihn."
-          ],
-          "omittedContext": "Wirtschaftliche oder geopolitische Herausforderungen des Landes werden nur angerissen.",
-          "framingNote": "Personalisierter Ausblick auf die politischen Aufgaben des potenziellen neuen Präsidenten."
+          "omittedContext": "Detaillierte Alternativvorschläge der Krankenkassen zur Terminvergabe werden nicht genannt.",
+          "framingNote": "Kompakte, institutionell orientierte Agenturmeldung aus Sicht der Kassenvertretung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Serbien: Abschied von der Ära Vucic – Serbien wählt ein neues Staatsoberhaupt",
-          "url": "https://www.handelsblatt.com/politik/international/serbien-praesidentenwahl-soll-den-umfassenden-machtwechsel-festigen/100280402.html",
-          "publishedAt": "2026-12-27T08:38:22.000Z",
+          "title": "Gesundheit: Kassen kritisieren Arzt-Termin-Garantie als zu pauschal",
+          "url": "https://www.handelsblatt.com/politik/deutschland/gesundheit-kassen-kritisieren-arzt-termin-garantie-als-zu-pauschal/100280427.html",
+          "publishedAt": "2026-12-27T11:37:47.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Serbien wählt ein neues Staatsoberhaupt.",
-            "Radomir Saicic gilt als wahrscheinlicher Nachfolger in der Ära nach Vucic.",
-            "Die Wahl findet kurz nach einer Explosion in einer Rüstungsfabrik statt."
+            "Versicherte sollen in dringenden Fällen maximal sieben Tage auf einen Termin warten.",
+            "Krankenkassen bezeichnen den Schritt als zu pauschal."
           ],
-          "omittedContext": "Die genauen Umstände der erwähnten Fabrikexplosion werden nicht näher erläutert.",
-          "framingNote": "Verknüpft die Wahl atmosphärisch mit vorangegangenen Krisenereignissen."
-        }
-      ]
-    },
-    {
-      "id": "story_912c048d41aa",
-      "title": "Anhaltende Proteste und Ausschreitungen in Tel Aviv gegen israelische Regierung",
-      "summary": "In Tel Aviv ist es in der dritten Woche in Folge zu Demonstrationen gegen die neue Regierung gekommen. Trotz eines massiven Polizeiaufgebots kam es zu gewaltsamen Ausschreitungen. Dabei wurden zahlreiche Polizisten verletzt und Dutzende Personen festgenommen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T09:11:12.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
-          "url": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html",
-          "publishedAt": "2026-12-27T09:11:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ausschreitungen bei einer Demonstration in Tel Aviv gegen die Regierung.",
-            "Es handelt sich um Proteste in der dritten Woche in Folge.",
-            "Mindestens 31 Polizisten wurden verletzt und 29 Tatverdächtige festgenommen."
-          ],
-          "omittedContext": "Die genauen Hintergründe oder Forderungen der Demonstrierenden über den politischen Protest hinaus werden kaum vertieft.",
-          "framingNote": "Berichtet faktenorientiert über die Polizeidaten der Ausschreitungen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
-          "url": "https://www.zeit.de/news/2026-12/27/ausschreitungen-bei-protesten-gegen-regierung-in-israel",
-          "publishedAt": "2026-12-27T08:57:15.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ausschreitungen bei Protesten gegen die Regierung in Israel."
-          ],
-          "omittedContext": "Kurzmeldung ohne jegliche Details zu Ort, Verletzten oder Festnahmen.",
-          "framingNote": "Sehr knappe Zusammenfassung des Ereignisses."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
-          "url": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel/100280356.html",
-          "publishedAt": "2026-12-27T08:57:15.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Regierungsgegner demonstrieren den dritten Samstag in Folge in Tel Aviv.",
-            "Ein massives Polizeiaufgebot konnte die Ausschreitungen nicht verhindern."
-          ],
-          "omittedContext": "Zahlen zu Verletzten oder Festgenommenen werden in diesem Text nicht genannt.",
-          "framingNote": "Hebt die Machtlosigkeit des großen Polizeiaufgebots gegenüber den Protesten hervor."
+          "omittedContext": "Es wird offengelassen, wie Praxen finanziell oder organisatorisch entlastet werden sollen, um diese Fristen einzuhalten.",
+          "framingNote": "Wirtschafts- und gesundheitspolitischer Nachrichtenüberblick."
         }
       ]
     }
