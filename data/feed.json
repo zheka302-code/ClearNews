@@ -1,365 +1,479 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T12:32:55.765Z",
+  "generatedAt": "2026-12-27T15:25:08.206Z",
   "storyCount": 7,
   "stories": [
     {
-      "id": "story_af9dfcd43ba1",
-      "title": "Debatte um Silvester-Böllerverbote und Forderungen nach Landesöffnungsklauseln",
-      "summary": "Angesichts ausbleibender bundesweiter Regelungen fordern Organisationen wie die Bundesärztekammer und der Naturschutzbund (Nabu) rechtliche Änderungen, um den Bundesländern eigenständige Verbote von Silvesterböllern zu ermöglichen. Derweil bereiten sich Städte und Regionen mit unterschiedlichen lokalen Vorschriften auf den Jahreswechsel vor, während auch der Zoll vor gefährlichen illegalen Feuerwerkskörpern warnt. Die Diskussion beleuchtet den anhaltenden Konflikt zwischen Tradition, Umweltschutz, Sicherheit und den Belastungen für Rettungskräfte.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
+      "id": "story_20507f3b846e",
+      "title": "Eskalation im Libanon nach Tötung von Hisbollah-Generalstabschef",
+      "summary": "Israel hat bei einem Luftangriff nahe Beirut den Generalstabschef der Hisbollah, Bilal Abu Issa, getötet. Die Hisbollah und der Iran warnten vor gefährlichen Konsequenzen für die Region, während Israel weitere Militäreinsätze ankündigte. Die Lage im Libanon bleibt angespannt, begleitet von Protesten und vorübergehenden Einschränkungen im Flugverkehr.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T15:10:13.000Z",
       "articles": [
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Israel tötet den Generalstabschef des Hizbullah in der Nähe von Beirut – die Gefahr einer Eskalation steigt",
+          "url": "https://www.nzz.ch/international/israel-toetet-hizbullah-stabschef-in-der-naehe-von-beirut-ld.10102157",
+          "publishedAt": "2026-12-27T15:10:13.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Israel tötete den Generalstabschef der Hisbollah nahe Beirut.",
+            "Es ist der erste Angriff auf ein hochrangiges Hisbollah-Mitglied seit Monaten.",
+            "Es ist die erste solche Attacke unter Regierungschef Eisenkot."
+          ],
+          "omittedContext": "Die genauen Hintergründe oder der unmittelbare Auslöser für diesen spezifischen Angriff werden nicht detailliert erläutert.",
+          "framingNote": "Die NZZ rahmt das Ereignis als sicherheitspolitische Eskalation mit regionaler Tragweite."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Silvesterfeuerwerk - Bundesärztekammer dringt auf Böllerverbote auf Landesebene",
-          "url": "https://www.deutschlandfunk.de/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene-100.html",
-          "publishedAt": "2026-12-27T12:15:58.000Z",
+          "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
+          "url": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html",
+          "publishedAt": "2026-12-27T15:06:24.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesärztekammer-Präsident Reinhardt fordert Erlaubnis für Bundesländer, eigene Böllerverbote zu erlassen.",
-            "Im aktuellen Sprengstoffrecht des Bundes fehlt bislang die nötige Öffnungsklausel."
+            "Hisbollah warnt vor gefährlichen Konsequenzen.",
+            "Iran verurteilt die Tötung von Bilal Abu Issa als terroristischen Akt."
           ],
-          "omittedContext": "Es wird nicht genannt, welche konkreten Bundesländer oder Städte bereits konkrete Pläne für Verbote geäußert haben.",
-          "framingNote": "Die Quelle priorisiert die verbandspolitische Forderung der Ärzteschaft und den dringenden Appell an den Gesetzgeber."
+          "omittedContext": "Die militärische Reaktion Israels auf die Drohungen wird nicht weiter ausgeführt.",
+          "framingNote": "Der Deutschlandfunk konzentriert sich auf die diplomatischen und militärischen Reaktionen der Akteure."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Böllerverbot an Silvester: Naturschutzbund will Öffnungsklausel für Länder bei Böllerverbot",
-          "url": "https://www.zeit.de/gesellschaft/2026-12/boellerverbot-silvester-nabu-sprengstoffrecht-alexander-dobrindt-gxe",
-          "publishedAt": "2026-12-27T11:59:15.000Z",
+          "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+          "publishedAt": "2026-12-27T14:53:53.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Der Naturschutzbund (Nabu) plädiert für ein bundesweites Verbot privaten Feuerwerks.",
-            "Als Zwischenschritt hält der Nabu ein Verbot in einzelnen Bundesländern für denkbar."
+            "Israel tötete einen ranghohen Hisbollah-Kommandeur bei einem Luftangriff nahe Beirut.",
+            "Libanesische Medien melden weitere israelische Angriffe."
           ],
-          "omittedContext": "Die rechtlichen Hürden auf Bundesebene für entsprechende Ausnahmeregelungen werden nicht näher vertieft.",
-          "framingNote": "Der Artikel rahmt das Thema primär aus Sicht des Natur- und Umweltschutzes."
+          "omittedContext": "Die langfristigen strategischen Ziele Israels in dieser Operation bleiben unklar.",
+          "framingNote": "ZEIT Online liefert eine knappe, sachliche Zusammenfassung der Ereignisse."
         },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
+          "publishedAt": "2026-12-27T15:02:14.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Straßenblockaden und Hisbollah-Proteste im Libanon.",
+            "Israelische Luftangriffe dauern an."
+          ],
+          "omittedContext": "Die Auswirkungen auf die libanesische Zivilbevölkerung werden nur oberflächlich gestreift.",
+          "framingNote": "Das Handelsblatt betont die wirtschaftliche und soziale Instabilität im Libanon."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Hisbollah-Militärchef getötet: Neue Regierung, alte Ziele",
+          "url": "https://taz.de/Hisbollah-Militaerchef-getoetet/!6241045/",
+          "publishedAt": "2026-12-27T14:39:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Neue israelische Regierung tötet Hisbollah-Kommandeur.",
+            "Proteste gegen die libanesische Regierung könnten zunehmen."
+          ],
+          "omittedContext": "Die interne politische Lage in Israel wird nur als Rahmenbedingung genannt.",
+          "framingNote": "Die taz verknüpft das Ereignis mit der innenpolitischen Dynamik im Libanon."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Kampfjets im Libanon: Israels Premier Eisenkot kündigt weitere Militäreinsätze an",
+          "url": "https://www.n-tv.de/politik/Israels-Premier-Eisenkot-kuendigt-weitere-Militaereinsaetze-an-id31681321.html",
+          "publishedAt": "2026-12-27T14:00:27.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Israelische Luftwaffe flog Serie von Angriffen gegen den Libanon.",
+            "Premierminister Eisenkot kündigt entschlossenes Vorgehen an."
+          ],
+          "omittedContext": "Die Reaktion der internationalen Gemeinschaft auf die Angriffe fehlt.",
+          "framingNote": "n-tv fokussiert auf die neue israelische Regierungslinie unter Eisenkot."
+        }
+      ]
+    },
+    {
+      "id": "story_6c702b417689",
+      "title": "Ukraine setzt erstmals eigene ballistische Rakete gegen Russland ein",
+      "summary": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet eingesetzt und damit eine Rüstungsfabrik in Brjansk getroffen. Präsident Selenskyj bestätigte den Angriff, während Russland weiterhin Ziele in der Ukraine attackiert. Die militärische Lage bleibt durch den andauernden Krieg und die anhaltenden Angriffe auf die Infrastruktur hochgradig volatil.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 50,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T15:19:49.000Z",
+      "articles": [
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
-          "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-          "publishedAt": "2026-12-27T11:02:27.000Z",
+          "title": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+          "publishedAt": "2026-12-27T15:19:49.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesweit ist vorerst kein allgemeines Böllerverbot zu Silvester geplant.",
-            "Die Bundesärztekammer fordert eine Änderung des Sprengstoffrechts zugunsten der Länderkompetenz."
+            "Mindestens vier Tote bei russischen Angriffen in der Ukraine.",
+            "Ukraine setzte erstmals selbst entwickelte ballistische Rakete auf russischem Gebiet ein."
           ],
-          "omittedContext": "Konkrete Zahlen zu Verletzten oder Bränden aus den Vorjahren fehlen in der Meldung.",
-          "framingNote": "Sachlich-nachrichtliche Zusammenfassung der Forderung der Ärztekammer im öffentlich-rechtlichen Stil."
+          "omittedContext": "Die Details zur Raketentechnologie oder zum Ziel der Rakete werden nicht genannt.",
+          "framingNote": "Die Tagesschau berichtet neutral über die Eskalation der Kampfhandlungen."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Angriff mit ukrainischer Rakete: Selenskyj meldet historischen Treffer auf russischem Gebiet",
+          "url": "https://www.n-tv.de/politik/Selenskyj-meldet-historischen-Treffer-auf-russischem-Gebiet-id31681571.html",
+          "publishedAt": "2026-12-27T15:01:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Angriff mit FP-7-Rakete auf Rüstungsfabrik in Brjansk.",
+            "Bisher nutzte Kiew vor allem Drohnen für Angriffe im russischen Hinterland."
+          ],
+          "omittedContext": "Die strategische Bedeutung des Einsatzes ballistischer Raketen für den Kriegsverlauf wird nicht vertieft.",
+          "framingNote": "n-tv hebt den technologischen Aspekt der ukrainischen Eigenentwicklung hervor."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Ukrainekrieg: Ukraine setzt erstmals eigene ballistische Rakete in Russland ein",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-ballistische-waffe-fire-point-brjansk-gxe",
+          "publishedAt": "2026-12-27T14:49:09.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erster Einsatz einer ballistischen Rakete aus ukrainischer Produktion.",
+            "Rüstungsfabrik in Russland soll getroffen worden sein."
+          ],
+          "omittedContext": "Die russische Reaktion auf diesen spezifischen Angriff wird nicht erwähnt.",
+          "framingNote": "ZEIT Online konzentriert sich auf die militärische Neuerung."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Selenski: Neue ballistische Rakete trifft Ziel in Russland",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+          "publishedAt": "2026-12-27T14:03:42.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Selenskyj meldet Treffer durch neue ballistische Rakete in Russland.",
+            "Krieg dauert seit fast fünf Jahren an."
+          ],
+          "omittedContext": "Die Auswirkungen auf die russische Verteidigungsstrategie bleiben unklar.",
+          "framingNote": "Die NZZ ordnet das Ereignis in den Kontext des langjährigen Krieges ein."
         }
       ]
     },
     {
-      "id": "story_507daa41feba",
-      "title": "US-Kriegsschiff und Spannungen um mögliche Intervention in Kuba",
-      "summary": "In den Vereinigten Staaten formiert sichparteilübergreifender Widerstand von Republikanern und Demokraten gegen einen eventuellen US-Militäreinsatz gegen Kuba. Zuspitzungen wurden durch Sichtungen eines US-Kriegsschiffs vor der Küste sowie die Verlegung von Tankflugzeugen nach Florida ausgelöst. Beobachter und kubanische Stimmen betonen indessen eine Haltung des Widerstands gegen äußeren Druck.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
+      "id": "story_76cb5f14c8f9",
+      "title": "Spannungen zwischen den USA und Kuba",
+      "summary": "US-Militärbewegungen in der Nähe von Kuba, darunter die Verlegung von Tankflugzeugen nach Florida und die Sichtung eines Kriegsschiffes, haben Spekulationen über eine mögliche US-Intervention angeheizt. Während US-Medien über Angriffspläne berichten, regt sich im US-Kongress parteiübergreifender Widerstand gegen ein solches Vorgehen. Die kubanische Regierung hat bereits mit drastischen Konsequenzen gedroht.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
+      "latestPublishedAt": "2026-12-27T15:06:24.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
           "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
-          "publishedAt": "2026-12-27T12:15:58.000Z",
+          "publishedAt": "2026-12-27T15:06:24.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Kritische Stimmen aus Reihen von Republikanern und Demokraten warnen vor US-Einsatz.",
-            "Die US-Armee hat Tankflugzeuge nach Florida verlegt.",
-            "Ein US-Kriegsschiff wurde vor Kuba gesichtet."
+            "US-Armee verlegte Tankflugzeuge nach Florida.",
+            "US-Kriegsschiff vor Kuba gesichtet.",
+            "Republikaner und Demokraten kritisieren möglichen US-Einsatz."
           ],
-          "omittedContext": "Die genauen Hintergründe oder offiziellen Begründungen seitens der US-Regierung für die Truppenbewegungen werden nicht genannt.",
-          "framingNote": "Der Bericht stützt sich auf Medienberichte (wie den „Guardian“) und beleuchtet die innenpolitische US-Kritik."
+          "omittedContext": "Die offizielle Begründung der US-Regierung für die Truppenbewegungen fehlt.",
+          "framingNote": "Der Deutschlandfunk berichtet sachlich über die militärischen Anzeichen und den politischen Widerstand."
         },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-          "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-          "publishedAt": "2026-12-27T11:29:33.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die USA planen laut Berichten einen Angriff auf Kubas Drohnenflotte.",
-            "Ein Kriegsschiff und Tankflugzeuge wurden entsandt.",
-            "US-Demokraten warnen vor einer Eskalation."
-          ],
-          "omittedContext": "Es wird offengelassen, wie die kubanische Regierung konkret militärisch auf die Drohungen reagieren kann.",
-          "framingNote": "Wirtschaftsjournalistisch fokussierter Text, der die geopolitischen Marktrisiken und die Zuspitzung betont."
-        }
-      ]
-    },
-    {
-      "id": "story_74cd8e992f73",
-      "title": "Tod des italienischen Radsport-Pioniers Ernesto Colnago",
-      "summary": "Der weltbekannte italienische Rahmenbauer und Radsport-Pionier Ernesto Colnago ist im Alter von 94 Jahren gestorben. Aus einer kleinen Werkstatt heraus prägte er jahrzehntelang den internationalen Radsport und stattete zahlreiche Champions wie Eddy Merckx und Tadej Pogacar aus. Wegbegleiter und Profisportler würdigten sein Lebenswerk mit bewegenden Worten.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T12:22:59.000Z",
-      "articles": [
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "Von Merckx bis Pogacar – Der Mann hinter den Rädern der Champions ist tot",
-          "url": "https://www.welt.de/sport/article6b30fd48a11b8fcd3184a847/ernesto-colnago-94-merckx-bis-pogacar-der-mann-hinter-den-raedern-der-champions-ist-tot.html",
-          "publishedAt": "2026-12-27T12:22:59.000Z",
+          "title": "USA verstärken Militärpräsenz vor Kuba – US-Medien berichten über mögliche Angriffspläne",
+          "url": "https://www.welt.de/politik/ausland/article6b30cfd1a11b8fcd3184a4a4/us-armee-usa-verstaerken-militaerpraesenz-vor-kuba-us-medien-berichten-ueber-moegliche-angriffsplaene.html",
+          "publishedAt": "2026-12-27T14:02:17.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Ernesto Colnago starb im Alter von 94 Jahren.",
-            "Er schuf aus einer kleinen Werkstatt eine weltbekannte Fahrradmarke.",
-            "Tour-Sieger Pogacar erinnerte an den Pionier."
+            "USA verstärken Militärpräsenz vor Kuba.",
+            "Präsident Díaz-Canel droht mit 'Hölle auf Erden' bei Angriff."
           ],
-          "omittedContext": "Details zur genauen Todesursache oder zu Trauerfeierlichkeiten werden nicht genannt.",
-          "framingNote": "Emotionaler und würdigender Nachruf auf einen Branchenpionier."
+          "omittedContext": "Die diplomatischen Hintergründe der Spannungen werden nicht erläutert.",
+          "framingNote": "Die WELT rahmt das Thema als drohende militärische Konfrontation."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "„Eine wahre Legende“: Radsport-Pionier Ernesto Colnago mit 94 Jahren gestorben",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/ernesto-colnago-radsport-pionier-aus-italien-stirbt-mit-94-jahren-accg-201807463.html",
-          "publishedAt": "2026-12-27T11:32:11.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Möglicher US-Angriff auf Kuba: US-Abgeordnete kritisieren Pläne für möglichen Angriff auf Kuba",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-praeventivschlag-kuba-bill-cassidy-jerry-moran-gxe",
+          "publishedAt": "2026-12-27T14:00:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Ernesto Colnago starb mit 94 Jahren.",
-            "Er arbeitete bereits mit 13 Jahren im Fahrradhandel und eröffnete später eine eigene Werkstatt.",
-            "Er gilt als Ikone des Radsports."
+            "US-Militär nährt Spekulationen über Intervention in Kuba.",
+            "Deutliche Kritik im US-Kongress."
           ],
-          "omittedContext": "Konkrete Meilensteine der technologischen Entwicklung seiner Rennräder bleiben unerwähnt.",
-          "framingNote": "Respektvoller Nachruf mit Fokus auf seine frühen Lebensjahre und den unternehmerischen Werdegang."
+          "omittedContext": "Die spezifischen Ziele oder Gründe für eine mögliche Intervention werden nicht genannt.",
+          "framingNote": "ZEIT Online fokussiert auf die innenpolitische Kritik in den USA."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Kommentar: Trumps riskantes Kuba-Kalkül",
+          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
+          "publishedAt": "2026-12-27T14:48:11.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Anzeichen für US-Militäroperation auf Kuba verdichten sich.",
+            "Autor kritisiert das Kalkül des US-Präsidenten."
+          ],
+          "omittedContext": "Die konkreten Beweise für die Angriffspläne werden nicht detailliert belegt.",
+          "framingNote": "Das Handelsblatt kommentiert kritisch die außenpolitische Strategie der USA."
         }
       ]
     },
     {
-      "id": "story_b95d084b9689",
-      "title": "Ehemaliger Rad-Profi Michael Boogerd bekräftigt Doping-Haltung",
-      "summary": "Der frühere niederländische Radsport-Star Michael Boogerd hat in Interviews seine Einnahme verbotener Substanzen während seiner aktiven Karriere bekräftigt und erklärt, er würde es exakt wieder so machen. Obwohl er seinerzeit nie positiv getestet wurde, räumte er den Griff zu Epo, Bluttransfusionen und Cortison ein. Eine Reue für sein Handeln zeigt der ehemalige Etappensieger nicht.",
+      "id": "story_2a4026d16baa",
+      "title": "Debatte über Silvester-Böllerverbote",
+      "summary": "Die Bundesärztekammer fordert erneut, den Bundesländern ab 2027 eigenständige Verbote für Silvesterfeuerwerk zu ermöglichen. Da eine bundesweite Regelung politisch derzeit nicht durchsetzbar scheint, drängt Kammerpräsident Reinhardt auf eine Öffnungsklausel im Sprengstoffrecht. Ziel ist es, die Belastung durch Verletzungen und Umweltfolgen zu reduzieren.",
       "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 0,
+      "leftPercent": 50,
       "centerPercent": 50,
-      "rightPercent": 50,
+      "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T11:35:00.000Z",
+      "latestPublishedAt": "2026-12-27T15:06:24.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Silvesterfeuerwerk - Bundesärztekammer dringt auf Böllerverbote auf Landesebene",
+          "url": "https://www.deutschlandfunk.de/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene-100.html",
+          "publishedAt": "2026-12-27T15:06:24.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesärztekammer dringt auf Böllerverbote auf Landesebene.",
+            "Öffnungsklausel im Sprengstoffrecht des Bundes fehlt bisher."
+          ],
+          "omittedContext": "Die Position der Feuerwerksindustrie oder der Befürworter des Böllerns wird nicht dargestellt.",
+          "framingNote": "Der Deutschlandfunk berichtet neutral über die gesundheitspolitische Forderung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Feuerwerk an Silvester: Ärztekammer: Länder sollen ab 2027 Böller verbieten können",
+          "url": "https://www.zeit.de/news/2026-12/27/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene",
+          "publishedAt": "2026-12-27T15:04:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ärztekammer fordert, dass Länder ab 2027 Böller verbieten können."
+          ],
+          "omittedContext": "Die rechtlichen Hürden für eine solche Änderung werden nicht weiter ausgeführt.",
+          "framingNote": "ZEIT Online fasst die Forderung kurz zusammen."
+        }
+      ]
+    },
+    {
+      "id": "story_97ae7db1f840",
+      "title": "Tod der Eiskunstlauf-Trainerin Tatjana Tarassowa",
+      "summary": "Die legendäre russische Eiskunstlauf-Trainerin Tatjana Tarassowa ist im Alter von 79 Jahren gestorben. Sie gilt als eine der erfolgreichsten Trainerinnen der Sportgeschichte, die zahlreiche Olympiasieger und Weltmeister hervorbrachte. Ihr Tod löste weltweit Würdigungen in der Sportwelt aus.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T14:40:46.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Tatjana Tarassowa: Legendäre Eiskunstlauf-Trainerin Tarassowa ist gestorben",
+          "url": "https://www.zeit.de/sport/2026-12/tatjana-tarassowa-eiskunstlauf-trainerin-gestorben",
+          "publishedAt": "2026-12-27T14:40:46.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tatjana Tarassowa ist im Alter von 79 Jahren gestorben.",
+            "Sie trainierte zahlreiche Olympiasieger und Weltmeister."
+          ],
+          "omittedContext": "Die genaue Todesursache wird nicht genannt.",
+          "framingNote": "ZEIT Online würdigt die Verstorbene als Legende."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Eiskunstlauf: Tatjana Tarassowa – russische Trainerin mit 79 Jahren tot",
+          "url": "https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d",
+          "publishedAt": "2026-12-27T14:23:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Tatjana Tarassowa wurde in die 'Hall of Fame' des Sports aufgenommen.",
+            "Sie war eine russische Trainerinnenlegende."
+          ],
+          "omittedContext": "Die politische Rolle der Trainerin im russischen Sportkontext wird nicht thematisiert.",
+          "framingNote": "Der SPIEGEL hebt ihre sportlichen Erfolge und ihre Aufnahme in die Hall of Fame hervor."
+        }
+      ]
+    },
+    {
+      "id": "story_5240836ab920",
+      "title": "Tod des Radpioniers Ernesto Colnago",
+      "summary": "Ernesto Colnago, der Gründer des gleichnamigen italienischen Radherstellers, ist im Alter von 94 Jahren gestorben. Er galt als Pionier der Fahrradmechanik und baute Räder für zahlreiche Radsport-Superstars. Sein Tod wurde von Größen des Sports, wie Tadej Pogačar, gewürdigt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T14:13:30.000Z",
       "articles": [
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "\"Jeder tat es\": Ehemaliger Rad-Star \"würde exakt so\" wieder dopen",
-          "url": "https://www.n-tv.de/sport/Ehemaliger-Rad-Star-wuerde-exakt-so-wieder-dopen-id31681147.html",
-          "publishedAt": "2026-12-27T11:35:00.000Z",
+          "title": "Colnago wurde 94 Jahre alt: Pionier, der die Räder der Superstars baut, ist tot",
+          "url": "https://www.n-tv.de/sport/Pionier-der-die-Raeder-der-Superstars-baut-ist-tot-id31681236.html",
+          "publishedAt": "2026-12-27T14:13:30.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Michael Boogerd gestand nach seiner Karriere die Einnahme verbotener Mittel.",
-            "Er war nie positiv auf Doping getestet worden.",
-            "Er äußert keine Reue und würde wieder dopen."
+            "Ernesto Colnago wurde 94 Jahre alt.",
+            "Er eröffnete nach einem Unfall sein eigenes Geschäft."
           ],
-          "omittedContext": "Es fehlen Einordnungen von Anti-Doping-Agenturen oder Reaktionen des Radsportverbands auf die Aussagen.",
-          "framingNote": "Der Text bedient sich einer direkten, provokanten Zitat-Montage, um Boogerds Unbelehrbarkeit herauszustellen."
+          "omittedContext": "Die Zukunft des Unternehmens nach seinem Tod wird nicht erwähnt.",
+          "framingNote": "n-tv porträtiert ihn als Pionier und Mechanik-Experten."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "„Exakt wieder so“: Ex-Radsport-Star Boogerd bereut nichts und würde erneut dopen",
-          "url": "https://www.focus.de/sport/radsport/exakt-wieder-so-ex-radsport-star-boogerd-bereut-nichts-und-wuerde-erneut-dopen_9cfcf88d-1b8c-4904-a1d8-3a7936e92a52.html",
-          "publishedAt": "2026-12-27T11:09:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Ernesto Colnago: Gründer des italienischen Radherstellers mit 94 Jahren gestorben",
+          "url": "https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900",
+          "publishedAt": "2026-12-27T14:08:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Michael Boogerd gewann Tour-Etappen und Klassiker.",
-            "Ab 1997 griff er zu Epo, Bluttransfusionen und Cortison.",
-            "Er bereut seine Entscheidung bis heute nicht."
+            "Tadej Pogačar gewann fünfmal die Tour de France auf Colnago-Rädern.",
+            "Pogačar würdigt ihn als Legende."
           ],
-          "omittedContext": "Die genauen Hintergründe, wie seine Doping-Praktiken damals unentdeckt blieben, werden nicht beleuchtet.",
-          "framingNote": "Fokus auf die Kontroverse um die fehlende Schuldeinsicht des ehemaligen Sportlers."
+          "omittedContext": "Die Geschichte der Marke Colnago wird nur kurz angerissen.",
+          "framingNote": "Der SPIEGEL betont die Verbindung zu aktuellen Radsport-Erfolgen."
         }
       ]
     },
     {
-      "id": "story_bb5702f32ecc",
-      "title": "Kritik an Baustellen-Management der Deutschen Bahn durch Bundesnetzagentur",
-      "summary": "Der Präsident der Bundesnetzagentur, Klaus Müller, hat das Baustellen-Management der Deutschen Bahn scharf kritisiert und von herrschendem „Chaos“ gesprochen. Als Beleg für die Mängel führte er an, dass im Fernverkehr zuletzt nur noch ein Bruchteil der Baumaßnahmen ordnungsgemäß angekündigt worden sei. Die Äußerungen werfen ein Schlaglicht auf die anhaltenden Probleme im deutschen Schienennetz.",
+      "id": "story_158e7fdbfcc9",
+      "title": "Krise der chinesischen Autoindustrie",
+      "summary": "Die chinesische Automobilindustrie verzeichnet einen Gewinneinbruch von 28,5 Prozent, was auch europäische Hersteller wie VW, BMW und Mercedes unter Druck setzt. Trotz eines Exportbooms schwächelt die Nachfrage auf dem heimischen Markt, was zu einem intensiven Preiskampf führt. Die Krise verdeutlicht die Abhängigkeit der deutschen Autobauer vom chinesischen Markt.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
+      "latestPublishedAt": "2026-12-27T15:00:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "\"Tatsächlich herrscht hier Chaos\" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
-          "url": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html",
-          "publishedAt": "2026-12-27T12:15:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn.",
-            "Behördenchef Müller spricht von „Chaos“.",
-            "Im Fernverkehr seien zuletzt nur noch 17 Prozent der Baumaßnahmen angekündigt worden."
-          ],
-          "omittedContext": "Eine direkte Stellungnahme oder Rechtfertigung seitens der Deutschen Bahn zu den Vorwürfen fehlt in dem Beitrag.",
-          "framingNote": "Kritischer, aufsichtsrechtlich orientierter Nachrichtenbeitrag."
-        },
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "„Herrscht Chaos“: Netzagentur-Chef kritisiert Deutsche Bahn",
-          "url": "https://www.focus.de/finanzen/news/herrscht-chaos-netzagentur-chef-kritisiert-deutsche-bahn_4e1eea89-4c6d-4a66-8770-1af13234298d.html",
-          "publishedAt": "2026-12-27T11:29:00.000Z",
+          "title": "Chinas Autoindustrie bricht um 28,5 Prozent ein: Warum das auch VW, BMW und Mercedes betrifft",
+          "url": "https://www.focus.de/auto/chinas-autoindustrie-bricht-um-28-5-prozent-ein-warum-das-auch-vw-bmw-und-mercedes-betrifft_3fe2397c-71a5-484c-a79f-4ec61782ccfb.html",
+          "publishedAt": "2026-12-27T15:00:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Klaus Müller, Chef der Bundesnetzagentur, kritisiert die Deutsche Bahn.",
-            "Er bemängelt das Baustellen-Management und attestiert „Chaos“."
+            "Chinas Autoindustrie verzeichnet 28,5 Prozent Gewinneinbruch.",
+            "Krise betrifft VW, BMW und Mercedes."
           ],
-          "omittedContext": "Konkrete Konsequenzen oder drohende Auflagen für die Bahn werden nicht genannt.",
-          "framingNote": "Zuspitzende Boulevard- oder Online-Meldung, die das Kernzitat in den Vordergrund stellt."
-        }
-      ]
-    },
-    {
-      "id": "story_b1b4f251d902",
-      "title": "Hausexplosion in Jülich: Polizei findet Sprengstoff und ermittelt",
-      "summary": "Nach einer heftigen Explosion in einem Wohnhaus in Jülich an Heiligabend hat die Polizei bei Durchsuchungen Sprengstoff sichergestellt. Die Ermittler gehen dem Verdacht nach, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterialien hantiert haben könnte. Von dem jungen Mann fehlt nach wie vor jede Spur, während die Betroffenheit in der Region groß ist und Hilfsaktionen für betroffene Anwohner anlaufen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T11:47:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Nach Hausexplosion: Polizei bestätigt Fund von Sprengstoff",
-          "url": "https://www.focus.de/panorama/welt/nach-hausexplosion-polizei-bestaetigt-fund-von-sprengstoff_c1526cbc-d53b-4ff2-996f-97444908678e.html",
-          "publishedAt": "2026-12-27T11:47:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Nach Hausexplosion in Jülich an Heiligabend bestätigte die Polizei den Fund von Sprengstoff.",
-            "Die Information wurde gegenüber dem WDR bestätigt."
-          ],
-          "omittedContext": "Es werden keine Angaben zum Verbleib des mutmasslichen Bewohners oder zu Verletzten gemacht.",
-          "framingNote": "Kurzer, faktenorientierter Polizeibericht."
+          "omittedContext": "Die spezifischen Maßnahmen der deutschen Hersteller zur Krisenbewältigung fehlen.",
+          "framingNote": "Focus rahmt das Thema als wirtschaftliche Bedrohung für deutsche Konzerne."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
-          "url": "https://www.welt.de/vermischtes/article6b30f1ea74e1f287882e8fd5/juelich-nrw-hausexplosion-vermutlich-durch-sprengstoff-ausgeloest-nur-noch-wenig-hoffnung-fuer-18-jaehrigen.html",
-          "publishedAt": "2026-12-27T11:22:42.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittler vermuten, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterial hantierte.",
-            "Von dem jungen Mann fehlt jede Spur, es gibt nur noch wenig Hoffnung."
-          ],
-          "omittedContext": "Die genaue Herkunft der Substanzen und Details zum Schadensausmaß am Gebäude werden nicht detailliert aufgeschlüsselt.",
-          "framingNote": "Dramaturgisch dichtere Schilderung des vermutlichen Unglückshergangs."
-        }
-      ]
-    },
-    {
-      "id": "story_118a1e6a5662",
-      "title": "Kritik an geplanter Sieben-Tage-Fuarzttermin-Garantie durch Krankenkassen",
-      "summary": "Die von Bundesgesundheitsminister Andreas Linnemann angestrebte Sieben-Tage-Garantie für dringende fachärztliche Termine stößt bei den gesetzlichen Krankenkassen auf Kritik. Der Spitzenverband der Kassen bewertet das Vorhaben zwar als Schritt in die richtige Richtung, hält die Regelung jedoch für zu pauschal, um Wartezeiten nachhaltig zu verkürzen. Die Diskussion verdeutlicht die unterschiedlichen Ansichten zur Reformbedürftigkeit des deutschen Gesundheitssystems.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T12:15:58.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch",
-          "url": "https://www.deutschlandfunk.de/kassen-sehen-sieben-tage-garantie-fuer-facharztbesuche-kritisch-100.html",
-          "publishedAt": "2026-12-27T12:15:58.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Gewinne von Chinas Autobauern brechen ein - trotz Exportboom",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
+          "publishedAt": "2026-12-27T14:37:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Spitzenverband der gesetzlichen Krankenkassen sieht Sieben-Tage-Garantie kritisch.",
-            "Maßnahme gilt laut Kassen nicht als ausreichend zur nachhaltigen Wartezeitverkürzung."
+            "Chinesische Autobauer setzen verstärkt auf Export.",
+            "Nachfrage im Inland schwächelt.",
+            "Erbitterter Preiskampf verschärft die Krise."
           ],
-          "omittedContext": "Detaillierte Alternativvorschläge der Krankenkassen zur Terminvergabe werden nicht genannt.",
-          "framingNote": "Kompakte, institutionell orientierte Agenturmeldung aus Sicht der Kassenvertretung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Gesundheit: Kassen kritisieren Arzt-Termin-Garantie als zu pauschal",
-          "url": "https://www.handelsblatt.com/politik/deutschland/gesundheit-kassen-kritisieren-arzt-termin-garantie-als-zu-pauschal/100280427.html",
-          "publishedAt": "2026-12-27T11:37:47.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Versicherte sollen in dringenden Fällen maximal sieben Tage auf einen Termin warten.",
-            "Krankenkassen bezeichnen den Schritt als zu pauschal."
-          ],
-          "omittedContext": "Es wird offengelassen, wie Praxen finanziell oder organisatorisch entlastet werden sollen, um diese Fristen einzuhalten.",
-          "framingNote": "Wirtschafts- und gesundheitspolitischer Nachrichtenüberblick."
+          "omittedContext": "Die Auswirkungen auf die globale Lieferkette werden nicht thematisiert.",
+          "framingNote": "ZDFheute berichtet sachlich über die Marktdynamik in China."
         }
       ]
     }
