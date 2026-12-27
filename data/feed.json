@@ -1,18 +1,474 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:24:36.222Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-27T00:34:14.524Z",
+  "storyCount": 10,
   "stories": [
     {
-      "id": "story_f00cf9ee594a",
-      "title": "Tödliche Schüsse vor Imbiss in Dresden",
-      "summary": "Vor einem Imbiss in Dresden ist es am zweiten Weihnachtstag zu einer gewaltsamen Auseinandersetzung gekommen, bei der Schüsse fielen. Zwei Männer wurden schwer verletzt; einer von ihnen verstarb wenig später im Krankenhaus. Die Polizei konnte einen Tatverdächtigen direkt vor Ort festnehmen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 0,
-      "rightPercent": 75,
+      "id": "story_c700e3bcb9b8",
+      "title": "Ausschreitungen und Proteste gegen die Regierung in Israel",
+      "summary": "In Israel kommt es den dritten Samstag in Folge zu Massenprotesten und Krawallen gegen die neue Regierung von Ministerpräsident Gadi Eisenkot. Zu den Kundgebungen in Tel Aviv hatten neben Oppositionsgruppen auch Anhänger des ehemaligen Premiers Benjamin Netanjahu aufgerufen. Bei den Auseinandersetzungen mit der Polizei wurden mehrere Einsatzkräfte verletzt und es kam zu Straßensperren sowie Zusammenstößen.",
+      "articleCount": 11,
+      "sourceCount": 8,
+      "leftPercent": 27,
+      "centerPercent": 27,
+      "rightPercent": 46,
       "blindspotType": "none",
+      "latestPublishedAt": "2026-12-27T00:09:24.000Z",
+      "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
+          "url": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel/100280356.html",
+          "publishedAt": "2026-12-27T00:09:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Regierungsgegner demonstrieren den dritten Samstag in Folge in Tel Aviv",
+            "Proteste richten sich gegen die neue israelische Führung",
+            "Massives Polizeiaufgebot konnte Ausschreitungen nicht verhindern"
+          ],
+          "omittedContext": "Hintergründe und politische Details zur Bildung der neuen Regierung unter Eisenkot werden nicht näher beleuchtet.",
+          "framingNote": "Der Handelsblatt-Artikel berichtet sachlich und knapp über das anhaltende Protestgeschehen."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+          "url": "https://www.welt.de/politik/ausland/article6b3040a65a25007e0a36c6df/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html",
+          "publishedAt": "2026-12-26T22:51:45.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Anhänger Netanjahus randalieren in Tel Aviv mit Feuer auf Autobahnen und Angriffen auf Polizisten",
+            "Netanjahu rief zum Gewaltverzicht auf",
+            "Nachfolger Eisenkot wirft Netanjahu vor, durch Hassparolen Gewalt anzuheizen"
+          ],
+          "omittedContext": "Es fehlen tiefgreifende Analysen zur langfristigen innenpolitischen Stabilität des Landes.",
+          "framingNote": "WELT stellt die scharfe politische Konfrontation zwischen Netanjahu und seinem Nachfolger in den Vordergrund."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Ausschreitungen in Israel bei Demo gegen Regierung Eisenkot",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html",
+          "publishedAt": "2026-12-26T22:46:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Es ist die dritte Samstagsdemonstration von Regierungsgegnern in Israel",
+            "Ex-Premier Netanjahu hatte ebenfalls zu den Protesten aufgerufen",
+            "Die Polizei ging gegen gewaltvolle Ausschreitungen vor"
+          ],
+          "omittedContext": "Die genauen Forderungen der verschiedenen Protestgruppen bleiben oberflächlich.",
+          "framingNote": "ZDFheute fasst die Ereignisse kompakt und neutral zusammen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
+          "url": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-102.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende Demonstranten versammelten sich zu einer Großkundgebung in Tel Aviv",
+            "Proteste richten sich gegen die Regierung von Ministerpräsident Eisenkot",
+            "Aufgerufen hatten Oppositionsgruppen und Anhänger Netanjahus"
+          ],
+          "omittedContext": "Konkrete politische Forderungen der Demonstranten jenseits des Regierungswechsels werden kaum vertieft.",
+          "framingNote": "Der Deutschlandfunk liefert einen nüchternen, klassischen Radio-Nachrichtenbericht."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Israel: Netanjahu kündigte Proteste bis zum Sturz der Regierung an – Krawalle in Tel Aviv",
+          "url": "https://www.handelsblatt.com/politik/international/israel-netanjahu-kuendigte-proteste-bis-zum-sturz-der-regierung-an/100280350.html",
+          "publishedAt": "2026-12-26T22:41:01.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Netanjahu kündigte zuvor Proteste bis zum Sturz der Regierung an",
+            "In Tel Aviv kam es zu Krawallen",
+            "Ministerpräsident kündigt hartes Vorgehen gegen Ausschreitungen an, ohne das Demonstrationsrecht einzuschränken"
+          ],
+          "omittedContext": "Die rechtlichen Rahmenbedingungen des Demonstrationsrechts in Israel werden nicht weiter ausgeführt.",
+          "framingNote": "Das Handelsblatt fokussiert stark auf die Ankündigungen des Ministerpräsidenten und die Eskalation vor Ort."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
+          "url": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel/100280337.html",
+          "publishedAt": "2026-12-26T22:13:19.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Regierungsgegner demonstrieren den dritten Samstag in Folge gegen die neue Führung",
+            "Ein massives Polizeiaufgebot begleitet die Proteste",
+            "Proteste finden in Israel statt"
+          ],
+          "omittedContext": "Spezifische Ursachen für den Regierungswechsel und die Bildung der Koalition werden nicht genannt.",
+          "framingNote": "Ein sehr kurzer, faktenorientierter Agentur- oder Kompaktbericht."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
+          "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6",
+          "publishedAt": "2026-12-26T22:03:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Demonstrationen gegen die neue israelische Regierung in Tel Aviv sind eskaliert",
+            "Premier Eisenkot und sein Sicherheitsminister planen Dringlichkeitssitzung",
+            "Steigende Zahl versuchter Lynchmorde bereitet Sorge"
+          ],
+          "omittedContext": "Die genaue juristische oder gesellschaftliche Definition der erwähnten Lynchmord-Versuche bleibt im Text unkonkret.",
+          "framingNote": "Der Spiegel dramatisiert die Lage durch den Verweis auf Dringlichkeitssitzungen und versuchte Lynchmorde."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Erneut Proteste gegen Regierung in Israel",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+          "publishedAt": "2026-12-26T21:00:34.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Am dritten Samstag in Folge protestieren Regierungsgegner in Israel",
+            "Es kommt zu Ausschreitungen und Auseinandersetzungen mit der Polizei",
+            "Ex-Premier Netanjahu hatte zuvor zu den Protesten aufgerufen"
+          ],
+          "omittedContext": "Der Artikel verzichtet auf Analysen zur langfristigen Dynamik der Protestbewegung.",
+          "framingNote": "Tagesschau berichtet standardisiert und sachlich über die wöchentlichen Demonstrationen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Tel Aviv: Zusammenstöße bei erneuten Protesten gegen israelische Regierung",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
+          "publishedAt": "2026-12-26T20:35:56.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehrere Polizisten wurden bei neuerlichen Protesten gegen die Regierung von Gadi Eisenkot verletzt",
+            "Proteste fanden in Tel Aviv statt",
+            "Ex-Premier Netanjahu hatte zu den Demos aufgerufen"
+          ],
+          "omittedContext": "Die genaue Zahl der Verletzten oder Festgenommenen wird nicht beziffert.",
+          "framingNote": "ZEIT Online hält den Bericht knapp und konzentriert sich auf die verletzten Polizisten."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "DIE NEUESTEN ENTWICKLUNGEN - Machtwechsel in Israel: Ausschreitungen bei Protesten gegen Israels Regierung",
+          "url": "https://www.nzz.ch/international/machtwechsel-in-israel-die-neuesten-entwicklungen-ld.10098411",
+          "publishedAt": "2026-12-26T20:18:48.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Machtwechsel in Israel führt zu massiven Protesten",
+            "Abgewählter Premier Netanyahu mobilisiert Anhänger gegen Regierung von Gadi Eisenkot",
+            "Landesweit kommt es zu Straßenblockaden und Zusammenstößen mit der Polizei"
+          ],
+          "omittedContext": "Internationale Reaktionen auf die innenpolitischen Unruhen werden ausgespart.",
+          "framingNote": "Die NZZ ordnet das Geschehen analytisch als Folge des Machtwechsels ein."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Gaza: Mindestens zehn Menschen bei israelischen Angriffen getötet",
+          "url": "https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99",
+          "publishedAt": "2026-12-26T19:44:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende gehen in Israel gegen die neue Regierung auf die Straße",
+            "Gleichzeitig gibt es Angriffe im Gazastreifen",
+            "Die Proteste in Tel Aviv sind Teil einer wöchentlichen Serie"
+          ],
+          "omittedContext": "Der Zusammenhang zwischen den Militäreinsätzen im Gazastreifen und den innenpolitischen Protesten wird nur lose hergestellt.",
+          "framingNote": "Der Spiegel verknüpft die innenpolitischen Proteste kurz mit den militärischen Entwicklungen."
+        }
+      ]
+    },
+    {
+      "id": "story_053f46adc860",
+      "title": "Israelischer Luftangriff im Libanon und Tötung eines Hisbollah-Kommandanten",
+      "summary": "Die israelische Armee hat erstmals seit Monaten einen Luftangriff im Großraum der libanesischen Hauptstadt Beirut ausgeführt. Nach Angaben des Militärs und Medienberichten galt der Angriff dem Generalstabschef bzw. einem hochrangigen Mitglied der Hisbollah-Miliz. Der Vorfall ereignet sich vor dem Hintergrund anhaltender regionaler Spannungen und geht mit Protesten sowie Straßensperren der Hisbollah im Libanon einher.",
+      "articleCount": 9,
+      "sourceCount": 8,
+      "leftPercent": 22,
+      "centerPercent": 22,
+      "rightPercent": 56,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T23:53:19.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+          "publishedAt": "2026-12-26T23:53:19.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Luftangriff fand nur wenige Kilometer südlich von Beirut statt",
+            "Angriff galt laut israelischer Armee dem Stabschef der Hisbollah",
+            "Tod des hochrangingen Mitglieds wurde zunächst noch nicht offiziell bestätigt"
+          ],
+          "omittedContext": "Konkrete Angaben zu Opfern oder Zerstörungen am Boden liegen noch nicht vor.",
+          "framingNote": "Tagesschau betont die Unsicherheit bezüglich der Bestätigung des Todes des Hisbollah-Kommandanten."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Luftangriff auf Großraum Beirut: Israel meldet Tod von Hisbollah-Generalstabschef",
+          "url": "https://www.n-tv.de/politik/Israel-meldet-Tod-von-Hisbollah-Generalstabschef-id31680585.html",
+          "publishedAt": "2026-12-26T22:25:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Erstmals greift die israelische Armee unter Premier Eisenkot Beirut an",
+            "Dabei soll der Generalstabschef der Hisbollah getötet worden sein",
+            "Es wäre bereits der dritte Kommandeur in Folge, den Israel ausschaltet"
+          ],
+          "omittedContext": "Die genauen Reaktionen der Hisbollah auf den Angriff werden nicht abschließend beleuchtet.",
+          "framingNote": "n-tv rahmt den Vorfall als Fortsetzung einer systematischen Tötungsserie von Kommandeuren."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+          "publishedAt": "2026-12-26T21:59:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Israelisches Militär greift Großraum Beirut an",
+            "Ziel war der Generalstabschef der Hisbollah",
+            "Über mögliche Verletzte gab es zunächst keine Angaben"
+          ],
+          "omittedContext": "Die Hintergründe der monatelangen Pause vor diesem Luftschlag werden nicht erklärt.",
+          "framingNote": "ZEIT Online hält sich streng an die spärlichen Anfangsinformationen der Nachrichtenagenturen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Konflikt im Libanon: Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-proteste-im-libanon-fluege-werden-gestrichen/100280325.html",
+          "publishedAt": "2026-12-26T21:59:01.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Hisbollah-Proteste im Libanon führen zu Flugstreichungen",
+            "Reisende müssen sich zu Fuß zum Flughafen durchschlagen",
+            "Brennende Reifen verursachen Rauchwolken"
+          ],
+          "omittedContext": "Der genaue Auslöser der landesweiten Proteste im Libanon wird im Text nicht tiefgehend erläutert.",
+          "framingNote": "Handelsblatt verknüpft die Lage im Libanon direkt mit den dortigen Protesten und Verkehrsbehinderungen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Israel-Hisbollah-Konflikt: Erstmals seit Monaten greift Israel wieder nahe Beirut an",
+          "url": "https://www.handelsblatt.com/politik/international/israel-hisbollah-konflikt-erstmals-seit-monaten-greift-israel-wieder-nahe-beirut-an/100280344.html",
+          "publishedAt": "2026-12-26T21:54:23.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Hisbollah blockiert im Libanon zentrale Zufahrtswege mit Protestaktionen",
+            "Israelisches Militär greift hochrangiges Mitglied der Miliz an",
+            "Angriff erfolgt erstmals seit Monaten nahe Beirut"
+          ],
+          "omittedContext": "Strategische Ziele der Hisbollah-Proteste bleiben vage.",
+          "framingNote": "Handelsblatt setzt den Schwerpunkt auf die Parallelen aus Blockaden im Inland und dem israelischen Luftschlag."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Israel tötet hochrangiges Hisbollah-Mitglied im Libanon",
+          "url": "https://www.welt.de/politik/ausland/article6b302f97a11b8fcd3184a002/terror-miliz-israel-toetet-hochrangiges-hisbollah-mitglied-im-libanon.html",
+          "publishedAt": "2026-12-26T21:25:48.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Luftangriff erfolgte im Gebiet von Dohat al-Hoss nahe Beirut",
+            "Ziel war ein hochrangiger Hisbollah-Kommandeur",
+            "Es ist der erste derartige Angriff unter Premier Gadi Eisenkot"
+          ],
+          "omittedContext": "Die langfristigen geopolitischen Konsequenzen dieses gezielten Schlags werden nicht diskutiert.",
+          "framingNote": "WELT formuliert sachlich und verweist auf die neue politische Führung in Israel."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
+          "url": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a",
+          "publishedAt": "2026-12-26T21:07:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Israelischer Luftschlag nahe Beirut",
+            "Hochrangiger Anführer der Hisbollah soll getötet worden sein",
+            "Angriff könnte angespannte Lage im Libanon weiter verschärfen"
+          ],
+          "omittedContext": "Details zu den verwendeten Waffensystemen oder dem genauen Ablauf des Angriffs fehlen.",
+          "framingNote": "Der Spiegel hebt vor allem die Eskalationsgefahr für die Region hervor."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Iran-Krieg: Israel tötet Hizbullah-Chef Bilal Abu Issa in Libanon",
+          "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+          "publishedAt": "2026-12-26T20:55:35.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Israel tötet Hizbullah-Chef Bilal Abu Issa in Libanon",
+            "Meldung erfolgt im Rahmen eines Live-Tickers zum Nahostkonflikt",
+            "Angriffe und Gegenangriffe halten an"
+          ],
+          "omittedContext": "Eine umfassende Einordnung des Konfliktverlaufs im Libanon wird in dem Ticker-Format nicht geboten.",
+          "framingNote": "Die NZZ präsentiert die Nachricht als fortlaufenden Ticker-Eintrag."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Israel: Generalstabschef der Hisbollah im Libanon getötet",
+          "url": "https://www.focus.de/politik/ausland/israel-generalstabschef-der-hisbollah-im-libanon-getoetet_e6056327-63f1-48c0-a405-1f8498d58534.html",
+          "publishedAt": "2026-12-26T20:11:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Israelische Armee tötet nach eigenen Angaben hochrangiges Mitglied der Hisbollah",
+            "Es soll sich um den Generalstabschef der Miliz handeln",
+            "Angriff fand im Libanon statt"
+          ],
+          "omittedContext": "Reaktionen libanesischer Offizieller werden nicht erwähnt.",
+          "framingNote": "Focus bringt die wichtigsten Meldepunkte in einer kurzen Eilmeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_45f090404ab8",
+      "title": "Kritik der Bundesnetzagentur am Baustellen-Management der Deutschen Bahn",
+      "summary": "Der Chef der Bundesnetzagentur hat das Baustellen-Management der Deutschen Bahn scharf kritisiert. Die Bahn informiere nicht rechtzeitig über Baustellen, wodurch Verkehrsunternehmen und Fahrgäste nicht angemessen reagieren könnten. Die Behörde kündigte zudem Entschädigungszahlungen für schlecht informierte Wettbewerber an.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-27T00:21:42.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Deutsche Bahn: Netzagentur-Chef kritisiert Baustellen-Management der Bahn",
+          "url": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme",
+          "publishedAt": "2026-12-27T00:21:42.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Chef der Bundesnetzagentur kritisiert Baustellen-Management der Bahn",
+            "Bahn informiere nicht rechtzeitig über Baustellen",
+            "Verkehrsunternehmen und Fahrgäste können nicht angemessen reagieren"
+          ],
+          "omittedContext": "Konkrete Zahlen zu den betroffenen Strecken oder Verspätungen werden nicht genannt.",
+          "framingNote": "ZEIT Online beleuchtet das Thema aus Verbraucher- und Unternehmenssicht."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Kommunikation inakzeptabel\": Netzagentur-Chef wirft Bahn Baustellen-Chaos vor",
+          "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html",
+          "publishedAt": "2026-12-26T23:03:43.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Netzagentur-Chef Müller bemängelt unzureichende Kommunikation der Bahn",
+            "Ankündigung von Entschädigungszahlungen an schlecht informierte Wettbewerber",
+            "Kritik richtet sich gegen die vielen Großbaustellen"
+          ],
+          "omittedContext": "Die genaue Höhe der Entschädigungen wird nicht beziffert.",
+          "framingNote": "n-tv stellt die regulatorischen Konsequenzen und Strafzahlungen in den Vordergrund."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "\"Tatsächlich herrscht hier Chaos\" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
+          "url": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesnetzagentur zeigt sich unzufrieden mit dem Baustellen-Management",
+            "Zustand wird als Chaos beschrieben",
+            "Kritik an der Informationspolitik der Deutschen Bahn"
+          ],
+          "omittedContext": "Reaktionen der Deutschen Bahn auf diese massiven Vorwürfe fehlen in der Meldung.",
+          "framingNote": "Deutschlandfunk bringt eine prägnante Zusammenfassung der Behördenkritik."
+        }
+      ]
+    },
+    {
+      "id": "story_c762d20e0f30",
+      "title": "Tödliche Schüssen vor Imbiss in Dresden",
+      "summary": "Bei einer Auseinandersetzung vor einem Imbiss in Dresden ist am zweiten Weihnachtstag ein 38-jähriger Mann erschossen worden. Ein weiterer Mann erlitt bei dem Streit schwere Schussverletzungen und wurde in ein Krankenhaus gebracht, wo er kurz darauf verstarb. Die Polizei konnte noch am Tatort einen Tatverdächtigen festnehmen.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "left_blindspot",
       "latestPublishedAt": "2026-12-26T21:10:31.000Z",
       "articles": [
         {
@@ -26,29 +482,12 @@
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Auseinandersetzung vor einem Imbiss in Dresden",
-            "Zwei Männer schwer verletzt, einer davon verstorben",
-            "Schusswaffe eingesetzt"
+            "Streit vor Imbiss in Dresden eskaliert mit Schusswaffe",
+            "Zwei Männer werden schwer verletzt",
+            "Einer der Männer stirbt im Krankenhaus"
           ],
-          "omittedContext": "Hintergründe und Motive zum Streit zwischen den beteiligten Personen bleiben unklar.",
-          "framingNote": "Sachlicher und neutraler Kriminalitätsbericht mit Fokus auf die Fakten des Vorfalls."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Kriminalität: Tödliche Schüsse vor Imbiss in Dresden - Festnahme",
-          "url": "https://www.zeit.de/news/2026-12/26/schuesse-in-dresden-grosseinsatz-der-polizei",
-          "publishedAt": "2026-12-26T21:07:20.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tödliche Schüsse vor Imbiss in Dresden",
-            "Es gab eine Festnahme"
-          ],
-          "omittedContext": "Der Artikel enthält kaum Fließtext und lässt jegliche Details zum Tathergang oder Opfer offen.",
-          "framingNote": "Kurzmeldung ohne tiefere kontextuelle Einordnung."
+          "omittedContext": "Das Motiv der Tat und die Identität des Verdächtigen werden im Bericht nicht genannt.",
+          "framingNote": "FAZ.NET berichtet sachlich über den Tathergang im Rahmen einer Polizeimeldung."
         },
         {
           "sourceId": "focus",
@@ -61,12 +500,12 @@
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Auseinandersetzung am zweiten Weihnachtstag in Dresden",
-            "38-jähriges Opfer erschossen",
-            "Ein weiterer Mann schwer verletzt"
+            "38-Jähriger bei Auseinandersetzung vor Dönerbude in Dresden erschossen",
+            "Zweiter Mann erlitt schwere Verletzungen",
+            "Tat ereignete sich am zweiten Weihnachtstag"
           ],
-          "omittedContext": "Es werden keine Angaben zur Identität des Opfers oder des Verdächtigen gemacht.",
-          "framingNote": "Fokus auf die Opfer und die polizeiliche Mitteilung im Ticker-Stil."
+          "omittedContext": "Es werden keine Hintergründe zum Beziehungsgeflecht oder Streitgrund der Beteiligten genannt.",
+          "framingNote": "Focus schildert die Tat ortsbezogen und detailliert nach Polizeiaussagen."
         },
         {
           "sourceId": "welt",
@@ -80,126 +519,201 @@
           "factuality": "high",
           "keyFacts": [
             "Streit vor Imbiss in Dresden endet tödlich",
-            "Zwei Schussverletzte, einer im Krankenhaus verstorben",
-            "Tatverdächtiger noch am Tatort festgenommen"
+            "Zwei Menschen erleiden schwere Schussverletzungen, einer stirbt im Krankenhaus",
+            "Ein Mann wird noch am Tatort festgenommen"
           ],
-          "omittedContext": "Konkrete Hintergründe zur Tatwaffe oder zum Streitgrund fehlen.",
-          "framingNote": "Kompakte, schnell lesbare Ticker-Meldung."
+          "omittedContext": "Angaben zur Nationalität der Täter oder Opfer macht der Artikel nicht.",
+          "framingNote": "WELT fasst das polizeiliche Einschreiten und die Festnahme kurz zusammen."
         }
       ]
     },
     {
-      "id": "story_b1689a6ab4a4",
-      "title": "Todesfälle und Massenpanik bei Essensspenden in Nigeria",
-      "summary": "In Nigeria ist es an Weihnachten bei der Verteilung von Essensspenden zu verheerenden Gedrängem gekommen. Angesichts massiver Ernährungsunsicherheit im Land brachen Panik und ein unkontrollierter Ansturm aus. Dabei starben insgesamt etwa 40 Menschen.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
+      "id": "story_eb012ff75cc4",
+      "title": "Verlegung von US-Tankflugzeugen nach Florida heizt Kuba-Spekulationen an",
+      "summary": "Die US-Luftwaffe hat rund 20 Tankflugzeuge auf Luftwaffenstützpunkten in Florida verlegt. Die Verlegung sowie die Sichtung eines US-Kriegsschiffes vor der Küste Kubas sorgen für internationale Spekulationen über einen möglichen Militärschlag. Das Pentagon hat sich zu den Hintergründen bisher nicht geäußert.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T21:06:16.000Z",
+      "latestPublishedAt": "2026-12-26T23:39:04.000Z",
       "articles": [
         {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Spannungen mit Kuba: US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+          "url": "https://www.zeit.de/news/2026-12/27/us-luftwaffe-verlegt-tankflugzeuge-nach-florida",
+          "publishedAt": "2026-12-26T23:39:04.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+            "Spannungen mit Kuba als Hintergrund genannt",
+            "Verlegung sorgt für Aufsehen"
+          ],
+          "omittedContext": "Detaillierte militärische Analysen oder offizielle Stellungnahmen der kubanischen Regierung fehlen.",
+          "framingNote": "ZEIT Online hält die Meldung kurz und verweist auf die regionalen Spannungen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Spannungen mit Kuba: US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+          "url": "https://www.handelsblatt.com/politik/international/spannungen-mit-kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280352.html",
+          "publishedAt": "2026-12-26T23:39:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Sichtung eines Kriegsschiffs vor Kuba und Flugzeugverlegung heizen Spekulationen an",
+            "Verlegung von Flugzeugen sorgt für Aufsehen",
+            "Möglicher Militärschlag im Gespräch"
+          ],
+          "omittedContext": "Konkrete Bestätigungen für eine geplante militärische Operation liegen nicht vor.",
+          "framingNote": "Handelsblatt verknüpft die Schiffssichtung mit den Flugzeugverlegungen zu einer Spekulationswelle."
+        },
+        {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nigeria - Rund 40 Tote bei Gedränge um Essensspenden",
-          "url": "https://www.deutschlandfunk.de/rund-40-tote-bei-gedraenge-um-essensspenden-100.html",
-          "publishedAt": "2026-12-26T21:06:16.000Z",
+          "title": "Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+          "url": "https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-110.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Vorfall ereignete sich an Weihnachten in Nigeria",
-            "Rund 40 Tote bei Gedränge um Essensspenden"
+            "US-Militär hält sich bedeckt",
+            "Berichte über Sichtung eines US-Kriegsschiffes vor Kuba",
+            "US-Militär weder bestätigt noch dementiert Berichte"
           ],
-          "omittedContext": "Es wird nicht näher auf die strukturellen Ursachen der Hungersnot eingegangen.",
-          "framingNote": "Kurze Agenturmeldung mit Fokus auf die Opferzahl."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Stadt Calabar - Mindestens 19 Tote bei Gedränge in Nigeria wegen angeblicher Verteilung von kostenlosem Reis",
-          "url": "https://www.deutschlandfunk.de/mindestens-19-tote-bei-gedraenge-in-nigeria-wegen-angeblicher-verteilung-von-kostenlosem-reis-100.html",
-          "publishedAt": "2026-12-26T21:06:16.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 19 Tote bei Gedränge in Calabar",
-            "Anlass war die angegebene Verteilung kostenloser Lebensmittel"
-          ],
-          "omittedContext": "Der Bericht konzentriert sich vor allem auf die Stadt Calabar, während andere Regionen möglicherweise betroffen waren.",
-          "framingNote": "Beschreibt die dramatischen Umstände der Massenpanik sachlich."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
-          "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
-          "publishedAt": "2026-12-26T19:45:20.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
-            "Vorfälle ereigneten sich in Nigeria zu Weihnachten",
-            "Viele Menschen leiden unter Hunger"
-          ],
-          "omittedContext": "Die genauen logistischen Abläufe der Spendenverteilung werden nicht beleuchtet.",
-          "framingNote": "Ordnet das Unglück in den Kontext der landesweiten Hungersnot ein."
+          "omittedContext": "Hintergründe zu den Manövern oder Aufklärungsmissionen werden nicht erläutert.",
+          "framingNote": "Deutschlandfunk berichtet betont neutral und verweist auf die Zurückhaltung des Militärs."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Doppelte Tragödie in Nigeria: Mindestens 40 Menschen sterben bei weihnachtlichen Essensausgaben",
-          "url": "https://www.n-tv.de/panorama/Nigeria-Massenpanik-bei-Essensausgabe-an-Weihnachten-fordert-40-Tote-id31680464.html",
-          "publishedAt": "2026-12-26T19:26:33.000Z",
+          "title": "Spekulationen um Militäreinsatz: USA ziehen Tankflugzeuge nahe Kuba zusammen",
+          "url": "https://www.n-tv.de/politik/USA-ziehen-Tankflugzeuge-nahe-Kuba-zusammen-id31680540.html",
+          "publishedAt": "2026-12-26T21:00:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Rund 35 Millionen Menschen in Nigeria von Ernährungsunsicherheit betroffen",
-            "Rund 40 Tote bei Essensausgaben an Weihnachten",
-            "Ausbruch von Panik führte zu Todesfällen"
+            "Rund 20 US-Tankflugzeuge landen binnen weniger Stunden in Florida",
+            "Pentagon schweigt zu den Hintergründen",
+            "US-Kriegsschiffe kreuzen vor Kubas Nordküste"
           ],
-          "omittedContext": "Zusätzliche politische Reaktionen auf das Unglück fehlen.",
-          "framingNote": "Kombiniert die Nachricht mit Kontext zur generellen Lebensmittelkrise."
+          "omittedContext": "Langfristige strategische Absichten der USA bleiben unklar.",
+          "framingNote": "n-tv betont die Geheimniskrämerei des Pentagons und die räumliche Nähe zu Kuba."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "In unmittelbare Nähe zu Kuba – US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
+          "url": "https://www.welt.de/politik/ausland/article6b3022b0a11b8fcd31849f34/flugdaten-in-unmittelbare-naehe-zu-kuba-us-armee-verlegt-fast-20-tankflugzeuge-nach-florida.html",
+          "publishedAt": "2026-12-26T20:42:34.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Fast 20 Tankflugzeuge nach Florida verlegt",
+            "Landung auf Stützpunkten in Tampa und Jacksonville",
+            "Süden Floridas ist nur 145 Kilometer von Kuba entfernt"
+          ],
+          "omittedContext": "Die politische Dimension des Verhältnisses zwischen den USA und Kuba wird nicht vertieft.",
+          "framingNote": "WELT liefert geografische Einordnung der Stützpunkte zur Verdeutlichung der Nähe."
         }
       ]
     },
     {
-      "id": "story_ac729582977d",
-      "title": "Luftraumverletzung durch russische Drohne in Polen",
-      "summary": "Nach jüngsten Zwischenfällen in Finnland hat ein weiteres NATO-Land eine Luftraumverletzung gemeldet. Das polnische Militär bestätigte, dass eine russische Drohne in den Luftraum des Landes eingedrungen und im Südosten niedergegangen ist. Internationale Verbündete verurteilten das Vorgehen Moskaus scharf.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
+      "id": "story_2ef215e2daf8",
+      "title": "Russische Angriffe und Drohnenzwischenfall in Polen nach Weihnachtswaffenruhe",
+      "summary": "Nach dem Ende einer zweitägigen Waffenruhe zu Weihnachten hat Russland die Ukraine wieder mit Raketen und Kampfdrohnen angegriffen, wobei unter anderem in Kiew und Dnipro Infrastruktur getroffen wurde. Im Zuge dieser Angriffe geriet zudem eine russische Drohne in den polnischen Luftraum und ging im Südosten des NATO-Landes nieder. Die polnische Luftwaffe fing zudem ein Aufklärungsflugzeug über der Ostsee ab.",
+      "articleCount": 9,
+      "sourceCount": 8,
+      "leftPercent": 22,
+      "centerPercent": 45,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T21:06:16.000Z",
+      "latestPublishedAt": "2026-12-26T22:42:28.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
-          "url": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-100.html",
-          "publishedAt": "2026-12-26T21:06:16.000Z",
+          "title": "Nach Weihnachtspause - Russland greift Ukraine wieder mit Raketen an",
+          "url": "https://www.deutschlandfunk.de/russland-greift-ukraine-wieder-mit-raketen-an-108.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Polen meldet Luftraumverletzung durch russisches Flugobjekt",
-            "Folgt auf ähnliche Zwischenfälle in Finnland"
+            "Russland greift Ukraine nach zweitägiger Waffenruhe wieder mit Raketen an",
+            "Angriffe erfolgen kurz nach Ende der Weihnachtspause",
+            "Einsatz von Kampfdrohnen gemeldet"
           ],
-          "omittedContext": "Details zu möglichen Abwehrmaßnahmen oder Schäden am Boden werden nicht genannt.",
-          "framingNote": "Kurze Nachricht über die Ausweitung grenzüberschreitender Vorfälle."
+          "omittedContext": "Schadensbilanzen oder Opferzahlen der jüngsten Angriffe werden nicht genannt.",
+          "framingNote": "Deutschlandfunk bringt eine kompakte Nachricht über das Ende der Waffenruhe."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+          "url": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-104.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polen meldet Luftraumverletzung durch russische Drohne",
+            "Vorfall folgt auf Luftraumverletzungen in Finnland",
+            "Polen ist ein weiteres NATO-Land mit einem solchen Vorfall"
+          ],
+          "omittedContext": "Reaktionen der NATO oder Moskaus auf den Vorfall fehlen in dieser Meldung.",
+          "framingNote": "Deutschlandfunk reiht den Vorfall in Polen in eine Serie von Zwischenfällen ein."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
+          "publishedAt": "2026-12-26T21:57:52.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
+            "Flugzeug flog ohne eingeschaltete Identifikationssignale über die Ostsee",
+            "Flugzeug flog ohne Flugplan"
+          ],
+          "omittedContext": "Politische Konsequenzen oder diplomatische Proteste werden nicht erwähnt.",
+          "framingNote": "Süddeutsche Zeitung berichtet sachlich über den Abfangvorgang der Luftwaffe."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Ukraine-Krieg im Live-Ticker: Millionenstadt Dnipro nach russischem Angriff ohne Strom",
+          "url": "https://www.focus.de/politik/ausland/ukraine-krieg-im-live-ticker-aktuelle-news-zu-russlands-angriffskrieg_21f98b0d-72b1-49a1-b8f9-17b739ba7743.html",
+          "publishedAt": "2026-12-26T21:57:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Millionenstadt Dnipro nach russischem Angriff ohne Strom",
+            "News zum Ukraine-Krieg und laufende Aktualisierungen",
+            "Berichte über Russlands Angriffskrieg"
+          ],
+          "omittedContext": "Detaillierte Reparaturarbeiten oder humanitäre Lage vor Ort werden nicht ausgeführt.",
+          "framingNote": "Focus fasst die aktuellen Kriegsentwicklungen in einem Tickerformat zusammen."
         },
         {
           "sourceId": "nzz",
@@ -213,10 +727,11 @@
           "factuality": "high",
           "keyFacts": [
             "Russische Drohne gerät in polnischen Luftraum",
-            "Ereignet sich im Zuge des anhaltenden Krieges gegen die Ukraine"
+            "Krieg dauert seit fast fünf Jahren an",
+            "Live-Ticker zu den wichtigsten Entwicklungen"
           ],
-          "omittedContext": "Die unmittelbaren Konsequenzen des Drohneneinschlags bleiben unklar.",
-          "framingNote": "Ticker-Format zur kontinuierlichen Begleitung des Ukraine-Krieges."
+          "omittedContext": "Einordnung der militärischen Taktik Russlands fehlt im Live-Ticker.",
+          "framingNote": "NZZ bettet den Grenzzwischenfall in einen laufenden Liveticker ein."
         },
         {
           "sourceId": "spiegel",
@@ -229,132 +744,284 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Russische Drohne verletzt NATO-Luftraum in Polen",
-            "Drohne ist bei Hrubieszow im Südosten niedergegangen"
+            "Russische Drohne verletzt Luftraum des NATO-Landes Polen",
+            "Drohne ist bei Hrubieszow im Südosten niedergegangen",
+            "Auswirkungen des Angriffskrieges auf NATO-Staaten"
           ],
-          "omittedContext": "Reaktionen der polnischen Regierung auf diplomatischer Ebene werden nicht vertieft.",
-          "framingNote": "Berichtet sachlich über die Eskalation im polnisch-ukrainischen Grenzgebiet."
-        }
-      ]
-    },
-    {
-      "id": "story_8513af53ae5b",
-      "title": "Massenproteste gegen die neue israelische Regierung",
-      "summary": "In Israel sind Regierungsgegner zum dritten Mal in Folge an einem Samstag zu Großdemonstrationen auf die Straßen gegangen. Die Proteste richten sich gegen die neue Führung unter Ministerpräsident Gadi Eisenkot und wurden unter anderem vom ehemaligen Premier Netanjahu unterstützt. Es kam abermals zu Auseinandersetzungen mit der Polizei und Straßensperren.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
-      "centerPercent": 50,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-26T21:06:16.000Z",
-      "articles": [
+          "omittedContext": "Untersuchungsergebnisse zur genauen Herkunft oder dem Absturzgrund der Drohne stehen aus.",
+          "framingNote": "Der Spiegel fokussiert sich auf die sicherheitspolitische Dimension für die NATO."
+        },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
-          "url": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html",
-          "publishedAt": "2026-12-26T21:06:16.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Kurz nach der Waffenruhe: Russland legt Versorgung in Kiew lahm - Selenskyj erwartet \"massiven Angriff\"",
+          "url": "https://www.n-tv.de/politik/Russland-legt-Versorgung-in-Kiew-lahm-Selenskyj-erwartet-massiven-Angriff-id31680539.html",
+          "publishedAt": "2026-12-26T20:59:46.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Tausende Demonstranten in Tel Aviv",
-            "Proteste gegen die Regierung Eisenkot",
-            "Unterstützung durch Anhänger von Netanjahu"
+            "Raketen schlagen kurz nach Ablauf der Waffenruhe in Kiew ein",
+            "Mindestens ein Mensch getötet und Infrastruktur zerstört",
+            "Selenskyj erwartet massiven Angriff"
           ],
-          "omittedContext": "Die genaue politische Agenda der neuen Regierung wird nicht im Detail erläutert.",
-          "framingNote": "Neutraler Bericht über innenpolitische Spannungen in Israel."
+          "omittedContext": "Internationale Reaktionen auf den Bruch der Waffenruhe werden nicht aufgeführt.",
+          "framingNote": "n-tv dramatisiert die Lage durch den Kontrast zur vorherigen Waffenruhe."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Erneut Proteste gegen Regierung in Israel",
-          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-          "publishedAt": "2026-12-26T21:00:34.000Z",
+          "title": "Selenskyj warnt vor neuen russischen Angriffen",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+          "publishedAt": "2026-12-26T19:15:12.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Drittes Wochenende in Folge mit Protesten in Israel",
-            "Ausschreitungen und Auseinandersetzungen mit der Polizei",
-            "Ex-Premier Netanjahu rief zu den Kundgebungen auf"
+            "Ukraine-Präsident Selenskyj warnt vor neuen russischen Angriffen",
+            "Russland sammelt aktuell Raketen an",
+            "Warnung vor Angriffen in den letzten Tagen des Jahres"
           ],
-          "omittedContext": "Hintergründe zur Regierungsbildung und den genauen Auslösern der Reformdebatten fehlen.",
-          "framingNote": "Betont die Eskalation und die Rolle des ehemaligen Premierministers."
+          "omittedContext": "Es werden keine militärischen Geheimdienstquellen für die Behauptung genannt.",
+          "framingNote": "Tagesschau transportiert die offizielle Warnung des ukrainischen Präsidenten."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Demonstrationen: Auseinandersetzungen bei Protesten in Israel",
-          "url": "https://www.handelsblatt.com/politik/international/demonstrationen-auseinandersetzungen-bei-protesten-in-israel/100280337.html",
-          "publishedAt": "2026-12-26T20:55:29.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Alarm an der Ostgrenze – russische Drohne gerät in polnischen Luftraum",
+          "url": "https://www.welt.de/politik/ausland/article6b3031225a25007e0a36c652/ukraine-krieg-alarm-an-der-ostgrenze-russische-drohne-geraet-in-polnischen-luftraum.html",
+          "publishedAt": "2026-12-26T21:45:54.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Demonstrationen gegen die neue israelische Führung",
-            "Massives Polizeiaufgebot vor Ort",
-            "Findet am dritten Samstag in Folge statt"
+            "Russische Drohne gerät in polnischen Luftraum",
+            "Vermutung, dass Drohne durch ukrainische Luftabwehr gestört wurde und Kurs abkam",
+            "Luftalarm für Woiwodschaft Lublin ausgerufen"
           ],
-          "omittedContext": "Konkrete politische Forderungen der Demonstrierenden werden nicht näher genannt.",
-          "framingNote": "Kompakter Überblick über das Demonstrationsgeschehen."
+          "omittedContext": "Eine offizielle Bestätigung der ukrainischen Einwirkung auf die Drohne steht aus.",
+          "framingNote": "WELT zieht Vermutungen über eine Kursabweichung durch ukrainische Abwehr in Betracht."
+        }
+      ]
+    },
+    {
+      "id": "story_4c32a11fa69e",
+      "title": "Treffen zwischen neuem und altem \"Harry Potter\"-Darsteller Dominic McLaughlin und Daniel Radcliffe",
+      "summary": "Der zwölfjährige Dominic McLaughlin, der in der kommenden HBO-Serie die Rolle des Harry Potter übernehmen wird, hat seinen Vorgänger Daniel Radcliffe getroffen. In einem Gespräch tauschten sie sich über die Erfahrungen aus und der frühere Hauptdarsteller gab dem Jungen Ratschläge für die bevorstehende Zeit. Zudem äußerte sich Autorin J.K. Rowling verteidigend zu rassistischen Anfeindungen gegen einen anderen Darsteller der Serie.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-27T00:17:58.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Zwölfjähriger fand Gespräch gut : Neuer \"Harry Potter\" Dominic McLaughlin traf Daniel Radcliffe",
+          "url": "https://www.n-tv.de/leute/Neuer-Harry-Potter-Dominic-McLaughlin-traf-Daniel-Radcliffe-id31680607.html",
+          "publishedAt": "2026-12-27T00:17:58.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Neuer Harry-Potter-Darsteller Dominic McLaughlin traf Daniel Radcliffe",
+            "Zwölfjähriger verrät, worüber sie gesprochen haben",
+            "Daniel Radcliffe gab dem Jungen vorab Ratschläge"
+          ],
+          "omittedContext": "Rechtliche oder vertragliche Details zur neuen HBO-Serie werden nicht genannt.",
+          "framingNote": "n-tv berichtet unterhaltsam über die Begegnung der beiden Generationen."
         },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Neuer „Harry Potter“ Dominic McLaughlin bekommt Rat von Daniel Radcliffe",
+          "url": "https://www.focus.de/kultur/kino-tv/neuer-harry-potter-dominic-mclaughlin-bekommt-rat-von-daniel-radcliffe_a5fcfc76-752a-484a-8d16-ddc3235a64cc.html",
+          "publishedAt": "2026-12-26T20:29:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Dominic McLaughlin ist der neue Harry Potter in der HBO-Serie",
+            "Er hat Daniel Radcliffe persönlich kennengelernt",
+            "Früherer Hauptdarsteller gab ihm vorab Ratschläge"
+          ],
+          "omittedContext": "Der genaue Starttermin der Serie wird nicht erwähnt.",
+          "framingNote": "Focus fasst die Promi-Anekdote in einem kurzen Artikel zusammen."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Die Menge an Melanin ist irrelevant“ – J.K. Rowling verteidigt Schauspieler Essiedu gegen Rassismus",
+          "url": "https://www.welt.de/vermischtes/article6b301eaaa11b8fcd31849eea/harry-potter-serie-die-menge-an-melanin-ist-irrelevant-j-k-rowling-verteidigt-schauspieler-essiedu-gegen-rassismus.html",
+          "publishedAt": "2026-12-26T20:21:49.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "J.K. Rowling verteidigt Schauspieler Essiedu gegen Rassismus nach Morddrohungen",
+            "Essiedu wurde als Severus Snape besetzt",
+            "Kritik an der Besetzung reisst nicht ab"
+          ],
+          "omittedContext": "Die juristischen Schritte gegen die Verfasser der Morddrohungen werden nicht thematisiert.",
+          "framingNote": "WELT stellt die Kontroverse um die Besetzung und die Reaktionen der Autorin in den Vordergrund."
+        }
+      ]
+    },
+    {
+      "id": "story_0bace07f51a4",
+      "title": "Kritik der Krankenkassen an der geplanten 7-Tage-Farantie für Facharzttermine",
+      "summary": "Pläne der Politik für eine 7-Tage-Garantie zur Vergabe dringender Facharzttermine stoßen bei den gesetzlichen Krankenkassen auf deutliche Kritik. Kassenvertreter fordern stattdessen Fristen, die sich am tatsächlichen medizinischen Bedarf orientieren, statt pauschaler Vorgaben. Ihrer Ansicht nach helfe eine starre Frist nur in absoluten Dringlichkeitsfällen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T23:10:55.000Z",
+      "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Tel Aviv: Erneute Auseinandersetzungen bei Protesten gegen israelische Regierung",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
-          "publishedAt": "2026-12-26T20:35:56.000Z",
+          "title": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
+          "url": "https://www.zeit.de/gesundheit/2026-12/facharzttermine-carsten-linnemann-cdu-krankenkassen-7-tage-garantie",
+          "publishedAt": "2026-12-26T23:10:55.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Erneute Auseinandersetzungen bei Protesten in Tel Aviv",
-            "Großes Polizeiaufgebot im Einsatz",
-            "Proteste richten sich gegen Regierung Eisenkot"
+            "Gesundheitsminister strebt 7-Tage-Farantie für dringende Facharzttermine an",
+            "Krankenkassen fordern bedarfsgerechte Fristen",
+            "Kritik an der Umsetzbarkeit der starren Frist"
           ],
-          "omittedContext": "Die langfristigen politischen Folgen für die Stabilität des Landes werden nicht analysiert.",
-          "framingNote": "Fokus auf den polizeilichen Großeinsatz und die Zusammenstöße."
+          "omittedContext": "Konkrete Vorschläge der Kassen für alternative Wartezeit-Modelle fehlen.",
+          "framingNote": "ZEIT Online beleuchtet den Konflikt zwischen politischem Ziel und Kasseninteressen sachlich."
         },
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "DIE NEUESTEN ENTWICKLUNGEN - Machtwechsel in Israel: Auseinandersetzungen bei Protesten in Israel",
-          "url": "https://www.nzz.ch/international/machtwechsel-in-israel-die-neuesten-entwicklungen-ld.10098411",
-          "publishedAt": "2026-12-26T20:18:48.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Abgewählter Premier Netanyahu mobilisiert Anhänger gegen Regierung Eisenkot",
-            "Strassenblockaden und Zusammenstöße mit der Polizei im ganzen Land"
-          ],
-          "omittedContext": "Die Sichtweise der amtierenden Regierung auf die Proteste kommt zu kurz.",
-          "framingNote": "Analytische Einordnung der anhaltenden innenpolitischen Dauerkrise."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Tausende demonstrieren in Israel gegen Regierung Eisenkot",
-          "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html",
-          "publishedAt": "2026-12-26T20:47:00.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Hilft nur in dringenden Fällen\": Krankenkassen zweifeln an Linnemanns 7-Tage-Garantie",
+          "url": "https://www.n-tv.de/politik/Krankenkassen-zweifeln-an-Linnemanns-7-Tage-Garantie-id31680594.html",
+          "publishedAt": "2026-12-26T23:03:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Dritte Samstagsdemonstration von Regierungsgegnern in Israel",
-            "Aufruf auch durch Ex-Premier Netanjahu",
-            "Polizei wappnet sich gegen Ausschreitungen"
+            "Krankenkassen zweifeln an Linnemanns 7-Tage-Garantie",
+            "Ziel müsse medizinisch angemessene Versorgung für alle sein",
+            "Vorgabe helfe nur in dringenden Fällen"
           ],
-          "omittedContext": "Details zu verletzten Personen oder Festnahmen werden nicht genannt.",
-          "framingNote": "Nachrichtenüberblick über die bevorstehenden und laufenden Proteste."
+          "omittedContext": "Es wird nicht erklärt, wie die Finanzierung zusätzlicher Termine im System gelöst werden soll.",
+          "framingNote": "n-tv rahmt das Thema als gesundheitspolitische Auseinandersetzung zwischen Minister und Kassen."
+        }
+      ]
+    },
+    {
+      "id": "story_15c05cd9bcdc",
+      "title": "Hochwasser durch El Niño in Paraguay und Evakuierung von Alberdi",
+      "summary": "In Paraguay sind Hunderttausende Menschen von starken Regenfällen und schweren Überschwemmungen in Folge des El-Niño-Phänomens betroffen. Die 7.500-Einwohner-Stadt Alberdi soll aufgrund des drohenden Hochwassers nun vollständig evakuiert werden. Die Behörden leiteten entsprechende Rettungs- und Evakuierungsmaßnahmen ein.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T23:17:05.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "El Niño: Tausende müssen in Paraguay wegen El Niño ihr Zuhause verlassen",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/alberdi-paraguay-evakuierung-fluss-el-nino",
+          "publishedAt": "2026-12-26T23:17:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Hunderttausende in Paraguay von Überschwemmungen betroffen",
+            "7.500-Einwohner-Stadt Alberdi soll vollständig evakuiert werden",
+            "Starke Regenfälle und El Niño als Ursache"
+          ],
+          "omittedContext": "Langfristige Klimaschutzmaßnahmen oder internationale Hilfslieferungen werden nicht erwähnt.",
+          "framingNote": "ZEIT Online fokussiert sich auf das Schicksal der betroffenen Stadt und die Dimension der Überschwemmungen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "El Niño - Tausende Menschen sollen in Paraguay wegen Hochwassers evakuiert werden",
+          "url": "https://www.deutschlandfunk.de/tausende-menschen-sollen-in-paraguay-wegen-hochwassers-evakuiert-werden-106.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tausende Menschen sollen in Paraguay wegen Hochwassers evakuiert werden",
+            "Stadt Alberdi soll wegen drohenden Hochwassers evakuiert werden",
+            "El-Niño-Phänomen als Ursache genannt"
+          ],
+          "omittedContext": "Genaue Zahlen zu den bereits untergebrachten Obdachlosen fehlen.",
+          "framingNote": "Deutschlandfunk bringt eine kurze, sachliche Agenturmeldung über die Evakuierung."
+        }
+      ]
+    },
+    {
+      "id": "story_c972767401dd",
+      "title": "Massenpanik und tödliches Gedränge bei Essensspenden in Nigeria",
+      "summary": "In Nigeria ist es an Weihnachten bei der Ausgabe von Essensspenden zu einer verheerenden Massenpanik gekommen. Die wirtschaftliche Not und der große Hunger vieler Menschen führten zu einem unkontrollierten Ansturm auf Lebensmittel. Bei dem Gedränge starben nach Angaben etwa 40 Menschen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-26T22:42:28.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nigeria - Rund 40 Tote bei Gedränge um Essensspenden",
+          "url": "https://www.deutschlandfunk.de/rund-40-tote-bei-gedraenge-um-essensspenden-104.html",
+          "publishedAt": "2026-12-26T22:42:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Rund 40 Tote bei Gedränge um Essensspenden in Nigeria",
+            "Ereignis fand an Weihnachten statt",
+            "Hunger und Verzweiflung als Hintergrund"
+          ],
+          "omittedContext": "Die Identität der Organisatoren der Essensspenden wird nicht näher beleuchtet.",
+          "framingNote": "Deutschlandfunk berichtet extrem knapp und sachlich über die Tragödie."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+          "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+          "publishedAt": "2026-12-26T19:45:20.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+            "Viele Menschen leiden unter großer Not und Hunger",
+            "Zu Weihnachten enden Lebensmittelausgaben immer wieder tödlich"
+          ],
+          "omittedContext": "Strukturelle Ursachen der Hungersnot in der Region werden nicht vertieft.",
+          "framingNote": "Tagesschau beleuchtet den humanitären Hintergrund und die Verzweiflung der Bevölkerung."
         }
       ]
     }
