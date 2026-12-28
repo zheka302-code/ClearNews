@@ -1,569 +1,388 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T03:48:18.096Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-28T07:19:43.475Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_832382cbad62",
-      "title": "Präsidentschaftswahl in Serbien",
-      "summary": "Der Chemieprofessor Radomir Saičić, Kandidat der Studentenliste, hat die Präsidentschaftswahl in Serbien gewonnen. Er löst damit Aleksandar Vučić als Staatschef ab. Der Wahlerfolg folgt auf den Sieg der Studentenliste bei den Parlamentswahlen vor zwei Monaten.",
-      "articleCount": 7,
-      "sourceCount": 6,
-      "leftPercent": 14,
-      "centerPercent": 57,
-      "rightPercent": 29,
+      "id": "story_bbdffbd17689",
+      "title": "Hauseinsturz in Leverkusen",
+      "summary": "In Leverkusen ist in der Nacht ein vierstöckiges Mehrfamilienhaus eingestürzt. Die Rettungskräfte suchen in den Trümmern nach Verschütteten, wobei die Feuerwehr von elf vermissten Personen ausgeht. Evakuierungsmaßnahmen im Umfeld des Gebäudes wurden eingeleitet.",
+      "articleCount": 8,
+      "sourceCount": 5,
+      "leftPercent": 38,
+      "centerPercent": 37,
+      "rightPercent": 25,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T03:42:00.000Z",
+      "latestPublishedAt": "2026-12-28T06:56:34.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nordrhein-Westfalen - Haus in Leverkusen teilweise eingestürzt - 11 Vermisste",
+          "url": "https://www.deutschlandfunk.de/haus-in-leverkusen-teilweise-eingestuerzt-11-vermisste-102.html",
+          "publishedAt": "2026-12-28T06:56:34.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Einsturz eines vierstöckigen Mehrfamilienhauses in Leverkusen",
+            "11 Personen werden vermisst"
+          ],
+          "omittedContext": "Es fehlen Informationen über die Ursache des Einsturzes oder den aktuellen Stand der Rettungsarbeiten.",
+          "framingNote": "Sachlich-berichtende Darstellung des Ereignisses."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Einsturz eines Wohnhauses in Leverkusen: Rettungskräfte suchen nach Hauseinsturz in Leverkusen nach Vermissten",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-mehrfamilienhaus-explosion-alkenrath-gxe",
+          "publishedAt": "2026-12-28T06:48:21.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Einsturz im Stadtteil Alkenrath",
+            "11 Vermisste",
+            "Eine Person konnte bereits gerettet werden"
+          ],
+          "omittedContext": "Keine Angaben zur Identität der Betroffenen oder zur Statik des Gebäudes.",
+          "framingNote": "Fokus auf den Rettungseinsatz."
+        },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
-          "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
-          "publishedAt": "2026-12-28T03:42:00.000Z",
+          "title": "Wohnhaus in Leverkusen eingestürzt - Elf Vermisste",
+          "url": "https://www.zdfheute.de/video/leverkusen-hauseinsturz-video-102.html",
+          "publishedAt": "2026-12-28T06:48:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić ist neuer Präsident Serbiens",
-            "Saičić ist Chemieprofessor",
-            "Er folgt auf Aleksandar Vučić"
+            "Mehrstöckiges Wohnhaus eingestürzt",
+            "11 Vermisste"
           ],
-          "omittedContext": "Die Hintergründe zur Studentenliste und deren politisches Programm werden nicht näher erläutert.",
-          "framingNote": "Sachlich-berichtend, fokussiert auf den politischen Machtwechsel."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
-          "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-102.html",
-          "publishedAt": "2026-12-28T03:30:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Saičić ist 65 Jahre alt",
-            "Er erreicht laut Teilergebnissen rund 84 Prozent der Stimmen"
-          ],
-          "omittedContext": "Die Auswirkungen des Machtwechsels auf die regionale Stabilität werden nicht thematisiert.",
-          "framingNote": "Neutral, konzentriert sich auf die Zahlen und den Kandidaten."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
-          "publishedAt": "2026-12-28T02:05:24.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Studentenliste gewann bereits Parlamentswahlen im Oktober",
-            "Saičić ist Kandidat der Studentenliste"
-          ],
-          "omittedContext": "Die genauen Umstände des Machtwechsels nach der langen Ära Vučić bleiben oberflächlich.",
-          "framingNote": "Analytisch, ordnet den Sieg in den Kontext des vorangegangenen Parlamentswahlerfolgs ein."
+          "omittedContext": "Keine Details zum genauen Zeitpunkt oder zur Ursache.",
+          "framingNote": "Kurze, nachrichtliche Meldung."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "Vom Chemielabor auf den Präsidentensitz: Radomir Saicic ist der neue Staatschef Serbiens",
-          "url": "https://www.nzz.ch/international/saicic-entscheidet-laut-einer-prognose-die-praesidentenwahl-in-serbien-klar-fuer-sich-ld.10102336",
-          "publishedAt": "2026-12-27T22:12:19.000Z",
+          "title": "Wohnhaus in Leverkusen eingestürzt – elf Personen werden vermisst",
+          "url": "https://www.nzz.ch/panorama/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen-ld.10102505",
+          "publishedAt": "2026-12-28T06:45:57.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić ist neuer Staatschef",
-            "Der elektorale Kurswechsel ist abgeschlossen"
+            "Einsturz am frühen Morgen",
+            "11 Vermisste"
           ],
-          "omittedContext": "Keine Informationen zu den Reaktionen der Opposition oder internationalen Partnern.",
-          "framingNote": "Fokussiert auf die politische Zäsur."
+          "omittedContext": "Keine Informationen über Verletzte oder den Zustand der Geretteten.",
+          "framingNote": "Neutraler Nachrichtenbericht."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Wohnhaus in Leverkusen eingestürzt",
+          "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html",
+          "publishedAt": "2026-12-28T06:40:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Hauseinsturz in Leverkusen",
+            "11 Vermisste"
+          ],
+          "omittedContext": "Keine weiteren Details zum Gebäude oder zur Umgebung.",
+          "framingNote": "Kurzmeldung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
+          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
+          "publishedAt": "2026-12-28T06:22:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Hauseinsturz in Leverkusen",
+            "Evakuierungen laufen"
+          ],
+          "omittedContext": "Keine Angaben zur Anzahl der Vermissten oder zum Rettungsfortschritt.",
+          "framingNote": "Fokus auf laufende Maßnahmen."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung",
-          "publishedAt": "2026-12-27T21:42:32.000Z",
+          "title": "Mehrfamilienhaus: Elf Vermisste nach Hauseinsturz in Leverkusen",
+          "url": "https://www.zeit.de/news/2026-12/28/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen",
+          "publishedAt": "2026-12-28T06:35:54.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić wird neuer Staatspräsident",
-            "Erfolg der Studentenbewegung"
+            "Mehrfamilienhaus in Leverkusen eingestürzt",
+            "11 Vermisste"
           ],
-          "omittedContext": "Keine Details zum Abstimmungsverhalten oder zur Wahlbeteiligung.",
-          "framingNote": "Kurz und prägnant."
+          "omittedContext": "Keine Informationen zu den Hintergründen des Einsturzes.",
+          "framingNote": "Kurzmeldung."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
-          "url": "https://www.handelsblatt.com/politik/international/praesidentenwahl-wahlerfolg-von-saicic-festigt-machtwechsel-in-serbien/100280472.html",
-          "publishedAt": "2026-12-27T21:48:21.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Notfälle: Hauseinsturz in Leverkusen - was wir wissen und was nicht",
+          "url": "https://www.zeit.de/news/2026-12/28/hauseinsturz-in-leverkusen-was-wir-wissen-und-was-nicht",
+          "publishedAt": "2026-12-28T06:38:30.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić gewinnt Präsidentenwahl",
-            "Machtwechsel in Serbien noch nicht vollständig abgeschlossen"
+            "Hauseinsturz in Leverkusen",
+            "Laufende Suche nach Vermissten"
           ],
-          "omittedContext": "Es wird nicht erklärt, warum der Machtwechsel noch nicht als abgeschlossen gilt.",
-          "framingNote": "Vorsichtig abwägend."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-          "publishedAt": "2026-12-27T23:36:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Saičić gewinnt laut Teilergebnis",
-            "Studentenliste triumphierte vor zwei Monaten bei Parlamentswahlen"
-          ],
-          "omittedContext": "Keine Informationen über die politische Ausrichtung der Studentenliste.",
-          "framingNote": "Neutral, rein informativ."
+          "omittedContext": "Keine Details zu den Opfern oder der Ursache.",
+          "framingNote": "Einordnung des Wissensstandes."
         }
       ]
     },
     {
-      "id": "story_6c713fc8a3be",
-      "title": "US-Exportkontrollgesetz für KI-Chips",
-      "summary": "US-Präsident Donald Trump hat sich gegen das neue Exportkontrollgesetz für KI-Chips ausgesprochen, da er negative Auswirkungen auf das Verhältnis zu China befürchtet. Da er jedoch auf ein Veto verzichtet, tritt das Gesetz ohne seine Unterschrift in Kraft. Das Gesetz zielt darauf ab, den Zugang Chinas zu moderner Chip-Technologie zu beschränken.",
-      "articleCount": 9,
-      "sourceCount": 7,
-      "leftPercent": 45,
-      "centerPercent": 22,
+      "id": "story_fc043161aa1f",
+      "title": "Rekordwert bei deutschen Rüstungsexporten 2026",
+      "summary": "Die Bundesregierung hat im Jahr 2026 Rüstungsexporte in Höhe von über 20 Milliarden Euro genehmigt. Die Ukraine bleibt der wichtigste Abnehmer, während Israel ebenfalls zu den Top-Empfängern zählt. Die Opposition und politische Kommentatoren bewerten den Anstieg unterschiedlich.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
       "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T03:30:42.000Z",
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-28T06:56:34.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben",
-          "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
-          "publishedAt": "2026-12-28T03:30:42.000Z",
+          "title": "Anfrage der Linken - Deutsche Rüstungsexporte erreichen 2026 Rekordwert",
+          "url": "https://www.deutschlandfunk.de/deutsche-ruestungsexporte-erreichen-2026-rekordwert-100.html",
+          "publishedAt": "2026-12-28T06:56:34.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Trump verweigert Unterschrift unter Exportkontrollgesetz",
-            "Gesetz betrifft Hochleistungs-Computerchips"
+            "Rüstungsexporte über 20 Milliarden Euro",
+            "Anfrage der Linken"
           ],
-          "omittedContext": "Die genauen Auswirkungen auf die US-Wirtschaft werden nicht detailliert beschrieben.",
-          "framingNote": "Kurz und sachlich."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
-          "url": "https://www.spiegel.de/ausland/donald-trump-soll-wegen-chipgesetz-vor-drittem-weltkrieg-gewarnt-haben-a-08c1beae-1d73-4645-9538-70cb583f43c3",
-          "publishedAt": "2026-12-28T03:28:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump fürchtet Zerrüttung des Verhältnisses zu China",
-            "Trump hält chinesischen Angriff auf Taiwan für unvermeidlich"
-          ],
-          "omittedContext": "Die Quelle der Medienberichte über die Warnung vor dem dritten Weltkrieg wird nicht genannt.",
-          "framingNote": "Fokussiert auf die geopolitischen Ängste des Präsidenten."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Trump lässt Exportkontrollgesetz zu KI-Chips ohne seine Unterschrift in Kraft treten",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-ki-chips-kongress-exportkontrollen-trump-handel-li.3593852",
-          "publishedAt": "2026-12-28T02:57:28.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gesetz tritt ohne Unterschrift in Kraft",
-            "Nvidia-Skandal war Auslöser für das Gesetz"
-          ],
-          "omittedContext": "Details zum Nvidia-Skandal fehlen.",
-          "framingNote": "Erklärend, ordnet den Hintergrund ein."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Streit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
-          "url": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html",
-          "publishedAt": "2026-12-28T02:09:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump warnt intern vor drittem Weltkrieg",
-            "Gesetz betrifft KI-Chips"
-          ],
-          "omittedContext": "Die Glaubwürdigkeit der internen Warnung wird nicht hinterfragt.",
-          "framingNote": "Dramatisierend durch die Erwähnung des dritten Weltkriegs."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Handelsstreit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
-          "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280492.html",
-          "publishedAt": "2026-12-28T01:58:53.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump will Gesetz weder unterzeichnen noch stoppen",
-            "Exportregeln könnten Verhältnis zu China zerrütten"
-          ],
-          "omittedContext": "Keine Informationen über die Reaktion des Kongresses.",
-          "framingNote": "Sachlich."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang",
-          "publishedAt": "2026-12-27T23:41:34.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gesetz tritt ohne Unterschrift in Kraft",
-            "Trump hält bestehende Regeln für ausreichend"
-          ],
-          "omittedContext": "Keine Erwähnung der Kritik aus China.",
-          "framingNote": "Fokussiert auf Trumps Begründung."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft",
-          "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33",
-          "publishedAt": "2026-12-27T23:24:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verzichtet auf Veto",
-            "China droht mit Gegenmaßnahmen"
-          ],
-          "omittedContext": "Art der angedrohten Gegenmaßnahmen wird nicht spezifiziert.",
-          "framingNote": "Neutral und informativ."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Trump will Chipgesetz wegen Beziehung zu China nicht unterzeichnen – verzichtet aber auf Veto",
-          "url": "https://www.welt.de/politik/ausland/article6b3196a65a25007e0a36d99d/exportkontrollen-trump-will-chipgesetz-wegen-beziehung-zu-china-nicht-unterzeichnen-verzichtet-aber-auf-veto.html",
-          "publishedAt": "2026-12-27T23:16:17.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Gesetz soll Lieferungen nach China bremsen",
-            "Kongress erhält mehr Aufsicht über Nvidia-Modelle"
-          ],
-          "omittedContext": "Keine Details zu den betroffenen Nvidia-Modellen.",
-          "framingNote": "Analytisch."
+          "omittedContext": "Keine Nennung der Empfängerländer oder der politischen Einordnung.",
+          "framingNote": "Fokus auf die parlamentarische Anfrage."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Es tritt wohl trotzdem in Kraft: Trump will Gesetz für schärfere Chip-Exportkontrollen doch nicht unterzeichnen",
-          "url": "https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html",
-          "publishedAt": "2026-12-27T22:49:46.000Z",
+          "title": "Israel unter den Top Ten: Deutsche Rüstungsexporte erreichen Rekordwert",
+          "url": "https://www.n-tv.de/politik/Deutsche-Ruestungsexporte-erreichen-Rekordwert-id31682269.html",
+          "publishedAt": "2026-12-28T06:53:22.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Trump hat es sich anders überlegt",
-            "Gesetz tritt bald in Kraft"
+            "Genehmigte Exporte: 20,7 Milliarden Euro",
+            "Ukraine wichtigster Abnehmer",
+            "Israel in der Spitzengruppe"
           ],
-          "omittedContext": "Der Prozess der Entscheidungsfindung bei Trump bleibt unklar.",
-          "framingNote": "Beschreibt den Prozess als sprunghaft."
-        }
-      ]
-    },
-    {
-      "id": "story_5801f79f4fb2",
-      "title": "US-Drohungen gegen Kuba",
-      "summary": "US-Präsident Donald Trump hat das Waffenarsenal Kubas als Bedrohung bezeichnet und eine mögliche Militärintervention in den Raum gestellt. Kanada hat seine Bürger vor Reisen nach Kuba gewarnt und zur Wahrung des Völkerrechts aufgerufen. Auch innerhalb der USA gibt es Kritik an einem möglichen Alleingang ohne parlamentarische Zustimmung.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
-      "centerPercent": 33,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T03:30:42.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Karibik - Sorge vor US-Militäreinsatz: Kanada rät von Reisen nach Kuba ab",
-          "url": "https://www.deutschlandfunk.de/sorge-vor-us-militaereinsatz-kanada-raet-von-reisen-nach-kuba-ab-100.html",
-          "publishedAt": "2026-12-28T03:30:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kanada rät von Reisen nach Kuba ab",
-            "Sorge vor US-Militäreinsatz"
-          ],
-          "omittedContext": "Keine Details zu den angeblichen Drohnenvorräten.",
-          "framingNote": "Fokussiert auf die Reisewarnung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: Donald Trump bezeichnet kubanische Drohnenvorräte als Bedrohung",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-kuba-militaereinsatz-usa",
-          "publishedAt": "2026-12-28T03:13:29.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bezeichnet kubanische Drohnen als Bedrohung",
-            "Kanada ruft zur Wahrung des Völkerrechts auf"
-          ],
-          "omittedContext": "Keine Informationen über die Reaktion der kubanischen Regierung.",
-          "framingNote": "Sachlich."
+          "omittedContext": "Keine detaillierte Begründung für den Anstieg der Zahlen.",
+          "framingNote": "Analytisch, hebt die Rolle Israels hervor."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "„Über das ganze Land verteilt“ – Trump warnt vor Kubas Raketen und Drohnen",
-          "url": "https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
-          "publishedAt": "2026-12-27T23:58:11.000Z",
+          "title": "Deutsche Rüstungsexporte erreichen Rekordwert – Ukraine auf Platz eins, Israel auf Platz sechs",
+          "url": "https://www.welt.de/wirtschaft/article6b3201e95a25007e0a36dc97/deutsche-ruestungsexporte-erreichen-rekordwert-ukraine-auf-platz-eins-israel-auf-platz-sechs.html",
+          "publishedAt": "2026-12-28T06:45:54.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump sieht Chance, Kuba zu befreien",
-            "Havanna kündigt Widerstand an"
+            "Exportwert: 20,71 Milliarden Euro",
+            "Ukraine Platz 1, Israel Platz 6",
+            "Außenminister Wadephul verteidigt Anstieg"
           ],
-          "omittedContext": "Keine Informationen über die Art des angekündigten Widerstands.",
-          "framingNote": "Fokussiert auf die Konfrontation."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Die USA nach den Midterms: Trump warnt vor Kubas Raketen und Drohnen",
-          "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-inmitten-wachsender-spannungen-warnt-trump-vor-kubas-raketen-und-drohnen-ld.10056111",
-          "publishedAt": "2026-12-27T23:55:11.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump warnt vor Kubas Raketen und Drohnen"
-          ],
-          "omittedContext": "Keine Details zur militärischen Lage.",
-          "framingNote": "Liveticker-Stil."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Spannungen mit Kuba: Trump warnt vor Kubas Raketen und Drohnen",
-          "url": "https://www.handelsblatt.com/politik/international/spannungen-mit-kuba-trump-warnt-vor-kubas-raketen-und-drohnen/100280479.html",
-          "publishedAt": "2026-12-27T23:29:45.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Wachsende Sorgen vor US-Angriff",
-            "Trump warnt vor Waffenarsenal"
-          ],
-          "omittedContext": "Keine Informationen über die Herkunft der Waffen.",
-          "framingNote": "Neutral."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Bitte keinen neuen Krieg\": Auch Republikaner warnen Trump eindringlich vor Angriff auf Kuba",
-          "url": "https://www.n-tv.de/politik/Auch-Republikaner-warnen-Trump-eindringlich-vor-Angriff-auf-Kuba-id31681886.html",
-          "publishedAt": "2026-12-27T21:55:28.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Republikaner warnen Trump vor Angriff",
-            "Angriff ohne parlamentarische Zustimmung kritisiert"
-          ],
-          "omittedContext": "Keine Namen der warnenden Republikaner genannt.",
-          "framingNote": "Fokussiert auf den internen Widerstand."
+          "omittedContext": "Keine kritische Gegenposition zur Regierungsmeinung.",
+          "framingNote": "Regierungsnahe Einordnung."
         }
       ]
     },
     {
-      "id": "story_7cd42d54abf0",
-      "title": "Kritik an der Krankenhausreform",
-      "summary": "Die gesetzlichen Krankenkassen in Deutschland äußern scharfe Kritik an der geplanten Krankenhausreform. Sie bezweifeln, dass die Reform ihre Ziele zur Verbesserung der Patientenversorgung erreichen wird. Die Umsetzung wird von den Kassen als ineffektiv und als „Trauerspiel“ bezeichnet.",
+      "id": "story_b51ee193bc8a",
+      "title": "Präsidentschaftswahl in Serbien",
+      "summary": "Radomir Saičić, der Kandidat der Studentenliste, hat die Präsidentschaftswahl in Serbien gewonnen. Er erreichte laut Wahlkommission knapp 85 Prozent der Stimmen. Die Wahlbeteiligung war insgesamt niedrig.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 67,
       "centerPercent": 33,
       "rightPercent": 0,
       "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-28T00:59:00.000Z",
+      "latestPublishedAt": "2026-12-28T06:56:34.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
+          "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-116.html",
+          "publishedAt": "2026-12-28T06:56:34.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Saičić gewinnt Präsidentschaftswahl",
+            "Knapp 85 Prozent der Stimmen",
+            "Kandidat der Studentenliste"
+          ],
+          "omittedContext": "Keine Informationen zur Wahlbeteiligung oder politischen Auswirkungen.",
+          "framingNote": "Sachliche Nachrichtenmeldung."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Gesundheitssystem: Krankenkassen zweifeln an Wirksamkeit der Krankenhausreform",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/krankenhausreform-gkv-spitzenverband-laender-ausnahmen",
-          "publishedAt": "2026-12-28T00:59:00.000Z",
+          "title": "Serbien: Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung",
+          "publishedAt": "2026-12-28T06:22:55.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Krankenkassen zweifeln an Wirksamkeit der Reform",
-            "Ausnahmeregelungen verhindern Änderungen"
+            "Radomir Saičić gewinnt Wahl",
+            "Niedrige Wahlbeteiligung"
           ],
-          "omittedContext": "Keine Details zu den spezifischen Ausnahmeregelungen.",
-          "framingNote": "Kritisch gegenüber der Reform."
+          "omittedContext": "Keine Angabe zum prozentualen Ergebnis.",
+          "framingNote": "Kurzmeldung."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
-          "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6",
-          "publishedAt": "2026-12-28T00:29:00.000Z",
+          "title": "Wahl in Serbien: Radomir Saičić wird neuer Präsident",
+          "url": "https://www.spiegel.de/ausland/wahl-in-serbien-radomir-saicic-wird-neuer-praesident-a-084734a0-cd50-498f-b938-c8d7cb1c8a4d",
+          "publishedAt": "2026-12-28T06:16:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Krankenkassen sehen Ziele verfehlt",
-            "Umsetzung als Trauerspiel bezeichnet"
+            "Saičić gewinnt Präsidentschaftswahl",
+            "Erfolg der Studentenliste"
           ],
-          "omittedContext": "Keine Stellungnahme des Gesundheitsministeriums.",
-          "framingNote": "Sehr kritisch."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Es ändert sich genau: nichts.\": Gesetzliche Krankenkassen halten Umsetzung der Krankenhausreform für Trauerspiel",
-          "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
-          "publishedAt": "2026-12-28T00:13:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Spitzenverband der Krankenkassen kritisiert Umsetzung",
-            "Spezialisierung von Kliniken als Ziel genannt"
-          ],
-          "omittedContext": "Keine Erwähnung der Vorteile, die Befürworter der Reform sehen.",
-          "framingNote": "Zitierend und kritisch."
+          "omittedContext": "Keine Details zum Wahlergebnis in Zahlen.",
+          "framingNote": "Einordnung in den Kontext des Machtwechsels."
         }
       ]
     },
     {
-      "id": "story_4491a867eca2",
-      "title": "Wirtschaftsausblick und Arbeitsmarkt",
-      "summary": "Wirtschaftsverbände blicken optimistisch auf das kommende Jahr und erwarten in vielen Branchen eine höhere Produktion. Trotz dieser Zuversicht wird jedoch kaum mit einem Anstieg der Beschäftigtenzahlen gerechnet. Der Arbeitsmarkt bleibt somit ein Sorgenkind, während gleichzeitig der Stellenabbau in der Industrie anhält.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 0,
-      "centerPercent": 75,
-      "rightPercent": 25,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-28T03:38:31.000Z",
+      "id": "story_4bda930744d2",
+      "title": "Deutsche Bahn kündigt Sanierungsphase an",
+      "summary": "Die Deutsche Bahn bereitet Reisende auf eine zweijährige Phase intensiver Baustellen und Sanierungen vor. Bahn-Manager Philipp Nagl bezeichnet die kommenden Jahre als Geduldsprobe für Fahrgäste. Ziel ist die umfassende Reparatur des Schienennetzes.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 40,
+      "rightPercent": 20,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-28T06:46:58.000Z",
       "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Viel weniger Ausbildungsplätze: Die Aussichten für den deutschen Arbeitsmarkt bleiben schlecht",
-          "url": "https://www.n-tv.de/wirtschaft/Die-Aussichten-fuer-den-deutschen-Arbeitsmarkt-bleiben-schlecht-id31682086.html",
-          "publishedAt": "2026-12-28T03:38:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Stellenabbau in der Industrie",
-            "Wenig junge Menschen in Ausbildung"
-          ],
-          "omittedContext": "Keine Informationen zu den Branchen, die vom Stellenabbau am stärksten betroffen sind.",
-          "framingNote": "Pessimistisch."
-        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
-          "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
-          "publishedAt": "2026-12-28T02:17:21.000Z",
+          "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+          "publishedAt": "2026-12-28T06:46:58.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "IW befragte 50 Verbände",
-            "Hälfte rechnet mit höherer Produktion",
-            "Nur fünf Verbände erwarten zusätzliche Jobs"
+            "Zwei Jahre Geduldsprobe",
+            "Baustellen auf wichtigen Strecken"
           ],
-          "omittedContext": "Keine Erwähnung der Gründe für den fehlenden Jobaufbau.",
-          "framingNote": "Datenbasiert."
+          "omittedContext": "Keine konkreten Strecken oder Zeitpläne genannt.",
+          "framingNote": "Fokus auf die Perspektive der Fahrgäste."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Was Wirtschaftsverbände für 2027 erwarten",
-          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
-          "publishedAt": "2026-12-28T00:39:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Bahnfahren bleibt auch 2027 eine Geduldsprobe",
+          "url": "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9",
+          "publishedAt": "2026-12-28T06:46:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Zuversicht in der Wirtschaft",
-            "Arbeitsmarktausblick trübt sich ein"
+            "24 weitere Monate Geduldsprobe",
+            "Philipp Nagl kündigt Sanierung an"
           ],
-          "omittedContext": "Keine Details zur Umfragemethodik.",
-          "framingNote": "Neutral."
+          "omittedContext": "Keine Details zu den Auswirkungen auf den Fahrplan.",
+          "framingNote": "Fokus auf die Ankündigung des Bahn-Managers."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Branchenausblick: Unternehmen gehen optimistischer in das neue Jahr",
-          "url": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html",
-          "publishedAt": "2026-12-27T23:05:39.000Z",
+          "title": "Mobilität: „24 weitere Monate Geduldsprobe“ – Deutsche Bahn schwört Kunden auf harte Zeiten ein",
+          "url": "https://www.handelsblatt.com/unternehmen/dienstleister/deutsche-bahn-bahn-schwoert-ihre-kunden-auf-weiter-harte-zeiten-ein/100280546.html",
+          "publishedAt": "2026-12-28T06:41:48.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Stimmung in der Wirtschaft bessert sich",
-            "Megatrend hilft Unternehmen"
+            "Fernzüge so unpünktlich wie nie",
+            "Reparaturjahre des Schienennetzes"
           ],
-          "omittedContext": "Der genannte 'Megatrend' wird nicht definiert.",
-          "framingNote": "Optimistisch."
+          "omittedContext": "Keine Lösungsansätze für die Unpünktlichkeit.",
+          "framingNote": "Kritische Darstellung der aktuellen Situation."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Umfassende Sanierungen: Deutsche Bahn stimmt Kunden auf zwei Jahre Geduldsprobe ein",
+          "url": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-stimmt-Kunden-auf-zwei-Jahre-Geduldsprobe-ein-id31682257.html",
+          "publishedAt": "2026-12-28T06:28:09.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei Jahre harte Zeiten",
+            "Umfassende Sanierungen"
+          ],
+          "omittedContext": "Keine Angaben zur Finanzierung der Sanierungen.",
+          "framingNote": "Fokus auf die Belastung für Kunden."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Deutsche Bahn: Bahn bezeichnet nächste Jahre wegen Sanierung als »Geduldsprobe«",
+          "url": "https://www.zeit.de/mobilitaet/2026-12/bahn-baustellen-2027-db-infrago-korridorsanierung-infrastruktur-gxe",
+          "publishedAt": "2026-12-28T06:23:49.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "48 Monate Kraftanstrengung",
+            "Sanierung des Streckennetzes"
+          ],
+          "omittedContext": "Keine Details zu den betroffenen Regionen.",
+          "framingNote": "Sachliche Zusammenfassung der DB-Aussage."
         }
       ]
     }
