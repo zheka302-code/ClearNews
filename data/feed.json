@@ -1,373 +1,316 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T15:40:31.541Z",
-  "storyCount": 2,
+  "generatedAt": "2026-12-28T18:38:01.310Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_56cb1c5e6f1e",
-      "title": "US-Militärschlag gegen Kuba und diplomatische Folgen",
-      "summary": "US-Präsident Donald Trump hat Militärschläge gegen Kuba angeordnet, die er als vollen Erfolg und notwendige Maßnahme gegen eine direkte Bedrohung durch kubanische Waffenprogramme bezeichnet. Als Reaktion auf den Angriff hat die kubanische Regierung die diplomatischen Beziehungen zu den USA abgebrochen und die Ausweisung von US-Diplomaten angekündigt. International wird der Vorfall kritisch beobachtet, wobei die Bundesregierung eine Klarstellung der USA fordert und Experten die völkerrechtliche Begründung des Angriffs infrage stellen.",
-      "articleCount": 16,
-      "sourceCount": 11,
-      "leftPercent": 31,
-      "centerPercent": 25,
-      "rightPercent": 44,
+      "id": "story_42acd46b2f1e",
+      "title": "US-Militärschlag gegen Kuba",
+      "summary": "Die USA haben unter Präsident Trump Militäranlagen in Havanna bombardiert, was international auf Kritik stößt. Während die US-Regierung den Angriff als notwendige Präzisionsaktion gegen eine Bedrohung rechtfertigt, verurteilen europäische Politiker und das kubanische Regime den Einsatz als völkerrechtswidrig. In der Region und in den USA löste die Aktion zudem Spekulationen über Insider-Wetten und eine Verschärfung der geopolitischen Spannungen aus.",
+      "articleCount": 7,
+      "sourceCount": 6,
+      "leftPercent": 43,
+      "centerPercent": 43,
+      "rightPercent": 14,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T15:38:39.000Z",
+      "latestPublishedAt": "2026-12-28T18:34:21.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: Trump stellt weitere Schläge gegen Kuba in Aussicht",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-          "publishedAt": "2026-12-28T15:38:39.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Präsident Trump stellt weitere Schläge gegen Kuba in Aussicht",
-            "Gespräche zwischen USA und kubanischer Führung finden statt"
-          ],
-          "omittedContext": "Die konkreten Ziele des Angriffs und die Art der angeblichen Bedrohung werden nicht detailliert erläutert.",
-          "framingNote": "Berichtet neutral über die Drohgebärden des US-Präsidenten."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zum US-Angriff: ++ Trump spricht von \"direkter Bedrohung\" für USA ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-          "publishedAt": "2026-12-28T15:37:30.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump spricht von direkter Bedrohung",
-            "Kubas Außenminister verkündet Abbruch der diplomatischen Beziehungen"
-          ],
-          "omittedContext": "Die Hintergründe der angeblichen Drohnenbedrohung werden nicht hinterfragt.",
-          "framingNote": "Fokussiert auf die unmittelbare Eskalation und die diplomatische Reaktion Kubas."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "US-Angriff auf Kuba: Trump sieht in Kuba »direkte Bedrohung« für die USA",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/angriff-kuba-donald-trump-usa-gxe",
-          "publishedAt": "2026-12-28T15:36:55.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump behauptet, Drohnen könnten US-Küste in Minuten erreichen",
-            "Kubas Staatschef weist die Vorwürfe zurück"
-          ],
-          "omittedContext": "Es fehlen Belege für die Existenz oder Einsatzfähigkeit der genannten kubanischen Waffensysteme.",
-          "framingNote": "Stellt die gegensätzlichen Behauptungen beider Seiten gegenüber."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-          "url": "https://www.zdfheute.de/politik/ausland/trump-usa-angriff-kuba-pressekonferenz-100.html",
-          "publishedAt": "2026-12-28T15:32:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump nennt Angriff vollen Erfolg",
-            "Kuba soll Drohnen-, Raketen- und Torpedoprogramm aufgebaut haben"
-          ],
-          "omittedContext": "Die völkerrechtliche Einordnung des Angriffs fehlt.",
-          "framingNote": "Gibt die US-Regierungssicht wieder."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung - internationale Kritik an Militäraktion",
           "url": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html",
-          "publishedAt": "2026-12-28T15:25:27.000Z",
+          "publishedAt": "2026-12-28T18:34:21.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesregierung verlangt Klarstellung",
+            "Bundesregierung fordert Klarstellung",
             "Internationale Kritik an Militäraktion"
           ],
-          "omittedContext": "Die genaue Art der internationalen Kritik wird nicht spezifiziert.",
-          "framingNote": "Betont die diplomatische Zurückhaltung der Bundesregierung."
+          "omittedContext": "Die genauen Hintergründe der US-Begründung für den Angriff fehlen.",
+          "framingNote": "Sachlich-distanzierte Berichterstattung über die diplomatische Reaktion."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Rückführungsflüge ausgesetzt: Kuba bricht diplomatische Beziehungen zu den USA ab",
-          "url": "https://www.n-tv.de/politik/Kuba-bricht-diplomatische-Beziehungen-zu-den-USA-ab-id31684255.html",
-          "publishedAt": "2026-12-28T15:22:10.000Z",
+          "title": "\"Sie tun, was wir sagen\": Trump schlägt mit imperialer Faust auf die Weltkarte",
+          "url": "https://www.n-tv.de/politik/Trump-schlaegt-mit-imperialer-Faust-auf-die-Weltkarte-id31684756.html",
+          "publishedAt": "2026-12-28T18:33:15.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Kuba bricht diplomatische Beziehungen ab",
-            "US-Diplomaten müssen das Land verlassen"
+            "Trump ordnet Militärschlag gegen Kuba an",
+            "Regime in Havanna zeigt sich widerstandsfähig"
           ],
-          "omittedContext": "Die Auswirkungen auf die Rückführungsflüge werden nur kurz erwähnt.",
-          "framingNote": "Konzentriert sich auf die diplomatischen Konsequenzen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Raketen auf Havanna: US-Präsident erklärt alle Ziele in Kuba für erreicht – aber warnt vor Gegenschlägen",
-          "url": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-          "publishedAt": "2026-12-28T15:19:10.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump warnt vor Vergeltungsmaßnahmen",
-            "Sicherheitsexperten äußern Zweifel an Begründung"
-          ],
-          "omittedContext": "Die Identität der zitierten Sicherheitsexperten bleibt ungenannt.",
-          "framingNote": "Kritische Einordnung der offiziellen US-Begründung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Militärschlag: Trump befiehlt Eskalation: US-Angriff auf Kuba",
-          "url": "https://www.handelsblatt.com/politik/international/militaerschlag-trump-befiehlt-eskalation-us-angriff-auf-kuba/100280556.html",
-          "publishedAt": "2026-12-28T15:07:23.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Kampfjets griffen kubanische Militäreinrichtungen an",
-            "Havanna spricht von Völkerrechtsverstoß"
-          ],
-          "omittedContext": "Keine Details zu den getroffenen Zielen.",
-          "framingNote": "Sachliche Zusammenfassung des militärischen Geschehens."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Europa mahnt die USA in leisen Tönen, einzig Linke verurteilen den Angriff auf Kuba deutlich",
-          "url": "https://www.nzz.ch/international/europa-mahnt-die-usa-in-leisen-toenen-einzig-linke-verurteilen-den-angriff-auf-kuba-deutlich-ld.10102804",
-          "publishedAt": "2026-12-28T15:06:38.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Europa mahnt USA in leisen Tönen",
-            "Linke verurteilen Angriff deutlich"
-          ],
-          "omittedContext": "Die spezifischen politischen Gründe für die Zurückhaltung der Europäer werden nur angedeutet.",
-          "framingNote": "Analysiert die europäische Reaktion auf den Konflikt."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Kuba-News: Trump nennt Kuba »direkte Bedrohung« für die USA",
-          "url": "https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1",
-          "publishedAt": "2026-12-28T15:04:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump stellt Luftschläge als Selbstverteidigung dar",
-            "Keine weiteren Angriffe geplant, sofern Kuba nicht reagiert"
-          ],
-          "omittedContext": "Die Analyse der militärischen Lage bleibt oberflächlich.",
-          "framingNote": "Fokussiert auf die Rhetorik der Selbstverteidigung."
+          "omittedContext": "Die konkreten militärischen Ziele werden nicht detailliert benannt.",
+          "framingNote": "Analytisch-kritische Einordnung der US-Außenpolitik unter Trump."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Kuba: Seit Generationen bereitet sich Kuba auf diesen Tag vor",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/kuba-lage-insel-menschen-machtelite",
-          "publishedAt": "2026-12-28T15:03:04.000Z",
+          "title": "USA und Kuba: Kubas Präsident wirft den USA vor, sein Land »ausrotten« zu wollen",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+          "publishedAt": "2026-12-28T18:29:34.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Havanna wurde bombardiert",
-            "Kubaner erlebten erste Stunden nach Angriff"
+            "Trump begründet Angriff mit Drohnengefahr",
+            "Präsident Díaz-Canel zeigt sich empört"
           ],
-          "omittedContext": "Die langfristigen Optionen des Regimes werden nicht konkretisiert.",
-          "framingNote": "Reportage-Stil mit Fokus auf die Perspektive der Bevölkerung."
+          "omittedContext": "Die Beweislage für die behauptete Drohnengefahr wird nicht hinterfragt.",
+          "framingNote": "Fokus auf die gegensätzlichen Narrative der beteiligten Präsidenten."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Was will Trump erreichen?",
+          "url": "https://www.zdfheute.de/video/zdfspezial/zdf-spezial---us-angriff-auf-kuba---was-will-trump-erreichen-100.html",
+          "publishedAt": "2026-12-28T18:20:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ziel war eine Militäranlage im Hafen von Havanna",
+            "Trump spricht von Präzisionsangriff"
+          ],
+          "omittedContext": "Die langfristigen Folgen für die kubanische Bevölkerung bleiben unklar.",
+          "framingNote": "Neutraler Überblick über den Ablauf des Angriffs."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks",
-          "url": "https://www.handelsblatt.com/politik/international/krise-zwischen-usa-und-kuba-kubas-aussenminister-kuba-ist-freund-des-us-volks/100280528.html",
-          "publishedAt": "2026-12-28T15:02:48.000Z",
+          "title": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA – Trump verteidigt den Militärschlag gegen breite Kritik",
+          "url": "https://www.handelsblatt.com/politik/international/kuba-trump-verteidigt-den-militaerschlag-gegen-breite-kritik/100280662.html",
+          "publishedAt": "2026-12-28T18:16:33.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Kubas Außenminister bestreitet Vorwürfe",
-            "Warnung vor fatalen Folgen eines US-Angriffs"
+            "Angriff stößt in den USA parteiübergreifend auf Ablehnung",
+            "Trump legt keine Beweise für Angriffspläne vor"
           ],
-          "omittedContext": "Die Art der angedrohten Folgen bleibt vage.",
-          "framingNote": "Gibt die kubanische Sichtweise wieder."
+          "omittedContext": "Die spezifischen Reaktionen der US-Opposition werden nur allgemein erwähnt.",
+          "framingNote": "Kritische Hinterfragung der offiziellen US-Begründung."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Militärschlag in Havanna: Kuba weist US-Begründungen für Angriff als falsch zurück",
-          "url": "https://www.faz.net/video/angriff-auf-havanna-kuba-weist-us-begruendungen-zurueck-201810503.html",
-          "publishedAt": "2026-12-28T14:59:45.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Trump: Angriffe auf Kuba waren \"voller Erfolg\"",
+          "url": "https://www.zeit.de/video/2026-12/trump-angriffe-auf-kuba-waren-voller-erfolg",
+          "publishedAt": "2026-12-28T17:53:32.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "USA griffen Hafen von Havanna an",
-            "Kubas Präsident Díaz-Canel weist Begründung zurück"
+            "Angriff erfolgte am frühen Montagmorgen",
+            "US-Kampfflugzeuge bombardierten Militäranlagen"
           ],
-          "omittedContext": "Keine Informationen über zivile Opfer oder Schäden.",
-          "framingNote": "Neutraler Bericht über den Schlagabtausch der Argumente."
+          "omittedContext": "Die völkerrechtliche Einordnung des Angriffs fehlt.",
+          "framingNote": "Kurze, nachrichtliche Zusammenfassung der Ereignisse."
         },
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Trump bezeichnet Angriffe als «vollen Erfolg» +++ Kuba bricht diplomatische Beziehungen zu den USA ab",
-          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
-          "publishedAt": "2026-12-28T14:58:09.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Lars Klingbeil verurteilt US-Angriff auf Kuba",
+          "url": "https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7",
+          "publishedAt": "2026-12-28T17:52:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Angriff auf Militäranlage und Marinewerft in Havanna",
-            "Kuba bricht diplomatische Beziehungen ab"
+            "Lars Klingbeil verurteilt Angriff",
+            "AfD äußert sich zurückhaltend"
           ],
-          "omittedContext": "Keine Angaben zu den eingesetzten Waffensystemen.",
-          "framingNote": "Ticker-Format zur schnellen Informationsvermittlung."
-        },
+          "omittedContext": "Die Positionen anderer Parteien werden nur oberflächlich gestreift.",
+          "framingNote": "Fokus auf die deutsche innenpolitische Reaktion auf den Konflikt."
+        }
+      ]
+    },
+    {
+      "id": "story_704a4125ab92",
+      "title": "Wohnhaus-Einsturz in Leverkusen",
+      "summary": "In Leverkusen ist ein Wohnhaus nach einer Explosion eingestürzt, wobei mindestens zwei Menschen ums Leben kamen. Rettungskräfte suchen unter Hochdruck nach weiteren Vermissten in den Trümmern. Die Polizei hat Ermittlungen aufgenommen und bewacht einen Verdächtigen im Krankenhaus.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-28T18:35:00.000Z",
+      "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Trump: Militäroperation auf Kuba gestartet",
-          "url": "https://www.focus.de/politik/ausland/trump-militaeroperation-auf-kuba-gestartet_a7e7e6b5-8c8d-4f7f-aa58-af5e0ca9ce09.html",
-          "publishedAt": "2026-12-28T14:57:00.000Z",
+          "title": "Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
+          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
+          "publishedAt": "2026-12-28T18:35:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "US-Militär griff in der Nacht Ziele auf Kuba an",
-            "Trump begründet Operation mit Sicherheit der USA"
+            "Zwei Todesopfer",
+            "Verdächtiger wird im Krankenhaus bewacht"
           ],
-          "omittedContext": "Keine Details zu den Zielen.",
-          "framingNote": "Kurze Zusammenfassung der Ereignisse."
-        },
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Angriff auf Kuba ist Völkerrechtsbruch: Freie Wahlen darf man nicht herbeibomben",
-          "url": "https://taz.de/Angriff-auf-Kuba-ist-Voelkerrechtsbruch/!6241230/",
-          "publishedAt": "2026-12-28T14:55:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff als Völkerrechtsbruch bezeichnet",
-            "Bundesregierung distanziert sich"
-          ],
-          "omittedContext": "Die rechtliche Argumentation für den Völkerrechtsbruch wird nicht vertieft.",
-          "framingNote": "Klar wertende, kritische Positionierung."
-        }
-      ]
-    },
-    {
-      "id": "story_b1bdfe836cb2",
-      "title": "Hauseinsturz in Leverkusen",
-      "summary": "Nach einem Hauseinsturz in Leverkusen, der durch eine Explosion verursacht wurde, laufen die Rettungsarbeiten unter Hochdruck. Bisher wurden zwei Todesopfer geborgen, während mehrere Personen noch vermisst werden. Nordrhein-Westfalens Ministerpräsident Henrik Wüst sprach den Einsatzkräften seinen Dank aus.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-28T15:38:22.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Hauseinsturz in Leverkusen: Rettungskräfte finden zweiten Toten nach Hauseinsturz in Leverkusen",
-          "url": "https://www.zeit.de/gesellschaft/2026-12/hauseinsturz-leverkusen-mehrfamilienhaus-truemmer-feuerwehr-gxe",
-          "publishedAt": "2026-12-28T15:38:22.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zweiter Toter nach Hauseinsturz geborgen",
-            "Ministerpräsident Wüst dankt Einsatzkräften"
-          ],
-          "omittedContext": "Keine Informationen zur Ursache der Explosion.",
-          "framingNote": "Fokussiert auf die Bergungsbilanz und politische Würdigung."
+          "omittedContext": "Die Ursache der Explosion wird nicht explizit genannt.",
+          "framingNote": "Fokus auf die polizeilichen Ermittlungen und die Opferzahlen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Rettungseinsatz - Zweites Todesopfer nach Hauseinsturz in Leverkusen gefunden, Suche nach Überlebenden hält an",
-          "url": "https://www.deutschlandfunk.de/zweites-todesopfer-nach-hauseinsturz-in-leverkusen-gefunden-suche-nach-ueberlebenden-haelt-an-100.html",
-          "publishedAt": "2026-12-28T15:25:27.000Z",
+          "title": "Rettungseinsatz - Zwei Tote nach Einsturz von Haus in Leverkusen - Suche nach Vermissten dauert an",
+          "url": "https://www.deutschlandfunk.de/zwei-tote-nach-einsturz-von-haus-in-leverkusen-suche-nach-vermissten-dauert-an-100.html",
+          "publishedAt": "2026-12-28T18:34:21.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Zweites Todesopfer gefunden",
-            "Suche nach Überlebenden hält an"
+            "Einsatzkräfte arbeiten die Nacht durch",
+            "Einsatz von Messtechnik, Kameras und Spürhunden"
           ],
-          "omittedContext": "Keine Angaben zur Anzahl der Vermissten.",
-          "framingNote": "Sachliche Berichterstattung über den Rettungseinsatz."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Leverkusen: Mindestens zwei Tote bei Hauseinsturz",
-          "url": "https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9",
-          "publishedAt": "2026-12-28T15:24:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens zwei Tote",
-            "Rund 300 Rettungskräfte im Einsatz"
-          ],
-          "omittedContext": "Keine Informationen über den Zustand der Verletzten.",
-          "framingNote": "Betont das Ausmaß des Großeinsatzes."
+          "omittedContext": "Die Identität der Opfer oder des Verdächtigen wird nicht thematisiert.",
+          "framingNote": "Fokus auf die laufenden Rettungsarbeiten."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
           "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-28T15:04:00.000Z",
+          "publishedAt": "2026-12-28T18:03:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Hauseinsturz nach Explosion",
-            "Mindestens zwei Tote und vier Verletzte"
+            "Mindestens zwei Tote",
+            "Vier Verletzte"
           ],
-          "omittedContext": "Keine Angaben zur Identität der Opfer.",
-          "framingNote": "Ticker-Stil mit Fokus auf die Opferzahlen."
+          "omittedContext": "Hintergründe zur Explosion fehlen.",
+          "framingNote": "Live-Ticker-Stil zur schnellen Informationsvermittlung."
+        }
+      ]
+    },
+    {
+      "id": "story_925afc9f6818",
+      "title": "Russischer Flugkörper im finnischen Luftraum",
+      "summary": "Der russische Präsident Putin hat in einem Telefonat mit dem finnischen Präsidenten Stubb eingeräumt, dass ein russischer Flugkörper in den finnischen Luftraum eingedrungen ist. Putin bezeichnete den Vorfall als technische Fehlfunktion und bedauerte den Zwischenfall. Der Flugkörper musste nach Berichten von der Luftwaffe abgeschossen werden.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-28T18:34:21.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
+          "url": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-100.html",
+          "publishedAt": "2026-12-28T18:34:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Putin räumt Eindringen ein",
+            "Technische Fehlfunktion als Ursache genannt"
+          ],
+          "omittedContext": "Die militärischen Konsequenzen für Finnland werden nicht erläutert.",
+          "framingNote": "Sachliche Wiedergabe der diplomatischen Kommunikation."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Telefonat mit Präsident Stubb: Putin räumt Fehler ein - Rakete sollte nicht nach Finnland",
+          "url": "https://www.n-tv.de/politik/Putin-raeumt-Fehler-ein-Rakete-sollte-nicht-nach-Finnland-id31684597.html",
+          "publishedAt": "2026-12-28T18:04:38.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Rakete wurde von der Luftwaffe abgeschossen",
+            "Vorfall ereignete sich kurz vor Weihnachten"
+          ],
+          "omittedContext": "Die diplomatischen Spannungen zwischen Russland und Finnland werden nur am Rande erwähnt.",
+          "framingNote": "Fokus auf den technischen Ablauf des Vorfalls."
+        }
+      ]
+    },
+    {
+      "id": "story_5104f1846831",
+      "title": "Verbraucherschutz-Abmahnung gegen Meta-KI 'Muse'",
+      "summary": "Die Verbraucherzentrale hat den Meta-Konzern wegen des KI-Assistenten 'Muse' abgemahnt. Kritisiert werden mangelnde Transparenz, Datenschutzbedenken sowie unklare Nutzungsbedingungen. Zudem wird das Fehlen eines Impressums bemängelt.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-28T18:34:21.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
+          "url": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-100.html",
+          "publishedAt": "2026-12-28T18:34:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Verbraucherzentrale mahnt Meta ab",
+            "Kritik am KI-Agenten Muse"
+          ],
+          "omittedContext": "Details zu den spezifischen Datenschutzverstößen fehlen.",
+          "framingNote": "Kurze Meldung über verbraucherpolitische Aktivitäten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Soziale Medien: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+          "url": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html",
+          "publishedAt": "2026-12-28T17:53:11.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Fehlendes Impressum",
+            "Weitreichende Rechteübertragung an Meta"
+          ],
+          "omittedContext": "Die Reaktion von Meta auf die Abmahnung ist nicht bekannt.",
+          "framingNote": "Wirtschaftsjournalistische Einordnung der rechtlichen Vorwürfe."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Kritik an Nutzungsbedingungen: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+          "url": "https://www.handelsblatt.com/technik/it-internet/kritik-an-nutzungsbedingungen-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280697.html",
+          "publishedAt": "2026-12-28T17:40:53.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Unklare Regeln zu persönlichen Inhalten",
+            "Mögliche rückwirkende Gebühren"
+          ],
+          "omittedContext": "Die rechtliche Bindungswirkung der Abmahnung wird nicht erklärt.",
+          "framingNote": "Fokus auf die konkreten Mängel in den Nutzungsbedingungen."
         }
       ]
     }
