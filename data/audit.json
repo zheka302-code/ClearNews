@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "runId": "7f729da4-4d50-45e1-bbbb-d70d6b8c2541",
-  "startedAt": "2026-12-28T00:36:52.610Z",
-  "finishedAt": "2026-12-28T00:37:17.486Z",
-  "durationMs": 24876,
+  "runId": "4f3c54c6-c530-438a-8c8a-16891f57147f",
+  "startedAt": "2026-12-28T03:47:55.627Z",
+  "finishedAt": "2026-12-28T03:48:18.098Z",
+  "durationMs": 22471,
   "status": "partial",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 8,
+  "storyCount": 5,
   "failedFeeds": [
     {
       "sourceId": "dw",
@@ -60,7 +60,7 @@
     }
   ],
   "warnings": [
-    "431 Artikel wurden wegen des Limits von 200 verworfen.",
+    "420 Artikel wurden wegen des Limits von 200 verworfen.",
     "8 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null

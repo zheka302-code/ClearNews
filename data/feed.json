@@ -1,141 +1,71 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:37:17.483Z",
-  "storyCount": 8,
+  "generatedAt": "2026-12-28T03:48:18.096Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_846f64ac2e1a",
-      "title": "Kritik an Krankenhausreform",
-      "summary": "Die gesetzlichen Krankenkassen üben scharfe Kritik an der Umsetzung der Krankenhausreform und bewerten sie als praktisch wirkungslos. Laut dem Spitzenverband und Analysen ändert sich für Patienten kaum etwas, wodurch das Vorhaben als Trauerspiel bezeichnet wird. Geplante Ziele wie eine stärkere Spezialisierung und verbesserte Behandlungsqualität seien bisher verfehlt worden.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T00:29:00.000Z",
-      "articles": [
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
-          "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6",
-          "publishedAt": "2026-12-28T00:29:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Gesetzliche Krankenkassen sehen die Ziele der Krankenhausreform verfehlt",
-            "Bisherige Umsetzung wird als Trauerspiel bezeichnet",
-            "Keine Verbesserung der Patientenversorgung erkennbar"
-          ],
-          "omittedContext": "Es werden keine konkreten gesetzlichen Paragraphen oder Details genannt, welche Bundesländer oder Kliniken die Reform besonders blockieren.",
-          "framingNote": "Kritisch und direkt im Ton, gibt vor allem der Perspektive der Krankenkassen Raum."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Es ändert sich genau: nichts.\": Gesetzliche Krankenkassen halten Umsetzung der Krankenhausreform für Trauerspiel",
-          "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
-          "publishedAt": "2026-12-28T00:13:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Spitzenverband der gesetzlichen Krankenkassen kritisiert mangelnde Umsetzung",
-            "Spezialisierung von Kliniken war zentrales Versprechen der Planung",
-            "Laut Kassen ändert sich bei der praktischen Umsetzung nichts"
-          ],
-          "omittedContext": "Die Sichtweise des Bundesgesundheitsministeriums oder konkrete Erklärungen der Politik für Verzögerungen fehlen.",
-          "framingNote": "Nutzt ein provokantes Zitat ('Es ändert sich genau: nichts') für eine zugespitzte Verbraucher- und Kassenorientierung."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Krankenhausreform bleibt weitgehend wirkungslos – Krankenkassen üben scharfe Kritik",
-          "url": "https://www.welt.de/gesundheit/article6b3151d5a11b8fcd3184adbb/gesundheitspolitik-krankenhausreform-bleibt-weitgehend-wirkungslos-krankenkassen-ueben-scharfe-kritik.html",
-          "publishedAt": "2026-12-27T23:00:14.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Krankenhausreform bleibt laut Analyse weitgehend wirkungslos",
-            "Krankenkassen zeigen sich alarmiert",
-            "Ziele wie bessere Behandlungsqualität und moderne Landschaft werden verfehlt"
-          ],
-          "omittedContext": "Zusätzliche Reformdetails und Reaktionen der Regierungsparteien werden nicht vertieft.",
-          "framingNote": "Sachlich, aber klar wertend durch die Einordnung der Analyseergebnisse als ungenügend."
-        }
-      ]
-    },
-    {
-      "id": "story_dc87a689f276",
+      "id": "story_832382cbad62",
       "title": "Präsidentschaftswahl in Serbien",
-      "summary": "In Serbien steht der Kandidat der Studentenliste, Radomir Saičić, vor einem deutlichen Wahlsieg bei der Präsidentschaftswahl. Der 65-jährige Chemieprofessor erzielt laut Teilergebnissen und Hochrechnungen rund 80 bis 86 Prozent der Stimmen. Damit setzt die Studentenbewegung ihren politischen Kurswechsel nach den vorherigen Parlamentswahlen erfolgreich fort.",
-      "articleCount": 11,
-      "sourceCount": 10,
-      "leftPercent": 27,
-      "centerPercent": 37,
-      "rightPercent": 36,
+      "summary": "Der Chemieprofessor Radomir Saičić, Kandidat der Studentenliste, hat die Präsidentschaftswahl in Serbien gewonnen. Er löst damit Aleksandar Vučić als Staatschef ab. Der Wahlerfolg folgt auf den Sieg der Studentenliste bei den Parlamentswahlen vor zwei Monaten.",
+      "articleCount": 7,
+      "sourceCount": 6,
+      "leftPercent": 14,
+      "centerPercent": 57,
+      "rightPercent": 29,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T00:21:20.000Z",
+      "latestPublishedAt": "2026-12-28T03:42:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
-          "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-102.html",
-          "publishedAt": "2026-12-28T00:21:20.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Studentenlisten-Kandidat Saičić steht vor deutlichem Wahlsieg",
-            "Saičić ist 65-jähriger Chemieprofessor",
-            "Offizielle Teilergebnisse weisen rund 83 Prozent der Stimmen aus"
-          ],
-          "omittedContext": "Hintergründe zu den Protesten der Studentenbewegung oder Reaktionen internationaler Beobachter werden nicht näher beleuchtet.",
-          "framingNote": "Faktenorientiert, konzentriert sich auf die quantitativen Teilergebnisse."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-          "publishedAt": "2026-12-27T23:36:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Saičić gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-            "Vor zwei Monaten triumphierte die Studentenliste bei Parlamentswahlen über Vucic",
-            "Kandidat der Studentenliste gewinnt das höchste Staatsamt"
-          ],
-          "omittedContext": "Die genaue künftige politische Ausrichtung unter Saičić im Hinblick auf die EU-Integration wird nur oberflächlich angedeutet.",
-          "framingNote": "Stellt den historischen Kontext des Machtwechsels und den Kontrast zum früheren Machthaber Vucic in den Vordergrund."
-        },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
           "title": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
           "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
-          "publishedAt": "2026-12-27T22:53:00.000Z",
+          "publishedAt": "2026-12-28T03:42:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić folgt auf Aleksandar Vučić als neuer Präsident",
-            "Chemieprofessor holt laut Hochrechnung den nächsten Wahlerfolg",
-            "Erfolg geht auf die Studentenliste zurück"
+            "Radomir Saičić ist neuer Präsident Serbiens",
+            "Saičić ist Chemieprofessor",
+            "Er folgt auf Aleksandar Vučić"
           ],
-          "omittedContext": "Genaue Wahlbeteiligung und Stimmenanteile weiterer Gegenkandidaten werden nicht genannt.",
-          "framingNote": "Kompakt und direkt auf den Personalwechsel an der Staatsspitze fokussiert."
+          "omittedContext": "Die Hintergründe zur Studentenliste und deren politisches Programm werden nicht näher erläutert.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf den politischen Machtwechsel."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
+          "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-102.html",
+          "publishedAt": "2026-12-28T03:30:42.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Saičić ist 65 Jahre alt",
+            "Er erreicht laut Teilergebnissen rund 84 Prozent der Stimmen"
+          ],
+          "omittedContext": "Die Auswirkungen des Machtwechsels auf die regionale Stabilität werden nicht thematisiert.",
+          "framingNote": "Neutral, konzentriert sich auf die Zahlen und den Kandidaten."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+          "publishedAt": "2026-12-28T02:05:24.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Studentenliste gewann bereits Parlamentswahlen im Oktober",
+            "Saičić ist Kandidat der Studentenliste"
+          ],
+          "omittedContext": "Die genauen Umstände des Machtwechsels nach der langen Ära Vučić bleiben oberflächlich.",
+          "framingNote": "Analytisch, ordnet den Sieg in den Kontext des vorangegangenen Parlamentswahlerfolgs ein."
         },
         {
           "sourceId": "nzz",
@@ -148,47 +78,11 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Elektoraler Kurswechsel in Serbien ist nach Parlamentssieg nun komplett",
-            "Studentenliste stellt nach Parlamentswahlen auch den Präsidenten",
-            "Radomir Saicic wird neuer Staatschef"
+            "Radomir Saičić ist neuer Staatschef",
+            "Der elektorale Kurswechsel ist abgeschlossen"
           ],
-          "omittedContext": "Reaktionen aus Brüssel oder den Nachbarländern fehlen völlig.",
-          "framingNote": "Analytisch und beschreibend, betont den Systemwechsel im Land."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
-          "url": "https://www.zeit.de/news/2026-12/27/prognose-saicic-siegt-in-serbien-klar-bei-praesidentenwahl",
-          "publishedAt": "2026-12-27T21:48:21.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
-            "Ergebnis der Präsidentenwahl bestätigt den Trend der vorherigen Wahlen"
-          ],
-          "omittedContext": "Zusätzliche Hintergründe zum Ablauf der Wahl oder Aussagen von Saicic selbst fehlen.",
-          "framingNote": "Kurze Nachricht, die den Machtwechsel als primären Fakt transportiert."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
-          "url": "https://www.handelsblatt.com/politik/international/praesidentenwahl-wahlerfolg-von-saicic-festigt-machtwechsel-in-serbien/100280472.html",
-          "publishedAt": "2026-12-27T21:48:21.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Prognose der Wahlforscher sieht Chemieprofessor Saicic vorn",
-            "Kandidat der Studentenbewegung gewinnt Präsidentenwahl",
-            "Machtwechsel in Serbien ist noch nicht vollständig abgeschlossen"
-          ],
-          "omittedContext": "Warum der Machtwechsel laut Einschätzung noch nicht komplett sein soll, wird im Text nicht näher ausgeführt.",
-          "framingNote": "Wägt den Sieg vorsichtig mit Blick auf die verbleibenden institutionellen Schritte ab."
+          "omittedContext": "Keine Informationen zu den Reaktionen der Opposition oder internationalen Partnern.",
+          "framingNote": "Fokussiert auf die politische Zäsur."
         },
         {
           "sourceId": "zeit",
@@ -201,113 +95,144 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić gewinnt die Präsidentschaftswahl in Serbien",
-            "Studentenbewegung feiert nächsten Erfolg nach Parlamentssieg",
-            "Saičić wird neuer Staatspräsident"
+            "Radomir Saičić wird neuer Staatspräsident",
+            "Erfolg der Studentenbewegung"
           ],
-          "omittedContext": "Auswirkungen auf innenpolitische Stabilität oder Koalitionen werden nicht vertieft.",
-          "framingNote": "Sachlich-informativ, unterstreicht den Erfolg der studentischen Oppositionsbewegung."
+          "omittedContext": "Keine Details zum Abstimmungsverhalten oder zur Wahlbeteiligung.",
+          "framingNote": "Kurz und prägnant."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn",
-          "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5",
-          "publishedAt": "2026-12-27T21:18:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Oppositionskandidat Radomir Saičić liegt klar vorn",
-            "Ersten Ergebnissen zufolge mehr als 80 Prozent der Stimmen",
-            "Eine Stichwahl bleibt damit aus"
-          ],
-          "omittedContext": "Die Zusammensetzung des restlichen politischen Parlaments wird nicht weiter erklärt.",
-          "framingNote": "Nachrichtlich und präzise, hebt das Ausbleiben einer Stichwahl hervor."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Kurs auf die EU?: Kandidat der Studentenliste gewinnt Präsidentenwahl in Serbien",
-          "url": "https://www.n-tv.de/politik/Kandidat-der-Studentenliste-gewinnt-Praesidentenwahl-in-Serbien-id31681816.html",
-          "publishedAt": "2026-12-27T20:49:20.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kandidat der Studentenliste gewinnt Präsidentenwahl in Serbien",
-            "Ergebnis ist eindeutig",
-            "Möglicher Kurs auf die EU als Perspektive"
-          ],
-          "omittedContext": "Konkrete Schritte bezüglich EU-Beitrittsverhandlungen werden nicht genannt.",
-          "framingNote": "Fokussiert stark auf den Aufbruch und die europäische Perspektive des Landes."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Serbien: Die Studenten gewinnen auch die Präsidentenwahl",
-          "url": "https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html",
-          "publishedAt": "2026-12-27T20:45:26.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
+          "url": "https://www.handelsblatt.com/politik/international/praesidentenwahl-wahlerfolg-von-saicic-festigt-machtwechsel-in-serbien/100280472.html",
+          "publishedAt": "2026-12-27T21:48:21.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Radomir Saičić wird Nachfolger von Aleksandar Vučić",
-            "Kandidat der Studentenbewegung erhielt gut 80 Prozent der Stimmen"
+            "Radomir Saičić gewinnt Präsidentenwahl",
+            "Machtwechsel in Serbien noch nicht vollständig abgeschlossen"
           ],
-          "omittedContext": "Details zur Amtsübergabe oder Reaktionen des abgewählten Lagers fehlen.",
-          "framingNote": "Klassische Auslandsberichterstattung im nüchternen Politikstil."
+          "omittedContext": "Es wird nicht erklärt, warum der Machtwechsel noch nicht als abgeschlossen gilt.",
+          "framingNote": "Vorsichtig abwägend."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Studentenbewegung meldet Wahlsieg ihres Kandidaten Saicic mit mehr als 86 Prozent",
-          "url": "https://www.welt.de/politik/ausland/article6b31733ba11b8fcd3184afe3/praesidentschaftswahl-in-serbien-studentenbewegung-meldet-wahlsieg-ihres-kandidaten-saicic-mit-mehr-als-86-prozent.html",
-          "publishedAt": "2026-12-27T20:24:15.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+          "publishedAt": "2026-12-27T23:36:34.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Studentenbewegung meldet Wahlsieg mit mehr als 86 Prozent",
-            "Meinungsforschungsinstitut sieht den 65-Jährigen ebenfalls klar vorn"
+            "Saičić gewinnt laut Teilergebnis",
+            "Studentenliste triumphierte vor zwei Monaten bei Parlamentswahlen"
           ],
-          "omittedContext": "Wahlbeteiligung und offizielle Bestätigung der Wahlkommission stehen teilweise noch aus.",
-          "framingNote": "Zitiert spezifische Höchstwerte der Studentenbewegung und betont die Eindeutigkeit."
+          "omittedContext": "Keine Informationen über die politische Ausrichtung der Studentenliste.",
+          "framingNote": "Neutral, rein informativ."
         }
       ]
     },
     {
-      "id": "story_ae6584e452ee",
-      "title": "US-Chip-Exportkontrollgesetz",
-      "summary": "US-Präsident Donald Trump hat angekündigt, das neue Exportkontrollgesetz für Hochleistungs-Computerchips und KI-Chips nicht zu unterschreiben. Da er jedoch auf ein Veto verzichtet, wird das Gesetz voraussichtlich dennoch in Kraft treten. China hat bereits im Vorfeld mit Gegenmaßnahmen gedroht.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
+      "id": "story_6c713fc8a3be",
+      "title": "US-Exportkontrollgesetz für KI-Chips",
+      "summary": "US-Präsident Donald Trump hat sich gegen das neue Exportkontrollgesetz für KI-Chips ausgesprochen, da er negative Auswirkungen auf das Verhältnis zu China befürchtet. Da er jedoch auf ein Veto verzichtet, tritt das Gesetz ohne seine Unterschrift in Kraft. Das Gesetz zielt darauf ab, den Zugang Chinas zu moderner Chip-Technologie zu beschränken.",
+      "articleCount": 9,
+      "sourceCount": 7,
+      "leftPercent": 45,
+      "centerPercent": 22,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T00:21:20.000Z",
+      "latestPublishedAt": "2026-12-28T03:30:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben",
           "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
-          "publishedAt": "2026-12-28T00:21:20.000Z",
+          "publishedAt": "2026-12-28T03:30:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Trump will Exportkontrollgesetz nicht unterschreiben",
+            "Trump verweigert Unterschrift unter Exportkontrollgesetz",
             "Gesetz betrifft Hochleistungs-Computerchips"
           ],
-          "omittedContext": "Die genauen Mechanismen, wie das Gesetz ohne Unterschrift in Kraft treten kann, werden hier nicht erklärt.",
-          "framingNote": "Kurz gefasst, stark auf die Person Trump und den Verweigerungsakt fokussiert."
+          "omittedContext": "Die genauen Auswirkungen auf die US-Wirtschaft werden nicht detailliert beschrieben.",
+          "framingNote": "Kurz und sachlich."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
+          "url": "https://www.spiegel.de/ausland/donald-trump-soll-wegen-chipgesetz-vor-drittem-weltkrieg-gewarnt-haben-a-08c1beae-1d73-4645-9538-70cb583f43c3",
+          "publishedAt": "2026-12-28T03:28:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump fürchtet Zerrüttung des Verhältnisses zu China",
+            "Trump hält chinesischen Angriff auf Taiwan für unvermeidlich"
+          ],
+          "omittedContext": "Die Quelle der Medienberichte über die Warnung vor dem dritten Weltkrieg wird nicht genannt.",
+          "framingNote": "Fokussiert auf die geopolitischen Ängste des Präsidenten."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "USA: Trump lässt Exportkontrollgesetz zu KI-Chips ohne seine Unterschrift in Kraft treten",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-ki-chips-kongress-exportkontrollen-trump-handel-li.3593852",
+          "publishedAt": "2026-12-28T02:57:28.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gesetz tritt ohne Unterschrift in Kraft",
+            "Nvidia-Skandal war Auslöser für das Gesetz"
+          ],
+          "omittedContext": "Details zum Nvidia-Skandal fehlen.",
+          "framingNote": "Erklärend, ordnet den Hintergrund ein."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Streit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+          "url": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html",
+          "publishedAt": "2026-12-28T02:09:43.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump warnt intern vor drittem Weltkrieg",
+            "Gesetz betrifft KI-Chips"
+          ],
+          "omittedContext": "Die Glaubwürdigkeit der internen Warnung wird nicht hinterfragt.",
+          "framingNote": "Dramatisierend durch die Erwähnung des dritten Weltkriegs."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Handelsstreit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+          "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280492.html",
+          "publishedAt": "2026-12-28T01:58:53.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump will Gesetz weder unterzeichnen noch stoppen",
+            "Exportregeln könnten Verhältnis zu China zerrütten"
+          ],
+          "omittedContext": "Keine Informationen über die Reaktion des Kongresses.",
+          "framingNote": "Sachlich."
         },
         {
           "sourceId": "zeit",
@@ -320,11 +245,11 @@
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump will Gesetz für Exportkontrollen nach China ohne Unterschrift in Kraft treten lassen",
-            "US-Präsident sieht bereits genug Regeln zum Schutz von Chips vor"
+            "Gesetz tritt ohne Unterschrift in Kraft",
+            "Trump hält bestehende Regeln für ausreichend"
           ],
-          "omittedContext": "Konkrete Details zu den geforderten Schutzregeln oder Reaktionen der US-Industrie fehlen.",
-          "framingNote": "Erhöht die Relevanz durch den Verweis auf Chinas Sonderrolle und Trims Begründung."
+          "omittedContext": "Keine Erwähnung der Kritik aus China.",
+          "framingNote": "Fokussiert auf Trumps Begründung."
         },
         {
           "sourceId": "spiegel",
@@ -337,30 +262,28 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump lehnt Exportkontrollgesetz über KI-Chips ab und unterschreibt es nicht",
-            "Gesetz tritt mangels Veto trotzdem in Kraft",
-            "China hat bereits Gegenmaßnahmen angedroht"
+            "Trump verzichtet auf Veto",
+            "China droht mit Gegenmaßnahmen"
           ],
-          "omittedContext": "Wirtschaftliche Folgen für US-Chipkonzerne werden nicht quantifiziert.",
-          "framingNote": "Analysiert den juristischen Kniff (kein Veto, keine Unterschrift) und die internationale Drohkulisse."
+          "omittedContext": "Art der angedrohten Gegenmaßnahmen wird nicht spezifiziert.",
+          "framingNote": "Neutral und informativ."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "Wegen Beziehung zu China – Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
-          "url": "https://www.welt.de/politik/ausland/article6b3196a65a25007e0a36d99d/exportkontrollen-wegen-beziehung-zu-china-trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen.html",
+          "title": "Trump will Chipgesetz wegen Beziehung zu China nicht unterzeichnen – verzichtet aber auf Veto",
+          "url": "https://www.welt.de/politik/ausland/article6b3196a65a25007e0a36d99d/exportkontrollen-trump-will-chipgesetz-wegen-beziehung-zu-china-nicht-unterzeichnen-verzichtet-aber-auf-veto.html",
           "publishedAt": "2026-12-27T23:16:17.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Neues US-Gesetz soll Lieferungen moderner KI-Chips nach China bremsen",
-            "Gesetz gibt dem Kongress mehr Aufsicht über ältere Nvidia-Modelle",
-            "Donald Trump macht einen Rückzieher bei der Unterschrift"
+            "Gesetz soll Lieferungen nach China bremsen",
+            "Kongress erhält mehr Aufsicht über Nvidia-Modelle"
           ],
-          "omittedContext": "Langfristige geopolitische Konsequenzen für den globalen Technologiemarkt werden nur angerissen.",
-          "framingNote": "Betont die wirtschaftspolitische Dimension und den Konflikt um Nvidia-Modelle."
+          "omittedContext": "Keine Details zu den betroffenen Nvidia-Modellen.",
+          "framingNote": "Analytisch."
         },
         {
           "sourceId": "n-tv",
@@ -373,43 +296,76 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Trump spricht sich gegen schärfere Exportkontrollen aus Sorge vor schlechteren Beziehungen zu China aus",
-            "Vorhaben wird trotz des Hin-und-Her bald in Kraft treten"
+            "Trump hat es sich anders überlegt",
+            "Gesetz tritt bald in Kraft"
           ],
-          "omittedContext": "Die exakten Fristen für das Inkrafttreten bleiben ungenannt.",
-          "framingNote": "Beschreibt das Vorgehen als chaotisches Hin und Her in der US-Handelspolitik."
+          "omittedContext": "Der Prozess der Entscheidungsfindung bei Trump bleibt unklar.",
+          "framingNote": "Beschreibt den Prozess als sprunghaft."
         }
       ]
     },
     {
-      "id": "story_e3c31f77dd41",
-      "title": "Spannungen zwischen den USA und Kuba",
-      "summary": "In den USA und der Karibik wachsen die Sorgen vor einem möglichen militärischen Vorgehen der USA gegen Kuba. Präsident Donald Trump hat vor dem Waffenarsenal des Inselstaates gewarnt, während Tankflugzeuge nach Florida verlegt und Kriegsschiffe gesichtet wurden. Sowohl Demokraten als auch Republikaner im US-Kongress üben scharfe Kritik und warnen vor einer unautorisierten Eskalation.",
-      "articleCount": 7,
+      "id": "story_5801f79f4fb2",
+      "title": "US-Drohungen gegen Kuba",
+      "summary": "US-Präsident Donald Trump hat das Waffenarsenal Kubas als Bedrohung bezeichnet und eine mögliche Militärintervention in den Raum gestellt. Kanada hat seine Bürger vor Reisen nach Kuba gewarnt und zur Wahrung des Völkerrechts aufgerufen. Auch innerhalb der USA gibt es Kritik an einem möglichen Alleingang ohne parlamentarische Zustimmung.",
+      "articleCount": 6,
       "sourceCount": 6,
-      "leftPercent": 14,
-      "centerPercent": 43,
-      "rightPercent": 43,
+      "leftPercent": 17,
+      "centerPercent": 33,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T00:21:20.000Z",
+      "latestPublishedAt": "2026-12-28T03:30:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
-          "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-102.html",
-          "publishedAt": "2026-12-28T00:21:20.000Z",
+          "title": "Karibik - Sorge vor US-Militäreinsatz: Kanada rät von Reisen nach Kuba ab",
+          "url": "https://www.deutschlandfunk.de/sorge-vor-us-militaereinsatz-kanada-raet-von-reisen-nach-kuba-ab-100.html",
+          "publishedAt": "2026-12-28T03:30:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Kritik von Republikanern und Demokraten an möglichem US-Einsatz in Kuba",
-            "Armee hat Tankflugzeuge nach Florida verlegt",
-            "US-Kriegsschiff vor Kuba gesichtet"
+            "Kanada rät von Reisen nach Kuba ab",
+            "Sorge vor US-Militäreinsatz"
           ],
-          "omittedContext": "Offizielle Begründungen des Weißen Hauses für die Truppenverlegung werden nicht im Detail dargelegt.",
-          "framingNote": "Greift Berichte ausländischer Medien auf und betont die parteiübergreifende Besorgnis im US-Parlament."
+          "omittedContext": "Keine Details zu den angeblichen Drohnenvorräten.",
+          "framingNote": "Fokussiert auf die Reisewarnung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und Kuba: Donald Trump bezeichnet kubanische Drohnenvorräte als Bedrohung",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-kuba-militaereinsatz-usa",
+          "publishedAt": "2026-12-28T03:13:29.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump bezeichnet kubanische Drohnen als Bedrohung",
+            "Kanada ruft zur Wahrung des Völkerrechts auf"
+          ],
+          "omittedContext": "Keine Informationen über die Reaktion der kubanischen Regierung.",
+          "framingNote": "Sachlich."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Über das ganze Land verteilt“ – Trump warnt vor Kubas Raketen und Drohnen",
+          "url": "https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
+          "publishedAt": "2026-12-27T23:58:11.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump sieht Chance, Kuba zu befreien",
+            "Havanna kündigt Widerstand an"
+          ],
+          "omittedContext": "Keine Informationen über die Art des angekündigten Widerstands.",
+          "framingNote": "Fokussiert auf die Konfrontation."
         },
         {
           "sourceId": "nzz",
@@ -422,28 +378,10 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Trump warnt vor Kubas Raketen und Drohnen",
-            "Meldungen im Rahmen eines Live-Tickers zur US-Politik"
-          ],
-          "omittedContext": "Zusammenhänge zu vorangegangenen Sanktionen oder diplomatischen Schritten fehlen.",
-          "framingNote": "Ticker-Format, das Einzelmeldungen unkommentiert nebeneinanderstellt."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Spannungen mit Kuba: Trump warnt vor Kubas Raketen und Drohnen",
-          "url": "https://www.zeit.de/news/2026-12/28/trump-warnt-vor-kubas-raketen-und-drohnen",
-          "publishedAt": "2026-12-27T23:29:45.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Spannungen zwischen den USA und Kuba nehmen zu",
             "Trump warnt vor Kubas Raketen und Drohnen"
           ],
-          "omittedContext": "Der Artikel enthält kaum Fließtext und belässt es bei der reinen Schlagzeile.",
-          "framingNote": "Sehr kurzgefasster Nachrichteneintrag ohne vertiefenden Kontext."
+          "omittedContext": "Keine Details zur militärischen Lage.",
+          "framingNote": "Liveticker-Stil."
         },
         {
           "sourceId": "handelsblatt",
@@ -456,11 +394,11 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Wachsende Sorgen vor einem US-Angriff auf Kuba",
-            "Trump warnt vor dem Waffenarsenal des Inselstaates"
+            "Wachsende Sorgen vor US-Angriff",
+            "Trump warnt vor Waffenarsenal"
           ],
-          "omittedContext": "Kubas offizielle diplomatische Reaktionen werden nicht wiedergegeben.",
-          "framingNote": "Alarmierender Ton, der die geopolitische Anspannung in der Karibik in den Mittelpunkt stellt."
+          "omittedContext": "Keine Informationen über die Herkunft der Waffen.",
+          "framingNote": "Neutral."
         },
         {
           "sourceId": "n-tv",
@@ -473,310 +411,159 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Republikaner und Demokraten warnen Trump vor Angriff auf Kuba ohne parlamentarische Zustimmung",
-            "Mitglieder aus Trumps eigener Partei gehören zu den Mahnern"
+            "Republikaner warnen Trump vor Angriff",
+            "Angriff ohne parlamentarische Zustimmung kritisiert"
           ],
-          "omittedContext": "Die rechtliche Grundlage des Kongresses für eine Verhinderung wird nicht näher rechtlich geprüft.",
-          "framingNote": "Fokussiert sich auf den innerparlamentarischen Widerstand gegen den US-Präsidenten."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-          "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-          "publishedAt": "2026-12-27T20:28:23.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA entsenden Kriegsschiff und Tankflugzeuge wegen möglicher Operation",
-            "Kuba wartet laut Berichten auf Angriff",
-            "Kritik von US-Demokraten und Republikanern an drohender Eskalation"
-          ],
-          "omittedContext": "Konkrete militärische Geheimdiensterkenntnisse über kubanische Drohnen werden nicht belegt.",
-          "framingNote": "Drastische Wortwahl ('Wird keine Kapitulation geben'), die das Krisenszenario dramatisiert."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-          "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-          "publishedAt": "2026-12-27T20:12:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump-Regierung erhöht seit Monaten den Druck auf kubanische Führung",
-            "Verstärkte militärische Präsenz in der Region",
-            "FAQ beleuchtet Argumente für und gegen einen Militäreinsatz"
-          ],
-          "omittedContext": "Aktuelle Verhandlungen oder Kanäle für Deeskalation werden nicht thematisiert.",
-          "framingNote": "Erläuterndes FAQ-Format, das die historische und aktuelle Gemengelage strukturiert aufbereitet."
+          "omittedContext": "Keine Namen der warnenden Republikaner genannt.",
+          "framingNote": "Fokussiert auf den internen Widerstand."
         }
       ]
     },
     {
-      "id": "story_5c5433593968",
-      "title": "Historischer Neun-Darter bei Darts-WM durch Martin Schindler",
-      "summary": "Der deutsche Darts-Profi Martin Schindler hat bei der Weltmeisterschaft im Londoner „Ally Pally“ für ein historisches Highlight gesorgt und als erster Deutscher überhaupt einen Neun-Darter geworfen. Durch diesen Erfolg und seinen Sieg zog er erstmals in seiner Karriere in das Achtelfinale des Turniers ein. Auch weitere Favoriten wie Beau Greaves erreichten die nächste Runde.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 17,
+      "id": "story_7cd42d54abf0",
+      "title": "Kritik an der Krankenhausreform",
+      "summary": "Die gesetzlichen Krankenkassen in Deutschland äußern scharfe Kritik an der geplanten Krankenhausreform. Sie bezweifeln, dass die Reform ihre Ziele zur Verbesserung der Patientenversorgung erreichen wird. Die Umsetzung wird von den Kassen als ineffektiv und als „Trauerspiel“ bezeichnet.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
       "centerPercent": 33,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T23:45:00.000Z",
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-28T00:59:00.000Z",
       "articles": [
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Schindler steht im WM-Achtelfinale",
-          "url": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
-          "publishedAt": "2026-12-27T23:45:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Dartsprofi Schindler erreicht WM-Achtelfinale",
-            "Erster deutscher Neundarter der WM-Geschichte im 'Ally Pally'"
-          ],
-          "omittedContext": "Details über den Gegner im Achtelfinale oder weitere Turnierbäume fehlen.",
-          "framingNote": "Kurzer, emotionaler Sportbericht, der die historische Dimension für Deutschland hervorhebt."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Darts-WM: Historischer Neun-Darter: Schindler steht im WM-Achtelfinale",
-          "url": "https://www.zeit.de/news/2026-12/27/historischer-neun-darter-schindler-steht-im-wm-achtelfinale",
-          "publishedAt": "2026-12-27T23:24:30.000Z",
+          "title": "Gesundheitssystem: Krankenkassen zweifeln an Wirksamkeit der Krankenhausreform",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/krankenhausreform-gkv-spitzenverband-laender-ausnahmen",
+          "publishedAt": "2026-12-28T00:59:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Historischer Neun-Darter bei Darts-WM",
-            "Schindler zieht ins Achtelfinale ein"
+            "Krankenkassen zweifeln an Wirksamkeit der Reform",
+            "Ausnahmeregelungen verhindern Änderungen"
           ],
-          "omittedContext": "Der Artikel ist sehr kurz und verzichtet auf Spielverläufe.",
-          "framingNote": "Kompakte Sportmeldung ohne zusätzlichen Hintergrund."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Neundarter-Wahnsinn – Schindler schreibt Darts-Geschichte",
-          "url": "https://www.welt.de/sport/darts/article6b3179d55a25007e0a36d895/darts-wm-neundarter-wahnsinn-martin-schindler-schreibt-geschichte-im-ally-pally.html",
-          "publishedAt": "2026-12-27T21:19:47.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler wirft ersten Neun-Darter eines Deutschen bei einer WM",
-            "Spielmoment war für den Turnierverlauf von enormer Bedeutung"
-          ],
-          "omittedContext": "Statistiken zu vorherigen deutschen WM-Teilnahmen werden nicht genannt.",
-          "framingNote": "Feierlicher, begeisterter Sportjournalismus."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Unfassbarer Sieg bei Darts-WM: Neun-Darter im wichtigsten Moment: Martin Schindler schreibt Geschichte",
-          "url": "https://www.n-tv.de/sport/darts/Neun-Darter-im-wichtigsten-Moment-Martin-Schindler-schreibt-Geschichte-id31681796.html",
-          "publishedAt": "2026-12-27T21:05:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler erstmals unter den letzten 16 der Darts-WM",
-            "Sieg gegen Krzysztof Ratajski durch perfekten Leg gekrönt"
-          ],
-          "omittedContext": "Die Leistung des Gegners Ratajski wird nur am Rande erwähnt.",
-          "framingNote": "Würdigt die sportliche Einzelleistung dramaturgisch stark."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "HistorischeR Erfolg: Erster „Neun-Darter“ eines Deutschen bei einer Darts-WM",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/neun-darter-historischer-sieg-fuer-schindler-bei-der-darts-wm-accg-201808214.html",
-          "publishedAt": "2026-12-27T21:02:29.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler wirft ersten Neun-Darter eines Deutschen bei einer Darts-WM",
-            "Einzug ins Viertelfinale (Achtelfinale) erreicht"
-          ],
-          "omittedContext": "Enthält einen redaktionellen Widerspruch zwischen Achtelfinale und Viertelfinale.",
-          "framingNote": "Klassischer Sportbericht im Print-Stil der FAZ."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Darts-WM im Liveticker: Martin Schindler gegen Ratajski ums Achtelfinale",
-          "url": "https://www.focus.de/sport/auf-geht-s-schindler-kaempft-gegen-ratajski-ums-achtelfinale_983e264d-4f18-40c6-b45f-2e4174b8d1ac.html",
-          "publishedAt": "2026-12-27T20:42:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Martin Schindler gegen Ratajski erfolgreich",
-            "Einzug ins Achtelfinale dank historischem Neun-Darter"
-          ],
-          "omittedContext": "Live-Ticker-Protokoll ohne zusammenfassende sportpolitische Einordnung.",
-          "framingNote": "Live-Ticker-Stil mit Fokus auf das aktuelle Geschehen im Match."
-        }
-      ]
-    },
-    {
-      "id": "story_468b45348527",
-      "title": "Tödlicher Bus- oder Bootsunglück und Migrationsvorfälle vor Kreta",
-      "summary": "Vor der griechischen Insel Kreta ist ein Boot mit Dutzenden geflüchteten Menschen gesunken. Dabei kamen mindestens drei Menschen ums Leben, während zahlreiche weitere Personen von Rettungskräften in Sicherheit gebracht werden konnten. Der maritime Seeweg aus Nordafrika bzw. Libyen gilt als anhaltend lebensgefährlich.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T00:21:20.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta",
-          "url": "https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-104.html",
-          "publishedAt": "2026-12-28T00:21:20.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Schiff mit Dutzenden Flüchtlingen vor Kreta gesunken",
-            "Drei Todesopfer gemeldet"
-          ],
-          "omittedContext": "Zahlen zu Überlebenden oder genauer Herkunft des Schiffs werden nicht genannt.",
-          "framingNote": "Sehr knappe Kurzmeldung über ein akutes Unglück."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Migration: Drei Migranten sterben bei Bootsunglück südlich von Kreta",
-          "url": "https://www.handelsblatt.com/politik/international/migration-drei-migranten-sterben-bei-bootsunglueck-suedlich-von-kreta/100280469.html",
-          "publishedAt": "2026-12-27T20:29:47.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Drei Migranten sterben bei Bootsunglück südlich von Kreta",
-            "45 Menschen überleben das Unglück",
-            "Seeweg aus Libyen wird als besonders gefährlich eingestuft"
-          ],
-          "omittedContext": "Verbleib von eventuell Vermissten über die offiziellen Zahlen hinaus wird nicht geklärt.",
-          "framingNote": "Sachlich und faktenorientiert, ordnet das Unglück in die allgemeine Gefahr der Fluchtrouten ein."
-        }
-      ]
-    },
-    {
-      "id": "story_285f4f7fe4a4",
-      "title": "Vorstöße für Dekrete gegen Geldtransfers nach Somalia durch Trump",
-      "summary": "US-Präsident Donald Trump plant ein präsidiales Dekret, um private Geldtransfers von in den USA lebenden Personen nach Somalia zu unterschreiben bzw. komplett zu verbieten. Er begründet diesen drastischen Schritt mit der nationalen Sicherheit und wirft Somaliern vor, Sozialleistungen zu missbrauchen. Zuvor gab es bereits Bestrebungen, den Schutzstatus somalischer Flüchtlinge aufzuheben.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T20:52:41.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Präsident giftet gegen Migranten: Trump will Geldtransfers nach Somalia verbieten",
-          "url": "https://www.n-tv.de/politik/Trump-will-Geldtransfers-nach-Somalia-verbieten-id31681797.html",
-          "publishedAt": "2026-12-27T20:52:41.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump will Geldtransfers nach Somalia verbieten",
-            "Schritt wird mit nationaler Sicherheit begründet",
-            "Versuch, den Schutzstatus somalischer Flüchtlinge aufzuheben, lief bereits zuvor"
-          ],
-          "omittedContext": "Die wirtschaftlichen Folgen für Angehörige in Somalia, die auf Überweisungen angewiesen sind, werden nicht analysiert.",
-          "framingNote": "Kritisch gegenüber Trumps migrationsfeindlicher Rhetorik."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "US-Präsident: Donald Trump will Überweisungen nach Somalia per Dekret verbieten",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier",
-          "publishedAt": "2026-12-27T19:59:37.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Donald Trump will Überweisungen nach Somalia per Dekret unterbinden",
-            "Präsident wirft Somaliern vor, US-Sozialleistungen zu plündern"
-          ],
-          "omittedContext": "Rechtliche Hürden für ein solches Dekret durch den Kongress oder Gerichte werden nicht beleuchtet.",
-          "framingNote": "Informativ, gibt Trumps Anschuldigungen direkt wieder."
-        }
-      ]
-    },
-    {
-      "id": "story_abc8fc228997",
-      "title": "Brutaler Anschlag auf Kirche in Mosambik durch Islamisten",
-      "summary": "Bei einem terroristischen Überfall bewaffneter Islamisten auf eine Kirche in Mosambik kurz vor Weihnachten sind mindestens 34 Menschen getötet worden. Die Angreifer stürmten während einer Messe das Gotteshaus, verschleppten zahlreiche Männer und enthaupteten sie. Dutzende weitere Menschen werden nach dem Massaker im afrikanischen Land noch vermisst.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-27T20:51:59.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Massaker kurz vor Weihnachten: Bewaffnete enthaupten 34 Kirchenbesucher in Mosambik",
-          "url": "https://www.n-tv.de/politik/Bewaffnete-enthaupten-34-Kirchenbesucher-in-Mosambik-id31681798.html",
-          "publishedAt": "2026-12-27T20:51:59.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Bewaffnete stürmen Kirche in Mosambik kurz vor Weihnachten",
-            "34 Kirchenbesucher enthauptet",
-            "16 Menschen nach dem Angriff noch vermisst"
-          ],
-          "omittedContext": "Hintergründe zur konkreten islamistischen Gruppierung und deren Motiven werden nicht vertieft.",
-          "framingNote": "Sehr drastische und schockierende Schilderung der Gewalttat."
+          "omittedContext": "Keine Details zu den spezifischen Ausnahmeregelungen.",
+          "framingNote": "Kritisch gegenüber der Reform."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Mosambik: 34 Christen von Islamisten enthauptet",
-          "url": "https://www.spiegel.de/ausland/mosambik-34-menschen-von-islamisten-enthauptet-a-79ac866a-e756-498f-90fb-dfe35602bc39",
-          "publishedAt": "2026-12-27T19:52:00.000Z",
+          "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+          "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6",
+          "publishedAt": "2026-12-28T00:29:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Islamisten verüben Massentötung an Christen in Mosambik",
-            "34 Personen von Islamisten enthauptet"
+            "Krankenkassen sehen Ziele verfehlt",
+            "Umsetzung als Trauerspiel bezeichnet"
           ],
-          "omittedContext": "Regionale Sicherheitsmaßnahmen oder Reaktionen der Regierung in Mosambik fehlen.",
-          "framingNote": "Fokussiert sich auf das religiöse Motiv und die Brutalität der Tat."
+          "omittedContext": "Keine Stellungnahme des Gesundheitsministeriums.",
+          "framingNote": "Sehr kritisch."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Es ändert sich genau: nichts.\": Gesetzliche Krankenkassen halten Umsetzung der Krankenhausreform für Trauerspiel",
+          "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
+          "publishedAt": "2026-12-28T00:13:59.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Spitzenverband der Krankenkassen kritisiert Umsetzung",
+            "Spezialisierung von Kliniken als Ziel genannt"
+          ],
+          "omittedContext": "Keine Erwähnung der Vorteile, die Befürworter der Reform sehen.",
+          "framingNote": "Zitierend und kritisch."
+        }
+      ]
+    },
+    {
+      "id": "story_4491a867eca2",
+      "title": "Wirtschaftsausblick und Arbeitsmarkt",
+      "summary": "Wirtschaftsverbände blicken optimistisch auf das kommende Jahr und erwarten in vielen Branchen eine höhere Produktion. Trotz dieser Zuversicht wird jedoch kaum mit einem Anstieg der Beschäftigtenzahlen gerechnet. Der Arbeitsmarkt bleibt somit ein Sorgenkind, während gleichzeitig der Stellenabbau in der Industrie anhält.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-28T03:38:31.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Viel weniger Ausbildungsplätze: Die Aussichten für den deutschen Arbeitsmarkt bleiben schlecht",
+          "url": "https://www.n-tv.de/wirtschaft/Die-Aussichten-fuer-den-deutschen-Arbeitsmarkt-bleiben-schlecht-id31682086.html",
+          "publishedAt": "2026-12-28T03:38:31.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Stellenabbau in der Industrie",
+            "Wenig junge Menschen in Ausbildung"
+          ],
+          "omittedContext": "Keine Informationen zu den Branchen, die vom Stellenabbau am stärksten betroffen sind.",
+          "framingNote": "Pessimistisch."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+          "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+          "publishedAt": "2026-12-28T02:17:21.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "IW befragte 50 Verbände",
+            "Hälfte rechnet mit höherer Produktion",
+            "Nur fünf Verbände erwarten zusätzliche Jobs"
+          ],
+          "omittedContext": "Keine Erwähnung der Gründe für den fehlenden Jobaufbau.",
+          "framingNote": "Datenbasiert."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Was Wirtschaftsverbände für 2027 erwarten",
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+          "publishedAt": "2026-12-28T00:39:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zuversicht in der Wirtschaft",
+            "Arbeitsmarktausblick trübt sich ein"
+          ],
+          "omittedContext": "Keine Details zur Umfragemethodik.",
+          "framingNote": "Neutral."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Branchenausblick: Unternehmen gehen optimistischer in das neue Jahr",
+          "url": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html",
+          "publishedAt": "2026-12-27T23:05:39.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Stimmung in der Wirtschaft bessert sich",
+            "Megatrend hilft Unternehmen"
+          ],
+          "omittedContext": "Der genannte 'Megatrend' wird nicht definiert.",
+          "framingNote": "Optimistisch."
         }
       ]
     }
