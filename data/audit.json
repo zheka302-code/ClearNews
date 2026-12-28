@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "runId": "773a804b-a0c9-463c-ad42-9ddcd4175652",
-  "startedAt": "2026-12-28T18:37:18.776Z",
-  "finishedAt": "2026-12-28T18:38:01.312Z",
-  "durationMs": 42536,
+  "runId": "cf7ba6b9-e263-4a50-996d-a2e440dd1b4e",
+  "startedAt": "2026-12-28T21:30:00.523Z",
+  "finishedAt": "2026-12-28T21:30:19.920Z",
+  "durationMs": 19397,
   "status": "partial",
   "model": "gemini-3.1-flash-lite",
   "feedWritten": true,
@@ -60,7 +60,7 @@
     }
   ],
   "warnings": [
-    "560 Artikel wurden wegen des Limits von 200 verworfen.",
+    "544 Artikel wurden wegen des Limits von 200 verworfen.",
     "8 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null
