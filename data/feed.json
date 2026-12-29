@@ -1,608 +1,496 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:04:04.445Z",
+  "generatedAt": "2026-12-29T04:55:58.843Z",
   "storyCount": 3,
   "stories": [
     {
-      "id": "story_4a9bca48696b",
-      "title": "Tödlicher Hauseinsturz in Leverkusen",
-      "summary": "In Leverkusen ist ein mehrstöckiges Wohnhaus nach einer Explosion eingestürzt, wobei mindestens zwei Menschen starben. Mehr als 200 Einsatzkräfte suchen mit Hunden, Kameras und Messtechnik nach zahlreichen Vermissten. Die Ermittler prüfen nun Hinweise auf Vorsatz oder Fahrlässigkeit als mögliche Ursachen.",
-      "articleCount": 9,
-      "sourceCount": 6,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
+      "id": "story_1a6c7eaed68e",
+      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
+      "summary": "Nach einem US-Luftschlag mit F-35-Kampfjets gegen militärische Anlagen und eine Marinewerft in Havanna steht die US-Regierung unter internationalem und innenpolitischem Druck. UN-Generalsekretär Guterres sowie zahlreiche EU-Länder verurteilten den Angriff als Verstoß gegen das Völkerrecht und forderten Deeskalation, während der UN-Sicherheitsrat zu einer Dringlichkeitssitzung zusammenkommt. Im US-Kongress gerät Präsident Trump vor allem durch die Demokraten in die Kritik, und Außenminister Marco Rubio wurde zu einer Anhörung vorgeladen.",
+      "articleCount": 17,
+      "sourceCount": 9,
+      "leftPercent": 24,
+      "centerPercent": 35,
+      "rightPercent": 41,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T00:56:36.000Z",
+      "latestPublishedAt": "2026-12-29T04:47:00.000Z",
       "articles": [
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rettungseinsatz - Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und sucht weiter nach Überlebenden",
-          "url": "https://www.deutschlandfunk.de/polizei-prueft-nach-hauseinsturz-in-leverkusen-fremdverschulden-und-sucht-weiter-nach-ueberlebenden-102.html",
-          "publishedAt": "2026-12-29T00:56:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
+          "url": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474",
+          "publishedAt": "2026-12-29T04:47:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Ein Haus ist in Leverkusen eingestürzt",
-            "Die Polizei prüft Fremdverschulden und technische Defekte",
-            "Es wird nach Überlebenden gesucht"
+            "Die USA haben Ziele in Havanna angegriffen",
+            "Der Angriff hat die Annäherung an Kuba zerstört",
+            "Die Lage am Dienstagmorgen umfasst zudem Geschäfte mit der KI-Apokalypse"
           ],
-          "omittedContext": "Es werden keine Angaben zur genauen Anzahl der Toten oder Vermissten gemacht.",
-          "framingNote": "Der Artikel informiert sachlich über den aktuellen Stand der polizeilichen Ermittlungen."
+          "omittedContext": "Es fehlen konkrete Angaben zur Anzahl der Opfer oder dem exakten Ausmaß der Zerstörung vor Ort.",
+          "framingNote": "Der Artikel bewertet den Vorfall pointiert und kritisiert die langfristigen geopolitischen Folgen des US-Vorgehens."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Rettungseinsatz - Zwei Tote nach Einsturz von Haus in Leverkusen - Suche nach Vermissten dauert an",
-          "url": "https://www.deutschlandfunk.de/zwei-tote-nach-einsturz-von-haus-in-leverkusen-suche-nach-vermissten-dauert-an-110.html",
-          "publishedAt": "2026-12-29T00:56:36.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und Kuba: US-Demokraten laden Marco Rubio wegen Kuba-Angriff vor Senatsausschuss",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+          "publishedAt": "2026-12-29T04:38:55.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Tote nach Hauseinsturz in Leverkusen",
-            "Rettungskräfte arbeiten die ganze Nacht durch",
-            "Einsatz von Messtechnik, Kameras und Spürhunden"
+            "US-Demokraten laden US-Außenminister Rubio vor den Senatsausschuss vor",
+            "Der UN-Sicherheitsrat kommt zu Beratungen über den Angriff zusammen"
           ],
-          "omittedContext": "Die genaue Einsturzursache wird in diesem Bericht nicht näher analysiert.",
-          "framingNote": "Der Fokus liegt stark auf den laufenden Rettungsarbeiten und dem harten Einsatz der Feuerwehr."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Unglück in Leverkusen: Zweiter Toter aus Trümmern des Mehrfamilienhauses geborgen",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-ein-toter-aus-den-truemmern-geborgen-accg-201808580.html",
-          "publishedAt": "2026-12-29T00:19:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein vierstöckiges Wohnhaus in Leverkusen stürzte nachts ein",
-            "Ein zweiter Tote wurde aus den Trümmern geborgen",
-            "Auflodernde Flammen behindern die Suche"
-          ],
-          "omittedContext": "Die Hintergründe, wie es zu dem Einsturz oder Feuer kommen konnte, bleiben unklar.",
-          "framingNote": "Dramatische Schilderung der nächtlichen Rettungsarbeiten unter erschwerten Bedingungen."
+          "omittedContext": "Die genaue rechtliche Grundlage oder das Mandat für die Vorladung des Außenministers werden nicht näher beleuchtet.",
+          "framingNote": "Der Nachrichtenticker berichtet sachlich und aktuell über die parlamentarischen und internationalen Reaktionen."
         },
         {
           "sourceId": "nzz",
           "sourceName": "NZZ",
-          "title": "Mehrfamilienhauses in Leverkusen eingestürzt: Zwei Tote aus den Trümmern geborgen, zehn Personen vermisst",
-          "url": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
-          "publishedAt": "2026-12-29T00:14:50.000Z",
+          "title": "In Havanna herrscht nach dem amerikanischen Blitzangriff Stille",
+          "url": "https://www.nzz.ch/international/usa-greift-kuba-an-die-ruhe-nach-dem-angriff-auf-havanna-ld.10103129",
+          "publishedAt": "2026-12-29T04:30:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Einsturz eines Mehrfamilienhauses am frühen Montag",
-            "Zwei Personen tot geborgen, über 20 പേre Vermisste bzw. zehn Personen vermisst",
-            "Über 200 Rettungskräfte im Einsatz"
+            "In Havanna herrscht nach dem amerikanischen Blitzangriff Stille",
+            "Die Stadt wacht gemächlich auf"
           ],
-          "omittedContext": "Konkrete Ursachen oder Details zu den Opfern werden nicht genannt.",
-          "framingNote": "Betont die Dimension des Einsatzes und den Charakter eines Wettlaufs gegen die Zeit."
+          "omittedContext": "Hintergründe zu den Beweggründen des Angriffs oder Reaktionen der kubanischen Führung werden in diesem Stimmungsbericht nicht ausgeführt.",
+          "framingNote": "Die Berichterstattung konzentriert sich auf eine atmosphärische und beobachtende Schilderung der Situation vor Ort."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-29T00:10:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Einsturz nach einer Explosion in Leverkusen",
-            "Ermittler gehen von Vorsatz oder Fahrlässigkeit aus",
-            "Mindestens zwei Tote und vier Verletzte bestätigt"
-          ],
-          "omittedContext": "Details zu den Verdächtigen oder der Art der Explosion fehlen.",
-          "framingNote": "Verweist auf interne WDR-Informationen und liefert Details zur vermuteten Brand-/Einsturzursache."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Viele noch unauffindbar: Leverkusen: Suche nach Vermissten und Einsturzursache",
-          "url": "https://www.zeit.de/news/2026-12/29/leverkusen-suche-nach-vermissten-und-einsturzursache",
-          "publishedAt": "2026-12-29T00:00:05.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Suche nach Vermissten und Einsturzursache in Leverkusen läuft",
-            "Viele Personen sind noch unauffindbar"
-          ],
-          "omittedContext": "Der Artikel ist sehr kurz gehalten und enthält wenig Fließtext mit neuen Fakten.",
-          "framingNote": "Dient als knappe Zusammenfassung des aktuellen Unglücks."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Notfälle: Hauseinsturz in Leverkusen - was wir wissen und was nicht",
-          "url": "https://www.zeit.de/news/2026-12/28/hauseinsturz-in-leverkusen-was-wir-wissen-und-was-nicht",
-          "publishedAt": "2026-12-28T22:26:40.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Hauseinsturz in Leverkusen als Notfall eingestuft"
-          ],
-          "omittedContext": "Der Artikel enthält im Wesentlichen nur eine Überschrift ohne tiefgehenden Inhalt.",
-          "framingNote": "Rahmt das Thema als reine Nachrichtankündigung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Hauseinsturz Leverkusen: Ermittlungen nach Hauseinsturz: Hinweise auf Bewohner",
-          "url": "https://www.zeit.de/news/2026-12/28/feuerwehr-hoeren-erst-auf-bis-wir-alles-getan-haben",
-          "publishedAt": "2026-12-28T22:17:23.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittlungen nach Hauseinsturz in Leverkusen",
-            "Hinweise auf Bewohner werden geprüft"
-          ],
-          "omittedContext": "Es fehlen finale Bestätigungen über die Identität der Opfer oder die Ursache.",
-          "framingNote": "Kurzer Zwischenstand zu den polizeilichen Ermittlungsansätzen."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
-          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
-          "publishedAt": "2026-12-28T19:19:00.000Z",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Nach dem Schlag in Havanna: Wie weit können die USA gegen Kuba gehen?",
+          "url": "https://www.nzz.ch/pro/us-angriff-auf-kuba-vier-optionen-fuer-das-pentagon-nach-dem-schlag-in-havanna-ld.10102837",
+          "publishedAt": "2026-12-29T04:30:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Wohnhaus in Leverkusen eingestürzt",
-            "Evakuierungen laufen",
-            "Zwei Todesopfer unter den Trümmern gefunden, Polizei dementiert Überwachung eines Verdächtigen"
+            "F-35-Kampfjets haben eine Militäranlage und eine Marinewerft zerstört",
+            "Dem Pentagon stehen vier militärische Optionen offen"
           ],
-          "omittedContext": "Die Hintergründe zum Dementi der Polizei bezüglich eines Verdächtigen werden nicht vertieft.",
-          "framingNote": "Kompakte Zusammenfassung mit Fokus auf Rettungsfortschritte und Polizeidementi."
-        }
-      ]
-    },
-    {
-      "id": "story_e2a05533f98e",
-      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
-      "summary": "Die USA haben militärische Ziele und eine Marinewerft in Havanna angegriffen, was international heftige Reaktionen auslöste. Während kubanische Regierungsvertreter die US-Begründung als Lüge zurückweisen und die Bevölkerung zum Widerstand aufrufen, fordert die EU Deeskalation und der UN-Sicherheitsrat beruft eine Dringlichkeitssitzung ein. In Miami feierten derweil Exil-Kubaner den Angriff.",
-      "articleCount": 19,
-      "sourceCount": 11,
-      "leftPercent": 16,
-      "centerPercent": 58,
-      "rightPercent": 26,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T00:56:36.000Z",
-      "articles": [
+          "omittedContext": "Die völkerrechtliche Bewertung des Angriffs wird hier weniger vertieft als die rein militärstrategische Perspektive.",
+          "framingNote": "Der Artikel analysiert die militärischen Handlungsoptionen der USA nach dem Schlag analytisch und nüchtern."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
           "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-          "publishedAt": "2026-12-29T00:56:36.000Z",
+          "publishedAt": "2026-12-29T04:26:23.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sondersitzung des UNO-Sicherheitsrats beantragt",
-            "Anlass ist der US-Angriff auf Kuba",
-            "Russland und China werten den Militäreinsatz als rechtswidrig"
+            "Der UNO-Sicherheitsrat hält eine Sondersitzung ab",
+            "Russland und China beantragten die Sitzung und werten den Einsatz als rechtswidrig",
+            "Die kubanische Regierung verlangte Dringlichkeitssitzungen"
           ],
-          "omittedContext": "Die genauen Schäden oder Reaktionen vor Ort in Kuba werden nicht detailliert beschrieben.",
-          "framingNote": "Konzentriert sich stark auf die diplomatische Ebene und die internationale Verurteilung durch UN-Mitglieder."
+          "omittedContext": "Die Position der USA in der Sicherheitsratssitzung wird nicht im Detail dargelegt.",
+          "framingNote": "Der Beitrag informiert formal und präzise über die diplomatischen Schritte auf internationaler Ebene."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff auf Kuba - EU-Länder fordern Deeskalation",
           "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-102.html",
-          "publishedAt": "2026-12-29T00:56:36.000Z",
+          "publishedAt": "2026-12-29T04:26:23.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Europäische Union fordert Deeskalation nach US-Vorgehen gegen Kuba"
+            "Die Europäische Union fordert nach dem US-Vorgehen Deeskalation"
           ],
-          "omittedContext": "Konkrete Maßnahmen oder Sanktionen seitens der EU werden nicht genannt.",
-          "framingNote": "Kurzer Aufruf zur Mäßigung aus europäischer Perspektive."
+          "omittedContext": "Konkrete Sanktionen oder diplomatische Konsequenzen seitens der EU werden nicht genannt.",
+          "framingNote": "Kurze und zusammenfassende Agenturmeldung über die diplomatische Haltung der EU."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: US-Demokraten zweifeln Angriffsbegründung Trumps an",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-          "publishedAt": "2026-12-28T22:57:47.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Demokraten zweifeln Angriffsbegründung Trumps an",
-            "UN-Sicherheitsrat berät in Dringlichkeitssitzung",
-            "Trump hatte die Attacke mit einer Drohnengefahr begründet"
-          ],
-          "omittedContext": "Reaktionen der kubanischen Bevölkerung werden in diesem Ausschnitt nicht beleuchtet.",
-          "framingNote": "Beleuchtet die innenpolitische US-Kritik an der Regierungsentscheidung."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
-          "url": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
-          "publishedAt": "2026-12-28T22:48:10.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
+          "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
+          "publishedAt": "2026-12-29T04:26:23.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Börsen zeigen nach Kuba-Angriff einen kleinen Rücksetzer",
-            "Sorgen wegen Export-Gesetz vorhanden",
-            "Tech-Werte schwächeln aus anderen Gründen"
+            "US-Präsident Trump sieht sich für die Luftangriffe innenpolitischer Kritik ausgesetzt"
           ],
-          "omittedContext": "Die politischen Implikationen des Angriffs stehen hier hinter den wirtschaftlichen Marktreaktionen zurück.",
-          "framingNote": "Betrachtet das Ereignis rein durch die finanzwirtschaftliche Brille der Wall Street."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-          "publishedAt": "2026-12-28T22:12:21.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kubas Präsident Díaz-Canel schwört Bevölkerung auf Widerstand ein",
-            "Demonstration in Havanna stattgefunden",
-            "UN-Sicherheitsrat tagt am Dienstag"
-          ],
-          "omittedContext": "Die konkrete militärische Lage an den angegriffenen Standorten wird nicht tiefgehend analysiert.",
-          "framingNote": "Fokussiert sich auf die emotionale und politische Gegenwehr in Kuba."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Exil-Kubaner in Miami feiern US-Angriff",
-          "url": "https://www.zdfheute.de/video/politik-kuba-angriff-miami-reaktion-exil-kubaner-video-100.html",
-          "publishedAt": "2026-12-28T21:42:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Exil-Kubaner in Miami feiern US-Angriff",
-            "Versammlung im Viertel Little Havana",
-            "Hoffnung vieler Exilanten auf einen Regimewechsel"
-          ],
-          "omittedContext": "Die völkerrechtlichen Konsequenzen des Angriffs werden hier ausgeblendet.",
-          "framingNote": "Hebt die emotionale Reaktion der Diaspora in den Vordergrund."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-li.3593852",
-          "publishedAt": "2026-12-28T21:32:54.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-            "Russland und China beantragten die Sitzung in New York",
-            "Bundesregierung erlässt eine Reisewarnung"
-          ],
-          "omittedContext": "Die genaue Art der militärischen Ziele wird nicht näher erläutert.",
-          "framingNote": "Sachlicher Überblick über die diplomatischen Schritte und die deutsche Reisewarnung."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Proteste in Kuba - Präsident: Werden USA \"niemals angreifen\"",
-          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-          "publishedAt": "2026-12-28T21:32:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Präsident Díaz-Canel schließt Schlag auf die USA aus",
-            "Kuba wird die USA \"niemals angreifen\""
-          ],
-          "omittedContext": "Die Hintergründe zur US-Begründung des Angriffs fehlen in dieser Meldung.",
-          "framingNote": "Liveticker-Format, das die kubanische Regierungsposition direkt wiedergibt."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Uno-Sicherheitsrat setzt Sondersitzung an +++ Trump bezeichnet Angriffe als «vollen Erfolg»",
-          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
-          "publishedAt": "2026-12-28T21:29:40.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Militär griff Militäranlage und Marinewerft in Havanna an",
-            "Trump bezeichnet Angriffe als vollen Erfolg",
-            "Uno-Sicherheitsrat setzt Sondersitzung an"
-          ],
-          "omittedContext": "Die langfristigen geopolitischen Folgen sind noch nicht absehbar.",
-          "framingNote": "Newsticker-Berichterstattung mit Fokus auf die militärischen Fakten und Trump-Äußerungen."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Trump: Militäroperation auf Kuba gestartet",
-          "url": "https://www.focus.de/politik/ausland/trump-militaeroperation-auf-kuba-gestartet_a7e7e6b5-8c8d-4f7f-aa58-af5e0ca9ce09.html",
-          "publishedAt": "2026-12-28T21:26:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Militär hat Ziele auf Kuba angegriffen",
-            "Donald Trump begründet Operation mit der Sicherheit der USA"
-          ],
-          "omittedContext": "Gegenstimmen oder völkerrechtliche Bewertungen fehlen hier.",
-          "framingNote": "Fokussiert auf die offizielle US-Begründung der Militäraktion."
+          "omittedContext": "Details zur Art der Kritik aus den Reihen der Republikaner fehlen in der Meldung.",
+          "framingNote": "Kompakter Bericht über die innenpolitischen Spannungen in den Vereinigten Staaten."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Kuba-Krise: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-          "url": "https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html",
-          "publishedAt": "2026-12-28T21:25:18.000Z",
+          "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Plus – Erleichterung über ausbleibende Kuba-Eskalation",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-plus-erleichterung-ueber-ausbleibende-kuba-eskalation/100280742.html",
+          "publishedAt": "2026-12-29T04:18:52.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "China und Russland beantragen Sondersitzung des UN-Sicherheitsrates",
-            "Militärschlag gegen Kuba löst internationale Dringlichkeit aus"
+            "Asiens Börsen zeigen sich im Plus",
+            "Anleger zeigen Erleichterung über ausbleibende sofortige Kuba-Eskalation",
+            "Die Angst vor Handelsstreitigkeiten mit China beunruhigt die Märkte"
           ],
-          "omittedContext": "Details zu den Opfern oder genauen Zerstörungen auf Kuba fehlen.",
-          "framingNote": "Wirtschafts- und politiknaher Nachrichtenfokus auf die UN-Ebene."
+          "omittedContext": "Die genaue militärische Lage vor Ort wird zugunsten der Marktreaktionen ausgeblendet.",
+          "framingNote": "Wirtschaftsbezogene Betrachtung, die das Weltgeschehen durch die Brille der Finanzmärkte filtert."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Jubelschreie in Miami: Exil-Kubaner feiern US-Angriff",
-          "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-exil-florida-trump-100.html",
-          "publishedAt": "2026-12-28T21:25:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "US-Angriff auf Kuba: USA nach Militärschlag gegen Kuba unter Druck",
+          "url": "https://www.zeit.de/news/2026-12/29/usa-nach-militaerschlag-gegen-kuba-unter-druck",
+          "publishedAt": "2026-12-29T04:13:04.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Exil-Kubaner feiern US-Angriff in Miami auf den Straßen",
-            "Hoffnung auf politischen Umbruch",
-            "Experten sind skeptisch bezüglich eines schnellen Wandels"
+            "Die USA stehen nach dem Militärschlag gegen Kuba unter Druck"
           ],
-          "omittedContext": "Die völkerrechtliche Dimension wird nur am Rande erwähnt.",
-          "framingNote": "Emotionaler Fokus auf die Feiern der Exil-Kubaner."
+          "omittedContext": "Der Artikel enthält kaum Fließtext oder zusätzliche Fakten.",
+          "framingNote": "Dient primär als Überschrift beziehungsweise Teaser für einen Live- oder Sammelbeitrag."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Kuba: Wie die Menschen auf den US-Angriff reagieren",
-          "url": "https://www.zdfheute.de/politik/ausland/kuba-us-angriff-interview-jochen-beckmann-proteste-havanna-100.html",
-          "publishedAt": "2026-12-28T20:55:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Journalist Jochen Beckmann berichtet aus Havanna",
-            "Sorge vor weiteren Militärschlägen bei der Bevölkerung"
-          ],
-          "omittedContext": "Die offizielle US-Rechtfertigung wird in diesem Ausschnitt nicht vertieft.",
-          "framingNote": "Berichtet nah am Leben und der Stimmung der Menschen vor Ort in Kuba."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Was Trump mit dem Kuba-Angriff erreichen will",
-          "url": "https://www.zdfheute.de/video/politik-trump-kuba-ziele-einordnung-video-100.html",
-          "publishedAt": "2026-12-28T20:43:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA haben Kuba angegriffen",
-            "ZDF-Korrespondentin Katharina Schuster erklärt die Motive von US-Präsident Trump"
-          ],
-          "omittedContext": "Reaktionen von UN-Gremien sind nicht Hauptbestandteil dieses Berichts.",
-          "framingNote": "Analytischer Korrespondentenbericht über die strategischen Ziele der US-Regierung."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Angriff auf Havanna: Trump giftet gegen Macron - \"Was schert ihn das?\"",
-          "url": "https://www.n-tv.de/politik/Trump-giftet-gegen-Macron-Was-schert-ihn-das-id31684829.html",
-          "publishedAt": "2026-12-28T20:29:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Frankreichs Präsident Macron verurteilt Trumps Angriff als völkerrechtswidrig",
-            "Trump attackiert Macron scharf (\"Was schert ihn das?\")"
-          ],
-          "omittedContext": "Die militärischen Details des Angriffstreffers werden nicht genannt.",
-          "framingNote": "Stellt den persönlichen Schlagabtausch zwischen Trump und Macron in den Vordergrund."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Trumps eigene Bilder wecken Zweifel an der Begründung für den Angriff auf Kuba",
-          "url": "https://www.welt.de/politik/ausland/plus6b32b7542fe7910fa7981875/us-militaerschlag-trumps-eigene-bilder-wecken-zweifel-an-der-begruendung-fuer-den-angriff-auf-kuba.html",
-          "publishedAt": "2026-12-28T20:11:13.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump begründet Angriff mit Bedrohung durch Drohnen",
-            "Veröffentlichte Bilder der US-Regierung und Experten wecken Zweifel an dieser Darstellung"
-          ],
-          "omittedContext": "Die konkrete politische Reaktion der kubanischen Führung wird nicht vertieft.",
-          "framingNote": "Kritischer investigative Ausrichtung, die die offiziellen US-Behauptungen anhand von Bildmaterial hinterfragt."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Roberto Blanco: Schlagersänger bangt nach US-Angriff um Familie auf Kuba",
-          "url": "https://www.focus.de/kultur/stars/roberto-blanco-schlagersaenger-bangt-nach-us-angriff-um-familie-auf-kuba_bbf20bdf-34e1-4c0c-ae50-ade387deb86d.html",
-          "publishedAt": "2026-12-28T19:54:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "US-Angriff auf Kuba: USA nach Militärschlag gegen Kuba unter Druck",
+          "url": "https://www.handelsblatt.com/politik/international/us-angriff-auf-kuba-usa-nach-militaerschlag-gegen-kuba-unter-druck/100280756.html",
+          "publishedAt": "2026-12-29T04:13:04.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Schlagersänger Roberto Blanco sorgt sich um Familie auf Kuba",
-            "Hoffnung auf Frieden nach US-Angriff"
+            "US-Präsident Trump begründet den Schritt mit einer Bedrohung durch Kubas Waffenprogramm",
+            "Fachleute äußern Zweifel an der Begründung",
+            "Diplomaten warnen vor Eskalation"
           ],
-          "omittedContext": "Die politischen Hintergründe und das Ausmaß des Angriffs werden kaum beleuchtet.",
-          "framingNote": "Promi-Fokus auf die Auswirkungen des Konflikts auf Einzelpersonen."
+          "omittedContext": "Die exakten Geheimdienstinformationen, auf die sich die US-Regierung stützt, sind nicht öffentlich verifiziert.",
+          "framingNote": "Kritische und einordnende Analyse der offiziellen US-Argumentation."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Begründung sei \"bemerkenswert\": Kuba bezichtigt US-Regierung der Lüge",
-          "url": "https://www.n-tv.de/politik/Kuba-bezichtigt-US-Regierung-der-Luege-id31684838.html",
-          "publishedAt": "2026-12-28T19:41:38.000Z",
+          "title": "Keine rechtliche Grundlage: US-Kongress lädt Rubio nach Kuba-Angriff vor",
+          "url": "https://www.n-tv.de/politik/US-Kongress-laedt-Rubio-nach-Kuba-Angriff-vor-id31685141.html",
+          "publishedAt": "2026-12-29T04:07:23.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "USA trafen Marinewerft in Havanna laut eigenen Angaben zur Bekämpfung von Drohnen- und Raketenprogrammen",
-            "Kubas Vize-Außenminister weist Darstellung als Lüge zurück"
+            "Der US-Kongress lädt Außenminister Rubio vor",
+            "Es gibt Gegenwind und Irritationen auch in Trumps eigener Partei"
           ],
-          "omittedContext": "Die Reaktionen anderer westlicher Staaten werden hier nicht aufgeführt.",
-          "framingNote": "Konzentriert sich auf den diplomatischen Schlagabtausch zwischen US-Verteidigungsangaben und kubanischem Dementi."
+          "omittedContext": "Es wird nicht abschließend geklärt, ob eine Vorladung rechtlich zwingend durchsetzbar ist.",
+          "framingNote": "Nachrichtenorientierter Bericht über die parteiübergreifenden Spannungen in Washington."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Konflikt in der Karibik: Trumps riskantes Spiel um Kuba",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html",
+          "publishedAt": "2026-12-29T04:01:12.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump ordnet Luftangriffe an, obwohl er im Wahlkampf versprach, keine Kriege zu beginnen",
+            "Der Militärschlag bringt massive Kritik ein"
+          ],
+          "omittedContext": "Die langfristigen regionalen Folgen für die Karibik werden nur angerissen.",
+          "framingNote": "Kommentierender und kontrastierender Unterton bezüglich der Wahlversprechen des US-Präsidenten."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "EU verurteilt Angriff auf Kuba und fordert Deeskalation",
+          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+          "publishedAt": "2026-12-29T03:36:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU verurteilt den Angriff auf Kuba",
+            "Ursula von der Leyen mahnt zur Achtung des Völkerrechts"
+          ],
+          "omittedContext": "Weitere Reaktionen einzelner EU-Staaten werden im Zitatumfeld nicht differenziert.",
+          "framingNote": "Ticker-Format, das die europäische Haltung markant hervorhebt."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: EU-Länder fordern Deeskalation nach US-Angriff auf Kuba",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-eu-laender-fordern-deeskalation-nach-us-angriff-auf-kuba-faz-19444916.html",
+          "publishedAt": "2026-12-29T03:35:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "EU-Länder fordern Deeskalation nach dem US-Angriff",
+            "Trump dämpft zudem Militärübungen mit Südkorea"
+          ],
+          "omittedContext": "Der Zusammenhang zwischen den Manövern in Südkorea und dem Kuba-Konflikt wird nicht hergestellt.",
+          "framingNote": "Live-Ticker-Eintrag mit Fokus auf internationale Verflechtungen."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "publishedAt": "2026-12-29T03:18:07.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "EU-Staaten fordern Deeskalation",
+            "Demokraten im US-Kongress fordern Aufklärung von der Trump-Regierung"
+          ],
+          "omittedContext": "Reaktionen aus dem Lager der Befürworter des Angriffs fehlen in diesem Ausschnitt.",
+          "framingNote": "Kompakter Liveticker-Überblick über die wichtigsten Kernreaktionen."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "„ein freies kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-trump-mit-dem-angriff-auf-kuba-erreichen-will-accg-201811245.html",
+          "publishedAt": "2026-12-29T03:00:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Laut Donald Trump ging es um ein gefährliches Drohnenarsenal",
+            "Fachleute stellen die Bedrohung in Frage",
+            "Trump vermeidet vorerst das Wort Regimewechsel"
+          ],
+          "omittedContext": "Das Ausmaß der tatsächlich zerstörten Drohnen oder militärischen Güter bleibt ungesichert.",
+          "framingNote": "Hintergrundanalyse, die die offizielle US-Erzählung mit Expertenmeinungen konfrontiert."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
           "title": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht",
           "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1",
-          "publishedAt": "2026-12-28T19:32:00.000Z",
+          "publishedAt": "2026-12-29T02:46:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "UNO-Chef Antonio Guterres verurteilt US-Luftschläge als Völkerrechtsverstoß",
-            "Kubas Präsident schwört Bevölkerung auf Widerstand ein",
-            "Kritik an Trump in den USA wächst"
+            "Uno-Chef Antonio Guterres verurteilt die Luftschläge als Völkerrechtsverstoß",
+            "In Havanna protestieren Tausende",
+            "Venezuelas Oppositionsführerin Machado unterstützt das US-Vorgehen"
           ],
-          "omittedContext": "Technische Details zu den angegriffenen Anlagen fehlen.",
-          "framingNote": "Zusammenfassende Live-Analyse, die vor allem die völkerrechtliche Verurteilung betont."
+          "omittedContext": "Die Motivation der venezolanischen Opposition wird ohne tiefere regionale Einbettung genannt.",
+          "framingNote": "Umfassender Live-Report, der die Bandbreite der internationalen Reaktionen abbildet."
         }
       ]
     },
     {
-      "id": "story_40dfbf790228",
-      "title": "Inhaftierte Europäer im Iran veröffentlichen Hilferuf",
-      "summary": "Vier im Evin-Gefängnis im Iran festgehaltene Europäer, darunter zwei Deutsche, haben einen dramatischen Hilferuf veröffentlicht. Sie beklagen in einem Brief Grausamkeit, Lügen und völlig haltlose Anschuldigungen. Die Betroffenen fürchten, dass der Hilferuf ihre Situation sogar verschlechtern könnte.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
+      "id": "story_ae232242952d",
+      "title": "Rettungsarbeiten und Ursachensuche nach Hauseinsturz in Leverkusen",
+      "summary": "Nach dem Einsturz eines vierstöckigen Wohnhauses in Leverkusen dauern die Rettungs- und Bergungsarbeiten mit über 200 Einsatzkräften an. Bisher wurden mindestens zwei Menschen tot geborgen und vier weitere verletzt, während zehn Bewohner noch vermisst werden. Die Ermittler prüfen nun Hinweise auf Fremdverschulden, einen technischer Defekt sowie Vorsatz oder Fahrlässigkeit.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 17,
+      "centerPercent": 66,
+      "rightPercent": 17,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-28T23:19:00.000Z",
+      "latestPublishedAt": "2026-12-29T04:26:23.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Rettungseinsatz - Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und sucht weiter nach Überlebenden",
+          "url": "https://www.deutschlandfunk.de/polizei-prueft-nach-hauseinsturz-in-leverkusen-fremdverschulden-und-sucht-weiter-nach-ueberlebenden-102.html",
+          "publishedAt": "2026-12-29T04:26:23.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und technischen Defekt",
+            "Die Suche nach Überlebenden läuft weiter"
+          ],
+          "omittedContext": "Es werden keine genauen Zahlen zu Verletzten oder Vermissten in dieser Meldung genannt.",
+          "framingNote": "Sachliche und ermittlungsorientierte Kurzmeldung."
+        },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
-          "url": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3",
-          "publishedAt": "2026-12-28T23:19:00.000Z",
+          "title": "Leverkusen: Katze aus Trümmern des eingestürzten Hauses gerettet",
+          "url": "https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555",
+          "publishedAt": "2026-12-29T03:09:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Vier Inhaftierte im Iran, darunter ein Deutscher, bitten um Hilfe",
-            "Sie sehen sich jahrelanger Haft nach Spionagevorwürfen ausgesetzt",
-            "Der Hilferuf könnte ihnen potenziell schaden"
+            "Eine Katze wurde in Leverkusen aus den Trümmern des eingestürzten Hauses gerettet",
+            "Rettungskräfte suchen nach mehreren Vermissten"
           ],
-          "omittedContext": "Die genauen Identitäten aller vier Personen werden im Teaser nicht vollständig aufgeschlüsselt.",
-          "framingNote": "Dramaturgisch zugespitzte Darstellung des Risikos, das mit dem Appell verbunden ist."
+          "omittedContext": "Der Zustand der vermissten Personen wird nicht näher spezifiziert.",
+          "framingNote": "Fokussiert auf emotionale Details des Rettungseinsatzes (Rettung der Katze)."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Iran: Im Iran inhaftierte Europäer bitten in Brief um Hilfe bei Freilassung",
-          "url": "https://www.zeit.de/politik/2026-12/iran-gefaengnis-bastian-bruesecke-serkan-eren-craig-lindsay-foreman",
-          "publishedAt": "2026-12-28T22:05:37.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Unglück in Leverkusen: Nach Hauseinsturz: Retter suchen weiter nach Verschütteten",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-retter-suchen-weiter-nach-verschuetteten-accg-201808580.html",
+          "publishedAt": "2026-12-29T02:59:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Vier im Iran gefangene Europäer bitten um Beistand",
-            "Inhaftierung wegen völlig haltloser Anschuldigungen",
-            "Unter den Gefangenen sind zwei Deutsche"
+            "Ein vierstöckiges Wohnhaus ist in Leverkusen eingestürzt",
+            "Die Feuerwehr sucht weiter nach zehn Vermissten",
+            "Zwei Menschen wurden tot geborgen",
+            "Die Unglücksursache ist unklar"
           ],
-          "omittedContext": "Es wird offen gelassen, welche diplomatischen Schritte Deutschland oder Europa bisher unternommen haben.",
-          "framingNote": "Sachlicher Bericht über den vorliegenden Brief aus der Haft."
+          "omittedContext": "Angaben über die genaue Identität der Opfer oder die bauliche Beschaffenheit des Hauses fehlen.",
+          "framingNote": "Klassischer, faktenorientierter Nachrichtenbericht über das Unglück."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
-          "url": "https://www.n-tv.de/politik/Im-Iran-inhaftierte-Europaeer-bitten-um-Hilfe-darunter-zwei-Deutsche-id31684844.html",
-          "publishedAt": "2026-12-28T20:28:56.000Z",
+          "title": "Retter hoffen auf Hohlräume: Zehn Menschen werden nach Hauseinsturz noch vermisst",
+          "url": "https://www.n-tv.de/panorama/Zehn-Menschen-werden-nach-Hauseinsturz-noch-vermisst-id31685049.html",
+          "publishedAt": "2026-12-29T02:38:57.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Vier Europäer seit über anderthalb Jahren im Iran inhaftiert",
-            "Brief aus dem Evin-Gefängnis berichtet von Grausamkeit, Lügen und Ungerechtigkeit",
-            "Unter den Gefangenen sind zwei Deutsche"
+            "Über 200 Kräfte arbeiten im Dauereinsatz",
+            "Eine Katze wurde aus dem Schuttberg befreit",
+            "Es gibt bislang kein Lebenszeichen von den zehn vermissten Bewohnern"
           ],
-          "omittedContext": "Die konkreten Haftbedingungen im Detail werden nicht umfassend verifiziert.",
-          "framingNote": "Betont die persönliche Notlage der Gefangenen und zitiert deren Anschuldigungen."
+          "omittedContext": "Konkrete Anhaltspunkte für die Einsturzursache werden in diesem Textteil nicht vertieft.",
+          "framingNote": "Betont die schwere Arbeit der Rettungskräfte und die anhaltende Ungewissheit."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "publishedAt": "2026-12-29T02:27:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus",
+            "Mindestens zwei Tote und vier Verletzte bestätigt",
+            "Suche nach Vermissten geht weiter"
+          ],
+          "omittedContext": "Die Quelle für den Verdacht auf Vorsatz oder Fahrlässigkeit wird lediglich auf Medienberichte gestützt.",
+          "framingNote": "Aktualisierter Liveticker-Eintrag mit Schwerpunkt auf polizeilichen Ermittlungsergebnissen."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Weiterhin zehn Vermisste nach Hauseinsturz in Leverkusen",
+          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html",
+          "publishedAt": "2026-12-29T01:40:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zehn Vermisste nach Hauseinsturz in Leverkusen",
+            "Zwei Leichen geborgen",
+            "Zeitweise rund 300 Einsatzkräfte vor Ort"
+          ],
+          "omittedContext": "Details zu den Hintergründen des Vorfalls oder dem Zustand der Verletzten fehlen.",
+          "framingNote": "Kompakte und nüchterne Bestandsaufnahme der Lage."
+        }
+      ]
+    },
+    {
+      "id": "story_26bedd650ffa",
+      "title": "Sparmaßnahmen im Gesundheitssystem und Warnung vor Terminengpässen",
+      "summary": "Wegen anstehender gesetzlicher Einsparungen und Ausgabenbremsen im deutschen Gesundheitswesen für das kommende Jahr rechnen Kassenärzte mit einer spürbaren Verknappung des Terminangebots für Patienten. Verbände und Funktionäre wie Kassenärzte-Chef Gassen prognostizieren eine angespannte Versorgungssituation und fordern die Politik auf, keine falschen Erwartungen zu schüren. Kritiker sehen darin die unvermeidlichen Folgen politischer Sparpakete.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-29T04:26:23.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot",
+          "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
+          "publishedAt": "2026-12-29T04:26:23.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kassenärzte rechnen wegen Milliarden-Einsparungen mit verknapptem Terminangebot im neuen Jahr"
+          ],
+          "omittedContext": "Es wird nicht beziffert, welche Fachrichtungen besonders stark von den Kürzungen betroffen sein werden.",
+          "framingNote": "Knappe Agenturmeldung mit Fokus auf die Konsequenzen für Versicherte."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Versorgung: Praxistest für das Sparpaket - Werden Termine knapper?",
+          "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-praxistest-fuer-das-sparpaket-werden-termine-knapper/100280745.html",
+          "publishedAt": "2026-12-29T04:00:20.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Eine harte Ausgabenbremse tritt 2027 in Kraft, um die Verteuerung der Krankenversicherung zu verhindern",
+            "Es zeigt sich nun im Praxistest, ob dies zu längeren Wartezeiten führt"
+          ],
+          "omittedContext": "Langfristige Alternativen zur Finanzierung des Gesundheitssystems werden nicht diskutiert.",
+          "framingNote": "Praxisorientierter Wirtschafts- und Verbraucherbeitrag."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
-          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b32b11f2fe7910fa798183a/brief-aus-dem-iranischen-gefaengnis-grausamkeit-luegen-und-ungerechtigkeit-inhaftierter-deutscher-und-mitgefangene-bitten-um-hilfe.html",
-          "publishedAt": "2026-12-28T19:20:16.000Z",
+          "title": "„Werden Verknappungen sehen“ – Kassenärzte erwarten angespannte Terminsituation",
+          "url": "https://www.welt.de/politik/deutschland/article6b3318e4a11b8fcd3184cc3b/gesundheitssystem-werden-verknappungen-sehen-kassenaerzte-erwarten-angespannte-terminsituation.html",
+          "publishedAt": "2026-12-29T02:30:17.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Deutscher Dokumentarfilmer Bastian Brüsecke und Helfer Serkan Eren in Haft",
-            "Britisches Ehepaar ebenfalls betroffen",
-            "Gemeinsamer Hilferuf aus dem Evin-Gefängnis"
+            "Manche Arztpraxen werden künftig ihr Terminangebot verkleinern",
+            "Kassenärzte-Chef Gassen macht dafür schwarz-rote Milliarden-Einsparungen verantwortlich"
           ],
-          "omittedContext": "Es fehlen Angaben zu konkreten Freigabeverhandlungen zwischen den Regierungen.",
-          "framingNote": "Nennt explizit die Namen der deutschen Betroffenen und akzentuiert den Vorwurf der Ungerechtigkeit."
+          "omittedContext": "Konkrete Einsparposten im Detail werden nicht aufgeführt.",
+          "framingNote": "Direkte und meinungsstarke Zuspitzung durch Aussagen von Funktionären."
         }
       ]
     }
