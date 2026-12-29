@@ -1,543 +1,342 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:04:05.416Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-29T09:43:29.046Z",
+  "storyCount": 3,
   "stories": [
     {
-      "id": "story_f10807c6a221",
-      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
-      "summary": "Die USA haben militärische Anlagen in Havanna angegriffen, was international auf scharfe Kritik und Forderungen nach Deeskalation stößt. Während die Trump-Regierung den Angriff mit einer angeblichen Bedrohung durch ein Waffenprogramm rechtfertigt, bezweifeln Experten und US-Demokraten diese Begründung. Der UN-Sicherheitsrat wurde für eine Dringlichkeitssitzung einberufen, um den Vorfall zu beraten.",
-      "articleCount": 12,
-      "sourceCount": 8,
-      "leftPercent": 8,
-      "centerPercent": 59,
-      "rightPercent": 33,
+      "id": "story_60c4b825419f",
+      "title": "US-Militärschläge gegen Ziele in Kuba und internationale Reaktionen",
+      "summary": "Die USA haben in der Nacht militärische Angriffe auf Ziele in Kuba gestartet, was international heftige Reaktionen auslöst. Während die Europäische Union und Länder wie Großbritannien zur Deeskalation und zur Einhaltung des Völkerrechts aufrufen, beraten unter anderem der UN-Sicherheitsrat in einer Dringlichkeitssitzung sowie das US-Parlament über die Situation. US-Präsident Donald Trump sieht sich sowohl international als auch innenpolitisch starker Kritik ausgesetzt.",
+      "articleCount": 11,
+      "sourceCount": 6,
+      "leftPercent": 27,
+      "centerPercent": 46,
+      "rightPercent": 27,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T07:01:23.000Z",
+      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
       "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ Außenminister Rubio soll vor Kongress aussagen ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "publishedAt": "2026-12-29T07:01:23.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Militärschlag gegen Kuba",
-            "Außenminister Rubio soll vor Kongress aussagen",
-            "UN-Sicherheitsrat tagt zu Dringlichkeitssitzung"
-          ],
-          "omittedContext": "Die spezifischen Beweise für die US-Behauptung eines Waffenprogramms fehlen.",
-          "framingNote": "Berichtet neutral im Liveblog-Format über die politischen Konsequenzen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
-          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
-          "publishedAt": "2026-12-29T06:45:35.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kritik an US-Außenpolitik unter Trump",
-            "Hinterfragung der Bedrohungslage durch Drohnen"
-          ],
-          "omittedContext": "Keine detaillierte militärische Analyse des Angriffs.",
-          "framingNote": "Kommentierend-kritisch gegenüber der US-Regierung."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation",
-          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-102.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
+          "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
+          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
+          "publishedAt": "2026-12-29T09:40:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "EU fordert Deeskalation nach US-Angriff"
+            "Die EU fordert von den USA und Kuba maximale Zurückhaltung und Deeskalation.",
+            "Die EU-Außenbeauftragte Kallas betont die absolute Notwendigkeit der Einhaltung des Völkerrechts.",
+            "Es gab einen militärischen Vorgehen der USA gegen Ziele in Kuba."
           ],
-          "omittedContext": "Keine Angaben zu konkreten Sanktionen oder diplomatischen Schritten der EU.",
-          "framingNote": "Sachlich-kurze Zusammenfassung der EU-Position."
+          "omittedContext": "Es fehlen genaue Details darüber, welche exakten Ziele angegriffen wurden und welche konkreten Schäden entstanden sind.",
+          "framingNote": "Der Beitrag rahmt das Geschehen aus der diplomatischen Perspektive der Europäischen Union und betont die völkerrechtliche Problematik."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
           "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
+          "publishedAt": "2026-12-29T09:40:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "UN-Sicherheitsrat Sondersitzung beantragt von Russland und China",
-            "Kubanische Regierung fordert Sitzungen in Sicherheitsrat und Vollversammlung"
+            "Der UNO-Sicherheitsrat hält eine Dringlichkeitssitzung zum US-Militärschlag ab.",
+            "Die Sitzung wurde von Russland und China beantragt.",
+            "Die kubanische Regierung verlangte ebenfalls Dringlichkeitssitzungen des Sicherheitsrats und der Vollversammlung."
           ],
-          "omittedContext": "Keine Einordnung der diplomatischen Beziehungen zwischen den beteiligten UN-Staaten.",
-          "framingNote": "Faktenorientierte Berichterstattung über diplomatische Abläufe."
+          "omittedContext": "Es wird nicht ausgeführt, wie die westlichen Vetomächte im Sicherheitsrat auf den Antrag reagieren werden.",
+          "framingNote": "Der Artikel konzentriert sich auf die internationale diplomatische Ebene und die Reaktionen im Rahmen der Vereinten Nationen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
           "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
+          "publishedAt": "2026-12-29T09:40:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Innenpolitische Kritik an Trump in den USA"
+            "US-Präsident Trump sieht sich innenpolitischer Kritik für die Luftangriffe auf Kuba ausgesetzt."
           ],
-          "omittedContext": "Keine Details zur Art der Kritik aus den eigenen Reihen.",
-          "framingNote": "Kurze Meldung zur innenpolitischen Lage."
+          "omittedContext": "Die konkreten Argumente und Akteure der inneramerikanischen Kritik werden nicht im Detail benannt.",
+          "framingNote": "Der Fokus liegt kurz und knapp auf der innenpolitischen Opposition in den Vereinigten Staaten."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Angriff auf Kuba: EU fordert Deeskalation",
+          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+          "publishedAt": "2026-12-29T09:39:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die EU kritisiert das Vorgehen der USA gegen Kuba.",
+            "Ursula von der Leyen mahnt die Achtung des Völkerrechts an.",
+            "Ein Liveblog dokumentiert die aktuellen Entwicklungen des Angriffs."
+          ],
+          "omittedContext": "Der Ticker bietet fortlaufende Kurzmeldungen, lässt jedoch eine tiefere historische Analyse des Verhältnisses zwischen den USA und Kuba vermissen.",
+          "framingNote": "Newsticker-Format, das die Reaktionen europäischer Spitzenpolitiker in den Vordergrund stellt."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Trump: Militäroperation auf Kuba gestartet",
+          "url": "https://www.focus.de/politik/ausland/trump-militaeroperation-auf-kuba-gestartet_a7e7e6b5-8c8d-4f7f-aa58-af5e0ca9ce09.html",
+          "publishedAt": "2026-12-29T09:30:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Das US-Militär hat Ziele auf Kuba angegriffen.",
+            "Donald Trump begründet die Operation mit der Sicherheit der Vereinigten Staaten."
+          ],
+          "omittedContext": "Hintergründe über mögliche Auslöser oder den Zustand der kubanischen Infrastruktur fehlen weitgehend.",
+          "framingNote": "Nachrichten-Ticker, der die US-amerikanische Rechtfertigung direkt anführt."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-          "publishedAt": "2026-12-29T06:23:56.000Z",
+          "title": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "publishedAt": "2026-12-29T09:29:43.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Experten bezweifeln Bedrohung durch Kuba",
-            "Demokraten hegen Zweifel an Begründung der Trump-Regierung"
+            "Die USA verschärfen wegen der Gefahr von Unruhen ihre Reisewarnung für Kuba.",
+            "US-Außenminister Rubio soll vor dem Kongress aussagen.",
+            "Der UN-Sicherheitsrat befasst sich mit dem Militärschlag."
           ],
-          "omittedContext": "Keine Darstellung der Sichtweise der Trump-Regierung.",
-          "framingNote": "Analytisch-kritisch gegenüber der offiziellen US-Begründung."
+          "omittedContext": "Es bleibt offen, wann genau die Befragung von Außenminister Rubio stattfinden wird und welche Konsequenzen drohen.",
+          "framingNote": "Deskriptive Zusammenfassung der Folgemaßnahmen und parlamentarischen Anhörungen."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Kubas Präsident reagiert: „Niemand ergibt sich, verdammt!“",
-          "url": "https://www.focus.de/politik/kubas-praesident-reagiert-niemand-ergibt-sich-verdammt_484cae9a-fb01-4044-b974-26835dd137ae.html",
-          "publishedAt": "2026-12-29T06:23:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Chronik der US-Präsidentschaft: Die wichtigsten Entscheidungen Donald Trumps im Überblick",
+          "url": "https://www.zeit.de/politik/ausland/donald-trump-entscheidungen-dekrete-chronik",
+          "publishedAt": "2026-12-29T09:27:08.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Kubanischer Präsident Díaz-Canel ruft zum Widerstand auf"
+            "Der US-Präsident gab den Befehl zum Angriff auf Kuba.",
+            "Der Artikel enthält zudem eine Chronik wichtiger Entscheidungen Donald Trumps."
           ],
-          "omittedContext": "Keine Informationen über die tatsächliche militärische Stärke Kubas.",
-          "framingNote": "Fokussiert auf die Rhetorik des kubanischen Präsidenten."
+          "omittedContext": "Der Zusammenhang zwischen dem Kuba-Angriff und der erwähnten Epstein-Transparenzgesetzgebung wird nicht weiter vertieft.",
+          "framingNote": "Historisch einordnende Chronik, die aktuelle Ereignisse in die Präsidentschaft Trumps einbettet."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und Kuba: USA verschärfen Reisewarnung für Kuba wegen möglicher »Unruhen«",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+          "publishedAt": "2026-12-29T09:26:20.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die US-Regierung hebt die Reisewarnung für Kuba auf die zweithöchste Stufe an.",
+            "China appelliert an die USA, alle Aktionen gegen Kuba zu stoppen."
+          ],
+          "omittedContext": "Die genauen Reaktionen der kubanischen Bevölkerung vor Ort werden nicht beleuchtet.",
+          "framingNote": "Sachlicher Liveticker-Bericht mit Schwerpunkt auf internationalen Appellen."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Kuba-News: US-Abgeordnete wollen Außenminister Rubio zu Luftschlägen befragen",
+          "title": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
           "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1",
-          "publishedAt": "2026-12-29T06:19:00.000Z",
+          "publishedAt": "2026-12-29T09:23:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Proteste in Havanna gegen US-Angriff",
-            "Venezuelas Oppositionsführerin Machado unterstützt USA"
+            "Der britische Außenminister Ed Miliband hält die von den USA vorgelegten Belege für ungenügend.",
+            "US-Amtskollege Marco Rubio wird vom Kongress vorgeladen."
           ],
-          "omittedContext": "Keine Einordnung der Rolle Venezuelas im regionalen Kontext.",
-          "framingNote": "Live-Analyse mit Fokus auf regionale Reaktionen."
+          "omittedContext": "Die exakten Geheimdienstinformationen, auf die sich die US-Regierung stützt, werden nicht offengelegt.",
+          "framingNote": "Fokus auf die britische Skepsis gegenüber der US-Begründung und die parlamentarischen Kontrollen."
         },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "EU verurteilt Angriff auf Kuba und fordert Deeskalation",
-          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-          "publishedAt": "2026-12-29T06:13:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU verurteilt Angriff",
-            "Ursula von der Leyen mahnt Achtung des Völkerrechts an"
-          ],
-          "omittedContext": "Keine Details zu den rechtlichen Schritten der EU.",
-          "framingNote": "Neutraler Ticker-Stil."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"War ein Vorwand\": Druck auf Trump nach Kuba-Angriff wächst",
-          "url": "https://www.n-tv.de/politik/Druck-auf-Trump-nach-Kuba-Angriff-waechst-id31685290.html",
-          "publishedAt": "2026-12-29T06:07:33.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump behauptet Waffenprogramm als Grund",
-            "Druck auf Trump wächst"
-          ],
-          "omittedContext": "Keine Details zu den geforderten Anhörungen.",
-          "framingNote": "Kritisch-analytisch."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Uno-Sicherheitsrat setzt Sondersitzung an +++ Chinas Aussenminister kritisiert Angriffe",
-          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
-          "publishedAt": "2026-12-29T06:06:15.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff auf Militäranlage und Marinewerft in Havanna",
-            "Chinas Außenminister kritisiert Angriffe"
-          ],
-          "omittedContext": "Keine Angaben zu Opfern oder Schäden.",
-          "framingNote": "Sachlicher Live-Ticker."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Newsblog USA +++: Bundesregierung erlässt Reisewarnung für Kuba – Demokraten laden Rubio vor US-Kongress",
-          "url": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
-          "publishedAt": "2026-12-29T06:02:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesregierung erlässt Reisewarnung für Kuba",
-            "Rubio soll Ende Januar aussagen"
-          ],
-          "omittedContext": "Keine Details zur Sicherheitslage für Reisende.",
-          "framingNote": "Nachrichten-Blog mit Fokus auf deutsche und US-Reaktionen."
-        }
-      ]
-    },
-    {
-      "id": "story_cba8c561582e",
-      "title": "Hauseinsturz in Leverkusen",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen laufen die Rettungsarbeiten unter Hochdruck. Die Einsatzleitung geht derzeit von sechs vermissten Personen aus, die unter den Trümmern gesucht werden. Die Polizei hat ein Todesermittlungsverfahren eingeleitet und prüft auch Hinweise auf mögliches Fremdverschulden.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T06:50:00.000Z",
-      "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Hauseinsturz in Leverkusen mit 2 Toten: Nur noch sechs Vermisste – Polizei geht Hinweisen auf Bewohner nach",
-          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
-          "publishedAt": "2026-12-29T06:50:00.000Z",
+          "title": "Trump „muss nicht warten, bis Feind den Finger am Abzug hat“",
+          "url": "https://www.focus.de/politik/ausland/trump-muss-nicht-warten-bis-feind-den-finger-am-abzug-hat_177687a7-7eda-409b-b689-9d41823382c3.html",
+          "publishedAt": "2026-12-29T09:20:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens zwei Tote",
-            "Sechs Vermisste",
-            "Todesermittlungsverfahren eingeleitet"
+            "Der Angriff der USA auf Kuba stößt weltweit auf Kritik.",
+            "Das Vorgehen ruft mit Blick auf China und Russland große Besorgnis hervor."
           ],
-          "omittedContext": "Keine Informationen zur Ursache des Einsturzes.",
-          "framingNote": "Sachlich-berichtend mit Fokus auf polizeiliche Ermittlungen."
+          "omittedContext": "Es wird nicht analysiert, wie China oder Russland konkret reagieren könnten.",
+          "framingNote": "Reflektiert internationale Medienreaktionen und zeichnet ein Bild weltweiter Besorgnis."
         },
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Einsturz in Leverkusen: Fieberhafte Suche nach Vermissten",
-          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html",
-          "publishedAt": "2026-12-29T06:42:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Die wichtigsten Mineralexporte aus Kuba: US-Angriff auf Havanna könnte China treffen, es geht um 25.000 Tonnen Nickel",
+          "url": "https://www.focus.de/finanzen/die-wichtigsten-mineralexporte-aus-kuba-us-angriff-auf-havanna-koennte-china-treffen-es-geht-um-25-000-tonnen-nickel_62351ea7-9ec6-493d-9c86-7fc98524e57f.html",
+          "publishedAt": "2026-12-29T08:51:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Sechs Vermisste",
-            "Wettlauf gegen die Zeit bei der Suche"
+            "Kuba verfügt über wichtige Mineralvorkommen, darunter rund 25.000 Tonnen Nickel.",
+            "Die US-Angriffe auf Havanna könnten Auswirkungen auf die Börse und China haben."
           ],
-          "omittedContext": "Keine Angaben zu den Opfern.",
-          "framingNote": "Fokussiert auf die Rettungsbemühungen."
-        },
+          "omittedContext": "Es fehlen langfristige Prognosen über globale Lieferkettenunterbrechungen für andere Rohstoffe.",
+          "framingNote": "Wirtschaftlich fokussierte Analyse der strategischen Rohstoffbedeutung Kubas."
+        }
+      ]
+    },
+    {
+      "id": "story_4c7cf7d938df",
+      "title": "Tödlicher Hauseinsturz in Leverkusen: Rettungsarbeiten und Ermittlungen",
+      "summary": "Nach dem schweren Hauseinsturz in Leverkusen dauern die Suche und die Rettungsarbeiten an. Die Einsatzleitung geht mittlerweile von sechs vermissten Personen unter den Trümmern aus. Neben mindestens zwei Toten und mehreren Verletzten hat die Polizei ein Todesermittlungsverfahren eingeleitet und prüft Hinweise zu einem der Hausbewohner.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
+      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Hauseinsturz in Leverkusen - Einsatzleitung geht jetzt noch von sechs Vermissten aus",
           "url": "https://www.deutschlandfunk.de/einsatzleitung-geht-jetzt-noch-von-sechs-vermissten-aus-102.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
+          "publishedAt": "2026-12-29T09:40:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sechs Vermisste unter den Trümmern"
+            "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen geht die Einsatzleitung von sechs Vermissten aus."
           ],
-          "omittedContext": "Keine Details zum Gebäudezustand vor dem Einsturz.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Die genaue Ursache des Einsturzes wird in dieser Meldung nicht genannt.",
+          "framingNote": "Kurze, faktenorientierte Agenturmeldung über den aktuellen Stand der Rettungskräfte."
         },
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Sie wühlen sich mit bloßen Händen durch die Trümmer“ – Feuerwehr korrigiert Zahl der Vermissten",
-          "url": "https://www.welt.de/vermischtes/article6b334cb25a25007e0a36f392/leverkusen-sie-wuehlen-sich-mit-blossen-haenden-durch-die-truemmer-feuerwehr-korrigiert-zahl-der-vermissten-zwei-tote.html",
-          "publishedAt": "2026-12-29T06:29:02.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Über 200 Rettungskräfte im Einsatz",
-            "Sechs Vermisste"
-          ],
-          "omittedContext": "Keine Informationen zur Identität der Vermissten.",
-          "framingNote": "Beschreibend-dramatisch."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Leverkusen: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
-          "url": "https://www.spiegel.de/panorama/leverkusen-noch-sechs-vermisste-nach-hauseinsturz-in-leverkusen-a-5764b1bb-ae17-45e5-b60f-85a238dc6185",
-          "publishedAt": "2026-12-29T06:09:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Polizei ermittelt in alle Richtungen",
-            "Vorsatz oder Fahrlässigkeit nicht ausgeschlossen"
-          ],
-          "omittedContext": "Keine Details zum Ermittlungsstand.",
-          "framingNote": "Fokussiert auf die strafrechtliche Komponente."
-        }
-      ]
-    },
-    {
-      "id": "story_f208d835d967",
-      "title": "Änderungen und Herausforderungen im Gesundheitswesen 2027",
-      "summary": "Aufgrund eines Sparpakets der Bundesregierung zur Stabilisierung der Krankenkassenbeiträge rechnen Kassenärzte für das Jahr 2027 mit einer Verknappung bei der Terminvergabe. Experten und Ärztevertreter warnen vor einer Verschlechterung der Versorgungsbedingungen für Patienten. Die Reform zielt darauf ab, Beitragserhöhungen zu vermeiden, stößt jedoch auf deutliche Kritik aus der Ärzteschaft.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-29T06:34:18.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot",
-          "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kassenärzte erwarten Verknappung bei Terminangebot",
-            "Milliardeneinsparungen im Gesundheitswesen"
-          ],
-          "omittedContext": "Keine Details zu den konkreten Sparmaßnahmen.",
-          "framingNote": "Sachlich-nüchtern."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Gesundheitspolitik: Kassenärzte erwarten „Verknappung“ bei einigen Terminen",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kassenaerzte-erwarten-verknappung-bei-einigen-terminen-accg-201811701.html",
-          "publishedAt": "2026-12-29T06:24:49.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Hauseinsturz in Leverkusen mit 2 Toten: Nur noch sechs Vermisste – Polizei geht Hinweisen auf Bewohner nach",
+          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
+          "publishedAt": "2026-12-29T09:22:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Sparpaket soll Beitragserhöhungen 2027 verhindern",
-            "Kassenärzte erwarten Verknappung"
+            "Beim Hauseinsturz in Leverkusen gibt es mindestens zwei Tote und sechs Vermisste.",
+            "Die Polizei hat ein Todesermittlungsverfahren eingeleitet.",
+            "Ermittler gehen Hinweisen gegen einen Bewohner des Hauses nach."
           ],
-          "omittedContext": "Keine Einordnung, welche Fachbereiche besonders betroffen sein könnten.",
-          "framingNote": "Analytisch-kritisch."
+          "omittedContext": "Über die Art des Verdachts gegen den Bewohner werden keine näheren Details genannt.",
+          "framingNote": "Polizeinahe Berichterstattung mit Fokus auf die eingeleiteten Ermittlungen."
         },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Das ist leider zu erwarten\": Einigen Regionen droht ab 1. Januar Knappheit bei Arztterminen",
-          "url": "https://www.n-tv.de/politik/Einigen-Regionen-droht-ab-1-Januar-Knappheit-bei-Arztterminen-id31685343.html",
-          "publishedAt": "2026-12-29T06:08:01.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kassenärzte-Chef Gassen sieht deutliche Verschlechterung der Bedingungen"
-          ],
-          "omittedContext": "Keine Stellungnahme des Gesundheitsministeriums.",
-          "framingNote": "Fokussiert auf die Kritik der Ärztevertreter."
-        }
-      ]
-    },
-    {
-      "id": "story_d23fe9c54652",
-      "title": "Verkaufsstart für Silvesterfeuerwerk und Debatte über Böllerverbot",
-      "summary": "In Deutschland hat der offizielle Verkauf von Feuerwerk für den Jahreswechsel begonnen, was erneut die jährliche Debatte über ein Böllerverbot entfacht hat. Während sich Fans von Pyrotechnik eindecken, fordern Polizei, Ärzte und Rettungsdienste aufgrund der Verletzungsgefahr und Umweltbelastung Einschränkungen. Ein internationaler Vergleich zeigt, dass die Regelungen weltweit stark variieren.",
-      "articleCount": 6,
-      "sourceCount": 4,
-      "leftPercent": 17,
-      "centerPercent": 50,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T06:36:44.000Z",
-      "articles": [
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "In welchen Ländern privates Böllern an Silvester verboten ist",
-          "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
-          "publishedAt": "2026-12-29T06:36:44.000Z",
+          "title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "publishedAt": "2026-12-29T09:03:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Debatte über Böllerverbot in Deutschland",
-            "Polizei, Ärzte und Rettungsdienste fordern Verbot"
+            "Einsatzkräfte hoffen nach dem Hauseinsturz auf Überlebende.",
+            "Es wird von sechs Vermissten und mindestens zwei Toten sowie vier Verletzten ausgegangen.",
+            "Eine Explosion wird als Kontext des Vorfalls genannt."
           ],
-          "omittedContext": "Keine Details zu den rechtlichen Hürden eines Verbots.",
-          "framingNote": "Sachlich-informativ."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Jahreswechsel - Feuerwerk für Silvester darf verkauft werden",
-          "url": "https://www.deutschlandfunk.de/feuerwerk-fuer-silvester-darf-verkauft-werden-102.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkauf von Raketen und Böllern ab heute erlaubt"
-          ],
-          "omittedContext": "Keine Erwähnung der Verbotsdebatte.",
-          "framingNote": "Kurze, neutrale Meldung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
-          "publishedAt": "2026-12-29T06:31:28.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkauf von Feuerwerk hat begonnen",
-            "Forderungen nach Böllerverbot bleiben aktuell"
-          ],
-          "omittedContext": "Keine Angaben zu den Verkaufszahlen.",
-          "framingNote": "Berichtend mit Fokus auf die gesellschaftliche Debatte."
+          "omittedContext": "Der genaue Hergang der Explosion wird nicht abschließend geklärt.",
+          "framingNote": "Liveticker-Format, das die dramatische Situation vor Ort abbildet."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Streit um Feuerwerk: Natürlich böllere ich gern",
-          "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/boeller-zu-silvester-warum-ein-verbot-falsch-ist-201799090.html",
-          "publishedAt": "2026-12-29T06:08:39.000Z",
+          "title": "Leverkusen: Feuerwehr: „Wir geben die Hoffnung nicht auf“",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-feuerwehr-gibt-hoffnung-nicht-auf-accg-201811803.html",
+          "publishedAt": "2026-12-29T09:04:57.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Autor plädiert gegen Böllerverbot"
+            "Unter den Trümmern des eingestürzten Hauses in Leverkusen werden noch sechs Menschen vermutet.",
+            "Die Feuerwehr bezeichnet die Lage als sehr schwierig.",
+            "Die Rettungskräfte geben die Hoffnung nicht auf."
           ],
-          "omittedContext": "Keine wissenschaftliche Einordnung der Umweltbelastung.",
-          "framingNote": "Subjektiv-kommentierend."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Jahreswechsel: Silvester-Böller und Raketen an drei Tagen im Verkauf",
-          "url": "https://www.zeit.de/news/2026-12/29/silvester-boeller-und-raketen-an-drei-tagen-im-verkauf",
-          "publishedAt": "2026-12-29T06:28:49.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkauf an drei Tagen"
-          ],
-          "omittedContext": "Keine inhaltliche Debatte.",
-          "framingNote": "Kurze Information."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Business-Ticker: Verkaufsstart für Silvesterfeuerwerk",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-verkaufsstart-fuer-silvesterfeuerwerk-faz-200452404.html",
-          "publishedAt": "2026-12-29T06:13:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkaufsstart für Silvesterfeuerwerk"
-          ],
-          "omittedContext": "Keine Details zum Verkaufsstart.",
-          "framingNote": "Kurze Notiz im Ticker."
+          "omittedContext": "Technische Details zur Bergungsarbeit an der Unfallstelle fehlen.",
+          "framingNote": "Emotionaler Appell an die Hoffnung der Rettungskräfte, stark auf die menschliche Komponente ausgerichtet."
         }
       ]
     },
     {
-      "id": "story_4d328674a322",
-      "title": "Zukunft der Ministerpräsidentenkonferenz Ost",
-      "summary": "Die Fortführung der Ministerpräsidentenkonferenz Ost (MPK-Ost) steht nach dem Regierungswechsel in Sachsen-Anhalt zur Debatte. Brandenburgs Ministerpräsident Dietmar Woidke hat den Fortbestand des Gremiums an Bedingungen geknüpft, die sich am politischen Kurs der neuen AfD-Regierung in Sachsen-Anhalt orientieren. Die Zukunft der regionalen Koordination ist somit ungewiss.",
+      "id": "story_872458e7b0a4",
+      "title": "Vornamen-Trends 2026: Sophia und Noah bleiben an der Spitze",
+      "summary": "Die amtlichen Statistiken für das Jahr 2026 zeigen konstante Trends bei den beliebtesten Babynamen in Deutschland. Sophia und Noah verteidigen ihre Spitzenpositionen als die am häufigsten vergebenen Vornamen für neugeborene Kinder. Gleichzeitig tauchen in den Top 10 neue Namen wie Ida, Mathilda und Henry auf.",
       "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
+      "leftPercent": 0,
+      "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T06:53:29.000Z",
+      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "MPK-Ost: Woidke stellt Treffen ostdeutscher Ministerpräsidenten erneut in Frage",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/mpk-ost-dietmar-woidke-afd-ulrich-siegmund-gxe",
-          "publishedAt": "2026-12-29T06:53:29.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Woidke stellt MPK-Ost in Frage",
-            "Regierungswechsel in Sachsen-Anhalt als Auslöser"
-          ],
-          "omittedContext": "Keine Details zu den konkreten Bedingungen Woidkes.",
-          "framingNote": "Sachlich-berichtend."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
-          "url": "https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
-          "publishedAt": "2026-12-29T06:34:18.000Z",
+          "title": "Statistik - Sophia und Noah bleiben beliebteste Vornamen - Ida, Mathilda und Henry neu in den Top 10",
+          "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html",
+          "publishedAt": "2026-12-29T09:40:33.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig"
+            "Sophia und Noah sind die beliebtesten Vornamen für Neugeborene im Jahr 2026.",
+            "Ida, Mathilda und Henry sind neu in den Top 10 vertreten."
           ],
-          "omittedContext": "Keine Reaktionen der anderen ostdeutschen Ministerpräsidenten.",
-          "framingNote": "Neutral-informativ."
+          "omittedContext": "Es wird keine regionale Aufschlüsselung der Vornamen genannt.",
+          "framingNote": "Kompakte statistische Meldung ohne weltanschauliche Einordnung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
+          "publishedAt": "2026-12-29T09:23:29.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn.",
+            "In der bundesweiten Liste taucht viel Altbewährtes auf.",
+            "In den Bundesländern gibt es mehr Abwechslung bei der Vergabe."
+          ],
+          "omittedContext": "Die exakten prozentualen Anteile der Namen an den Gesamtzahlen werden verschwiegen.",
+          "framingNote": "Klassische Verbraucher- und Infomeldung der öffentlich-rechtlichen Berichterstattung."
         }
       ]
     }
