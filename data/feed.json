@@ -1,517 +1,531 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T15:40:18.978Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-29T18:39:34.794Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_10e9f2e70d43",
-      "title": "Hauseinsturz in Leverkusen",
-      "summary": "Nach einem Hauseinsturz in Leverkusen mit mindestens zwei Toten und sechs Vermissten ermitteln die Behörden gegen einen 56-jährigen Bewohner. Es besteht der Verdacht, dass der Mann eine Sprengstoffexplosion herbeigeführt hat. Die Rettungs- und Sucharbeiten an der Einsturzstelle dauern an.",
+      "id": "story_4660e8089ea6",
+      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
+      "summary": "Die USA haben einen Militäreinsatz gegen Kuba durchgeführt, der international auf Kritik stößt und im UN-Sicherheitsrat debattiert wurde. Während die USA den Angriff als notwendige Verteidigung gegen eine militärische Bedrohung rechtfertigen, fordern andere Staaten und politische Akteure Deeskalation. In Deutschland löste das Vorgehen eine Debatte über die Haltung der Bundesregierung aus.",
       "articleCount": 11,
-      "sourceCount": 9,
-      "leftPercent": 46,
-      "centerPercent": 36,
-      "rightPercent": 18,
+      "sourceCount": 6,
+      "leftPercent": 36,
+      "centerPercent": 55,
+      "rightPercent": 9,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T15:34:00.000Z",
+      "latestPublishedAt": "2026-12-29T18:33:31.000Z",
       "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "publishedAt": "2026-12-29T18:33:31.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA verteidigen Militäreinsatz vor UN-Sicherheitsrat",
+            "Russlands Präsident Putin zeigt sich solidarisch mit Kuba"
+          ],
+          "omittedContext": "Die genauen Ziele des US-Angriffs und die Art der militärischen Bedrohung bleiben vage.",
+          "framingNote": "Berichtet in einem Liveblog-Format, das den Fokus auf die diplomatische Eskalation legt."
+        },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Hauseinsturz in Leverkusen: Ermittlungen gegen Bewohner",
-          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-          "publishedAt": "2026-12-29T15:34:00.000Z",
+          "title": "Was folgt nach dem US-Angriff auf Kuba?",
+          "url": "https://www.zdfheute.de/video/zdfheute-live/kuba-usa-voelkerrecht-video-100.html",
+          "publishedAt": "2026-12-29T18:30:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens zwei Tote",
-            "Sechs Vermisste",
-            "Ermittlungen gegen 56-jährigen Bewohner",
-            "Verdacht auf Sprengstoffexplosion"
+            "UN-Sicherheitsrat tagte auf Antrag von China und Russland",
+            "Internationale Kritik an Trumps Vorgehen wächst"
           ],
-          "omittedContext": "Der aktuelle Gesundheitszustand des tatverdächtigen Bewohners wird nicht explizit erwähnt.",
-          "framingNote": "Sachlich-berichtend mit Fokus auf die strafrechtliche Komponente."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Leverkusen: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-ermittlungen-gegen-56-jaehrigen-bewohner-accg-201811803.html",
-          "publishedAt": "2026-12-29T15:33:10.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "56-jähriger Bewohner im Fokus der Ermittlungen",
-            "Sechs Personen unter Trümmern vermutet",
-            "Explosion als mögliche Ursache"
-          ],
-          "omittedContext": "Keine Informationen zur Identität der bereits geborgenen Opfer.",
-          "framingNote": "Fokussiert auf die polizeilichen Ermittlungsschritte."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Hausexplosion: Ermittlungen gegen 56-jährigen Bewohner in Leverkusen",
-          "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
-          "publishedAt": "2026-12-29T15:29:16.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittlung wegen Herbeiführens einer Sprengstoffexplosion mit Todesfolge",
-            "Zwei Leichen geborgen (Mann und Frau)",
-            "Suche nach Überlebenden dauert an"
-          ],
-          "omittedContext": "Keine Angaben zur Anzahl der Vermissten.",
-          "framingNote": "Rechtlich präzise Formulierung der Vorwürfe."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Leverkusen: Ermittlungen gegen 56-jährigen Hausbewohner wegen Explosion in Leverkusen eingeleitet",
-          "url": "https://www.spiegel.de/panorama/leverkusen-ermittlungen-gegen-56-jaehrigen-hausbewohner-wegen-explosion-in-leverkusen-eingeleitet-a-36ba5451-1553-4273-ac53-376c5e5e8a5f",
-          "publishedAt": "2026-12-29T15:28:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Polizei ermittelt gegen 56-jährigen Mann",
-            "Verdacht auf Verursachung einer Explosion"
-          ],
-          "omittedContext": "Keine Details zu den Opfern oder dem aktuellen Stand der Rettungsarbeiten.",
-          "framingNote": "Kurze, nachrichtliche Zusammenfassung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Hauseinsturz in Leverkusen: Bewohner soll Hauseinsturz in Leverkusen verursacht haben",
-          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-sprengstoffexplosion-ermittlungen",
-          "publishedAt": "2026-12-29T15:27:10.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tatverdächtiger Bewohner schwer verletzt",
-            "Verdacht auf Sprengstoffexplosion"
-          ],
-          "omittedContext": "Keine Informationen zur Anzahl der Vermissten oder Toten.",
-          "framingNote": "Fokussiert auf den Zustand des Tatverdächtigen."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "56-jähriger Bewohner soll Hauseinsturz in Leverkusen verursacht haben",
-          "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-56-jaehriger-soll-laut-ermittlern-hauseinsturz-verursacht-haben.html",
-          "publishedAt": "2026-12-29T15:25:12.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Hinweise verdichten sich gegen 56-jährigen Bewohner",
-            "Verantwortlichkeit für Einsturz wird geprüft"
-          ],
-          "omittedContext": "Keine Details zum Hergang der Explosion.",
-          "framingNote": "Berichtend mit Fokus auf Ermittlungsergebnisse."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-29T15:25:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sechs Vermisste",
-            "Zwei Tote identifiziert",
-            "Suche dauert an"
-          ],
-          "omittedContext": "Keine Erwähnung der Ermittlungen gegen den Bewohner.",
-          "framingNote": "Live-Ticker-Stil, Fokus auf Rettungsfortschritt."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Explosion herbeigeführt: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz in Leverkusen",
-          "url": "https://www.n-tv.de/panorama/Ermittlungen-gegen-56-jaehrigen-Bewohner-nach-Hauseinsturz-in-Leverkusen-id31687399.html",
-          "publishedAt": "2026-12-29T15:24:27.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Anfangsverdacht des Herbeiführens einer Sprengstoffexplosion mit Todesfolge",
-            "Mindestens zwei Tote",
-            "Sechs Vermisste"
-          ],
-          "omittedContext": "Keine Informationen zum Motiv des Bewohners.",
-          "framingNote": "Sachlich-nüchterne Darstellung der juristischen Lage."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Hauseinsturz in Leverkusen - Feuerwehr hofft weiter auf Überlebende",
-          "url": "https://www.deutschlandfunk.de/feuerwehr-hofft-weiter-auf-ueberlebende-108.html",
-          "publishedAt": "2026-12-29T15:32:29.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Feuerwehr sucht weiter nach Überlebenden"
-          ],
-          "omittedContext": "Keine Erwähnung der polizeilichen Ermittlungen gegen einen Bewohner.",
-          "framingNote": "Fokussiert auf die humanitäre Rettungssituation."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Notfälle: Nach Hauseinsturz Ermittlungen gegen 56-jährigen Bewohner",
-          "url": "https://www.zeit.de/news/2026-12/29/nach-hauseinsturz-ermittlungen-gegen-56-jaehrigen-bewohner",
-          "publishedAt": "2026-12-29T15:19:57.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittlungen gegen 56-jährigen Bewohner"
-          ],
-          "omittedContext": "Keine Details zum Vorfall selbst.",
-          "framingNote": "Kurzmeldung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Notfälle: Nach Hauseinsturz Ermittlungen gegen 56-jährigen Bewohner",
-          "url": "https://www.zeit.de/news/2026-12/29/leverkusen-suche-nach-vermissten-und-einsturzursache",
-          "publishedAt": "2026-12-29T15:19:51.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ermittlungen gegen 56-jährigen Bewohner"
-          ],
-          "omittedContext": "Keine Details zum Vorfall selbst.",
-          "framingNote": "Kurzmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_addbf103d46a",
-      "title": "US-Militärangriff auf Kuba und internationale Reaktionen",
-      "summary": "Nach einem US-Militärschlag gegen Einrichtungen in Kuba befasst sich der UN-Sicherheitsrat in einer Dringlichkeitssitzung mit dem Vorfall. Während die EU zur Deeskalation aufruft, gibt es innenpolitische Kritik an US-Präsident Trump sowie Forderungen nach einer klaren Positionierung der Bundesregierung. Russland hat sich solidarisch mit Kuba erklärt.",
-      "articleCount": 9,
-      "sourceCount": 7,
-      "leftPercent": 22,
-      "centerPercent": 56,
-      "rightPercent": 22,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T15:37:08.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "New York - UNO-Sicherheitsrat befasst sich mit US-Angriff auf Kuba",
-          "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-befasst-sich-mit-us-angriff-auf-kuba-102.html",
-          "publishedAt": "2026-12-29T15:37:08.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "UN-Sicherheitsrat befasst sich mit US-Angriff auf Kuba",
-            "Sitzung von Russland und China beantragt"
-          ],
-          "omittedContext": "Keine Details zu den Zielen des Angriffs.",
-          "framingNote": "Neutral-diplomatische Berichterstattung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-          "publishedAt": "2026-12-29T15:37:08.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "EU fordert Deeskalation",
-            "Nouripour kritisiert Bundesregierung",
-            "EU-Außenbeauftragte Kallas fordert Zurückhaltung"
-          ],
-          "omittedContext": "Keine Details zum Ausmaß des Angriffs.",
-          "framingNote": "Fokussiert auf die europäische und deutsche politische Reaktion."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
-          "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
-          "publishedAt": "2026-12-29T15:37:08.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Innenpolitische Kritik an Trump in den USA"
-          ],
-          "omittedContext": "Keine Details zur Art der Kritik.",
-          "framingNote": "Fokussiert auf die US-Innenpolitik."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Uno-Sicherheitsrat berät über Kuba – Guterres verurteilt Angriffe",
-          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
-          "publishedAt": "2026-12-29T15:30:59.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriff auf Militäranlage und Marinewerft in Havanna",
-            "UN-Sicherheitsrat berät",
-            "Guterres verurteilt Angriffe"
-          ],
-          "omittedContext": "Keine Informationen zu den Gründen des Angriffs.",
-          "framingNote": "Ticker-Stil, Fokus auf aktuelle Ereignisse."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "publishedAt": "2026-12-29T15:30:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Putin zeigt sich solidarisch mit Kuba",
-            "Grüne fordern Positionierung von Kanzler Merz"
-          ],
-          "omittedContext": "Keine Details zum Telefonat zwischen Putin und Diaz-Canel.",
-          "framingNote": "Fokussiert auf die geopolitische Dimension."
+          "omittedContext": "Die konkreten Auswirkungen des Angriffs auf die kubanische Infrastruktur werden nicht genannt.",
+          "framingNote": "Analytisch-neutral, fokussiert auf die internationale diplomatische Reaktion."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
           "title": "Kuba: Grüne und Linke fordern Reaktion von Kanzler Merz",
           "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-          "publishedAt": "2026-12-29T15:25:00.000Z",
+          "publishedAt": "2026-12-29T18:30:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Grüne und Linke kritisieren fehlende Äußerung von Kanzler Merz"
+            "Grüne und Linke kritisieren fehlende Stellungnahme von Kanzler Merz",
+            "US-Militäraktion gegen Kuba"
           ],
-          "omittedContext": "Keine Details zum militärischen Hintergrund des Angriffs.",
-          "framingNote": "Fokussiert auf die deutsche Innenpolitik."
+          "omittedContext": "Die rechtliche Einordnung des Angriffs nach Völkerrecht fehlt.",
+          "framingNote": "Fokussiert auf die innenpolitische Debatte in Deutschland."
         },
         {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "US-Angriff auf Kuba: Repression gegen Zivilgesellschaft",
-          "url": "https://taz.de/US-Angriff-auf-Kuba/!6241712/",
-          "publishedAt": "2026-12-29T15:24:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "UNO-Sicherheitsrat - US-Angriff auf Kuba: Russland erhebt schwere Vorwürfe - USA führen Bedrohung an",
+          "url": "https://www.deutschlandfunk.de/us-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-usa-fuehren-bedrohung-an-100.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Regierung in Havanna verstärkt Repression gegen Zivilgesellschaft"
+            "US-Vertreter Waltz verteidigt Angriff als Schutz vor Bedrohung",
+            "Russland erhebt schwere Vorwürfe gegen USA"
           ],
-          "omittedContext": "Keine Details zum militärischen Angriff selbst.",
-          "framingNote": "Fokussiert auf die innenpolitische Lage in Kuba."
+          "omittedContext": "Die spezifischen Beweise für die Bedrohung durch Kuba werden nicht dargelegt.",
+          "framingNote": "Sachlich-nüchterne Berichterstattung über die UN-Sitzung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
+          "url": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-100.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "18 US-Senatoren fordern Trump zu Zurückhaltung auf",
+            "Forderung nach Zustimmung des Kongresses für weitere Angriffe"
+          ],
+          "omittedContext": "Die politische Zusammensetzung der Senatoren-Gruppe wird nicht spezifiziert.",
+          "framingNote": "Konzentriert sich auf den internen politischen Widerstand in den USA."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
+          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "EU fordert Deeskalation",
+            "EU-Außenbeauftragte Kallas mahnt Einhaltung des Völkerrechts an"
+          ],
+          "omittedContext": "Konkrete Sanktionsmöglichkeiten der EU werden nicht erwähnt.",
+          "framingNote": "Betont die europäische Position und Kritik an der Bundesregierung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: UN-Sicherheitsrat berät über US-Angriff auf Kuba",
+          "title": "Kuba: Droht der Koalition ein neuer Streit ums Völkerrecht?",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/kuba-usa-donald-trump-voelkerrecht-bundesregierung-koalition",
+          "publishedAt": "2026-12-29T18:22:48.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Union und SPD reagieren unterschiedlich auf den Angriff",
+            "Potenzial für Koalitionsstreit"
+          ],
+          "omittedContext": "Die spezifischen inhaltlichen Differenzen zwischen Union und SPD werden nur angedeutet.",
+          "framingNote": "Spekulativ-analytisch bezüglich der Auswirkungen auf die deutsche Koalition."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Kuba-News: Donald Trump überlegte offenbar, Raúl Castro von Spezialkommando entführen zu lassen",
+          "url": "https://www.spiegel.de/ausland/kuba-news-donald-trump-ueberlegte-offenbar-raul-castro-von-spezialkommando-entfuehren-zu-lassen-a-414461d5-238e-4c4c-ac33-1651d8a139c1",
+          "publishedAt": "2026-12-29T18:20:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Berichte über Pläne zur Entführung von Raúl Castro",
+            "Hohe US-Militärpräsenz vor Kuba"
+          ],
+          "omittedContext": "Die Quelle der Informationen über die Entführungspläne bleibt unklar.",
+          "framingNote": "Sensationsorientiert durch die Erwähnung von Entführungsplänen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "USA und Kuba: Kubas Vertreter warnt USA: »Militär ist in voller Kampfbereitschaft«",
           "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-          "publishedAt": "2026-12-29T15:14:33.000Z",
+          "publishedAt": "2026-12-29T18:12:44.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "UN-Sicherheitsrat berät über Angriff",
-            "Brasiliens Präsident schreibt offenen Brief"
+            "Kubas UN-Vertreter warnt vor Kampfbereitschaft",
+            "US-Botschafter rechtfertigt Angriffe"
           ],
-          "omittedContext": "Keine Details zum Inhalt des Briefes.",
-          "framingNote": "Sachlich-berichtend."
+          "omittedContext": "Die militärische Stärke Kubas im Vergleich zu den USA wird nicht erläutert.",
+          "framingNote": "Neutral-berichtend über die UN-Debatte."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Dow, S&P 500, Nasdaq: US-Börsen bewegen sich am Dienstag kaum von der Stelle",
-          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-bewegen-sich-am-dienstag-kaum-von-der-stelle/100280881.html",
-          "publishedAt": "2026-12-29T15:20:32.000Z",
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Klingbeils Erklärung zu Trumps Kuba-Angriff ist zynisch",
+          "url": "https://www.focus.de/politik/deutschland/klingbeils-erklaerung-zu-trumps-kuba-angriff-ist-zynisch_4a3c938f-24bd-4969-9a46-018d97f23ae4.html",
+          "publishedAt": "2026-12-29T18:08:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "US-Börsen unter Druck wegen Kuba-Angriff"
+            "Klingbeil kritisiert Angriff als Bruch des Völkerrechts"
           ],
-          "omittedContext": "Keine Details zum militärischen Geschehen.",
-          "framingNote": "Fokussiert auf die wirtschaftlichen Auswirkungen."
-        }
-      ]
-    },
-    {
-      "id": "story_9fc71f1a7164",
-      "title": "Debatte um die geheime Kanzlerwahl",
-      "summary": "Innerhalb der deutschen Regierungskoalition gibt es Differenzen über die künftige Form der Kanzlerwahl. Während der parlamentarische Geschäftsführer der SPD, Wiese, die Abschaffung der Geheimhaltung fordert, stößt dies bei der Union auf Ablehnung. Die Debatte wird im Bundestag kontrovers diskutiert.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T15:37:08.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bundestag - SPD-Parlamentsgeschäftsführer Wiese für Abschaffung der Geheimhaltung bei Kanzlerwahl",
-          "url": "https://www.deutschlandfunk.de/spd-parlamentsgeschaeftsfuehrer-wiese-fuer-abschaffung-der-geheimhaltung-bei-kanzlerwahl-102.html",
-          "publishedAt": "2026-12-29T15:37:08.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "SPD-Geschäftsführer Wiese für Abschaffung der Geheimhaltung bei Kanzlerwahl"
-          ],
-          "omittedContext": "Keine Erwähnung der Gegenpositionen.",
-          "framingNote": "Fokussiert auf den SPD-Vorschlag."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
-          "publishedAt": "2026-12-29T15:18:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Krings lehnt Abschaffung ab",
-            "Wiese will Abschaffung"
-          ],
-          "omittedContext": "Keine Begründung für die Ablehnung durch Krings.",
-          "framingNote": "Zusammenfassender Newsblog-Stil."
+          "omittedContext": "Die Definition von 'Casino-Kapitalismus' im Kontext der US-Politik fehlt.",
+          "framingNote": "Kritisch-kommentierend gegenüber der SPD-Position."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Bundestag: Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
-          "url": "https://www.zeit.de/news/2026-12/29/spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen",
-          "publishedAt": "2026-12-29T15:11:53.000Z",
+          "title": "Vereinte Nationen: USA verteidigen Angriff auf Kuba vor UN-Sicherheitsrat",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-luftangriffe-kuba-mike-waltz-drohnen-florida-iran",
+          "publishedAt": "2026-12-29T18:14:04.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Differenzen zwischen Union und SPD"
+            "USA vergleichen Kubas Regime mit Huthis",
+            "USA verteidigen Angriff vor UN-Sicherheitsrat"
           ],
-          "omittedContext": "Keine Details zu den Argumenten der Parteien.",
-          "framingNote": "Kurzmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Bundestag: Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-geheime-kanzlerwahl-differenzen-zwischen-union-und-spd/100280711.html",
-          "publishedAt": "2026-12-29T15:11:53.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundestag wählt seit Jahrzehnten geheim",
-            "SPD-Vorschlag stößt bei Union auf Ablehnung"
-          ],
-          "omittedContext": "Keine Details zu den Gründen für den SPD-Vorstoß.",
-          "framingNote": "Sachlich-analytisch."
+          "omittedContext": "Die Begründung für den Vergleich mit den Huthis wird nicht weiter ausgeführt.",
+          "framingNote": "Fokussiert auf die Rhetorik der US-Diplomatie."
         }
       ]
     },
     {
-      "id": "story_eecb2a6132fa",
-      "title": "Verkauf und Beschlagnahmung von Silvesterfeuerwerk",
-      "summary": "Mit Beginn des offiziellen Verkaufszeitraums für Silvesterfeuerwerk in Deutschland kommt es zu verstärkten Kontrollen an der Grenze zu den Niederlanden. Die niederländische Polizei hat bereits große Mengen an Feuerwerkskörpern beschlagnahmt, die aus Deutschland eingeführt werden sollten.",
+      "id": "story_240888e38946",
+      "title": "Hauseinsturz in Leverkusen",
+      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen wurden weitere Todesopfer geborgen, womit die Zahl der Toten auf vier gestiegen ist. Die Polizei hat ein Todesermittlungsverfahren eingeleitet und ermittelt gegen einen 56-jährigen Bewohner wegen des Verdachts auf Herbeiführung einer Explosion. Die Identität der Opfer ist teilweise noch ungeklärt.",
       "articleCount": 3,
-      "sourceCount": 2,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T15:32:29.000Z",
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-29T18:29:05.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Jahreswechsel - Feuerwerk für Silvester darf verkauft werden",
-          "url": "https://www.deutschlandfunk.de/feuerwerk-fuer-silvester-darf-verkauft-werden-102.html",
-          "publishedAt": "2026-12-29T15:32:29.000Z",
+          "title": "Hauseinsturz in Leverkusen - Viertes Todesopfer gefunden und Ermittlungen gegen 56-Jährigen",
+          "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Verkaufsstart für Silvesterfeuerwerk in Deutschland"
+            "Viertes Todesopfer geborgen",
+            "Ermittlungen gegen 56-Jährigen"
           ],
-          "omittedContext": "Keine Erwähnung der rechtlichen Situation in den Niederlanden.",
-          "framingNote": "Sachlich-informierend."
+          "omittedContext": "Die Ursache der Explosion wird noch untersucht.",
+          "framingNote": "Sachlich-berichtend über den Fortschritt der Rettungsarbeiten."
         },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Leverkusen: Ermittlungen gegen Bewohner, weitere Todesopfer",
+          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+          "publishedAt": "2026-12-29T18:21:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei weitere Tote geborgen",
+            "Verdacht auf Explosion durch Bewohner"
+          ],
+          "omittedContext": "Der aktuelle Status der verletzten Personen wird nicht genannt.",
+          "framingNote": "Fokussiert auf die polizeilichen Ermittlungsergebnisse."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Hauseinsturz in Leverkusen mit 2 Toten: Nur noch sechs Vermisste – Polizei geht Hinweisen auf Bewohner nach",
+          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
+          "publishedAt": "2026-12-29T18:07:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens drei Tote",
+            "Sechs Personen weiterhin vermisst"
+          ],
+          "omittedContext": "Die genaue Anzahl der Bewohner zum Zeitpunkt des Einsturzes ist unklar.",
+          "framingNote": "Newsticker-Stil mit Fokus auf die laufenden Rettungsbemühungen."
+        }
+      ]
+    },
+    {
+      "id": "story_00d3bdb5260b",
+      "title": "Vierschanzentournee 2026/27: Auftakt in Oberstdorf",
+      "summary": "Der Norweger Marius Lindvik hat den Auftakt der 75. Vierschanzentournee in Oberstdorf gewonnen. Die deutschen Skispringer zeigten eine historisch schwache Leistung, wobei kein Athlet unter die besten 15 kam. Erstmals in der Geschichte der Tournee nahmen auch Frauen am Wettbewerb teil.",
+      "articleCount": 7,
+      "sourceCount": 5,
+      "leftPercent": 29,
+      "centerPercent": 43,
+      "rightPercent": 28,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-29T18:29:05.000Z",
+      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Vor Silvester - Niederlande: Polizei beschlagnahmt Hunderte Kilogramm Feuerwerk an Grenze zu Deutschland",
-          "url": "https://www.deutschlandfunk.de/niederlande-polizei-beschlagnahmt-hunderte-kilogramm-feuerwerk-an-grenze-zu-deutschland-100.html",
-          "publishedAt": "2026-12-29T15:32:29.000Z",
+          "title": "Oberstdorf - Marius Lindvik gewinnt Auftakt der Vierschanzentournee der Männer",
+          "url": "https://www.deutschlandfunk.de/marius-lindvik-gewinnt-auftakt-der-vierschanzentournee-der-maenner-102.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Niederländische Polizei beschlagnahmt Feuerwerk an Grenze zu Deutschland"
+            "Marius Lindvik gewinnt Auftakt",
+            "75. Vierschanzentournee"
           ],
-          "omittedContext": "Keine Details zu den Mengen.",
-          "framingNote": "Fokussiert auf die Grenzkontrollen."
+          "omittedContext": "Die Platzierungen der deutschen Athleten werden nicht im Detail genannt.",
+          "framingNote": "Kurz und sachlich."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Vierschanzentournee : Marius Lindvik gewinnt Auftaktspringen in Oberstdorf",
+          "url": "https://www.zeit.de/sport/2026-12/vierschanzentournee-oberstdorf-ski-springen",
+          "publishedAt": "2026-12-29T18:27:39.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Marius Lindvik gewinnt",
+            "Kein Deutscher unter den besten 15"
+          ],
+          "omittedContext": "Die Gründe für die schwache Leistung der deutschen Springer werden nicht analysiert.",
+          "framingNote": "Sportjournalistisch, betont die historische Schwäche."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Vierschanzentournee: «Enttäuschend»: Skispringer in Oberstdorf historisch schwach",
+          "url": "https://www.zeit.de/news/2026-12/29/sturz-bei-tournee-langmo-mit-schlitten-abtransportiert",
+          "publishedAt": "2026-12-29T18:15:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Historisch schwaches Abschneiden der deutschen Springer"
+          ],
+          "omittedContext": "Die Namen der betroffenen deutschen Springer fehlen.",
+          "framingNote": "Kritisch-wertend."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Enttäuschend“ – So schwach waren die Deutschen zum Tournee-Start noch nie",
+          "url": "https://www.welt.de/sport/wintersport/article6b33955b5a25007e0a36fc0a/vierschanzentournee-enttaeuschend-so-schwach-waren-die-deutschen-noch-nie.html",
+          "publishedAt": "2026-12-29T18:08:08.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Nur ein Deutscher in den Top 20",
+            "Lindvik siegt"
+          ],
+          "omittedContext": "Die Erwartungshaltung vor dem Turnier wird nicht explizit benannt.",
+          "framingNote": "Analytisch, fokussiert auf die Krise des deutschen Teams."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Allein 600 Kilo an einem Ort: Niederländische Polizei zieht deutsche Böller an der Grenze ein",
-          "url": "https://www.n-tv.de/panorama/Niederlaendische-Polizei-zieht-deutsche-Boeller-an-der-Grenze-ein-id31687125.html",
-          "publishedAt": "2026-12-29T15:09:59.000Z",
+          "title": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+          "url": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html",
+          "publishedAt": "2026-12-29T18:06:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "600 Kilo Feuerwerk an einem Ort beschlagnahmt",
-            "Verkaufsverbot in den Niederlanden"
+            "Lindvik gewinnt vor Domen Prevc",
+            "Deutsche Adler abgeschlagen"
           ],
-          "omittedContext": "Keine Details zu den rechtlichen Konsequenzen für die Schmuggler.",
-          "framingNote": "Fokussiert auf die Durchsetzung des Verbots."
+          "omittedContext": "Die Wetterbedingungen während des Springens werden nicht erwähnt.",
+          "framingNote": "Sportjournalistisch, klassische Berichterstattung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Tournee-Auftakt: Schlechtester Start der Geschichte für deutsche Skispringer",
+          "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-schlechtester-start-der-deutschen-skispringer-in-75-jahren-201813852.html",
+          "publishedAt": "2026-12-29T18:01:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Schlechtester Start der Geschichte für deutsche Springer"
+          ],
+          "omittedContext": "Die spezifischen Weiten der Springer fehlen.",
+          "framingNote": "Fokussiert auf den historischen Negativrekord."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vierschanzentournee der Frauen - Kvandal gewinnt Skispringen von Oberstdorf - Deutsche Freitag wird Fünfte",
+          "url": "https://www.deutschlandfunk.de/kvandal-gewinnt-skispringen-von-oberstdorf-deutsche-freitag-wird-fuenfte-102.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erstmals Frauen bei der Vierschanzentournee",
+            "Kvandal gewinnt Springen der Frauen"
+          ],
+          "omittedContext": "Die Unterschiede im Reglement zwischen Männern und Frauen werden nicht erklärt.",
+          "framingNote": "Sachlich, hebt die Premiere der Frauen hervor."
+        }
+      ]
+    },
+    {
+      "id": "story_da4c87bfee1b",
+      "title": "Diebstahl einer Gedenktafel in Cottbus",
+      "summary": "In Cottbus wurde über die Weihnachtsfeiertage eine Gedenktafel gestohlen, die an die Zerstörung der Synagoge während der Novemberpogrome 1938 erinnerte. Der Staatsschutz hat die Ermittlungen aufgenommen. Politiker und Beobachter werten den Vorfall als Angriff auf die Erinnerungskultur.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
+      "centerPercent": 33,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-29T18:26:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Antisemitismus in Brandenburg: Gedenktafel an Synagoge in Cottbus verschwunden",
+          "url": "https://www.spiegel.de/panorama/justiz/antisemitismus-in-brandenburg-gedenktafel-an-synagoge-in-cottbus-verschwunden-a-244312ec-f8aa-49cf-a1c2-593aa565294c",
+          "publishedAt": "2026-12-29T18:26:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Gedenktafel an Synagoge in Cottbus gestohlen",
+            "Staatsschutz ermittelt"
+          ],
+          "omittedContext": "Hinweise auf mögliche Täter werden nicht genannt.",
+          "framingNote": "Betont die politische Dimension als Angriff auf die Erinnerungskultur."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Cottbus: Gedenktafel für verbrannte Synagoge gestohlen",
+          "url": "https://taz.de/Cottbus/!6241895/",
+          "publishedAt": "2026-12-29T18:23:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gedenktafel für 1938 zerstörte Synagoge gestohlen",
+            "Cottbus als Hochburg des Rechtsextremismus bezeichnet"
+          ],
+          "omittedContext": "Die genaue Lage der Synagoge wird nicht beschrieben.",
+          "framingNote": "Kritisch, ordnet den Vorfall in den Kontext des Rechtsextremismus ein."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
+          "url": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
+          "publishedAt": "2026-12-29T18:18:50.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Diebstahl über Weihnachtsfeiertage",
+            "Staatsschutz ermittelt"
+          ],
+          "omittedContext": "Die Bedeutung der Tafel für die lokale jüdische Gemeinde wird nicht weiter ausgeführt.",
+          "framingNote": "Sachlich-berichtend."
+        }
+      ]
+    },
+    {
+      "id": "story_b82e95eb828c",
+      "title": "Regierungsbildung in Spanien",
+      "summary": "Spaniens König Felipe VI. hat den Oppositionsführer Alberto Núñez Feijóo mit der Regierungsbildung beauftragt. Feijóo, Chef der konservativen PP, wird dabei von der rechtsextremen Vox-Partei unterstützt. Die politische Rolle des Königs wird in diesem Kontext als symbolisch und zurückhaltend beschrieben.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-29T18:29:05.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Regierungswechsel - Spanischer Oppositionsführer Feijoo mit Regierungsbildung beauftragt",
+          "url": "https://www.deutschlandfunk.de/spanischer-oppositionsfuehrer-feijoo-mit-regierungsbildung-beauftragt-100.html",
+          "publishedAt": "2026-12-29T18:29:05.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "König Felipe VI. beauftragt Feijóo",
+            "Regierungsbildung in Spanien"
+          ],
+          "omittedContext": "Die Mehrheitsverhältnisse im Parlament werden nicht genannt.",
+          "framingNote": "Kurz und neutral."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Spanien: Spanischer Oppositionsführer Feijóo mit Regierungsbildung beauftragt",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident",
+          "publishedAt": "2026-12-29T18:16:41.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Feijóo erhält Unterstützung von Vox",
+            "Chef der konservativen PP"
+          ],
+          "omittedContext": "Die inhaltlichen Bedingungen der Vox-Unterstützung fehlen.",
+          "framingNote": "Fokussiert auf die politische Allianz mit Vox."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Felipe VI.: Der König schweigt zu den Rechtspopulisten",
+          "url": "https://www.faz.net/aktuell/politik/ausland/warum-spaniens-koenig-felipe-vi-zu-vox-schweigt-201812381.html",
+          "publishedAt": "2026-12-29T17:59:37.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "König Felipe VI. hält sich politisch zurück",
+            "Krone als Symbol der nationalen Einheit"
+          ],
+          "omittedContext": "Die konkreten Erwartungen an den König durch die Öffentlichkeit werden nicht spezifiziert.",
+          "framingNote": "Analytisch, fokussiert auf die Rolle der Monarchie."
         }
       ]
     }
