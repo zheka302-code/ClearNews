@@ -1,342 +1,382 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T09:43:29.046Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-29T12:43:55.944Z",
+  "storyCount": 5,
   "stories": [
     {
-      "id": "story_60c4b825419f",
-      "title": "US-Militärschläge gegen Ziele in Kuba und internationale Reaktionen",
-      "summary": "Die USA haben in der Nacht militärische Angriffe auf Ziele in Kuba gestartet, was international heftige Reaktionen auslöst. Während die Europäische Union und Länder wie Großbritannien zur Deeskalation und zur Einhaltung des Völkerrechts aufrufen, beraten unter anderem der UN-Sicherheitsrat in einer Dringlichkeitssitzung sowie das US-Parlament über die Situation. US-Präsident Donald Trump sieht sich sowohl international als auch innenpolitisch starker Kritik ausgesetzt.",
-      "articleCount": 11,
-      "sourceCount": 6,
-      "leftPercent": 27,
-      "centerPercent": 46,
-      "rightPercent": 27,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
+      "id": "story_aeee98c4feb9",
+      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
+      "summary": "Die USA haben militärische Ziele in Kuba angegriffen, was weltweit zu diplomatischen Spannungen und Forderungen nach Deeskalation führt. Während der UNO-Sicherheitsrat zu einer Dringlichkeitssitzung zusammenkommt, distanzieren sich europäische Partner wie Großbritannien von dem Vorgehen. Innerhalb der USA sieht sich Präsident Trump zudem mit wachsender innenpolitischer Kritik an der Operation konfrontiert.",
+      "articleCount": 5,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 80,
+      "rightPercent": 20,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-29T12:40:08.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
           "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-          "publishedAt": "2026-12-29T09:40:33.000Z",
+          "publishedAt": "2026-12-29T12:40:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die EU fordert von den USA und Kuba maximale Zurückhaltung und Deeskalation.",
-            "Die EU-Außenbeauftragte Kallas betont die absolute Notwendigkeit der Einhaltung des Völkerrechts.",
-            "Es gab einen militärischen Vorgehen der USA gegen Ziele in Kuba."
+            "EU-Länder fordern Deeskalation",
+            "EU-Außenbeauftragte Kallas fordert Zurückhaltung",
+            "Nouripour kritisiert Bundesregierung"
           ],
-          "omittedContext": "Es fehlen genaue Details darüber, welche exakten Ziele angegriffen wurden und welche konkreten Schäden entstanden sind.",
-          "framingNote": "Der Beitrag rahmt das Geschehen aus der diplomatischen Perspektive der Europäischen Union und betont die völkerrechtliche Problematik."
+          "omittedContext": "Die konkreten Gründe oder Ziele des US-Angriffs auf Kuba werden nicht genannt.",
+          "framingNote": "Fokussiert auf die diplomatische Reaktion der EU und die Kritik an der deutschen Regierung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
           "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-          "publishedAt": "2026-12-29T09:40:33.000Z",
+          "publishedAt": "2026-12-29T12:40:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der UNO-Sicherheitsrat hält eine Dringlichkeitssitzung zum US-Militärschlag ab.",
-            "Die Sitzung wurde von Russland und China beantragt.",
-            "Die kubanische Regierung verlangte ebenfalls Dringlichkeitssitzungen des Sicherheitsrats und der Vollversammlung."
+            "UNO-Sicherheitsrat hält Dringlichkeitssitzung ab",
+            "Sitzung von Russland und China beantragt",
+            "Kubanische Regierung verlangt Sitzungen"
           ],
-          "omittedContext": "Es wird nicht ausgeführt, wie die westlichen Vetomächte im Sicherheitsrat auf den Antrag reagieren werden.",
-          "framingNote": "Der Artikel konzentriert sich auf die internationale diplomatische Ebene und die Reaktionen im Rahmen der Vereinten Nationen."
+          "omittedContext": "Die genauen militärischen Details des Angriffs bleiben unklar.",
+          "framingNote": "Neutraler Bericht über die institutionelle Reaktion der Vereinten Nationen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
           "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
-          "publishedAt": "2026-12-29T09:40:33.000Z",
+          "publishedAt": "2026-12-29T12:40:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Trump sieht sich innenpolitischer Kritik für die Luftangriffe auf Kuba ausgesetzt."
+            "US-Präsident Trump steht unter innenpolitischer Kritik",
+            "Kritik bezieht sich auf Luftangriffe auf Kuba"
           ],
-          "omittedContext": "Die konkreten Argumente und Akteure der inneramerikanischen Kritik werden nicht im Detail benannt.",
-          "framingNote": "Der Fokus liegt kurz und knapp auf der innenpolitischen Opposition in den Vereinigten Staaten."
+          "omittedContext": "Die Art der Kritik oder die politischen Lager der Kritiker werden nicht spezifiziert.",
+          "framingNote": "Kurze Meldung zur innenpolitischen Lage in den USA."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Angriff auf Kuba: EU fordert Deeskalation",
+          "title": "London distanziert sich von US-Militäraktion gegen Kuba",
           "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-          "publishedAt": "2026-12-29T09:39:00.000Z",
+          "publishedAt": "2026-12-29T12:24:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die EU kritisiert das Vorgehen der USA gegen Kuba.",
-            "Ursula von der Leyen mahnt die Achtung des Völkerrechts an.",
-            "Ein Liveblog dokumentiert die aktuellen Entwicklungen des Angriffs."
+            "Großbritannien distanziert sich vom US-Angriff",
+            "Briten sehen Reformbedarf in Kuba"
           ],
-          "omittedContext": "Der Ticker bietet fortlaufende Kurzmeldungen, lässt jedoch eine tiefere historische Analyse des Verhältnisses zwischen den USA und Kuba vermissen.",
-          "framingNote": "Newsticker-Format, das die Reaktionen europäischer Spitzenpolitiker in den Vordergrund stellt."
+          "omittedContext": "Die Hintergründe des 'Reformbedarfs' in Kuba werden nicht erläutert.",
+          "framingNote": "Berichtet über die Positionierung Londons im Kontext eines Liveblogs."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Trump: Militäroperation auf Kuba gestartet",
-          "url": "https://www.focus.de/politik/ausland/trump-militaeroperation-auf-kuba-gestartet_a7e7e6b5-8c8d-4f7f-aa58-af5e0ca9ce09.html",
-          "publishedAt": "2026-12-29T09:30:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "+++ Newsblog USA +++: Slowakei trägt EU-Erklärung zum US-Angriff auf Kuba nicht mit",
+          "url": "https://www.handelsblatt.com/politik/international/usa-slowakei-traegt-eu-erklaerung-zum-us-angriff-auf-kuba-nicht-mit/29669594.html",
+          "publishedAt": "2026-12-29T11:55:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Das US-Militär hat Ziele auf Kuba angegriffen.",
-            "Donald Trump begründet die Operation mit der Sicherheit der Vereinigten Staaten."
+            "Slowakei trägt EU-Erklärung nicht mit",
+            "Putin wurde nicht vorab informiert",
+            "Grüne fordern Positionierung von Kanzler Merz"
           ],
-          "omittedContext": "Hintergründe über mögliche Auslöser oder den Zustand der kubanischen Infrastruktur fehlen weitgehend.",
-          "framingNote": "Nachrichten-Ticker, der die US-amerikanische Rechtfertigung direkt anführt."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "publishedAt": "2026-12-29T09:29:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die USA verschärfen wegen der Gefahr von Unruhen ihre Reisewarnung für Kuba.",
-            "US-Außenminister Rubio soll vor dem Kongress aussagen.",
-            "Der UN-Sicherheitsrat befasst sich mit dem Militärschlag."
-          ],
-          "omittedContext": "Es bleibt offen, wann genau die Befragung von Außenminister Rubio stattfinden wird und welche Konsequenzen drohen.",
-          "framingNote": "Deskriptive Zusammenfassung der Folgemaßnahmen und parlamentarischen Anhörungen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Chronik der US-Präsidentschaft: Die wichtigsten Entscheidungen Donald Trumps im Überblick",
-          "url": "https://www.zeit.de/politik/ausland/donald-trump-entscheidungen-dekrete-chronik",
-          "publishedAt": "2026-12-29T09:27:08.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der US-Präsident gab den Befehl zum Angriff auf Kuba.",
-            "Der Artikel enthält zudem eine Chronik wichtiger Entscheidungen Donald Trumps."
-          ],
-          "omittedContext": "Der Zusammenhang zwischen dem Kuba-Angriff und der erwähnten Epstein-Transparenzgesetzgebung wird nicht weiter vertieft.",
-          "framingNote": "Historisch einordnende Chronik, die aktuelle Ereignisse in die Präsidentschaft Trumps einbettet."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: USA verschärfen Reisewarnung für Kuba wegen möglicher »Unruhen«",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-          "publishedAt": "2026-12-29T09:26:20.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die US-Regierung hebt die Reisewarnung für Kuba auf die zweithöchste Stufe an.",
-            "China appelliert an die USA, alle Aktionen gegen Kuba zu stoppen."
-          ],
-          "omittedContext": "Die genauen Reaktionen der kubanischen Bevölkerung vor Ort werden nicht beleuchtet.",
-          "framingNote": "Sachlicher Liveticker-Bericht mit Schwerpunkt auf internationalen Appellen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
-          "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1",
-          "publishedAt": "2026-12-29T09:23:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Der britische Außenminister Ed Miliband hält die von den USA vorgelegten Belege für ungenügend.",
-            "US-Amtskollege Marco Rubio wird vom Kongress vorgeladen."
-          ],
-          "omittedContext": "Die exakten Geheimdienstinformationen, auf die sich die US-Regierung stützt, werden nicht offengelegt.",
-          "framingNote": "Fokus auf die britische Skepsis gegenüber der US-Begründung und die parlamentarischen Kontrollen."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Trump „muss nicht warten, bis Feind den Finger am Abzug hat“",
-          "url": "https://www.focus.de/politik/ausland/trump-muss-nicht-warten-bis-feind-den-finger-am-abzug-hat_177687a7-7eda-409b-b689-9d41823382c3.html",
-          "publishedAt": "2026-12-29T09:20:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Angriff der USA auf Kuba stößt weltweit auf Kritik.",
-            "Das Vorgehen ruft mit Blick auf China und Russland große Besorgnis hervor."
-          ],
-          "omittedContext": "Es wird nicht analysiert, wie China oder Russland konkret reagieren könnten.",
-          "framingNote": "Reflektiert internationale Medienreaktionen und zeichnet ein Bild weltweiter Besorgnis."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Die wichtigsten Mineralexporte aus Kuba: US-Angriff auf Havanna könnte China treffen, es geht um 25.000 Tonnen Nickel",
-          "url": "https://www.focus.de/finanzen/die-wichtigsten-mineralexporte-aus-kuba-us-angriff-auf-havanna-koennte-china-treffen-es-geht-um-25-000-tonnen-nickel_62351ea7-9ec6-493d-9c86-7fc98524e57f.html",
-          "publishedAt": "2026-12-29T08:51:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kuba verfügt über wichtige Mineralvorkommen, darunter rund 25.000 Tonnen Nickel.",
-            "Die US-Angriffe auf Havanna könnten Auswirkungen auf die Börse und China haben."
-          ],
-          "omittedContext": "Es fehlen langfristige Prognosen über globale Lieferkettenunterbrechungen für andere Rohstoffe.",
-          "framingNote": "Wirtschaftlich fokussierte Analyse der strategischen Rohstoffbedeutung Kubas."
+          "omittedContext": "Die Gründe für die Ablehnung der Slowakei werden nicht genannt.",
+          "framingNote": "Ticker-Format mit Fokus auf politische Splitterinformationen."
         }
       ]
     },
     {
-      "id": "story_4c7cf7d938df",
-      "title": "Tödlicher Hauseinsturz in Leverkusen: Rettungsarbeiten und Ermittlungen",
-      "summary": "Nach dem schweren Hauseinsturz in Leverkusen dauern die Suche und die Rettungsarbeiten an. Die Einsatzleitung geht mittlerweile von sechs vermissten Personen unter den Trümmern aus. Neben mindestens zwei Toten und mehreren Verletzten hat die Polizei ein Todesermittlungsverfahren eingeleitet und prüft Hinweise zu einem der Hausbewohner.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
+      "id": "story_e577c4045d9e",
+      "title": "Hauseinsturz in Leverkusen",
+      "summary": "Nach einem Hauseinsturz in Leverkusen laufen die Rettungsarbeiten unter schwierigen Bedingungen weiter. Einsatzkräfte suchen nach sechs Vermissten, während zwei Todesopfer bereits identifiziert wurden. Ermittler prüfen zudem Zeugenaussagen zu einer möglichen Ursache der Explosion.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 60,
+      "rightPercent": 20,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-29T12:40:08.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Hauseinsturz in Leverkusen - Einsatzleitung geht jetzt noch von sechs Vermissten aus",
-          "url": "https://www.deutschlandfunk.de/einsatzleitung-geht-jetzt-noch-von-sechs-vermissten-aus-102.html",
-          "publishedAt": "2026-12-29T09:40:33.000Z",
+          "title": "Hauseinsturz in Leverkusen - Feuerwehr hofft weiter auf Überlebende",
+          "url": "https://www.deutschlandfunk.de/feuerwehr-hofft-weiter-auf-ueberlebende-108.html",
+          "publishedAt": "2026-12-29T12:40:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen geht die Einsatzleitung von sechs Vermissten aus."
+            "Einsatzkräfte suchen nach Überlebenden",
+            "Hauseinsturz in Leverkusen"
           ],
-          "omittedContext": "Die genaue Ursache des Einsturzes wird in dieser Meldung nicht genannt.",
-          "framingNote": "Kurze, faktenorientierte Agenturmeldung über den aktuellen Stand der Rettungskräfte."
+          "omittedContext": "Keine Angaben zur Anzahl der Vermissten oder Toten.",
+          "framingNote": "Fokussiert auf den laufenden Rettungseinsatz."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Hauseinsturz in Leverkusen mit 2 Toten: Nur noch sechs Vermisste – Polizei geht Hinweisen auf Bewohner nach",
-          "url": "https://www.focus.de/panorama/welt/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen_8ce087c0-6721-46e9-8fd4-0b26624aad67.html",
-          "publishedAt": "2026-12-29T09:22:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Einsatzkräfte in Leverkusen: \"Geben die Hoffnung nicht auf\"",
+          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html",
+          "publishedAt": "2026-12-29T12:20:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Beim Hauseinsturz in Leverkusen gibt es mindestens zwei Tote und sechs Vermisste.",
-            "Die Polizei hat ein Todesermittlungsverfahren eingeleitet.",
-            "Ermittler gehen Hinweisen gegen einen Bewohner des Hauses nach."
+            "Sechs Personen werden vermisst",
+            "Suche nach Ursache läuft"
           ],
-          "omittedContext": "Über die Art des Verdachts gegen den Bewohner werden keine näheren Details genannt.",
-          "framingNote": "Polizeinahe Berichterstattung mit Fokus auf die eingeleiteten Ermittlungen."
+          "omittedContext": "Keine Details zu den bereits geborgenen Opfern.",
+          "framingNote": "Betont die Dringlichkeit der Rettungsbemühungen."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+          "title": "Liveblog: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-29T09:03:00.000Z",
+          "publishedAt": "2026-12-29T12:19:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Einsatzkräfte hoffen nach dem Hauseinsturz auf Überlebende.",
-            "Es wird von sechs Vermissten und mindestens zwei Toten sowie vier Verletzten ausgegangen.",
-            "Eine Explosion wird als Kontext des Vorfalls genannt."
+            "Zwei Tote identifiziert",
+            "Sechs Vermisste"
           ],
-          "omittedContext": "Der genaue Hergang der Explosion wird nicht abschließend geklärt.",
-          "framingNote": "Liveticker-Format, das die dramatische Situation vor Ort abbildet."
+          "omittedContext": "Keine Informationen zur Ursache der Explosion.",
+          "framingNote": "Sachlicher Liveblog-Bericht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Haus eingestürzt in Leverkusen: Asbesthaltiges Material erschwert Rettungsarbeiten in Leverkusen",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-asbest-einsatzkraefte-schutzmassnahmen-gxe",
+          "publishedAt": "2026-12-29T12:13:45.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Rettungsarbeiten durch Asbest erschwert",
+            "Mindestens zwei Tote"
+          ],
+          "omittedContext": "Keine Angaben zum aktuellen Status der Vermisstensuche.",
+          "framingNote": "Hebt die technischen Schwierigkeiten der Bergung hervor."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Leverkusen: Angeblich violette Flammen in Verletzten-Wohnung",
+          "url": "https://www.focus.de/panorama/leverkusen-angeblich-violette-flammen-in-verletzten-wohnung_e2f6a17d-414d-46be-b9d4-0b4c50e27a05.html",
+          "publishedAt": "2026-12-29T11:54:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Bewohner im künstlichen Koma",
+            "Zeugen berichten von violetten Flammen"
+          ],
+          "omittedContext": "Keine Bestätigung, ob die Flammen tatsächlich die Ursache waren.",
+          "framingNote": "Konzentriert sich auf spekulative Ermittlungsdetails."
+        }
+      ]
+    },
+    {
+      "id": "story_e199925e6bb2",
+      "title": "Vorfälle mit Pyrotechnik zum Jahreswechsel",
+      "summary": "Kurz vor Silvester kam es in Deutschland bereits zu mehreren schweren Unfällen durch den Umgang mit Feuerwerk. Ein 47-jähriger Mann starb bei der Explosion einer selbstgebauten Rohrbombe, während ein Jugendlicher schwere Verletzungen an der Hand erlitt. Behörden mahnen angesichts dieser Vorfälle zur Vorsicht und warnen vor illegaler Pyrotechnik.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-29T12:42:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Explosion von selbstgezündeter Rohrbombe: Mann (47) stirbt",
+          "url": "https://www.focus.de/panorama/welt/explosion-von-selbstgezuendeter-rohrbombe-mann-47-stirbt_cb34e156-1629-47e4-bc12-77b4e9097973.html",
+          "publishedAt": "2026-12-29T12:42:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "47-jähriger Mann in Sachsen gestorben",
+            "Explosion einer selbstgezündeten Rohrbombe"
+          ],
+          "omittedContext": "Keine Details zum genauen Ort des Vorfalls in Sachsen.",
+          "framingNote": "Verknüpft den Vorfall mit dem allgemeinen Verkaufsstart von Feuerwerk."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Leverkusen: Feuerwehr: „Wir geben die Hoffnung nicht auf“",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-feuerwehr-gibt-hoffnung-nicht-auf-accg-201811803.html",
-          "publishedAt": "2026-12-29T09:04:57.000Z",
+          "title": "Erste Böllerunglücke: Mann stirbt – Jugendlicher verliert Teile der Hand",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/boeller-unfall-in-luebeck-14-jaehriger-verliert-teile-der-hand-accg-201812398.html",
+          "publishedAt": "2026-12-29T12:18:03.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Unter den Trümmern des eingestürzten Hauses in Leverkusen werden noch sechs Menschen vermutet.",
-            "Die Feuerwehr bezeichnet die Lage als sehr schwierig.",
-            "Die Rettungskräfte geben die Hoffnung nicht auf."
+            "Mann stirbt bei Rohrbomben-Explosion",
+            "Jugendlicher verliert Teile der Hand"
           ],
-          "omittedContext": "Technische Details zur Bergungsarbeit an der Unfallstelle fehlen.",
-          "framingNote": "Emotionaler Appell an die Hoffnung der Rettungskräfte, stark auf die menschliche Komponente ausgerichtet."
+          "omittedContext": "Keine Angaben zu den Orten der Vorfälle.",
+          "framingNote": "Warnt eindringlich vor illegaler Pyrotechnik."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Schwerer Böller-Unfall in Lübeck: 14-Jähriger sprengt sich Teile seiner Hand weg",
+          "url": "https://www.n-tv.de/panorama/14-Jaehriger-sprengt-sich-Teile-seiner-Hand-weg-id31686380.html",
+          "publishedAt": "2026-12-29T11:58:45.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "14-Jähriger in Lübeck schwer verletzt",
+            "13-jähriger Begleiter im Gesicht verletzt"
+          ],
+          "omittedContext": "Keine Informationen zur Herkunft der Böller.",
+          "framingNote": "Berichtet lokal über einen spezifischen Unfall."
         }
       ]
     },
     {
-      "id": "story_872458e7b0a4",
-      "title": "Vornamen-Trends 2026: Sophia und Noah bleiben an der Spitze",
-      "summary": "Die amtlichen Statistiken für das Jahr 2026 zeigen konstante Trends bei den beliebtesten Babynamen in Deutschland. Sophia und Noah verteidigen ihre Spitzenpositionen als die am häufigsten vergebenen Vornamen für neugeborene Kinder. Gleichzeitig tauchen in den Top 10 neue Namen wie Ida, Mathilda und Henry auf.",
+      "id": "story_836fb8777992",
+      "title": "Misshandlungsvorwürfe im Fachklinikum Bernburg",
+      "summary": "Im Fachklinikum Bernburg wurden schwere Vorwürfe wegen mutmaßlicher Misshandlungen von Patienten bekannt. Das Krankenhaus hat daraufhin 17 Mitarbeiter freigestellt. Es geht um mehr als 30 Vorfälle innerhalb von zwei Jahren, die nun strafrechtlich untersucht werden.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-29T12:39:07.000Z",
+      "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Verdacht auf Misshandlungen von Patienten – Krankenhaus stellt 17 Mitarbeiter frei",
+          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b339986a11b8fcd3184d70e/sachsen-anhalt-verdacht-auf-misshandlungen-von-patienten-krankenhaus-stellt-17-mitarbeiter-frei.html",
+          "publishedAt": "2026-12-29T12:39:07.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "17 Mitarbeiter freigestellt",
+            "Über 30 mutmaßliche Übergriffe"
+          ],
+          "omittedContext": "Keine Details zur Art der Übergriffe.",
+          "framingNote": "Sachliche Berichterstattung über die Suspendierungen."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Patienten angezogen abgeduscht: 17 Mitarbeiter in Salus-Klinik in Bernburg wegen Misshandlungs-Verdacht suspendiert",
+          "url": "https://www.focus.de/panorama/welt/patienten-angezogen-abgeduscht-17-klinik-mitarbeiter-in-sachsen-anhalt-wegen-misshandlungs-verdacht-suspendiert_8005c913-5d0b-4ee0-b11d-6536da6341ed.html",
+          "publishedAt": "2026-12-29T12:26:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Patienten mit geistigen Beeinträchtigungen betroffen",
+            "Strafanzeigen werden vorbereitet"
+          ],
+          "omittedContext": "Keine Angaben zur Identität der Beschuldigten.",
+          "framingNote": "Betont die Schwere der Vorwürfe und die Herabwürdigung der Patienten."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "17 Mitarbeiter freigestellt: Schwere Vorwürfe: Salus-Klinik suspendiert Mitarbeiter",
+          "url": "https://www.zeit.de/news/2026-12/29/schwere-vorwuerfe-salus-klinik-suspendiert-mitarbeiter",
+          "publishedAt": "2026-12-29T12:24:42.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Salus-Klinik suspendiert Mitarbeiter",
+            "Schwere Vorwürfe"
+          ],
+          "omittedContext": "Keine Details zu den konkreten Vorfällen.",
+          "framingNote": "Kurze Zusammenfassung der Ereignisse."
+        }
+      ]
+    },
+    {
+      "id": "story_f976229ab022",
+      "title": "Insolvenzverfahren der Warenhauskette Galeria",
+      "summary": "Das Insolvenzverfahren für die Warenhauskette Galeria soll zum 1. Januar 2027 eröffnet werden. Dies markiert einen wichtigen Schritt für die Zukunft des Unternehmens. Weitere Details zum Prozess wurden bisher kaum kommuniziert.",
       "articleCount": 2,
       "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
+      "leftPercent": 50,
+      "centerPercent": 50,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T09:40:33.000Z",
+      "latestPublishedAt": "2026-12-29T12:40:08.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Statistik - Sophia und Noah bleiben beliebteste Vornamen - Ida, Mathilda und Henry neu in den Top 10",
-          "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html",
-          "publishedAt": "2026-12-29T09:40:33.000Z",
+          "title": "Wirtschaft - Galeria-Insolvenzverfahren soll zum 1. Januar starten",
+          "url": "https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html",
+          "publishedAt": "2026-12-29T12:40:08.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Sophia und Noah sind die beliebtesten Vornamen für Neugeborene im Jahr 2026.",
-            "Ida, Mathilda und Henry sind neu in den Top 10 vertreten."
+            "Insolvenzverfahren startet zum 1. Januar 2027"
           ],
-          "omittedContext": "Es wird keine regionale Aufschlüsselung der Vornamen genannt.",
-          "framingNote": "Kompakte statistische Meldung ohne weltanschauliche Einordnung."
+          "omittedContext": "Keine Angaben zu den Auswirkungen auf Filialen oder Mitarbeiter.",
+          "framingNote": "Kurze Wirtschaftsmeldung."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
-          "publishedAt": "2026-12-29T09:23:29.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Warenhauskette: Galeria-Insolvenzverfahren soll zum Januar 2027 starten",
+          "url": "https://www.zeit.de/news/2026-12/29/galeria-insolvenzverfahren-soll-zum-januar-2027-starten",
+          "publishedAt": "2026-12-29T12:34:51.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn.",
-            "In der bundesweiten Liste taucht viel Altbewährtes auf.",
-            "In den Bundesländern gibt es mehr Abwechslung bei der Vergabe."
+            "Insolvenzverfahren startet zum Januar 2027"
           ],
-          "omittedContext": "Die exakten prozentualen Anteile der Namen an den Gesamtzahlen werden verschwiegen.",
-          "framingNote": "Klassische Verbraucher- und Infomeldung der öffentlich-rechtlichen Berichterstattung."
+          "omittedContext": "Keine weiteren Details zum Verfahren.",
+          "framingNote": "Sehr knappe Wirtschaftsmeldung."
         }
       ]
     }
