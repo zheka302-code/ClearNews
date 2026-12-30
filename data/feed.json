@@ -1,278 +1,355 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T06:50:00.022Z",
-  "storyCount": 2,
+  "generatedAt": "2026-12-30T09:41:37.454Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_932af8f1e2df",
-      "title": "Todesopfer nach Hauseinsturz in Leverkusen und Ermittlungen",
-      "summary": "Nach dem tragischen Einsturz eines Mehrfamilienhauses in Leverkusen haben Rettungskräfte die letzte vermisste Person tot aus den Trümmern geborgen. Insgesamt forderte das Unglück acht Todesopfer. Polizei und Staatsanwaltschaft haben Ermittlungen gegen einen 56-jährigen Hausbewohner eingeleitet, der die Explosion mutmaßlich verursacht haben soll.",
-      "articleCount": 5,
+      "id": "story_ed20fc8e8b8e",
+      "title": "Bundesanwaltschaft ermittelt zu mutmaßlichem Anschlagsplan in Südbaden",
+      "summary": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer übernommen, die im Auftrag Russlands einen Brandanschlag in Südbaden geplant haben sollen. Bei dem betroffenen Unternehmen handelt es sich um eine Rüstungsfirma, die Drohnenbauteile für die Nato und die Ukraine herstellt. Die mutmaßlichen Agenten sollen aus Lettland stammen.",
+      "articleCount": 6,
       "sourceCount": 5,
-      "leftPercent": 0,
-      "centerPercent": 40,
-      "rightPercent": 60,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T06:47:54.000Z",
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T09:31:29.000Z",
       "articles": [
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Leverkusen: Mutmaßliche letzte vermisste Person geborgen",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmassliche-letzte-vermisste-person-accg-201811803.html",
-          "publishedAt": "2026-12-30T06:47:54.000Z",
+          "title": "Deutschland Liveblog: Bundesanwaltschaft übernimmt Ermittlungen zu Anschlagsplan in Baden-Württemberg",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-bundesanwaltschaft-uebernimmt-ermittlungen-zu-anschlagsplan-in-baden-wuerttemberg-faz-110093143.html",
+          "publishedAt": "2026-12-30T09:31:29.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Retter bargen vier weitere Leichen bis zum Mittwochmorgen.",
-            "Die Gesamtzahl der Todesopfer stieg auf acht.",
-            "Polizei und Staatsanwaltschaft ermitteln gegen einen Hausbewohner."
+            "Die Bundesanwaltschaft übernimmt die Ermittlungen zu einem Anschlagsplan in Baden-Württemberg.",
+            "Der geplante Anschlag richtete sich gegen einen Hersteller von Drohnenbauteilen.",
+            "Die Tat soll im russischen Auftrag geplant worden sein."
           ],
-          "omittedContext": "Es werden keine genauen Details zur genauen Ursache oder zum Hergang der Explosion genannt.",
-          "framingNote": "Sachlich-berichtender Nachrichtenton mit Fokus auf die polizeilichen Ermittlungen und die Bergungsbilanz."
+          "omittedContext": "Es werden keine Details zu den Identitäten der Verdächtigen oder dem genauen Zeitpunkt der Festnahme genannt.",
+          "framingNote": "Der Artikel ist Teil eines Liveblogs und fasst die Eilmeldung sachlich und kompakt zusammen."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nordrhein-Westfalen - Auch letzte vermisste Person tot aus eingestürztem Haus in Leverkusen geborgen",
-          "url": "https://www.deutschlandfunk.de/auch-letzte-vermisste-person-tot-aus-eingestuerztem-haus-in-leverkusen-geborgen-100.html",
-          "publishedAt": "2026-12-30T06:47:51.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt",
+          "url": "https://www.zeit.de/news/2026-12/30/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt",
+          "publishedAt": "2026-12-30T09:30:18.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Vier Leichen wurden im Laufe der Nacht und am frühen Morgen geborgen.",
-            "Die Zahl der Toten erhöhte sich auf insgesamt acht.",
-            "Laut Feuerwehr wird nach dem Unglück niemand mehr vermisst."
+            "Die Bundesanwaltschaft ermittelt zu einem mutmaßlichen Anschlagsplan in Südbaden."
           ],
-          "omittedContext": "Die Hintergründe des Verdachts gegen den Hausbewohner werden nicht näher erläutert.",
-          "framingNote": "Traditioneller, nüchterner Agenturstil mit Schwerpunkt auf den Aussagen von Feuerwehr und Rettungskräften."
+          "omittedContext": "Der Kurzmeldung fehlen jegliche Hintergrundinformationen zu den Hintergründen, den Verdächtigen oder dem betroffenen Unternehmen.",
+          "framingNote": "Sehr knappe Newsticker-Meldung ohne eigenen redaktionellen Fließtext."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu Leverkusen: ++ Letzte vermisste Person tot geborgen ++",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-30T06:46:52.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die letzte vermisste Person wurde tot geborgen.",
-            "Insgesamt starben acht Menschen bei der Explosion.",
-            "Die Staatsanwaltschaft führt Ermittlungen gegen einen Hausbewohner."
-          ],
-          "omittedContext": "Der genaue Zeitpunkt und die technischen Details der Explosion bleiben in der Kurzmeldung unerwähnt.",
-          "framingNote": "Kompakter Ticker-Stil, der die wichtigsten Fakten schnell auf den Punkt bringt."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Letzte vermisste Person tot in Trümmern gefunden – Bewohner soll Hauseinsturz verursacht haben",
-          "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-letzte-vermisste-person-tot-in-truemmern-gefunden-bewohner-soll-hauseinsturz-verursacht-haben.html",
-          "publishedAt": "2026-12-30T06:38:00.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Das achte Todesopfer wurde bei Bergungsarbeiten gefunden.",
-            "Ein 56-jähriger Bewohner steht unter Verdacht, die Tragödie verursacht zu haben."
-          ],
-          "omittedContext": "Details über das Motiv oder die Art des verdächtigen Handelns des Bewohners fehlen.",
-          "framingNote": "Fokussiert stark auf den Verdacht gegen den Hausbewohner als mutmaßlichen Verursacher."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Mehrfamilienhaus in Leverkusen eingestürzt: Anzahl Tote steigt auf sieben. Die Polizei ermittelt gegen einen Bewohner",
-          "url": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
-          "publishedAt": "2026-12-30T06:32:53.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/100281059.html",
+          "publishedAt": "2026-12-30T09:30:18.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Das Unglück ereignete sich am frühen Montagmorgen.",
-            "Ein Bewohner wird verdächtigt, eine Explosion mit Sprengstoff ausgelöst zu haben.",
-            "Unter den Toten soll sich auch die Ex-Freundin des Verdächtigen befinden."
+            "Zwei Männer sollen im Auftrag Russlands einen Brandanschlag in Südbaden geplant haben.",
+            "Die Bundesanwaltschaft hat den Fall übernommen."
           ],
-          "omittedContext": "Die konkrete Herkunft des mutmaßlichen Sprengstoffs wird nicht genannt.",
-          "framingNote": "Hebt besonders die dramatische persönliche Komponente (Verdacht gegen den Ex-Partner und Opfer) hervor."
+          "omittedContext": "Es bleibt unklar, wie die Behörden auf die Verdächtigen aufmerksam wurden und ob weitere Mittäter gesucht werden.",
+          "framingNote": "Die Berichterstattung erfolgt nüchtern und konzentriert sich auf die juristischen Schritte der Bundesanwaltschaft."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Baden-Württemberg: Bundesanwalt ermittelt zu möglichen Anschlagsplänen auf Rüstungsfirma",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bundesanwalt-ermittelt-zu-moeglichen-anschlagsplaenen-auf-ruestungsfirma",
+          "publishedAt": "2026-12-30T09:27:37.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei Letten sollen für russische Auftraggeber einen Anschlag auf eine Rüstungsfirma geplant haben.",
+            "In der betroffenen Firma werden Drohnenbauteile für die Nato und die Ukraine hergestellt.",
+            "Der Bundesanwalt ermittelt in dem Fall in Baden-Württemberg."
+          ],
+          "omittedContext": "Die genaue Art der geplanten Sabotage und der aktuelle Aufenthaltsort der Verdächtigen werden nicht näher erläutert.",
+          "framingNote": "Der Artikel beleuchtet konkret den geopolitischen Kontext bezüglich der Nato und der Ukraine."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Terrorverdacht: Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden",
+          "url": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894",
+          "publishedAt": "2026-12-30T09:23:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden.",
+            "Den Verdächtigen wird vorgeworfen, als Agenten einen Brandanschlag vorbereitet zu haben.",
+            "Russland wird als mutmaßlicher Drahtzieher vermutet."
+          ],
+          "omittedContext": "Der Artikel nennt keine Details über den genauen Namen oder Standort des anvisierten Unternehmens.",
+          "framingNote": "Fokussiert sich prägnant auf den Terrorverdacht und die geheimdienstliche Dimension."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Bundesanwaltschaft ermittelt wegen Anschlagsplan in Südbaden",
+          "url": "https://www.focus.de/politik/deutschland/bundesanwaltschaft-ermittelt-wegen-anschlagsplan-in-suedbaden_825bae02-2fc4-4b8e-af95-86a80aac700f.html",
+          "publishedAt": "2026-12-30T09:22:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer übernommen.",
+            "Es geht um einen mutmaßlich geplanten Brandanschlag auf ein Unternehmen in Südbaden."
+          ],
+          "omittedContext": "Es fehlen weiterführende Informationen über die Nationalität oder die konkreten Beweismittel gegen die Verdächtigen.",
+          "framingNote": "Kompakte Nachrichtenübersicht im klassischen Online-Format."
         }
       ]
     },
     {
-      "id": "story_7856828e494f",
-      "title": "Reaktionen und internationale Diplomatie nach US-Militärschlag gegen Kuba",
-      "summary": "Nach dem US-Militärangriff auf Kuba betonen Regierungsvertreter wie Außenminister Rubio, dass die USA keine dauerhafte Herrschaft über den Inselstaat anstreben. Während US-Präsident Trump von laufenden Gesprächen spricht und im UN-Sicherheitsrat die Angriffe verteidigt werden, gibt es international scharfe Kritik. Unter anderem verurteilt Nordkorea das Vorgehen und kündigt die Stärkung des eigenen Atomwaffenarsenals an.",
-      "articleCount": 9,
-      "sourceCount": 6,
-      "leftPercent": 22,
-      "centerPercent": 56,
-      "rightPercent": 22,
+      "id": "story_0f61eeff431e",
+      "title": "US-Luftangriffe auf Kuba und internationale Reaktionen",
+      "summary": "US-Präsident Trump hat den Militärschlag gegen Hafenanlagen in Havanna mit dem Ziel verteidigt, den Kommunismus aus der westlichen Hemisphäre zu vertreiben. Die Aktion stößt international auf scharfe Debatten, während der UN-Sicherheitsrat in einer Dringlichkeitssitzung tgte. Unter anderem kritisierte der ehemalige deutsche UN-Botschafter Heusgen die Reaktion der Bundesregierung als zu schwach.",
+      "articleCount": 6,
+      "sourceCount": 4,
+      "leftPercent": 17,
+      "centerPercent": 50,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T06:47:51.000Z",
+      "latestPublishedAt": "2026-12-30T09:30:00.000Z",
       "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Xi, Putin und Kuba: Jetzt bewegt sich Donald Trump auf dünnem Eis",
+          "url": "https://www.focus.de/politik/ausland/xi-putin-und-kuba-jetzt-bewegt-sich-donald-trump-auf-duennem-eis_17273fe5-1a0f-464c-9df0-a12b74669299.html",
+          "publishedAt": "2026-12-30T09:30:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Donald Trump ordnet erneut Luftangriffe an, obwohl er im Wahlkampf versprach, keine Kriege mehr zu beginnen.",
+            "Der Militärschlag auf Kuba bringt dem US-Präsidenten viel Kritik ein."
+          ],
+          "omittedContext": "Die rechtlichen und völkerrechtlichen Argumente der US-Regierung für den Angriff werden kaum vertieft.",
+          "framingNote": "Der Text bewertet Trumps Kurs kritisch und hebt den Widerspruch zu seinen früheren Wahlkampfversprechen hervor."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nach Militärangriff - Außenminister Rubio: \"USA wollen keine Herrschaft über Kuba\"",
-          "url": "https://www.deutschlandfunk.de/aussenminister-rubio-usa-wollen-keine-herrschaft-ueber-kuba-100.html",
-          "publishedAt": "2026-12-30T06:47:51.000Z",
+          "title": "Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\"",
+          "url": "https://www.deutschlandfunk.de/trump-zu-angriff-auf-kuba-wollen-kommunismus-aus-dieser-hemisphaere-vertreiben-100.html",
+          "publishedAt": "2026-12-30T09:26:17.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Außenminister Rubio erklärte, die USA wollen keine Kontrolle über Kuba.",
-            "Die Kubaner sollen selbst über ihre Führung und Richtung bestimmen."
+            "US-Präsident Trump begründet den Angriff auf Kuba nun auch politisch mit dem Ziel, den Kommunismus zu vertreiben.",
+            "Die Bombardierung richtete sich gegen Hafenanlagen in Havanna.",
+            "Außenminister Rubio betonte, die USA strebten keine Herrschaft über Kuba an."
           ],
-          "omittedContext": "Die konkreten militärischen Ziele und Verluste des Angriffs werden in dieser Meldung nicht detailliert beziffert.",
-          "framingNote": "Konzentriert sich primär auf die diplomatischen Aussagen und Rechtfertigungen der US-Regierung."
+          "omittedContext": "Konkrete Opferzahlen oder Ausmaße der Zerstörung durch die Bombardierung werden nicht genannt.",
+          "framingNote": "Der Beitrag zitiert offizielle Aussagen der US-Führung direkt und sachlich."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Sicherheitsberater - Ex-Botschafter Heusgen: Reaktion der Bundesregierung auf US-Angriff in Kuba \"sehr schwach\"",
+          "url": "https://www.deutschlandfunk.de/ex-botschafter-heusgen-reaktion-der-bundesregierung-auf-us-angriff-in-kuba-sehr-schwach-100.html",
+          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ex-UN-Botschafter Heusgen bezeichnet die Reaktion der Bundesregierung auf den US-Angriff in Kuba als sehr schwach."
+          ],
+          "omittedContext": "Es wird nicht im Detail ausgeführt, welche konkreten Schritte Heusgen stattdessen von Berlin gefordert hätte.",
+          "framingNote": "Fokussiert sich auf die innenpolitische Kritik an der deutschen Außenpolitik."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
           "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-          "publishedAt": "2026-12-30T06:47:51.000Z",
+          "publishedAt": "2026-12-30T09:26:17.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der UN-Sicherheitsrat hielt eine Dringlichkeitssitzung zu dem Angriff ab.",
-            "US-Vertreter Waltz verteidigte den Militärschlag als Schutz vor einer Bedrohung für die USA.",
-            "Russland erhob schwere Vorwürfe gegen das Vorgehen."
+            "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung über den US-Angriff auf Kuba beraten.",
+            "US-Vertreter Waltz verteidigte den Angriff als Schutz vor einer wachsenden militärischen Bedrohung.",
+            "Russland erhob während der Sitzung schwere Vorwürfe gegen die USA."
           ],
-          "omittedContext": "Welche konkreten Resolutionen oder Gegenmaßnahmen im UN-Sicherheitsrat diskutiert wurden, bleibt offen.",
-          "framingNote": "Dokumentiert den internationalen Streit auf diplomatischer Ebene zwischen den Großmächten."
+          "omittedContext": "Es wird offen gelassen, ob der Sicherheitsrat Beschlüsse oder Resolutionen zu dem Vorfall gefasst hat.",
+          "framingNote": "Nimmt eine klassische UN-Korrespondentenperspektive ein und dokumentiert den Schlagabtausch im Weltsicherheitsrat."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
-          "url": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html",
-          "publishedAt": "2026-12-30T06:47:51.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "Nach den US-Angriffen auf Kuba: Militärschlag war laut Trump Kampf gegen Kommunismus",
+          "url": "https://taz.de/Militaerschlag-war-laut-Trump-Kampf-gegen-Kommunismus/!6241905/",
+          "publishedAt": "2026-12-30T08:46:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
           "factuality": "high",
           "keyFacts": [
-            "18 US-Senatoren forderten Präsident Trump auf, von weiteren Angriffen abzusehen.",
-            "Die Senatoren verlangen eine Zustimmung des Kongresses für künftige Militäraktionen."
+            "Trump bezeichnete den Militärschlag bei einem Treffen mit befreundeten Staatschefs als Kampf gegen den Kommunismus.",
+            "Er bekräftigte sein Ziel eines freien Kubas."
           ],
-          "omittedContext": "Die parteipolitische Zusammensetzung der Unterzeichner der Forderung wird nicht näher aufgeschlüsselt.",
-          "framingNote": "Beleuchtet den innenpolitischen Widerstand und die institutionelle Gewaltenteilung in den USA."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-          "publishedAt": "2026-12-30T06:34:34.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Außenminister Rubio versicherte, man strebe keine Vorherrschaft über Kuba an.",
-            "Präsident Trump hat zuvor den Sturz der kubanischen Führung angestrebt.",
-            "Es gibt Hinweise auf Gespräche hinter den Kulissen."
-          ],
-          "omittedContext": "Wer mögliche Gesprächspartner auf kubanischer Seite sind, bleibt Spekulation.",
-          "framingNote": "Analysiert die Widersprüche zwischen den erklärten Zielen und den realen Verhandlungen."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-          "publishedAt": "2026-12-30T06:33:57.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Nordkorea verurteilte die Angriffe und kündigte den Ausbau des Atomwaffenarsenals an.",
-            "Brasiliens Präsident da Silva bekundete Solidarität mit Kuba."
-          ],
-          "omittedContext": "Die ökonomischen und diplomatischen Konsequenzen dieser internationalen Bündnisse werden nicht vertieft.",
-          "framingNote": "Fokussiert auf die globalen Reaktionen verschiedener Staaten auf den US-Militärschlag."
+          "omittedContext": "Die Schwierigkeiten bei der Suche nach regionalen Partnern werden nur am Rande erwähnt.",
+          "framingNote": "Beleuchtet das Thema aus einer eher linken oder gesellschaftskritischen Perspektive mit Fokus auf die Koalitionspartner der USA."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "Rubio betont, „keine Vorherrschaft“ über Kuba anzustreben – „Da ist hinter den Kulissen was passiert“",
-          "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
-          "publishedAt": "2026-12-30T06:25:16.000Z",
+          "title": "„Trump weiß, wie man in einen Krieg eintritt. Er weiß nicht, wie man rauskommt“",
+          "url": "https://www.welt.de/politik/ausland/video6b34bb485a25007e0a370eb1/angriff-auf-kuba-trump-weiss-wie-man-in-einen-krieg-eintritt-er-weiss-nicht-wie-man-rauskommt.html",
+          "publishedAt": "2026-12-30T08:45:30.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump vermutet, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
-            "Rubio bekräftigte das Ziel, keine dauerhafte Kontrolle über den Inselstaat zu erlangen."
+            "US-Experte Julius van de Laar kritisiert Trumps Vorgehen als riskantes Manöver.",
+            "Die Zustimmung für diese Politik in der US-Bevölkerung wird als gering beschrieben."
           ],
-          "omittedContext": "Beweise für die iranischen Waffenlieferungen werden im Artikel nicht vorgelegt.",
-          "framingNote": "Kombiniert US-Begründungen mit Einschätzungen von Korrespondenten vor Ort."
+          "omittedContext": "Konkrete Umfragewerte oder Statistiken zur US-öffentlichen Meinung werden nicht genannt.",
+          "framingNote": "Analysiert den Vorfall stark aus der Perspektive eines externen Experten mit Fokus auf innenpolitische US-Dynamiken."
+        }
+      ]
+    },
+    {
+      "id": "story_11eb3385655e",
+      "title": "Bundesverfassungsgericht stärkt Rechte von Asylbewerberinnen",
+      "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei somalischen Frauen stattgegeben, deren Asylanträge in beschleunigten Grenzverfahren am Flughafen abgelehnt worden waren. Die Richter sahen die Grundrechte der Antragstellerinnen als verletzt an und rügten die gerichtliche Prüfung der Vorinstanzen. Das Bundesamt für Migration und Flüchtlinge (Bamf) ging im Zuge der Fälle inzwischen von einer anderen Staatsangehörigkeit aus.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T09:26:17.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Bundesverfassungsgericht - Entscheidung zu abgelehnten Asylanträgen in Flughafen-Grenzverfahren erwartet",
+          "url": "https://www.deutschlandfunk.de/entscheidung-zu-abgelehnten-asylantraegen-in-flughafen-grenzverfahren-erwartet-102.html",
+          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Bundesverfassungsgericht entscheidet über Klagen von zwei Frauen aus Somalia.",
+            "Die Anträge wurden in beschleunigten Flughafen-Grenzverfahren abgelehnt."
+          ],
+          "omittedContext": "Das konkrete Urteil oder die detaillierte Begründung werden in dieser Vorschau noch nicht genannt.",
+          "framingNote": "Kurzer Vorbericht auf eine anstehende Gerichtsentscheidung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Konflikt in der Karibik: Trump: USA führen nach Militärschlag Gespräche mit Kuba",
-          "url": "https://www.zeit.de/news/2026-12/30/trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba",
-          "publishedAt": "2026-12-30T06:17:22.000Z",
+          "title": "Klage von Asylbewerberinnen: Verfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt",
+          "publishedAt": "2026-12-30T09:20:14.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Trump bestätigte direkte Gespräche mit Kuba nach dem Militärschlag.",
-            "Das erklärte Ziel der US-Führung bleibt der Sturz der aktuellen Regierung in Havanna."
+            "Zwei Asylbewerberinnen klagten gegen die Ablehnung in beschleunigten Grenzverfahren am Flughafen.",
+            "Das Bundesverfassungsgericht gab ihrer Beschwerde statt."
           ],
-          "omittedContext": "Wann und wo diese Gespräche stattfinden sollen, wird nicht genannt.",
-          "framingNote": "Kurze, faktenorientierte Agenturmeldung zu den jüngsten Äußerungen des US-Präsidenten."
+          "omittedContext": "Die genauen verfassungsrechtlichen Erwägungen des Gerichts werden nicht im Detail dargelegt.",
+          "framingNote": "Sachliche und juristisch orientierte Kurzmeldung."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Bundesverfassungsgericht sieht Grundrecht von zwei Asylbewerberinnen verletzt",
+          "url": "https://www.welt.de/politik/deutschland/article6b34c535a11b8fcd3184e985/migration-bundesverfassungsgericht-sieht-grundrecht-von-zwei-asylbewerberinnen-verletzt.html",
+          "publishedAt": "2026-12-30T08:56:33.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Bundesverfassungsgericht sieht das Grundrecht von zwei Asylbewerberinnen verletzt.",
+            "Die Karlsruher Richter rügen die gerichtliche Prüfung der Eilanträge am Frankfurter Flughafen.",
+            "Das Bamf geht inzwischen von einer anderen Staatsangehörigkeit der Frauen aus."
+          ],
+          "omittedContext": "Es bleibt unklar, welche konkrete Nationalität das Bamf den Frauen stattdessen unterstellt und welche praktischen Folgen das Urteil hat.",
+          "framingNote": "Der Artikel betont die behördlichen Zweifel an den Angaben der Frauen und stellt die Rolle der Karlsruher Richter heraus."
+        }
+      ]
+    },
+    {
+      "id": "story_72e33e6589e8",
+      "title": "Nabu verleiht Negativpreis 'Dinosaurier des Jahres' an Bundesregierung",
+      "summary": "Der Naturschutzbund Deutschland (Nabu) hat der Bundesregierung bzw. Wirtschaftsministerin Katherina Reiche den Negativpreis „Dinosaurier des Jahres“ verliehen. Mit der Auszeichnung kritisiert der Verband insbesondere das politische Vorgehen beim geplanten Bau neuer Gaskraftwerke und die hiesige Energiepolitik. Die Übergabe findet zum Jahreswechsel statt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T09:26:17.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+          "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Der Nabu vergibt den Negativpreis „Dinosaurier des Jahres“ an Wirtschaftsministerin Reiche.",
+            "Der Preis steht stellvertretend für die Kritik an der Energiepolitik der Bundesregierung."
+          ],
+          "omittedContext": "Die genauen Argumente des Ministeriums gegen die Kritik werden nicht angeführt.",
+          "framingNote": "Kompakte Meldung über eine traditionelle Umweltverband-Aktion."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Konflikt in der Karibik: Trump: USA führen nach Militärschlag Gespräche mit Kuba",
-          "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trump-usa-fuehren-nach-militaerschlag-gespraeche-mit-kuba/100280947.html",
-          "publishedAt": "2026-12-30T06:17:22.000Z",
+          "title": "„Dinosaurier des Jahres“: Nabu verleiht Negativpreis an Bundesregierung",
+          "url": "https://www.handelsblatt.com/politik/deutschland/klimapolitik-nabu-verleiht-negativpreis-an-bundesregierung/100281041.html",
+          "publishedAt": "2026-12-30T08:32:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Trump strebt den Sturz der kubanischen Führung an.",
-            "Außenminister Rubio betonte den Verzicht auf langfristige Vorherrschaft.",
-            "Laut Trump laufen bereits Kontakte und Gespräche mit Havanna."
+            "Der Nabu vergibt den Negativpreis seit 1993.",
+            "Die aktuelle Auszeichnung richtet sich gegen die Bundesregierung.",
+            "Kritisiert wird unter anderem das Vorgehen beim Bau neuer Gaskraftwerke."
           ],
-          "omittedContext": "Die Reaktion der kubanischen Regierung auf diese vermeintlichen Gespräche fehlt.",
-          "framingNote": "Zusammenfassender Überblick über die US-Strategie und die diplomatischen Manöver."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Rubio: Wollen keine Herrschaft über Kuba",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
-          "publishedAt": "2026-12-30T06:01:39.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Außenminister Rubio betonte das Selbstbestimmungsrecht des kubanischen Volkes.",
-            "Im UN-Sicherheitsrat wurde scharfe Kritik an dem US-Militärschlag geübt."
-          ],
-          "omittedContext": "Die Details der Wortgefechte im Sicherheitsrat werden nur angerissen.",
-          "framingNote": "Kompakter Überblick über Außenminister-Zitate und UN-Reaktionen."
+          "omittedContext": "Reaktionen der betroffenen Ministerin oder der Koalitionsparteien auf die Auszeichnung fehlen.",
+          "framingNote": "Beleuchtet den Hintergrund des Preises und ordnet ihn umweltpolitisch ein."
         }
       ]
     }
