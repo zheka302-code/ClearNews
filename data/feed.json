@@ -1,126 +1,145 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T18:37:32.479Z",
+  "generatedAt": "2026-12-30T21:31:12.096Z",
   "storyCount": 5,
   "stories": [
     {
-      "id": "story_dd77b2d217fb",
-      "title": "US-Militärschlag gegen Kuba",
-      "summary": "Die USA haben militärische Ziele auf Kuba angegriffen, was international für scharfe Kritik und völkerrechtliche Debatten sorgt. US-Präsident Trump begründete den Angriff mit dem Ziel, den Kommunismus aus der Hemisphäre zu vertreiben. Während die Schweiz Vermittlungsdienste anbietet, bekräftigte die Bundesregierung ihre Zweifel an der Rechtmäßigkeit des Vorgehens.",
+      "id": "story_82d41ecbc897",
+      "title": "US-Angriff auf Kuba und internationale Reaktionen",
+      "summary": "Die USA haben Hafenanlagen in Kuba bombardiert, was international auf scharfe Kritik und völkerrechtliche Bedenken stößt. Während Präsident Trump den Angriff als notwendige Maßnahme gegen den Kommunismus verteidigt, zweifelt die Bundesregierung an der Rechtmäßigkeit des Einsatzes. Die Schweiz hat sich als Vermittler zwischen den beiden Staaten angeboten.",
       "articleCount": 8,
       "sourceCount": 3,
-      "leftPercent": 25,
-      "centerPercent": 75,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-30T18:28:12.000Z",
+      "leftPercent": 0,
+      "centerPercent": 88,
+      "rightPercent": 12,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-30T21:08:14.000Z",
       "articles": [
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro",
-          "publishedAt": "2026-12-30T18:28:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+          "url": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
+          "publishedAt": "2026-12-30T21:08:14.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Kubas Präsident Miguel Díaz-Canel ruft zur Einheit auf",
-            "US-Angriff auf Kuba"
+            "US-Angriff auf Einrichtungen am Hafen von Havanna",
+            "Donald Trump spricht von guten Gesprächen mit Kuba",
+            "Havanna widerspricht der Darstellung von Trump"
           ],
-          "omittedContext": "Die genauen Ziele des Angriffs und die militärische Begründung der USA werden hier nicht detailliert ausgeführt.",
-          "framingNote": "Fokussiert auf die innenpolitische Reaktion in Kuba und den Appell des Staatschefs."
+          "omittedContext": "Die völkerrechtliche Einordnung des Angriffs wird hier nur durch die Gegenüberstellung der Positionen angedeutet, aber nicht vertieft.",
+          "framingNote": "Berichtet neutral über die widersprüchlichen Aussagen der beteiligten Regierungen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
           "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Bundesregierung zweifelt an Völkerrechts-Konformität des US-Angriffs"
+            "Bundesregierung zweifelt an Völkerrechts-Konformität des US-Angriffs",
+            "Regierungssprecher betont fehlende Beweise für Rechtmäßigkeit"
           ],
-          "omittedContext": "Die US-amerikanische Sichtweise auf den Angriff wird hier nicht dargestellt.",
-          "framingNote": "Neutral-berichtend mit Fokus auf die deutsche diplomatische Position."
+          "omittedContext": "Die konkreten Gründe für den Angriff seitens der USA werden hier nicht genannt.",
+          "framingNote": "Fokussiert auf die offizielle Haltung der deutschen Regierung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Interview der Woche - Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
           "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Völkerrechtler Claus Kreß wertet Angriff als Völkerrechtsverstoß",
-            "Kritik an Abkehr der USA vom Gewaltverbot"
+            "Völkerrechtler Claus Kreß bewertet Angriff als Völkerrechtsverstoß",
+            "USA wenden sich laut Kreß vom Gewaltverbot ab"
           ],
-          "omittedContext": "Gegenargumente oder die offizielle US-Begründung fehlen in diesem Interview-Ausschnitt.",
-          "framingNote": "Expertenzentrierte Einordnung mit klarer völkerrechtlicher Bewertung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\"",
-          "url": "https://www.deutschlandfunk.de/trump-zu-angriff-auf-kuba-wollen-kommunismus-aus-dieser-hemisphaere-vertreiben-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump begründet Angriff mit Kampf gegen Kommunismus",
-            "Bombardierung von Hafenanlagen in Havanna"
-          ],
-          "omittedContext": "Die völkerrechtliche Einordnung des Angriffs wird hier zugunsten der politischen Rhetorik ausgeblendet.",
-          "framingNote": "Konzentriert sich auf die politische Begründung durch die US-Administration."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sicherheitsberater - Ex-Botschafter Heusgen: Reaktion der Bundesregierung auf US-Angriff in Kuba \"sehr schwach\"",
-          "url": "https://www.deutschlandfunk.de/ex-botschafter-heusgen-reaktion-der-bundesregierung-auf-us-angriff-in-kuba-sehr-schwach-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ex-Botschafter Heusgen kritisiert deutsche Reaktion als zu schwach"
-          ],
-          "omittedContext": "Die Hintergründe des Angriffs selbst werden vorausgesetzt.",
-          "framingNote": "Kritisch-analytisch in Bezug auf die deutsche Außenpolitik."
+          "omittedContext": "Die US-amerikanische Begründung für den Angriff fehlt in diesem Beitrag.",
+          "framingNote": "Analytisch-kritische Einordnung durch einen Experten."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
           "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "UNO-Sicherheitsrat beriet über US-Angriff",
+            "UNO-Sicherheitsrat beriet über US-Angriff auf Kuba",
             "US-Vertreter Waltz verteidigt Angriff als Schutz vor militärischer Bedrohung"
           ],
-          "omittedContext": "Die russischen Vorwürfe werden nur allgemein erwähnt, nicht im Detail.",
-          "framingNote": "Sachliche Zusammenfassung der diplomatischen Auseinandersetzung im Sicherheitsrat."
+          "omittedContext": "Die Reaktionen anderer Sicherheitsratsmitglieder außer Russland werden nicht detailliert aufgeführt.",
+          "framingNote": "Sachliche Zusammenfassung der Sitzung im Sicherheitsrat."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\"",
+          "url": "https://www.deutschlandfunk.de/trump-zu-angriff-auf-kuba-wollen-kommunismus-aus-dieser-hemisphaere-vertreiben-100.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump begründet Angriff mit Ziel, Kommunismus aus der Hemisphäre zu vertreiben",
+            "Außenminister Rubio betont, USA streben keine Herrschaft über Kuba an"
+          ],
+          "omittedContext": "Die völkerrechtliche Debatte wird hier zugunsten der politischen Begründung Trumps in den Hintergrund gestellt.",
+          "framingNote": "Konzentriert sich auf die politische Rhetorik der US-Regierung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Sicherheitsberater - Ex-Botschafter Heusgen: Reaktion der Bundesregierung auf US-Angriff in Kuba \"sehr schwach\"",
+          "url": "https://www.deutschlandfunk.de/ex-botschafter-heusgen-reaktion-der-bundesregierung-auf-us-angriff-in-kuba-sehr-schwach-100.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ex-Botschafter Heusgen kritisiert Reaktion der Bundesregierung als sehr schwach"
+          ],
+          "omittedContext": "Die Hintergründe der diplomatischen Zurückhaltung der Bundesregierung werden nicht erläutert.",
+          "framingNote": "Kritische Einordnung durch einen ehemaligen Diplomaten."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
+          "url": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html",
+          "publishedAt": "2026-12-30T19:36:38.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung hält US-Angriff für völkerrechtswidrig",
+            "Forderung nach Diplomatie statt Eskalation"
+          ],
+          "omittedContext": "Die konkreten militärischen Auswirkungen des Angriffs auf Kuba werden nicht beschrieben.",
+          "framingNote": "Fokussiert auf die Verschärfung des diplomatischen Tons der Bundesregierung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Nach US-Angriff auf Kuba - Schweiz bietet sich zur Vermittlung an",
           "url": "https://www.deutschlandfunk.de/schweiz-bietet-sich-zur-vermittlung-an-102.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
@@ -128,315 +147,335 @@
           "keyFacts": [
             "Schweiz bietet Vermittlung zwischen USA und Kuba an"
           ],
-          "omittedContext": "Die Erfolgsaussichten oder Reaktionen der Konfliktparteien auf das Angebot fehlen.",
-          "framingNote": "Kurze, neutrale Meldung über diplomatische Bemühungen."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus",
-          "url": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261",
-          "publishedAt": "2026-12-30T18:12:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bekräftigt Ziel eines freien Kubas",
-            "Dinner mit Staatschefs aus Lateinamerika als Rahmen der Äußerung"
-          ],
-          "omittedContext": "Die militärischen Details des Angriffs werden hier nicht weiter vertieft.",
-          "framingNote": "Fokussiert auf die Rhetorik des US-Präsidenten."
+          "omittedContext": "Die Erfolgsaussichten einer solchen Vermittlung werden nicht bewertet.",
+          "framingNote": "Kurze Meldung über diplomatische Bemühungen."
         }
       ]
     },
     {
-      "id": "story_44a9362c6e5c",
-      "title": "Hauseinsturz in Leverkusen",
-      "summary": "Nach einem Hauseinsturz in Leverkusen wurden acht Todesopfer geborgen. Die Staatsanwaltschaft hat gegen einen 56-jährigen Bewohner Haftbefehl wegen achtfachen Mordes und Herbeiführung einer Sprengstoffexplosion erlassen. Die Rettungsarbeiten wurden nach 50 Stunden offiziell beendet.",
+      "id": "story_a4f041ff73f8",
+      "title": "Ukraine-Krieg: Waffenruhe und Gefangenenaustausch",
+      "summary": "Kurz vor einer geplanten 48-stündigen Waffenruhe zum Jahreswechsel kam es in der Ukraine zu massiven russischen Angriffen, die weite Teile Kyjiws von der Stromversorgung abschnitten. Parallel dazu findet ein umfangreicher Gefangenenaustausch zwischen Russland und der Ukraine statt. Präsident Selenskyj forderte angesichts der Lage eine deutliche Reaktion der USA.",
       "articleCount": 5,
-      "sourceCount": 4,
+      "sourceCount": 5,
       "leftPercent": 40,
-      "centerPercent": 60,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2026-12-30T18:28:18.000Z",
+      "centerPercent": 40,
+      "rightPercent": 20,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T21:17:57.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Verdacht auf achtfachen Mord: Acht Tote bei Hauseinsturz - Mordverdacht gegen Bewohner",
-          "url": "https://www.zeit.de/news/2026-12/30/fuenfte-leiche-nach-hauseinsturz-in-leverkusen-geborgen",
-          "publishedAt": "2026-12-30T18:28:18.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Acht Tote bei Hauseinsturz",
-            "Mordverdacht gegen Bewohner"
-          ],
-          "omittedContext": "Details zur Ursache oder zum aktuellen Stand der Ermittlungen fehlen.",
-          "framingNote": "Kurze, sachliche Nachricht über den Vorfall."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen",
-          "url": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-bewohner-erlassen-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Haftbefehl gegen 56-jährigen Bewohner",
-            "Vorwurf: achtfacher Mord und Sprengstoffexplosion"
-          ],
-          "omittedContext": "Hintergründe zum Motiv des Beschuldigten werden nicht genannt.",
-          "framingNote": "Fokus auf die juristischen Konsequenzen und behördlichen Ermittlungen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nordrhein-Westfalen - Feuerwehr-Einsatz in Leverkusen nach 50 Stunden beendet - acht Tote durch Haus-Einsturz",
-          "url": "https://www.deutschlandfunk.de/feuerwehr-einsatz-in-leverkusen-nach-50-stunden-beendet-acht-tote-durch-haus-einsturz-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Feuerwehr-Einsatz nach 50 Stunden beendet",
-            "Keine Hinweise auf weitere Überlebende"
-          ],
-          "omittedContext": "Die juristische Aufarbeitung wird hier nur am Rande erwähnt.",
-          "framingNote": "Fokus auf den operativen Abschluss der Rettungsarbeiten."
-        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-          "publishedAt": "2026-12-30T18:09:00.000Z",
+          "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+          "publishedAt": "2026-12-30T21:17:57.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Acht Tote geborgen",
-            "Staatsanwaltschaft ermittelt wegen achtfachen Mordes"
+            "48-stündige Waffenruhe zum Jahreswechsel geplant",
+            "Gefangenenaustausch zwischen Ukraine und Russland",
+            "Heftige Angriffe kurz vor Beginn der Feuerpause"
           ],
-          "omittedContext": "Details zum Tathergang bleiben unklar.",
-          "framingNote": "Sachliche Zusammenfassung des aktuellen Ermittlungsstandes."
+          "omittedContext": "Die Auswirkungen der Angriffe auf die Infrastruktur werden nur allgemein erwähnt.",
+          "framingNote": "Neutraler Überblick über die aktuelle militärische Lage."
         },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Leverkusen: Stadt erlässt Feuerwerksverbot rund um eingestürztes Haus",
-          "url": "https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d",
-          "publishedAt": "2026-12-30T18:01:00.000Z",
+          "title": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion",
+          "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e",
+          "publishedAt": "2026-12-30T20:58:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Feuerwerksverbot rund um die Unglücksstelle in Leverkusen"
+            "Großflächiger Angriff Russlands auf Kyjiw",
+            "Große Teile der Hauptstadt ohne Strom",
+            "Selenskyj fordert Reaktion von Donald Trump"
           ],
-          "omittedContext": "Die Hintergründe des Einsturzes werden als bekannt vorausgesetzt.",
-          "framingNote": "Fokus auf lokale Sicherheitsmaßnahmen an Silvester."
+          "omittedContext": "Die Details zum geplanten Gefangenenaustausch werden hier nicht genannt.",
+          "framingNote": "Fokussiert auf die humanitären Folgen und die politische Forderung Selenskyjs."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+          "url": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Größter Gefangenenaustausch zwischen Ukraine und Russland",
+            "Insgesamt 1.400 Soldaten betroffen",
+            "Eingeschlossene Bergleute befreit"
+          ],
+          "omittedContext": "Die zeitliche Nähe zur Waffenruhe wird hier nicht explizit als Kontext für die Gesamtlage genutzt.",
+          "framingNote": "Fokussiert auf den humanitären Aspekt des Gefangenenaustauschs."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-30T20:03:34.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Großteil Kyjiws nach Raketenangriffen ohne Strom",
+            "Russland kündigt neue Verhandlungen für Januar an"
+          ],
+          "omittedContext": "Die Details zur Waffenruhe werden nur kurz angerissen.",
+          "framingNote": "Kurze Zusammenfassung der aktuellen Lage im Liveblog-Stil."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Grosse Teile von Kiew nach russischen Angriffen ohne Strom +++ Trump: Habe das Gefühl, Putin will Frieden",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
+          "publishedAt": "2026-12-30T19:39:25.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Große Teile von Kiew ohne Strom",
+            "Trump äußert Gefühl, dass Putin Frieden will"
+          ],
+          "omittedContext": "Die Hintergründe zu Trumps Aussage werden nicht weiter ausgeführt.",
+          "framingNote": "Ticker-Format mit Fokus auf aktuelle Ereignisse."
         }
       ]
     },
     {
-      "id": "story_47b1a17a73b7",
-      "title": "Sportliche Ereignisse und Ergebnisse",
-      "summary": "Alexander Zverev unterlag beim Six Kings Slam erneut Carlos Alcaraz, was seine letzte Chance auf einen Sieg gegen einen Top-Gegner im Jahr 2026 beendete. Parallel dazu verzeichnet die Darts-WM Rekordquoten, während deutsche Spieler wie Martin Schindler ausschieden. Zudem gab es Trauer um den brasilianischen Torhüter Diógenes nach einem Bootsunglück.",
-      "articleCount": 5,
+      "id": "story_f9acad78b4e3",
+      "title": "Sicherheitsvorkehrungen und illegale Pyrotechnik zu Silvester",
+      "summary": "Vor dem Jahreswechsel warnt die Polizei bundesweit vor Ausschreitungen und illegaler Pyrotechnik. In mehreren Bundesländern wurden bereits tonnenweise verbotene Feuerwerkskörper beschlagnahmt. Experten und Politiker weisen zudem auf die steigende Gefahr durch unsachgemäßen Gebrauch von Böllern hin.",
+      "articleCount": 7,
       "sourceCount": 4,
       "leftPercent": 0,
-      "centerPercent": 60,
-      "rightPercent": 40,
+      "centerPercent": 57,
+      "rightPercent": 43,
       "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T18:21:00.000Z",
+      "latestPublishedAt": "2026-12-30T20:49:46.000Z",
       "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+          "publishedAt": "2026-12-30T20:49:46.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tonnenweise illegale Pyrotechnik beschlagnahmt",
+            "Große Funde nahe Stuttgart und in Dortmund"
+          ],
+          "omittedContext": "Die Hintergründe zu den Aufrufen für Ausschreitungen werden hier nicht thematisiert.",
+          "framingNote": "Sachliche Berichterstattung über polizeiliche Erfolge."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
+          "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-102.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizei beschlagnahmt vielerorts illegale Böller"
+          ],
+          "omittedContext": "Keine Details zu den Fundorten oder Mengen.",
+          "framingNote": "Kurze Meldung zur allgemeinen Sicherheitslage."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
+          "url": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizeigewerkschaft besorgt wegen Aufrufen zu Chaos in Silvesternacht"
+          ],
+          "omittedContext": "Die Herkunft der Aufrufe wird nicht spezifiziert.",
+          "framingNote": "Warnender Tonfall mit Fokus auf die Einschätzung der Gewerkschaft."
+        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Six Kings Slam: Zverev beendet Tennis-Jahr mit weiterer Niederlage",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-beendet-tennis-jahr-mit-weiterer-niederlage-201816776.html",
-          "publishedAt": "2026-12-30T18:18:03.000Z",
+          "title": "Jahreswechsel: Worauf sich die Polizei in der Silvesternacht einstellt",
+          "url": "https://www.faz.net/aktuell/politik/inland/silvester-worauf-sich-die-polizei-in-der-nacht-einstellt-201815823.html",
+          "publishedAt": "2026-12-30T20:18:54.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Zverev verliert gegen Alcaraz beim Six Kings Slam"
+            "Gewerkschaft der Polizei warnt vor Chaos-Aufrufen"
           ],
-          "omittedContext": "Die Kontroverse um das Showturnier wird hier nicht thematisiert.",
-          "framingNote": "Sportlich-nüchterne Berichterstattung."
+          "omittedContext": "Konkrete Maßnahmen der Polizei werden nur allgemein benannt.",
+          "framingNote": "Analytischer Blick auf die Herausforderungen für Sicherheitskräfte."
         },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Silvester in Berlin: „Es gilt, die gesamte Stadt zu sichern“",
+          "url": "https://www.faz.net/aktuell/politik/inland/was-die-berliner-polizei-fuer-silvester-erwartet-201814865.html",
+          "publishedAt": "2026-12-30T20:18:20.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizei rechnet in Berlin mit herausfordernden Einsätzen",
+            "Viel illegale Pyrotechnik beschlagnahmt"
+          ],
+          "omittedContext": "Die spezifischen Sicherheitskonzepte für Berlin werden nicht im Detail erläutert.",
+          "framingNote": "Fokussiert auf die Situation in der Hauptstadt."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Silvester - Vizekanzler Klingbeil warnt vor illegalen Böllern",
+          "url": "https://www.deutschlandfunk.de/vizekanzler-klingbeil-warnt-vor-illegalen-boellern-102.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vizekanzler Klingbeil warnt vor Gefahren durch verbotenes Feuerwerk"
+          ],
+          "omittedContext": "Die politische Debatte über ein generelles Böllerverbot wird hier nicht vertieft.",
+          "framingNote": "Politische Einordnung der Sicherheitslage."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Böller-Unfälle werden laut Chirurgin immer schlimmer: „Sind häufig nicht mehr in der Lage, Hände und Finger zu retten, sondern können nur noch amputieren.“",
+          "url": "https://www.focus.de/gesundheit/ratgeber/boellerunfaelle-werden-laut-chirurgin-immer-schlimmer-sind-haeufig-nicht-mehr-in-der-lage-haende-und-finger-zu-retten-sondern-koennen-nur-noch-amputieren_a8c88f2b-2484-4e4b-9056-74e2bae1f3ad.html",
+          "publishedAt": "2026-12-30T19:40:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Berliner Handchirurgin berichtet von schwereren Verletzungen durch illegale Böller",
+            "Amputationen bei Kugelbomben-Unfällen häufiger nötig"
+          ],
+          "omittedContext": "Die rechtliche Situation zum Verkauf von Pyrotechnik wird hier nicht diskutiert.",
+          "framingNote": "Warnender, medizinisch fundierter Bericht."
+        }
+      ]
+    },
+    {
+      "id": "story_1290e0cfe113",
+      "title": "Snapchat-Vergleich wegen Jugendschutz",
+      "summary": "Der Messenger-Dienst Snapchat hat sich mit zahlreichen US-Bundesstaaten auf einen Vergleich geeinigt, um Klagen wegen mangelnden Jugendschutzes beizulegen. Das Unternehmen zahlt hunderte Millionen Dollar und verpflichtet sich zur Überarbeitung seiner App. Die Maßnahmen sollen die Sicherheit von Minderjährigen auf der Plattform erhöhen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T20:20:11.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Jugendschutz: Betreiber von Snappchat zahlt hunderte Millionen Dollar und überarbeitet Messenger-App",
+          "url": "https://www.deutschlandfunk.de/jugendschutz-betreiber-von-snappchat-zahlt-hunderte-millionen-dollar-und-ueberarbeitet-messenger-app-102.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Snapchat zahlt hunderte Millionen Dollar Vergleichssumme",
+            "Überarbeitung der Messenger-App zur Verbesserung des Jugendschutzes"
+          ],
+          "omittedContext": "Die genaue Anzahl der beteiligten Bundesstaaten wird nicht genannt.",
+          "framingNote": "Sachliche Zusammenfassung der rechtlichen Einigung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Online-Jugendschutz : Snapchat muss mindestens 350 Millionen Dollar Strafe zahlen",
+          "url": "https://www.zeit.de/digital/2026-12/snap-us-generalstaatsanwaelte-vergleich-snapchat-jugendschutz",
+          "publishedAt": "2026-12-30T19:35:27.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Snapchat zahlt mindestens 350 Millionen Dollar Strafe",
+            "Vergleich mit 34 US-Bundesstaaten"
+          ],
+          "omittedContext": "Die spezifischen technischen Änderungen an der App werden nicht detailliert beschrieben.",
+          "framingNote": "Fokussiert auf die finanzielle Dimension des Vergleichs."
+        }
+      ]
+    },
+    {
+      "id": "story_22418773f735",
+      "title": "Boykott des Wiener Neujahrskonzerts",
+      "summary": "Mehrere baltische Rundfunkanstalten haben angekündigt, das Wiener Neujahrskonzert in diesem Jahr nicht zu übertragen. Grund für den Boykott ist die Verpflichtung eines russischen Dirigenten. Die Entscheidung wird als Reaktion auf den russischen Angriffskrieg gegen die Ukraine begründet.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T20:48:44.000Z",
+      "articles": [
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Alcaraz wieder zu stark: Zverev vergeigt kleines Finale beim umstrittenen \"Six Kings Slam\"",
-          "url": "https://www.n-tv.de/sport/tennis/Zverev-vergeigt-kleines-Finale-beim-umstrittenen-Six-Kings-Slam-id31690687.html",
-          "publishedAt": "2026-12-30T18:01:28.000Z",
+          "title": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert",
+          "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html",
+          "publishedAt": "2026-12-30T20:48:44.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Zverev verliert beim Six Kings Slam",
-            "Turnier als umstritten bezeichnet"
+            "Estland, Lettland und Litauen boykottieren Übertragung des Wiener Neujahrskonzerts",
+            "Grund: russischer Dirigent"
           ],
-          "omittedContext": "Die Gründe für die Umstrittenheit des Turniers werden nicht explizit genannt.",
-          "framingNote": "Etwas kritischere Einordnung des Turniers."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Darts-WM triumphiert: Sport1 hängt TV-Konkurrenz ab, Vierschanzentournee verliert Fans",
-          "url": "https://www.focus.de/kultur/kino-tv/darts-wm-triumphiert-sport1-haengt-tv-konkurrenz-ab-vierschanzentournee-verliert-fans_bb126560-afb2-4b48-a88a-a15a58d073b0.html",
-          "publishedAt": "2026-12-30T18:21:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Darts-WM verzeichnet Rekordquoten",
-            "Max Hopp aus Turnier ausgeschieden"
-          ],
-          "omittedContext": "Die Gründe für den Erfolg der Darts-WM im Vergleich zur Vierschanzentournee werden nur oberflächlich angerissen.",
-          "framingNote": "Medien- und quotenorientierte Berichterstattung."
+          "omittedContext": "Der Name des Dirigenten wird im Text nicht genannt.",
+          "framingNote": "Neutraler Bericht über die kulturelle Auswirkung des politischen Konflikts."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "\"Ally Pally\" - Darts-WM: Schindler scheitert im Achtelfinale am Briten Gilding",
-          "url": "https://www.deutschlandfunk.de/darts-wm-schindler-scheitert-im-achtelfinale-am-briten-gilding-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
+          "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+          "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-102.html",
+          "publishedAt": "2026-12-30T20:20:11.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Martin Schindler scheitert im Achtelfinale der Darts-WM am Briten Gilding"
+            "Lettland, Estland und Litauen übertragen Neujahrskonzert nicht",
+            "Boykott folgt auf Entscheidung der Ukraine"
           ],
-          "omittedContext": "Keine weiteren Details zum Turnierverlauf.",
-          "framingNote": "Kurze, ergebnisorientierte Sportmeldung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Fußball - Trauer: Brasilianischer Torhüter Diógenes bei Bootsunglück ums Leben gekommen",
-          "url": "https://www.deutschlandfunk.de/trauer-brasilianischer-torhueter-di-genes-bei-bootsunglueck-ums-leben-gekommen-100.html",
-          "publishedAt": "2026-12-30T18:16:06.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Torhüter Diógenes Vinícius da Silva bei Bootsunglück gestorben"
-          ],
-          "omittedContext": "Keine Details zum Unfallhergang.",
-          "framingNote": "Trauerorientierte Sportmeldung."
-        }
-      ]
-    },
-    {
-      "id": "story_27e3d3cad0c3",
-      "title": "Tod der Schauspielerin Gudrun Ritter",
-      "summary": "Die bekannte Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren verstorben. Sie war für ihre Rollen in DEFA-Produktionen sowie ihre Bühnenkarriere bekannt und erhielt 2021 den Götz-George-Preis für ihr Lebenswerk. Zuletzt war sie in einer Netflix-Serie zu sehen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T18:32:46.000Z",
-      "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-          "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
-          "publishedAt": "2026-12-30T18:32:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Gudrun Ritter mit 90 Jahren gestorben",
-            "Bekannt durch DEFA-Produktionen"
-          ],
-          "omittedContext": "Details zu ihrer letzten Rolle oder Auszeichnungen fehlen.",
-          "framingNote": "Würdigender Nachruf."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Gudrun Ritter ist tot: Trauer um „Boxhagener Platz“-Star",
-          "url": "https://www.focus.de/kultur/stars/gudrun-ritter-ist-tot-trauer-um-boxhagener-platz-star_a439450c-8a4e-41a4-8949-27e0495b052c.html",
-          "publishedAt": "2026-12-30T18:24:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Gudrun Ritter gestorben",
-            "Götz-George-Preis 2021 für Lebenswerk",
-            "Zuletzt in Netflix-Serie als Mutter von Anke Engelke"
-          ],
-          "omittedContext": "Keine biografischen Details über ihre frühen Jahre.",
-          "framingNote": "Fokus auf ihre Karriere und letzte Erfolge."
-        }
-      ]
-    },
-    {
-      "id": "story_af587c12ea04",
-      "title": "Besetzung des Wahlkreisbüros von Elif Eralp",
-      "summary": "Aktivisten aus der Rigaer-Straße-Szene haben das Wahlkreisbüro der Berliner Linke-Fraktionsvorsitzenden Elif Eralp besetzt. Die Aktion findet vor dem Hintergrund einer allgemeinen Debatte über Gewalt gegen Polizisten statt.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T18:28:58.000Z",
-      "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: Aktivisten halten Elif Eralps Büro besetzt",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-aktivisten-halten-elif-eralps-buero-besetzt-faz-110093143.html",
-          "publishedAt": "2026-12-30T18:28:58.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Aktivisten besetzen Büro von Elif Eralp",
-            "Täglich rund 300 Gewalttaten gegen Polizisten"
-          ],
-          "omittedContext": "Die Forderungen der Aktivisten werden nicht explizit genannt.",
-          "framingNote": "Liveblog-Stil, verbindet lokale Ereignisse mit allgemeiner Sicherheitslage."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Linksextreme Szene: Aktivisten halten Eralps Wahlkampfbüro besetzt",
-          "url": "https://www.zeit.de/news/2026-12/30/aktivisten-halten-eralps-wahlkampfbuero-besetzt",
-          "publishedAt": "2026-12-30T18:10:48.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Aktivisten halten Eralps Wahlkampfbüro besetzt"
-          ],
-          "omittedContext": "Hintergründe zur politischen Motivation der Aktivisten fehlen.",
-          "framingNote": "Kurze, sachliche Meldung."
+          "omittedContext": "Die Hintergründe zur Auswahl des Dirigenten durch die Wiener Philharmoniker fehlen.",
+          "framingNote": "Kurze Zusammenfassung der Boykott-Entscheidung."
         }
       ]
     }
