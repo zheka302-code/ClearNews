@@ -1,36 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T21:30:47.015Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-30T00:36:09.351Z",
+  "storyCount": 8,
   "stories": [
     {
-      "id": "story_bb883768d860",
-      "title": "Reaktionen und UN-Debatte nach US-Angriff auf Kuba",
-      "summary": "Der militärische Angriff der USA auf Ziele in Kuba hat international scharfe Kritik und eine Dringlichkeitssitzung des UN-Sicherheitsrats ausgelöst. Während die US-Regierung den Schritt als notwendige Abwehrmaßnahme verteidigte, warfen unter anderem UN-Generalsekretär Guterres, China und Russland den USA einen Völkerrechtsbruch vor. Auch innenpolitisch fordern US-Senatoren den Präsidenten auf, von weiteren nicht autorisierten Militäraktionen abzusehen.",
-      "articleCount": 5,
+      "id": "story_db92e98cbc90",
+      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
+      "summary": "Die USA haben Ziele auf Kuba angegriffen, was international auf scharfe Kritik stößt und eine Dringlichkeitssitzung des UN-Sicherheitsrats auslöste. Während die US-Regierung den Angriff als notwendige Abwehr einer militärischen Bedrohung verteidigt, werfen Russland, China und UN-Generalsekretär Guterres den USA einen Völkerrechtsbruch vor. In Kuba wurden nach dem Angriff Berichten zufolge Regime-Gegner festgenommen, während die diplomatischen Beziehungen zwischen Havanna und Washington abgebrochen wurden.",
+      "articleCount": 4,
       "sourceCount": 3,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T20:38:00.000Z",
+      "latestPublishedAt": "2026-12-30T00:15:32.000Z",
       "articles": [
         {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Angriff gegen Kuba: Guterres wirft USA Völkerrechtsbruch vor",
-          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
-          "publishedAt": "2026-12-29T20:38:00.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
+          "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
+          "publishedAt": "2026-12-30T00:15:32.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "UN-Generalsekretär Guterres warnt im Sicherheitsrat vor weiterer Eskalation",
-            "Guterres wirft den USA vor, mit dem Angriff gegen das Völkerrecht verstoßen zu haben"
+            "UNO-Sicherheitsrat hielt Dringlichkeitssitzung ab",
+            "US-Vertreter Waltz verteidigte den Angriff",
+            "Russland erhebt schwere Vorwürfe gegen die USA"
           ],
-          "omittedContext": "Es fehlen Details über den genauen Hergang des Angriffs und die Reaktionen der kubanischen Bevölkerung.",
-          "framingNote": "Konzentriert sich primär auf die völkerrechtliche Kritik der Vereinten Nationen."
+          "omittedContext": "Die genauen Ziele des Angriffs und das Ausmaß der Schäden auf Kuba werden nicht spezifiziert.",
+          "framingNote": "Neutraler, berichtender Tonfall mit Fokus auf die diplomatische Auseinandersetzung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
+          "url": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html",
+          "publishedAt": "2026-12-30T00:15:32.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "18 US-Senatoren fordern Trump zu Zurückhaltung auf",
+            "Senatoren verlangen Zustimmung des Kongresses für weitere Angriffe"
+          ],
+          "omittedContext": "Die politische Zusammensetzung der Senatoren (Parteiangehörigkeit) wird nicht genannt.",
+          "framingNote": "Fokussiert auf den innenpolitischen Widerstand in den USA gegen die Regierung Trump."
         },
         {
           "sourceId": "tagesschau",
@@ -43,148 +61,319 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Die USA verteidigen den Angriff in einer Sondersitzung des UN-Sicherheitsrats",
-            "China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung",
-            "Die US-Regierung argumentiert, Kuba habe ein gefährliches Arsenal aufgebaut"
+            "USA behaupten, Kuba habe gefährliches Arsenal aufgebaut",
+            "China und Russland kritisieren das Vorgehen scharf"
           ],
-          "omittedContext": "Die langfristigen diplomatischen und wirtschaftlichen Konsequenzen für das Verhältnis zu lateinamerikanischen Staaten bleiben unbeleuchtet.",
-          "framingNote": "Sachlicher Bericht über die diplomatischen Fronten im Sicherheitsrat."
+          "omittedContext": "Belege für die US-Behauptung über das kubanische Arsenal werden nicht angeführt.",
+          "framingNote": "Sachliche Darstellung der gegensätzlichen Positionen im Sicherheitsrat."
         },
         {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
-          "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-100.html",
-          "publishedAt": "2026-12-29T19:52:07.000Z",
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Angriff gegen Kuba: Guterres wirft USA Völkerrechtsbruch vor",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
+          "publishedAt": "2026-12-29T20:38:00.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der UN-Sicherheitsrat beriet in einer Dringlichkeitssitzung über den US-Angriff",
-            "US-UN-Vertreter Waltz verteidigte den Angriff als Schutz vor militärischer Bedrohung",
-            "Russland erhob im Sicherheitsrat schwere Vorwürfe gegen die USA"
+            "UN-Generalsekretär Guterres warnt vor Eskalation",
+            "Guterres wirft USA Völkerrechtsbruch vor"
           ],
-          "omittedContext": "Welche konkreten Resolutionen oder Gegenmaßnahmen diskutiert wurden, wird nicht erwähnt.",
-          "framingNote": "Betont die Gegensätze zwischen der US-Rechtfertigung und den russischen Vorwürfen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
-          "url": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-100.html",
-          "publishedAt": "2026-12-29T19:52:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "18 US-Senatoren fordern Präsident Trump auf, von weiteren Angriffen abzusehen",
-            "Forderung nach Verzicht auf Angriffe ohne Zustimmung des Kongresses"
-          ],
-          "omittedContext": "Die parteipolitische Zusammensetzung der Unterzeichner und die genauen innenpolitischen Mechanismen werden nicht erläutert.",
-          "framingNote": "Fokus liegt auf dem inneramerikanischen Widerstand gegen die Exekutive."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-          "publishedAt": "2026-12-29T19:52:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die EU ruft nach dem US-Angriff auf Kuba zu Deeskalation auf",
-            "EU-Außenbeauftragte Kallas fordert maximale Zurückhaltung und Einhaltung des Völkerrechts",
-            "Nouripour kritisiert die Reaktion der Bundesregierung"
-          ],
-          "omittedContext": "Die konkrete Haltung oder Gegenmaßnahmen einzelner europäischer Regierungen werden nicht vertieft.",
-          "framingNote": "Verbindet die europäische Mahnung zur Zurückhaltung mit deutscher Innenpolitik."
+          "omittedContext": "Die konkreten rechtlichen Argumente für den Völkerrechtsbruch werden nicht detailliert ausgeführt.",
+          "framingNote": "Betont die völkerrechtliche Kritik an der US-Regierung."
         }
       ]
     },
     {
-      "id": "story_22b207ba6cd4",
-      "title": "Hauseinsturz in Leverkusen: Viertes Todesopfer geborgen und Ermittlungen",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen haben Rettungskräfte das vierte Todesopfer aus den Trümmern geborgen. Die Staatsanwaltschaft hat infolgedessen Ermittlungen gegen einen 56-jährigen Hausbewohner aufgenommen. Im Raum steht unter anderem der Verdacht auf eine Beziehungstat im Zusammenhang mit einer Explosion.",
+      "id": "story_6579d8cf36d1",
+      "title": "Hauseinsturz in Leverkusen",
+      "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen wurden bislang fünf Todesopfer aus den Trümmern geborgen. Die Staatsanwaltschaft ermittelt gegen einen 56-jährigen Bewohner, wobei ein möglicher Hintergrund als Beziehungstat geprüft wird. Rettungskräfte waren über viele Stunden im Einsatz, um die Vermissten zu suchen.",
       "articleCount": 3,
       "sourceCount": 3,
       "leftPercent": 0,
       "centerPercent": 67,
       "rightPercent": 33,
       "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-29T20:49:23.000Z",
+      "latestPublishedAt": "2026-12-30T00:25:57.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Hauseinsturz in Leverkusen - Viertes Todesopfer gefunden und Ermittlungen gegen 56-Jährigen",
-          "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html",
-          "publishedAt": "2026-12-29T19:52:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Rettungskräfte haben ein viertes Todesopfer aus den Trümmern geborgen",
-            "Es wurden Ermittlungen gegen einen 56-Jährigen eingeleitet",
-            "Die Identität der beiden zuletzt geborgenen Opfer ist noch nicht geklärt"
-          ],
-          "omittedContext": "Technische Details zur Ursache der Explosion und zum genauen Ablauf des Einsturzes fehlen.",
-          "framingNote": "Faktenorientierte Zusammenfassung der jüngsten Bergungs- und Ermittlungsergebnisse."
-        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
+          "title": "Liveblog: ++ Fünfte Person tot geborgen ++",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-29T19:58:00.000Z",
+          "publishedAt": "2026-12-30T00:25:57.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Staatsanwaltschaft ermittelt gegen einen 56-Jährigen nach Hauseinsturz",
-            "Es wird eine Beziehungstat als Motiv geprüft",
-            "Bislang wurden vier Tote geborgen"
+            "Fünf Tote geborgen",
+            "Ermittlungen gegen 56-Jährigen",
+            "Verdacht auf Beziehungstat"
           ],
-          "omittedContext": "Der genaue Verdachtsgrund gegen den Beschuldigten wird nicht im Detail ausgeführt.",
-          "framingNote": "Polizeimeldung-ähnlicher, knapper Ticker-Stil mit Fokus auf den aktuellen Stand der Ermittlungen."
+          "omittedContext": "Die Identität der Opfer wird nicht genannt.",
+          "framingNote": "Berichtet in einem Liveblog-Format über den aktuellen Stand der Bergung."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
           "title": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner",
           "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-drittes-todesopfer-geborgen-accg-201811803.html",
-          "publishedAt": "2026-12-29T20:49:23.000Z",
+          "publishedAt": "2026-12-30T00:20:28.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Rettungskräfte bergen ein viertes Todesopfer",
-            "Polizei und Staatsanwaltschaft ermitteln gegen einen Hausbewohner",
-            "Im Raum steht der Verdacht auf eine Beziehungstat"
+            "Fünftes Todesopfer geborgen",
+            "Ermittlungen gegen Hausbewohner eingeleitet"
           ],
-          "omittedContext": "Es fehlen Angaben zum gesundheitlichen Zustand eventueller Überlebender oder Verletzter.",
-          "framingNote": "Beleuchtet die Ermittlungsrichtung einer möglichen Beziehungstat stärker."
+          "omittedContext": "Details zur Art der Explosion fehlen.",
+          "framingNote": "Fokussiert auf die strafrechtlichen Ermittlungen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Hauseinsturz in Leverkusen - Viertes Todesopfer gefunden und Ermittlungen gegen 56-Jährigen",
+          "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-112.html",
+          "publishedAt": "2026-12-30T00:15:32.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Viertes Todesopfer geborgen",
+            "Identität der Opfer noch ungeklärt"
+          ],
+          "omittedContext": "Der Artikel ist zeitlich leicht überholt, da bereits fünf Tote gemeldet wurden.",
+          "framingNote": "Sachliche Zusammenfassung des Bergungsfortschritts."
         }
       ]
     },
     {
-      "id": "story_3437ce66f9a1",
-      "title": "Reparatur der ISS-Kühlpumpe erfolgreich abgeschlossen",
-      "summary": "Astronauten haben bei einem Außeneinsatz auf der Internationalen Raumstation ISS einen defekten Kühlkreislauf repariert. Nach zuvor ausgefallenen Versuchen wurde die defekte Kühlpumpe im dritten Anlauf erfolgreich ausgetauscht. Die Missionskontrolle bestätigte, dass die Pumpe wieder in Betrieb ist.",
+      "id": "story_d8782c4ecedd",
+      "title": "Darts-WM: Favoritensterben und Turnierverlauf",
+      "summary": "Die Darts-WM verzeichnete das überraschende Ausscheiden des dreifachen Weltmeisters Michael van Gerwen in der dritten Runde gegen Ryan Joyce. Auch für die Ausnahmespielerin Beau Greaves ist das Turnier beendet, während Titelverteidiger Luke Littler weiterhin im Wettbewerb bleibt. Der deutsche Spieler Martin Schindler ist nach seinem Neun-Darter weiterhin im Turnier vertreten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T00:31:11.000Z",
+      "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Darts-WM: Van Gerwen und Greaves verpassen Einzug ins Achtelfinale",
+          "url": "https://www.faz.net/aktuell/sport/mehr-sport/van-gerwen-und-greaves-verpassen-einzug-ins-achtelfinale-201813987.html",
+          "publishedAt": "2026-12-30T00:31:11.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Michael van Gerwen ausgeschieden",
+            "Beau Greaves ausgeschieden",
+            "Luke Littler weiterhin im Turnier"
+          ],
+          "omittedContext": "Die genauen Ergebnisse der Spiele werden nicht genannt.",
+          "framingNote": "Sportjournalistische Berichterstattung über die Überraschungen im Turnier."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+          "url": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
+          "publishedAt": "2026-12-29T20:45:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Michael van Gerwen verliert 4:2 gegen Ryan Joyce",
+            "Ryan Joyce ist englischer Außenseiter"
+          ],
+          "omittedContext": "Die Bedeutung des Ausscheidens für die Weltrangliste wird nur angedeutet.",
+          "framingNote": "Dramatisierende Sprache bezüglich der 'Sensation'."
+        }
+      ]
+    },
+    {
+      "id": "story_a40e2ee3fb57",
+      "title": "Untersuchung von Tesla-Türschlössern",
+      "summary": "Die US-Straßenverkehrsbehörde weitet ihre Untersuchung von elektrischen Türschlössern bei Tesla-Fahrzeugen aus. Kritiker und Aufseher befürchten, dass die Schlösser bei Unfällen oder Stromausfällen ein Sicherheitsrisiko darstellen könnten, da sie sich möglicherweise nicht öffnen lassen. Die Prüfung betrifft rund 3,7 Millionen Fahrzeuge.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 100,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-29T23:57:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
+          "url": "https://www.focus.de/panorama/welt/us-behoerde-weitet-untersuchung-von-teslas-tuerschloessern-aus_8cb11003-a86c-4101-b6cb-5d18bc684f19.html",
+          "publishedAt": "2026-12-29T23:57:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Behörde weitet Untersuchung aus",
+            "Kritik an elektrischen Türschlössern als Sicherheitsrisiko"
+          ],
+          "omittedContext": "Die Anzahl der betroffenen Fahrzeuge wird nicht explizit genannt.",
+          "framingNote": "Sachlich-kritische Darstellung der technischen Problematik."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Türschloss-Fehlfunktion – US-Behörde will 3,7 Millionen Tesla-Fahrzeuge prüfen",
+          "url": "https://www.welt.de/wirtschaft/article6b3444695a25007e0a370a92/elektroautos-tuerschloss-fehlfunktion-us-behoerde-will-3-7-millionen-tesla-fahrzeuge-pruefen.html",
+          "publishedAt": "2026-12-29T23:52:37.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "3,7 Millionen Tesla-Fahrzeuge betroffen",
+            "Tür lässt sich bei Stromausfall nicht öffnen"
+          ],
+          "omittedContext": "Es wird nicht erwähnt, ob bereits Unfälle aufgrund dieses Fehlers dokumentiert sind.",
+          "framingNote": "Fokussiert auf das Sicherheitsrisiko für Nutzer."
+        }
+      ]
+    },
+    {
+      "id": "story_2bc2f3dd597f",
+      "title": "Erwarteter Preissprung bei Kraftstoffen",
+      "summary": "Der Tankstellenverband warnt vor einem deutlichen Anstieg der Spritpreise zum 1. Januar. Diesel und Benzin könnten um mehr als 20 Cent pro Liter teurer werden. Autofahrern wird geraten, ihre Fahrzeuge noch vor dem Jahreswechsel vollzutanken.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 100,
+      "centerPercent": 0,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T00:27:48.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Spritpreise: Tankstellenverband erwartet Preissprung ab 1. Januar",
+          "url": "https://www.zeit.de/mobilitaet/2026-12/spritpreise-tankrabatt-thg-quote-diesel-super-e10",
+          "publishedAt": "2026-12-30T00:27:48.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Preissprung ab 1. Januar erwartet",
+            "Anstieg von mehr als 20 Cent möglich"
+          ],
+          "omittedContext": "Die spezifischen Faktoren für den Preisanstieg werden nur vage benannt.",
+          "framingNote": "Verbraucherorientierte Warnung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
+          "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1",
+          "publishedAt": "2026-12-29T23:35:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Preissprung um 20 bis 25 Cent möglich",
+            "Tankempfehlung bis 31. Dezember mittags"
+          ],
+          "omittedContext": "Die Ursachen für den Preissprung werden nicht erläutert.",
+          "framingNote": "Ratgeber-Stil mit konkreter Handlungsempfehlung."
+        }
+      ]
+    },
+    {
+      "id": "story_eed253a1aba0",
+      "title": "NABU-Negativpreis für Energiepolitik",
+      "summary": "Der Naturschutzbund Deutschland (NABU) hat Wirtschaftsministerin Katherina Reiche mit dem Negativpreis 'Dinosaurier des Jahres' ausgezeichnet. Der Preis wird stellvertretend für die Energiepolitik der Bundesregierung verliehen, die der NABU als rückschrittlich kritisiert.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-29T20:35:10.000Z",
+      "latestPublishedAt": "2026-12-30T00:15:32.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+          "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+          "publishedAt": "2026-12-30T00:15:32.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Negativpreis 'Dinosaurier des Jahres' an Reiche",
+            "NABU verleiht Preis für Energiepolitik"
+          ],
+          "omittedContext": "Die spezifischen Kritikpunkte an der Energiepolitik werden nicht im Detail aufgeführt.",
+          "framingNote": "Neutraler Bericht über die Preisverleihung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+          "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+          "publishedAt": "2026-12-29T23:05:20.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Preis wird seit 1993 verliehen",
+            "Kritik an 'rückschrittlichem Engagement' beim Umweltschutz"
+          ],
+          "omittedContext": "Die Reaktion der Wirtschaftsministerin auf den Preis wird nicht erwähnt.",
+          "framingNote": "Hintergrundorientierte Einordnung des Preises."
+        }
+      ]
+    },
+    {
+      "id": "story_2ed1155244a9",
+      "title": "Reparatur der ISS-Kühlpumpe",
+      "summary": "Astronauten haben erfolgreich eine defekte Kühlpumpe an der Internationalen Raumstation (ISS) ausgetauscht. Die Reparatur erforderte drei Außeneinsätze, da der Kühlkreislauf kurz vor Weihnachten ausgefallen war. Die Missionskontrolle bestätigte, dass das System wieder in Betrieb ist.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 100,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T00:15:32.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Raumfahrt - Astronauten reparieren defektes Kühlsystem an der ISS",
+          "url": "https://www.deutschlandfunk.de/astronauten-reparieren-defektes-kuehlsystem-an-der-iss-106.html",
+          "publishedAt": "2026-12-30T00:15:32.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei Astronauten führten Reparatur durch",
+            "Kühlpumpe im dritten Anlauf ausgetauscht"
+          ],
+          "omittedContext": "Die Namen der beteiligten Astronauten werden nicht genannt.",
+          "framingNote": "Sachliche Meldung über den technischen Erfolg."
+        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
@@ -196,41 +385,22 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "ISS-Astronauten haben eine defekte Kühlpumpe erfolgreich repariert",
-            "Der Ausfall des Kühlkreislaufs hatte sich kurz vor Weihnachten ereignet",
-            "Zur Behebung waren drei Außeneinsätze nötig"
+            "Kühlkreislauf war kurz vor Weihnachten ausgefallen",
+            "Drei Außeneinsätze waren nötig"
           ],
-          "omittedContext": "Technische Hintergründe zum genauen Defekt der Pumpe werden nicht genannt.",
-          "framingNote": "Konzentriert sich auf den erfolgreichen handwerklichen Abschluss der Mission im All."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Raumfahrt - Astronauten reparieren defektes Kühlsystem an der ISS",
-          "url": "https://www.deutschlandfunk.de/astronauten-reparieren-defektes-kuehlsystem-an-der-iss-102.html",
-          "publishedAt": "2026-12-29T19:52:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwei Astronauten haben bei einem Außeneinsatz eine defekte Kühlpumpe ausgetauscht",
-            "Der Austausch gelang im dritten Anlauf",
-            "Missionskontrolle in Houston bestätigt, dass die Pumpe wieder läuft"
-          ],
-          "omittedContext": "Auswirkungen des Ausfalls auf den laufenden Stationsbetrieb werden nicht beschrieben.",
-          "framingNote": "Kurze, sachliche Agenturmeldung über den technischen Status der Raumstation."
+          "omittedContext": "Die Auswirkungen des Ausfalls auf den Betrieb der ISS werden nicht beschrieben.",
+          "framingNote": "Zusammenfassende Darstellung des Reparaturverlaufs."
         }
       ]
     },
     {
-      "id": "story_145751db21c2",
-      "title": "SpaceX plant Satelliten-Internetnetzwerk für den Mond",
-      "summary": "Das Raumfahrtunternehmen SpaceX von Elon Musk plant den Aufbau eines Satelliten-Internetsystems namens „Lunarlink“ für den Mond. Das Projekt soll die Kommunikation und künftige bemannte Missionen zum Erdtrabanten unterstützen. Damit weitet das Unternehmen seine Starlink-Technologie auf den Weltraum aus.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 25,
-      "centerPercent": 25,
+      "id": "story_887eb6734015",
+      "title": "SpaceX plant Satelliten-Internet für den Mond",
+      "summary": "Das Unternehmen SpaceX von Elon Musk plant den Aufbau eines Satelliten-Internetnetzwerks für den Mond, analog zum Starlink-System auf der Erde. Ziel ist es, die Kommunikation für künftige Mondmissionen zu erleichtern und kosteneffizienter zu gestalten.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
       "latestPublishedAt": "2026-12-29T21:15:55.000Z",
@@ -246,12 +416,11 @@
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "SpaceX plant ein Satelliten-Internet für den Mond namens Lunarlink",
-            "Das System baut auf der Technologie des irdischen Starlink-Netzwerks auf",
-            "Die Initiative zielt auf die Vernetzung des Mondes ab"
+            "SpaceX plant Satelliten-Internet für den Mond",
+            "Projektname Lunarlink"
           ],
-          "omittedContext": "Es werden keine konkreten Zeitpläne oder finanzielle Investitionen für das Projekt genannt.",
-          "framingNote": "Wirtschafts- und technologieorientierter Fokus auf die Expansionspläne von Elon Musk."
+          "omittedContext": "Ein Zeitplan für die Umsetzung wird nicht genannt.",
+          "framingNote": "Technologieorientierte Berichterstattung."
         },
         {
           "sourceId": "n-tv",
@@ -264,114 +433,11 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "SpaceX will ein Satellitennetzwerk auf dem Mond installieren",
-            "Das Projekt dient der Unterstützung einer „selbstwachsenden Stadt“ und bemannter Missionen",
-            "Die USA und China treiben ihre Mondprogramme voran"
+            "USA und China arbeiten an Mondmissionen",
+            "Ziel ist Erschwinglichkeit der Mondmissionen"
           ],
-          "omittedContext": "Technische Herausforderungen des Netzwerks im lunaren Orbit werden nicht erläutert.",
-          "framingNote": "Betont den geopolitischen und visionären Kontext der aktuellen Mond-Missionen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Neues Projekt: Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
-          "url": "https://www.zeit.de/news/2026-12/29/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond",
-          "publishedAt": "2026-12-29T21:00:40.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "SpaceX plant Satelliten-Internet für den Mond unter dem Namen Lunarlink",
-            "Das Projekt erweitert das bisherige Starlink-Konzept auf den Erdtrabanten"
-          ],
-          "omittedContext": "Keine weiterführenden Informationen zum Artikeltext vorhanden.",
-          "framingNote": "Neutrale, sehr knappe Kurzmeldung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Neues Projekt: Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
-          "url": "https://www.handelsblatt.com/technik/it-internet/neues-projekt-lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond/100280936.html",
-          "publishedAt": "2026-12-29T21:00:40.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "SpaceX plant Satelliten-Internet für den Mond namens Lunarlink",
-            "Projekt baut auf den Erfahrungen von Starlink auf"
-          ],
-          "omittedContext": "Es fehlen technische Details zur Umsetzung auf der Mondoberfläche.",
-          "framingNote": "Wortgleiche Übernahme der Handelsblatt-Meldung."
-        }
-      ]
-    },
-    {
-      "id": "story_c44950fc189e",
-      "title": "Sensation bei der Darts-WM: Michael van Gerwen scheidet in Runde drei aus",
-      "summary": "Bei der Darts-Weltmeisterschaft in London hat der dreimalige Weltmeister Michael van Gerwen eine überraschende Niederlage erlitten. Der Niederländer unterlag dem englischen Außenseiter Ryan Joyce mit 4:2 und verpasste damit den Einzug ins Achtelfinale. Für van Gerwen ist dies ein weiterer Tiefschlag in seiner sportlichen Laufbahn.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-29T21:13:45.000Z",
-      "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale",
-          "url": "https://www.faz.net/aktuell/sport/mehr-sport/michael-van-gerwen-scheitert-bei-der-darts-wm-an-ryan-joyce-201813987.html",
-          "publishedAt": "2026-12-29T21:13:45.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Dreiundwanzigster (dreimaliger) Weltmeister Michael van Gerwen verpasst Achtelfinale",
-            "Van Gerwen unterliegt dem Engländer Ryan Joyce",
-            "Er ist bereits der elfte Top-16-Spieler, der früh in London ausscheidet"
-          ],
-          "omittedContext": "Der genaue Spielverlauf und die erzielten Averages der Spieler werden nicht im Detail beschrieben.",
-          "framingNote": "Sportjournalistische Einordnung des Favoritensterbens bei der Weltmeisterschaft."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
-          "url": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
-          "publishedAt": "2026-12-29T20:45:02.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Ryan Joyce besiegt den Ex-Champion Michael van Gerwen mit 4:2",
-            "Das Aus passiert bereits in Runde drei",
-            "Der Sieg gilt als Riesen-Sensation bei der Darts-WM"
-          ],
-          "omittedContext": "Reaktionen von van Gerwen nach der Niederlage werden nicht zitiert.",
-          "framingNote": "Emotionalisierender Sportbericht, der die Sensation in den Vordergrund stellt."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Diese Niederlage besiegelt van Gerwens dramatischen Absturz",
-          "url": "https://www.welt.de/sport/darts/article6b340cee5a25007e0a37081a/darts-wm-diese-bittere-niederlage-besiegelt-michael-van-gerwens-dramatischen-absturz.html",
-          "publishedAt": "2026-12-29T20:43:26.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Michael van Gerwen scheidet gegen Außenseiter Ryan Joyce aus",
-            "Das Aus hat heftige Folgen für die Weltrangliste",
-            "Es ist ein weiterer Tiefschlag nach zwei turbulenten Jahren für den Superstar"
-          ],
-          "omittedContext": "Das verbleibende Teilnehmerfeld und kommende Begegnungen werden nicht erwähnt.",
-          "framingNote": "Analysiert das Ausscheiden als Teil eines länger anhaltenden sportlichen Abstiegstrends."
+          "omittedContext": "Die technische Machbarkeit wird nicht hinterfragt.",
+          "framingNote": "Einordnung in den Kontext des neuen 'Wettlaufs zum Mond'."
         }
       ]
     }

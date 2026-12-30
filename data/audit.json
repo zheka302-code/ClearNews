@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "runId": "77f7fd5d-554a-4a89-a0d4-e1a4b6eee974",
-  "startedAt": "2026-12-29T21:30:29.584Z",
-  "finishedAt": "2026-12-29T21:30:47.017Z",
-  "durationMs": 17433,
+  "runId": "ea5b4a89-6463-44fc-8f1a-ac61990d7d64",
+  "startedAt": "2026-12-30T00:35:46.706Z",
+  "finishedAt": "2026-12-30T00:36:09.353Z",
+  "durationMs": 22647,
   "status": "partial",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 5,
+  "storyCount": 8,
   "failedFeeds": [
     {
       "sourceId": "dw",
@@ -20,7 +20,7 @@
       "sourceId": "tagesschau-faktenfinder",
       "sourceName": "Tagesschau Faktenfinder",
       "url": "https://www.tagesschau.de/faktenfinder/feed/",
-      "error": "The operation was aborted due to timeout"
+      "error": "HTTP 404"
     },
     {
       "sourceId": "tagesspiegel",
@@ -60,7 +60,7 @@
     }
   ],
   "warnings": [
-    "546 Artikel wurden wegen des Limits von 200 verworfen.",
+    "489 Artikel wurden wegen des Limits von 200 verworfen.",
     "8 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null
