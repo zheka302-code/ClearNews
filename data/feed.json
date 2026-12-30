@@ -1,355 +1,784 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T09:41:37.454Z",
-  "storyCount": 4,
+  "generatedAt": "2026-12-30T12:39:48.113Z",
+  "storyCount": 9,
   "stories": [
     {
-      "id": "story_ed20fc8e8b8e",
-      "title": "Bundesanwaltschaft ermittelt zu mutmaßlichem Anschlagsplan in Südbaden",
-      "summary": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer übernommen, die im Auftrag Russlands einen Brandanschlag in Südbaden geplant haben sollen. Bei dem betroffenen Unternehmen handelt es sich um eine Rüstungsfirma, die Drohnenbauteile für die Nato und die Ukraine herstellt. Die mutmaßlichen Agenten sollen aus Lettland stammen.",
-      "articleCount": 6,
-      "sourceCount": 5,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
+      "id": "story_64cbe381cba5",
+      "title": "US-Militärschlag gegen Kuba und internationale Reaktionen",
+      "summary": "Die USA haben militärische Anlagen in Havanna angegriffen, was international für Spannungen sorgt. Die Bundesregierung distanziert sich zunehmend von der Aktion und bezeichnet diese als völkerrechtswidrig. Währenddessen bietet die Schweiz ihre Vermittlung an und US-Präsident Trump begründet den Angriff mit dem Ziel, den Kommunismus zu bekämpfen.",
+      "articleCount": 9,
+      "sourceCount": 6,
+      "leftPercent": 33,
+      "centerPercent": 56,
+      "rightPercent": 11,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T09:31:29.000Z",
+      "latestPublishedAt": "2026-12-30T12:32:31.000Z",
       "articles": [
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: Bundesanwaltschaft übernimmt Ermittlungen zu Anschlagsplan in Baden-Württemberg",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-bundesanwaltschaft-uebernimmt-ermittlungen-zu-anschlagsplan-in-baden-wuerttemberg-faz-110093143.html",
-          "publishedAt": "2026-12-30T09:31:29.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Bundesanwaltschaft übernimmt die Ermittlungen zu einem Anschlagsplan in Baden-Württemberg.",
-            "Der geplante Anschlag richtete sich gegen einen Hersteller von Drohnenbauteilen.",
-            "Die Tat soll im russischen Auftrag geplant worden sein."
-          ],
-          "omittedContext": "Es werden keine Details zu den Identitäten der Verdächtigen oder dem genauen Zeitpunkt der Festnahme genannt.",
-          "framingNote": "Der Artikel ist Teil eines Liveblogs und fasst die Eilmeldung sachlich und kompakt zusammen."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt",
-          "url": "https://www.zeit.de/news/2026-12/30/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt",
-          "publishedAt": "2026-12-30T09:30:18.000Z",
+          "title": "Kuba: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-havanna-voelkerrecht-gxe",
+          "publishedAt": "2026-12-30T12:32:31.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Die Bundesanwaltschaft ermittelt zu einem mutmaßlichen Anschlagsplan in Südbaden."
+            "Bundesregierung hält US-Angriff für völkerrechtswidrig",
+            "Aufruf zur Deeskalation"
           ],
-          "omittedContext": "Der Kurzmeldung fehlen jegliche Hintergrundinformationen zu den Hintergründen, den Verdächtigen oder dem betroffenen Unternehmen.",
-          "framingNote": "Sehr knappe Newsticker-Meldung ohne eigenen redaktionellen Fließtext."
+          "omittedContext": "Die konkreten militärischen Ziele und die genaue Begründung der USA fehlen.",
+          "framingNote": "Sachlich-berichtend, Fokus auf die deutsche diplomatische Position."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/100281059.html",
-          "publishedAt": "2026-12-30T09:30:18.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+          "publishedAt": "2026-12-30T12:32:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Männer sollen im Auftrag Russlands einen Brandanschlag in Südbaden geplant haben.",
-            "Die Bundesanwaltschaft hat den Fall übernommen."
+            "Bundesregierung stellt völkerrechtliche Legitimität infrage",
+            "Papst Leo XIV. mahnt zu Gesprächen"
           ],
-          "omittedContext": "Es bleibt unklar, wie die Behörden auf die Verdächtigen aufmerksam wurden und ob weitere Mittäter gesucht werden.",
-          "framingNote": "Die Berichterstattung erfolgt nüchtern und konzentriert sich auf die juristischen Schritte der Bundesanwaltschaft."
+          "omittedContext": "Hintergründe zur Eskalation zwischen den USA und Kuba werden nicht erläutert.",
+          "framingNote": "Neutraler Liveblog-Stil."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Baden-Württemberg: Bundesanwalt ermittelt zu möglichen Anschlagsplänen auf Rüstungsfirma",
-          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bundesanwalt-ermittelt-zu-moeglichen-anschlagsplaenen-auf-ruestungsfirma",
-          "publishedAt": "2026-12-30T09:27:37.000Z",
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba",
+          "url": "https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc",
+          "publishedAt": "2026-12-30T12:28:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Letten sollen für russische Auftraggeber einen Anschlag auf eine Rüstungsfirma geplant haben.",
-            "In der betroffenen Firma werden Drohnenbauteile für die Nato und die Ukraine hergestellt.",
-            "Der Bundesanwalt ermittelt in dem Fall in Baden-Württemberg."
+            "Bundesregierung distanziert sich stärker",
+            "Forderung zur Einhaltung des Völkerrechts"
           ],
-          "omittedContext": "Die genaue Art der geplanten Sabotage und der aktuelle Aufenthaltsort der Verdächtigen werden nicht näher erläutert.",
-          "framingNote": "Der Artikel beleuchtet konkret den geopolitischen Kontext bezüglich der Nato und der Ukraine."
+          "omittedContext": "Keine Details zu den militärischen Schäden in Kuba.",
+          "framingNote": "Fokus auf die diplomatische Distanzierung Deutschlands."
         },
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Terrorverdacht: Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden",
-          "url": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894",
-          "publishedAt": "2026-12-30T09:23:47.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Deutsche Regierung distanziert sich deutlicher von dem amerikanischen Angriff auf Kuba",
+          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
+          "publishedAt": "2026-12-30T12:10:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Die Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden.",
-            "Den Verdächtigen wird vorgeworfen, als Agenten einen Brandanschlag vorbereitet zu haben.",
-            "Russland wird als mutmaßlicher Drahtzieher vermutet."
+            "Angriff auf Militäranlage und Marinewerft in Havanna",
+            "Angriff erfolgte am Montag"
           ],
-          "omittedContext": "Der Artikel nennt keine Details über den genauen Namen oder Standort des anvisierten Unternehmens.",
-          "framingNote": "Fokussiert sich prägnant auf den Terrorverdacht und die geheimdienstliche Dimension."
+          "omittedContext": "Keine Informationen zu Opfern oder politischen Folgen in Kuba.",
+          "framingNote": "Neutraler Ticker-Stil."
         },
         {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Bundesanwaltschaft ermittelt wegen Anschlagsplan in Südbaden",
-          "url": "https://www.focus.de/politik/deutschland/bundesanwaltschaft-ermittelt-wegen-anschlagsplan-in-suedbaden_825bae02-2fc4-4b8e-af95-86a80aac700f.html",
-          "publishedAt": "2026-12-30T09:22:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach US-Angriff auf Kuba - Schweiz bietet sich zur Vermittlung an",
+          "url": "https://www.deutschlandfunk.de/schweiz-bietet-sich-zur-vermittlung-an-102.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer übernommen.",
-            "Es geht um einen mutmaßlich geplanten Brandanschlag auf ein Unternehmen in Südbaden."
+            "Schweiz bietet sich als Vermittler an"
           ],
-          "omittedContext": "Es fehlen weiterführende Informationen über die Nationalität oder die konkreten Beweismittel gegen die Verdächtigen.",
-          "framingNote": "Kompakte Nachrichtenübersicht im klassischen Online-Format."
-        }
-      ]
-    },
-    {
-      "id": "story_0f61eeff431e",
-      "title": "US-Luftangriffe auf Kuba und internationale Reaktionen",
-      "summary": "US-Präsident Trump hat den Militärschlag gegen Hafenanlagen in Havanna mit dem Ziel verteidigt, den Kommunismus aus der westlichen Hemisphäre zu vertreiben. Die Aktion stößt international auf scharfe Debatten, während der UN-Sicherheitsrat in einer Dringlichkeitssitzung tgte. Unter anderem kritisierte der ehemalige deutsche UN-Botschafter Heusgen die Reaktion der Bundesregierung als zu schwach.",
-      "articleCount": 6,
-      "sourceCount": 4,
-      "leftPercent": 17,
-      "centerPercent": 50,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T09:30:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Xi, Putin und Kuba: Jetzt bewegt sich Donald Trump auf dünnem Eis",
-          "url": "https://www.focus.de/politik/ausland/xi-putin-und-kuba-jetzt-bewegt-sich-donald-trump-auf-duennem-eis_17273fe5-1a0f-464c-9df0-a12b74669299.html",
-          "publishedAt": "2026-12-30T09:30:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Donald Trump ordnet erneut Luftangriffe an, obwohl er im Wahlkampf versprach, keine Kriege mehr zu beginnen.",
-            "Der Militärschlag auf Kuba bringt dem US-Präsidenten viel Kritik ein."
-          ],
-          "omittedContext": "Die rechtlichen und völkerrechtlichen Argumente der US-Regierung für den Angriff werden kaum vertieft.",
-          "framingNote": "Der Text bewertet Trumps Kurs kritisch und hebt den Widerspruch zu seinen früheren Wahlkampfversprechen hervor."
+          "omittedContext": "Keine Details zur Reaktion der USA oder Kubas auf das Angebot.",
+          "framingNote": "Kurze, sachliche Meldung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\"",
           "url": "https://www.deutschlandfunk.de/trump-zu-angriff-auf-kuba-wollen-kommunismus-aus-dieser-hemisphaere-vertreiben-100.html",
-          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Trump begründet den Angriff auf Kuba nun auch politisch mit dem Ziel, den Kommunismus zu vertreiben.",
-            "Die Bombardierung richtete sich gegen Hafenanlagen in Havanna.",
-            "Außenminister Rubio betonte, die USA strebten keine Herrschaft über Kuba an."
+            "Trump begründet Angriff mit Kampf gegen Kommunismus",
+            "Treffen mit Staatschefs aus Lateinamerika und der Karibik"
           ],
-          "omittedContext": "Konkrete Opferzahlen oder Ausmaße der Zerstörung durch die Bombardierung werden nicht genannt.",
-          "framingNote": "Der Beitrag zitiert offizielle Aussagen der US-Führung direkt und sachlich."
+          "omittedContext": "Keine Einordnung der völkerrechtlichen Kritik durch andere Staaten.",
+          "framingNote": "Fokus auf die offizielle US-Begründung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Sicherheitsberater - Ex-Botschafter Heusgen: Reaktion der Bundesregierung auf US-Angriff in Kuba \"sehr schwach\"",
           "url": "https://www.deutschlandfunk.de/ex-botschafter-heusgen-reaktion-der-bundesregierung-auf-us-angriff-in-kuba-sehr-schwach-100.html",
-          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Ex-UN-Botschafter Heusgen bezeichnet die Reaktion der Bundesregierung auf den US-Angriff in Kuba als sehr schwach."
+            "Ex-Botschafter Heusgen kritisiert deutsche Reaktion als schwach"
           ],
-          "omittedContext": "Es wird nicht im Detail ausgeführt, welche konkreten Schritte Heusgen stattdessen von Berlin gefordert hätte.",
-          "framingNote": "Fokussiert sich auf die innenpolitische Kritik an der deutschen Außenpolitik."
+          "omittedContext": "Keine Darstellung der Gegenposition zur deutschen Außenpolitik.",
+          "framingNote": "Kritisch-analytisch durch Expertenzitat."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Militärschlag der USA: Bundesregierung sieht Angriff auf Kuba nicht im Einklang mit Völkerrecht",
+          "url": "https://www.sueddeutsche.de/politik/usa-angriff-kuba-voelkerrecht-bundesregierung-donald-trump-li.3602991",
+          "publishedAt": "2026-12-30T12:03:17.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Berlin bezieht deutlicher Stellung als zuvor",
+            "Kritik an Drohnenschlägen"
+          ],
+          "omittedContext": "Keine Details zu den Auswirkungen der Drohnenschläge.",
+          "framingNote": "Analytisch, Fokus auf den Wandel der deutschen Außenpolitik."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
           "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung über den US-Angriff auf Kuba beraten.",
-            "US-Vertreter Waltz verteidigte den Angriff als Schutz vor einer wachsenden militärischen Bedrohung.",
-            "Russland erhob während der Sitzung schwere Vorwürfe gegen die USA."
+            "UNO-Sicherheitsrat beriet über Angriff",
+            "US-Vertreter Waltz verteidigt Angriff als Schutzmaßnahme"
           ],
-          "omittedContext": "Es wird offen gelassen, ob der Sicherheitsrat Beschlüsse oder Resolutionen zu dem Vorfall gefasst hat.",
-          "framingNote": "Nimmt eine klassische UN-Korrespondentenperspektive ein und dokumentiert den Schlagabtausch im Weltsicherheitsrat."
-        },
-        {
-          "sourceId": "taz",
-          "sourceName": "taz",
-          "title": "Nach den US-Angriffen auf Kuba: Militärschlag war laut Trump Kampf gegen Kommunismus",
-          "url": "https://taz.de/Militaerschlag-war-laut-Trump-Kampf-gegen-Kommunismus/!6241905/",
-          "publishedAt": "2026-12-30T08:46:00.000Z",
-          "bias": "left",
-          "biasScore": -2,
-          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bezeichnete den Militärschlag bei einem Treffen mit befreundeten Staatschefs als Kampf gegen den Kommunismus.",
-            "Er bekräftigte sein Ziel eines freien Kubas."
-          ],
-          "omittedContext": "Die Schwierigkeiten bei der Suche nach regionalen Partnern werden nur am Rande erwähnt.",
-          "framingNote": "Beleuchtet das Thema aus einer eher linken oder gesellschaftskritischen Perspektive mit Fokus auf die Koalitionspartner der USA."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Trump weiß, wie man in einen Krieg eintritt. Er weiß nicht, wie man rauskommt“",
-          "url": "https://www.welt.de/politik/ausland/video6b34bb485a25007e0a370eb1/angriff-auf-kuba-trump-weiss-wie-man-in-einen-krieg-eintritt-er-weiss-nicht-wie-man-rauskommt.html",
-          "publishedAt": "2026-12-30T08:45:30.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Experte Julius van de Laar kritisiert Trumps Vorgehen als riskantes Manöver.",
-            "Die Zustimmung für diese Politik in der US-Bevölkerung wird als gering beschrieben."
-          ],
-          "omittedContext": "Konkrete Umfragewerte oder Statistiken zur US-öffentlichen Meinung werden nicht genannt.",
-          "framingNote": "Analysiert den Vorfall stark aus der Perspektive eines externen Experten mit Fokus auf innenpolitische US-Dynamiken."
+          "omittedContext": "Keine Informationen über das Ergebnis der Sicherheitsratssitzung.",
+          "framingNote": "Sachlich, Fokus auf die UNO-Debatte."
         }
       ]
     },
     {
-      "id": "story_11eb3385655e",
-      "title": "Bundesverfassungsgericht stärkt Rechte von Asylbewerberinnen",
-      "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei somalischen Frauen stattgegeben, deren Asylanträge in beschleunigten Grenzverfahren am Flughafen abgelehnt worden waren. Die Richter sahen die Grundrechte der Antragstellerinnen als verletzt an und rügten die gerichtliche Prüfung der Vorinstanzen. Das Bundesamt für Migration und Flüchtlinge (Bamf) ging im Zuge der Fälle inzwischen von einer anderen Staatsangehörigkeit aus.",
-      "articleCount": 3,
-      "sourceCount": 3,
+      "id": "story_60406f22c1fd",
+      "title": "Hauseinsturz in Leverkusen",
+      "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen wurden alle Vermissten tot geborgen, womit die Zahl der Todesopfer auf acht stieg. Die Ermittlungen konzentrieren sich auf einen Hausbewohner, bei dem Hinweise auf eine vorsätzliche Herbeiführung der Explosion gefunden wurden. Die Bergungsarbeiten wurden nach über 50 Stunden beendet.",
+      "articleCount": 6,
+      "sourceCount": 5,
       "leftPercent": 34,
       "centerPercent": 33,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T09:26:17.000Z",
+      "latestPublishedAt": "2026-12-30T12:33:43.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Bundesverfassungsgericht - Entscheidung zu abgelehnten Asylanträgen in Flughafen-Grenzverfahren erwartet",
-          "url": "https://www.deutschlandfunk.de/entscheidung-zu-abgelehnten-asylantraegen-in-flughafen-grenzverfahren-erwartet-102.html",
-          "publishedAt": "2026-12-30T09:26:17.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Das Bundesverfassungsgericht entscheidet über Klagen von zwei Frauen aus Somalia.",
-            "Die Anträge wurden in beschleunigten Flughafen-Grenzverfahren abgelehnt."
-          ],
-          "omittedContext": "Das konkrete Urteil oder die detaillierte Begründung werden in dieser Vorschau noch nicht genannt.",
-          "framingNote": "Kurzer Vorbericht auf eine anstehende Gerichtsentscheidung."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Klage von Asylbewerberinnen: Verfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt",
-          "publishedAt": "2026-12-30T09:20:14.000Z",
+          "title": "Hauseinsturz Leverkusen: Nach über 50 Stunden: Feuerwehr beendet Suche in Leverkusen",
+          "url": "https://www.zeit.de/news/2026-12/30/nach-ueber-50-stunden-feuerwehr-beendet-suche-in-leverkusen",
+          "publishedAt": "2026-12-30T12:33:43.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Zwei Asylbewerberinnen klagten gegen die Ablehnung in beschleunigten Grenzverfahren am Flughafen.",
-            "Das Bundesverfassungsgericht gab ihrer Beschwerde statt."
+            "Suche nach über 50 Stunden beendet"
           ],
-          "omittedContext": "Die genauen verfassungsrechtlichen Erwägungen des Gerichts werden nicht im Detail dargelegt.",
-          "framingNote": "Sachliche und juristisch orientierte Kurzmeldung."
+          "omittedContext": "Keine Details zur Ursache oder Opferzahl.",
+          "framingNote": "Kurze, sachliche Meldung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Leverkusen: Tür des Beschuldigten in den Trümmern gefunden",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-siebenjaehriges-maedchen-unter-den-acht-todesopfern-accg-201811803.html",
+          "publishedAt": "2026-12-30T12:26:25.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Tür des Beschuldigten in Trümmern gefunden",
+            "Alle Vermissten geborgen",
+            "Ermittlungen gegen einen Hausbewohner"
+          ],
+          "omittedContext": "Keine Informationen zum Motiv des Beschuldigten.",
+          "framingNote": "Fokus auf die polizeilichen Ermittlungsergebnisse."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog zu Leverkusen: ++ Letzte vermisste Person tot geborgen ++",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "publishedAt": "2026-12-30T12:09:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Acht Tote insgesamt",
+            "Letzte vermisste Person geborgen"
+          ],
+          "omittedContext": "Keine Details zum Hintergrund des Verdächtigen.",
+          "framingNote": "Neutraler Ticker-Stil."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "Bundesverfassungsgericht sieht Grundrecht von zwei Asylbewerberinnen verletzt",
-          "url": "https://www.welt.de/politik/deutschland/article6b34c535a11b8fcd3184e985/migration-bundesverfassungsgericht-sieht-grundrecht-von-zwei-asylbewerberinnen-verletzt.html",
-          "publishedAt": "2026-12-30T08:56:33.000Z",
+          "title": "Acht Tote in Leverkusen – Wohnungstür des Verdächtigen liefert neue Hinweise auf Explosion",
+          "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-acht-tote-wohnungstuer-des-verdaechtigen-liefert-neue-hinweise-auf-explosion.html",
+          "publishedAt": "2026-12-30T12:09:00.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Das Bundesverfassungsgericht sieht das Grundrecht von zwei Asylbewerberinnen verletzt.",
-            "Die Karlsruher Richter rügen die gerichtliche Prüfung der Eilanträge am Frankfurter Flughafen.",
-            "Das Bamf geht inzwischen von einer anderen Staatsangehörigkeit der Frauen aus."
+            "56-jähriger Hausbewohner als Verdächtiger",
+            "Acht Todesopfer"
           ],
-          "omittedContext": "Es bleibt unklar, welche konkrete Nationalität das Bamf den Frauen stattdessen unterstellt und welche praktischen Folgen das Urteil hat.",
-          "framingNote": "Der Artikel betont die behördlichen Zweifel an den Angaben der Frauen und stellt die Rolle der Karlsruher Richter heraus."
+          "omittedContext": "Keine Informationen zum Zustand der Überlebenden.",
+          "framingNote": "Fokus auf die Identität des Verdächtigen."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nordrhein-Westfalen - Auch letzte vermisste Person tot aus eingestürztem Haus in Leverkusen geborgen",
+          "url": "https://www.deutschlandfunk.de/auch-letzte-vermisste-person-tot-aus-eingestuerztem-haus-in-leverkusen-geborgen-100.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Achtes Todesopfer gefunden",
+            "Einsatz wird zur Sicherheit fortgesetzt"
+          ],
+          "omittedContext": "Keine Details zur Art der Explosion.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Hauseinsturz: Leverkusen: Ermittlungen gegen Hausbewohner",
+          "url": "https://www.zeit.de/video/2026-12/hauseinsturz-leverkusen-tote-ermittlungen-hausbewohner",
+          "publishedAt": "2026-12-30T11:47:32.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Achter Toter gefunden",
+            "Ermittlungen gegen Hausbewohner"
+          ],
+          "omittedContext": "Keine Details zur Dauer des Einsatzes.",
+          "framingNote": "Kurze, sachliche Meldung."
         }
       ]
     },
     {
-      "id": "story_72e33e6589e8",
-      "title": "Nabu verleiht Negativpreis 'Dinosaurier des Jahres' an Bundesregierung",
-      "summary": "Der Naturschutzbund Deutschland (Nabu) hat der Bundesregierung bzw. Wirtschaftsministerin Katherina Reiche den Negativpreis „Dinosaurier des Jahres“ verliehen. Mit der Auszeichnung kritisiert der Verband insbesondere das politische Vorgehen beim geplanten Bau neuer Gaskraftwerke und die hiesige Energiepolitik. Die Übergabe findet zum Jahreswechsel statt.",
+      "id": "story_dfe63f274358",
+      "title": "Gefangenenaustausch zwischen Russland und der Ukraine",
+      "summary": "Russland und die Ukraine haben einen umfangreichen Gefangenenaustausch vereinbart, der pünktlich zum Jahreswechsel stattfindet. Insgesamt sollen 1.400 Personen freikommen, wobei der Austausch an zwei Tagen abgewickelt wird. Die Maßnahme wird als einer der größten bisher vereinbarten Austausche im laufenden Krieg gewertet.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 33,
+      "rightPercent": 67,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-30T12:19:04.000Z",
+      "articles": [
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Grosser Gefangenenaustausch zwischen Russland und der Ukraine beginnt +++ Mindestens zehn Personen bei ukrainischem Angriff getötet",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
+          "publishedAt": "2026-12-30T12:19:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Großer Gefangenenaustausch beginnt"
+          ],
+          "omittedContext": "Keine Details zur Anzahl der Gefangenen.",
+          "framingNote": "Neutraler Ticker-Stil."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Kriegsgefangenschaft: Großer Gefangenenaustausch im Ukraine-Krieg läuft an",
+          "url": "https://www.handelsblatt.com/politik/international/kriegsgefangenschaft-grosser-gefangenenaustausch-im-ukraine-krieg-laeuft-an/100280974.html",
+          "publishedAt": "2026-12-30T12:13:55.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Insgesamt 1.400 Kriegsgefangene betroffen",
+            "Austausch über zwei Tage"
+          ],
+          "omittedContext": "Keine Informationen zu den Bedingungen des Austauschs.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
+          "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland bestätigt Austausch",
+            "700 Kriegsgefangene pro Seite"
+          ],
+          "omittedContext": "Keine Details zur Rolle der USA bei der Vermittlung.",
+          "framingNote": "Fokus auf die offizielle Bestätigung durch Russland."
+        }
+      ]
+    },
+    {
+      "id": "story_ba5c00ec0638",
+      "title": "Bundesverfassungsgerichtsurteil zu Asylverfahren",
+      "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei Asylsuchenden stattgegeben, deren Anträge in beschleunigten Grenzverfahren am Frankfurter Flughafen abgelehnt wurden. Das Gericht sah das Grundrecht auf effektiven Rechtsschutz als verletzt an. Die Entscheidung hat Auswirkungen auf die Praxis der EU-Grenzverfahren.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 0,
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-30T12:24:22.000Z",
+      "articles": [
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundesverfassungsgericht: Was Karlsruhe zum Rechtsschutz in Asylverfahren sagt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt/100281003.html",
+          "publishedAt": "2026-12-30T12:24:22.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei asylsuchende Frauen betroffen",
+            "Beschleunigte EU-Grenzverfahren am Frankfurter Flughafen"
+          ],
+          "omittedContext": "Keine Informationen zum Ausgang der Klage.",
+          "framingNote": "Sachlich, Fokus auf die juristische Fragestellung."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+          "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+          "publishedAt": "2026-12-30T12:19:28.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Grundrecht auf effektiven Rechtsschutz verletzt",
+            "Klagen stattgegeben"
+          ],
+          "omittedContext": "Keine Details zur Herkunft der Frauen.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Beschleunigte Grenzverfahren - Bundesverfassungsgericht gibt Beschwerden von asylsuchenden Frauen aus Somalia statt",
+          "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-aus-somalia-statt-100.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Frauen stammen aus Somalia",
+            "Befinden sich in Erstaufnahmeeinrichtung"
+          ],
+          "omittedContext": "Keine Informationen zu den weiteren rechtlichen Schritten.",
+          "framingNote": "Sachlich, Fokus auf die Betroffenen."
+        }
+      ]
+    },
+    {
+      "id": "story_d365158333bc",
+      "title": "Abzug russischer S-400-Systeme aus der Türkei",
+      "summary": "Die Türkei hat den Abzug des russischen Raketenabwehrsystems S-400 aus ihrem Staatsgebiet bekannt gegeben. Dieser Schritt beendet einen jahrelangen Streit mit den USA, die das System als Sicherheitsrisiko für die NATO betrachteten. Damit ist der Weg für die Türkei frei, moderne F-35-Kampfjets aus den USA zu erwerben.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-30T12:07:53.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Jahrelanger Streit mit den USA: Russisches Abwehrsystem S-400 laut Türkei außer Landes gebracht",
+          "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html",
+          "publishedAt": "2026-12-30T12:07:53.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "S-400 außer Landes gebracht",
+            "Weg frei für F-35-Kauf"
+          ],
+          "omittedContext": "Keine Details zum Verbleib der S-400-Systeme.",
+          "framingNote": "Sachlich, Fokus auf die geopolitische Bedeutung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "S-400: Türkei gibt russisches Raketenabwehrsystem ab",
+          "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html",
+          "publishedAt": "2026-12-30T11:57:37.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Türkei gibt russisches System ab"
+          ],
+          "omittedContext": "Keine Informationen zur Reaktion Russlands.",
+          "framingNote": "Kurze, sachliche Meldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Rüstung: Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
+          "url": "https://www.handelsblatt.com/politik/international/ruestung-tuerkei-russisches-flugabwehrsystem-ausser-landes-gebracht/100281106.html",
+          "publishedAt": "2026-12-30T11:52:04.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Jahrelanger Streit zwischen Türkei und USA beigelegt"
+          ],
+          "omittedContext": "Keine Details zum Zeitpunkt des Abzugs.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Militär - Russische Raketenabwehr aus der Türkei abgezogen",
+          "url": "https://www.deutschlandfunk.de/russische-raketenabwehr-aus-der-tuerkei-abgezogen-102.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Türkei hat S-400 aufgegeben"
+          ],
+          "omittedContext": "Keine Informationen zu den Kosten des Abzugs.",
+          "framingNote": "Kurze, sachliche Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_63b42f2597af",
+      "title": "Wetterbilanz 2026 und Ausblick",
+      "summary": "Das Jahr 2026 war in Deutschland eines der wärmsten und sonnigsten seit Beginn der Aufzeichnungen. Das 1,5-Grad-Ziel gilt als nicht mehr erreichbar, da die Erde auf eine Erwärmung von zwei Grad zusteuert. Der Jahreswechsel selbst gestaltet sich ungemütlich mit Regen und Sturmböen.",
+      "articleCount": 6,
+      "sourceCount": 5,
+      "leftPercent": 17,
+      "centerPercent": 50,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T12:33:24.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Deutscher Wetterdienst: Das Jahr 2026 war in NRW so warm und sonnig wie selten",
+          "url": "https://www.zeit.de/news/2026-12/30/das-jahr-2026-war-in-nrw-so-warm-und-sonnig-wie-selten",
+          "publishedAt": "2026-12-30T12:33:24.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Jahr 2026 in NRW sehr warm und sonnig"
+          ],
+          "omittedContext": "Keine landesweiten Daten.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "1,5-Grad-Ziel verstrichen: 2026 ist unter den Top 10 wärmsten Jahren",
+          "url": "https://www.faz.net/aktuell/gesellschaft/klimarueckblick-2026-zweitheissester-sommer-und-16-300-hitzetote-in-deutschland-accg-201814713.html",
+          "publishedAt": "2026-12-30T12:13:13.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "2026 unter den Top 10 der wärmsten Jahre",
+            "1,5-Grad-Ziel nicht mehr erreichbar"
+          ],
+          "omittedContext": "Keine Details zu den Folgen der Erwärmung.",
+          "framingNote": "Sachlich, Fokus auf Klimaziele."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "DWD-Wetterbilanz: Hitze und Rekorde - So war das Wetter 2026",
+          "url": "https://www.handelsblatt.com/technik/forschung-innovation/dwd-wetterbilanz-hitze-und-rekorde-so-war-das-wetter-2026/100280966.html",
+          "publishedAt": "2026-12-30T12:01:35.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Wärmstes Jahr seit 1881",
+            "Besonders sonnig"
+          ],
+          "omittedContext": "Keine Details zu regionalen Unterschieden.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Sturm und Schnee: Neues Jahr startet ungemütlich",
+          "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-100.html",
+          "publishedAt": "2026-12-30T11:50:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Neujahr startet mit Sturmtief",
+            "Kräftige Böen und Schnee"
+          ],
+          "omittedContext": "Keine Informationen zu den Auswirkungen auf den Verkehr.",
+          "framingNote": "Serviceorientiert, Fokus auf Wettervorhersage."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wetter - Verbreitet bedeckt und regnerisch, im Süden teils sonnig, 6 bis 11 Grad",
+          "url": "https://www.deutschlandfunk.de/verbreitet-bedeckt-und-regnerisch-im-sueden-teils-sonnig-6-bis-11-grad-114.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Temperaturen 4 bis 10 Grad an Silvester",
+            "Regen- und Schneeregen"
+          ],
+          "omittedContext": "Keine Details zu Unwetterwarnungen.",
+          "framingNote": "Sachlich, Wetterbericht."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Wetter - Verbreitet bedeckt und regnerisch, im Süden teils sonnig, 6 bis 11 Grad",
+          "url": "https://www.deutschlandfunk.de/verbreitet-bedeckt-und-regnerisch-im-sueden-teils-sonnig-6-bis-11-grad-106.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Temperaturen 4 bis 10 Grad an Silvester",
+            "Regen- und Schneeregen"
+          ],
+          "omittedContext": "Keine Details zu Unwetterwarnungen.",
+          "framingNote": "Sachlich, Wetterbericht."
+        }
+      ]
+    },
+    {
+      "id": "story_a37d80dacb26",
+      "title": "Silvester-Vorbereitungen und Feuerwerk",
+      "summary": "Vor Silvester häufen sich in Deutschland Unfälle mit Feuerwerk, wobei auch illegale Böller eine Rolle spielen. Die Politik mahnt zur Vorsicht, während die Debatte über ein Verbot privater Feuerwerke anhält. In verschiedenen Städten kam es bereits zu ersten Zwischenfällen.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2026-12-30T12:28:49.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Silvester-Vorfälle: Erste Böller-Opfer im Berliner Unfallkrankenhaus",
+          "url": "https://www.zeit.de/news/2026-12/30/erste-boeller-opfer-im-berliner-unfallkrankenhaus",
+          "publishedAt": "2026-12-30T12:28:49.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Erste Böller-Opfer im Berliner Unfallkrankenhaus"
+          ],
+          "omittedContext": "Keine Details zur Schwere der Verletzungen.",
+          "framingNote": "Sachlich-berichtend."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Böller und Raketen - Umstrittenes Silvester-Feuerwerk: Was erlaubt ist und wieso die Politik kein Verbot verhängt",
+          "url": "https://www.deutschlandfunk.de/umstrittenes-silvester-feuerwerk-was-erlaubt-ist-und-wieso-die-politik-kein-verbot-verhaengt-100.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Privates Feuerwerk in Deutschland erlaubt",
+            "Verletzungsgefahr und Feinstaubbelastung"
+          ],
+          "omittedContext": "Keine Informationen zu aktuellen Verbotszonen.",
+          "framingNote": "Analytisch, Fokus auf die politische Debatte."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Silvester - Vizekanzler Klingbeil warnt vor illegalen Böllern",
+          "url": "https://www.deutschlandfunk.de/vizekanzler-klingbeil-warnt-vor-illegalen-boellern-102.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Vizekanzler Klingbeil warnt vor illegalen Böllern"
+          ],
+          "omittedContext": "Keine Details zu den Strafmaßen bei illegalem Feuerwerk.",
+          "framingNote": "Fokus auf die politische Warnung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Silvester: Zwischenfälle mit Feuerwerk in Unna, Rostock und Brandenburg",
+          "url": "https://www.spiegel.de/panorama/silvester-zwischenfaelle-mit-feuerwerk-in-unna-rostock-und-brandenburg-a-cc7cb05b-8de5-4f15-844b-d96bb61422aa",
+          "publishedAt": "2026-12-30T11:57:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwölfjähriger in Unna verletzt",
+            "15-Jährige zündeln mit illegalen Knallern"
+          ],
+          "omittedContext": "Keine Informationen zu den rechtlichen Konsequenzen für die Jugendlichen.",
+          "framingNote": "Sachlich-berichtend."
+        }
+      ]
+    },
+    {
+      "id": "story_ea46692a4ff4",
+      "title": "Wirtschaftliche Lage der deutschen Autoindustrie 2026",
+      "summary": "Das Jahr 2026 war für die deutsche Automobilindustrie von Gewinneinbrüchen, Stellenabbau und Werksschließungen geprägt. Die Branche kämpft mit den Folgen des Verbrenner-Verbots und einer schwierigen Marktlage. Experten und Verbände blicken auf ein 'Horrorjahr' zurück.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 50,
       "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T09:26:17.000Z",
+      "latestPublishedAt": "2026-12-30T12:04:00.000Z",
       "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Das Auto-Horrorjahr: Die Tops und Flops 2026",
+          "url": "https://www.focus.de/auto/das-auto-horrorjahr-die-tops-und-flops-2026_bc026bf5-7da4-4dd6-9b18-373ca8078e00.html",
+          "publishedAt": "2026-12-30T12:04:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Stellenabbau",
+            "Hickhack ums Verbrenner-Verbot"
+          ],
+          "omittedContext": "Keine konkreten Unternehmenszahlen.",
+          "framingNote": "Kritisch-zusammenfassend."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Werke dicht, Gewinne schmal: So schlimm war 2026 für die deutsche Autoindustrie",
+          "url": "https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
+          "publishedAt": "2026-12-30T11:49:02.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Historische Gewinneinbrüche",
+            "Mercedes fällt 35-Stunden-Woche"
+          ],
+          "omittedContext": "Keine Details zu den Zukunftsaussichten.",
+          "framingNote": "Kritisch, Fokus auf Daten und Fakten."
+        }
+      ]
+    },
+    {
+      "id": "story_72714a9d818d",
+      "title": "Brandstiftung in der SPÖ-Zentrale in Wien",
+      "summary": "Nach einem Feuer in der Parteizentrale der österreichischen Sozialdemokraten (SPÖ) in Wien ermittelt das Landeskriminalamt wegen Brandstiftung. Die Ermittler gehen von einem brennenden Kanister als Ursache aus.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T12:07:02.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Wien: Polizei ermittelt nach Feuer in SPÖ-Zentrale",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/brand-spoe-parteizentrale-wien-brandstiftung-polizei-gxe",
+          "publishedAt": "2026-12-30T12:07:02.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Feuer in SPÖ-Zentrale",
+            "Ermittlungen wegen Brandstiftung"
+          ],
+          "omittedContext": "Keine Informationen zu möglichen Tätern.",
+          "framingNote": "Sachlich-berichtend."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
-          "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
-          "publishedAt": "2026-12-30T09:26:17.000Z",
+          "title": "Österreich - Feuer in SPÖ-Zentrale: Polizei ermittelt wegen Brandstiftung",
+          "url": "https://www.deutschlandfunk.de/feuer-in-spoe-zentrale-polizei-ermittelt-wegen-brandstiftung-100.html",
+          "publishedAt": "2026-12-30T12:03:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Nabu vergibt den Negativpreis „Dinosaurier des Jahres“ an Wirtschaftsministerin Reiche.",
-            "Der Preis steht stellvertretend für die Kritik an der Energiepolitik der Bundesregierung."
+            "Behörden ermitteln wegen Brandstiftung"
           ],
-          "omittedContext": "Die genauen Argumente des Ministeriums gegen die Kritik werden nicht angeführt.",
-          "framingNote": "Kompakte Meldung über eine traditionelle Umweltverband-Aktion."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "„Dinosaurier des Jahres“: Nabu verleiht Negativpreis an Bundesregierung",
-          "url": "https://www.handelsblatt.com/politik/deutschland/klimapolitik-nabu-verleiht-negativpreis-an-bundesregierung/100281041.html",
-          "publishedAt": "2026-12-30T08:32:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Der Nabu vergibt den Negativpreis seit 1993.",
-            "Die aktuelle Auszeichnung richtet sich gegen die Bundesregierung.",
-            "Kritisiert wird unter anderem das Vorgehen beim Bau neuer Gaskraftwerke."
-          ],
-          "omittedContext": "Reaktionen der betroffenen Ministerin oder der Koalitionsparteien auf die Auszeichnung fehlen.",
-          "framingNote": "Beleuchtet den Hintergrund des Preises und ordnet ihn umweltpolitisch ein."
+          "omittedContext": "Keine Details zum Ausmaß des Schadens.",
+          "framingNote": "Kurze, sachliche Meldung."
         }
       ]
     }
