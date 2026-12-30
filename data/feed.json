@@ -1,827 +1,278 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T03:43:55.216Z",
-  "storyCount": 7,
+  "generatedAt": "2026-12-30T06:50:00.022Z",
+  "storyCount": 2,
   "stories": [
     {
-      "id": "story_486cb11bc205",
-      "title": "Hauseinsturz in Leverkusen: Fünftes Todesopfer und Ermittlungen",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen haben Rettungskräfte mittlerweile fünf Leichen aus den Trümmern geborgen. Polizei und Staatsanwaltschaft haben Ermittlungen gegen einen 56-jährigen Hausbewohner aufgenommen, da der Verdacht auf eine Beziehungstat beziehungsweise eine herbeigeführte Explosion besteht. Die Suche nach weiteren möglichen Verschütteten unter schwierigen Bedingungen dauert an.",
-      "articleCount": 9,
-      "sourceCount": 8,
-      "leftPercent": 22,
-      "centerPercent": 45,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T03:38:12.000Z",
+      "id": "story_932af8f1e2df",
+      "title": "Todesopfer nach Hauseinsturz in Leverkusen und Ermittlungen",
+      "summary": "Nach dem tragischen Einsturz eines Mehrfamilienhauses in Leverkusen haben Rettungskräfte die letzte vermisste Person tot aus den Trümmern geborgen. Insgesamt forderte das Unglück acht Todesopfer. Polizei und Staatsanwaltschaft haben Ermittlungen gegen einen 56-jährigen Hausbewohner eingeleitet, der die Explosion mutmaßlich verursacht haben soll.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 0,
+      "centerPercent": 40,
+      "rightPercent": 60,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2026-12-30T06:47:54.000Z",
       "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Notfälle: Hauseinsturz: Sechste Leiche in Leverkusen geborgen",
-          "url": "https://www.zeit.de/news/2026-12/30/hauseinsturz-sechste-leiche-in-leverkusen-geborgen",
-          "publishedAt": "2026-12-30T03:38:12.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sechste Leiche in Leverkusen geborgen",
-            "Meldung vom 30.12.2026"
-          ],
-          "omittedContext": "Es fehlen Details zum genauen Hergang und zum Hintergrund der Ermittlungen gegen den Bewohner.",
-          "framingNote": "Die Quelle hält sich extrem kurz und liefert kaum Kontext, korrigiert im Titel/Inhalt teils die Opferzahl (während andere Artikel vom fünften Opfer sprechen)."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Notfall: Hauseinsturz: Sechste Leiche in Leverkusen geborgen",
-          "url": "https://www.zeit.de/news/2026-12/30/fuenfte-leiche-nach-hauseinsturz-in-leverkusen-geborgen",
-          "publishedAt": "2026-12-30T03:38:02.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sechste Leiche in Leverkusen geborgen",
-            "Meldung vom 30.12.2026"
-          ],
-          "omittedContext": "Keine näheren Angaben zu den Hintergründen des Hauseinsturzes oder zum Tatverdächtigen.",
-          "framingNote": "Sehr knappe Eilmeldung ohne Ausformulierung."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog: ++ Fünfte Person tot geborgen ++",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "publishedAt": "2026-12-30T03:12:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Fünfte Person tot geborgen",
-            "Staatsanwaltschaft ermittelt gegen einen 56-Jährigen",
-            "Es könnte sich um eine Beziehungstat handeln"
-          ],
-          "omittedContext": "Es wird nicht detailliert beschrieben, wie die Rettungsarbeiten im Detail ablaufen oder wie hoch die Zahl noch Vermisster exakt ist.",
-          "framingNote": "Sachlicher Liveblog-Eintrag, der das aktuelle Geschehen und die Ermittlungshypothese direkt verknüpft."
-        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-fuenftes-todesopfer-geborgen-verdacht-gegen-bewohner-accg-201811803.html",
-          "publishedAt": "2026-12-30T03:06:43.000Z",
+          "title": "Leverkusen: Mutmaßliche letzte vermisste Person geborgen",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmassliche-letzte-vermisste-person-accg-201811803.html",
+          "publishedAt": "2026-12-30T06:47:54.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Fünftes Todesopfer geborgen",
-            "Ermittlungen gegen Hausbewohner eingeleitet",
-            "Verdacht auf Beziehungstat"
+            "Retter bargen vier weitere Leichen bis zum Mittwochmorgen.",
+            "Die Gesamtzahl der Todesopfer stieg auf acht.",
+            "Polizei und Staatsanwaltschaft ermitteln gegen einen Hausbewohner."
           ],
-          "omittedContext": "Hintergründe zur Person des Verdächtigen oder genaue technische Details zum Einsturz werden nicht genannt.",
-          "framingNote": "Klassischer, kompakter Nachrichtenartikel im etablierten Print-Stil."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Mehrfamilienhaus in Leverkusen eingestürzt: Polizei ermittelt gegen Bewohner",
-          "url": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
-          "publishedAt": "2026-12-30T02:50:50.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Mehrfamilienhaus in Leverkusen eingestürzt",
-            "Fünf Personen tot geborgen",
-            "Polizei ermittelt gegen Bewohner wegen Verdachts auf herbeigeführte Explosion"
-          ],
-          "omittedContext": "Hintergründe zur Beziehungstat oder zum Zustand der verbleibenden Vermissten werden nicht vertieft.",
-          "framingNote": "Prägnanter Auslands- bzw. Nachrichtenüberblick aus der Schweiz mit Fokus auf die Kernfakten."
+          "omittedContext": "Es werden keine genauen Details zur genauen Ursache oder zum Hergang der Explosion genannt.",
+          "framingNote": "Sachlich-berichtender Nachrichtenton mit Fokus auf die polizeilichen Ermittlungen und die Bergungsbilanz."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Hauseinsturz - Leverkusen: Fünftes Todesopfer gefunden, Ermittlungen gegen Hausbewohner",
-          "url": "https://www.deutschlandfunk.de/leverkusen-fuenftes-todesopfer-gefunden-ermittlungen-gegen-hausbewohner-102.html",
-          "publishedAt": "2026-12-30T02:47:19.000Z",
+          "title": "Nordrhein-Westfalen - Auch letzte vermisste Person tot aus eingestürztem Haus in Leverkusen geborgen",
+          "url": "https://www.deutschlandfunk.de/auch-letzte-vermisste-person-tot-aus-eingestuerztem-haus-in-leverkusen-geborgen-100.html",
+          "publishedAt": "2026-12-30T06:47:51.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Fünftes Todesopfer in Leverkusen gefunden",
-            "Ermittlungen gegen Hausbewohner aufgenommen",
-            "Rettungskräfte im Einsatz"
+            "Vier Leichen wurden im Laufe der Nacht und am frühen Morgen geborgen.",
+            "Die Zahl der Toten erhöhte sich auf insgesamt acht.",
+            "Laut Feuerwehr wird nach dem Unglück niemand mehr vermisst."
           ],
-          "omittedContext": "Umfassendere Details zur Tatmotivation oder zum Zustand des Gebäudes vor dem Einsturz fehlen.",
-          "framingNote": "Klassische, neutrale Meldung im Radio- und Online-Nachrichtenstil."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Fünftes Todesopfer: Helfer bergen weitere Leiche nach Hauseinsturz in Leverkusen",
-          "url": "https://www.n-tv.de/panorama/Helfer-bergen-weitere-Leiche-nach-Hauseinsturz-in-Leverkusen-id31688001.html",
-          "publishedAt": "2026-12-30T01:24:55.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Fünftes Todesopfer geborgen",
-            "Fast 48 Stunden Suche nach Vermissten",
-            "Drei Menschen werden noch unter Schuttbergen vermutet"
-          ],
-          "omittedContext": "Die genauen polizeilichen Verdachtsmomente gegen den Hausbewohner werden in dieser Meldung nicht im Vordergrund beleuchtet.",
-          "framingNote": "Fokus liegt stark auf den dramatischen Rettungsarbeiten und der Zeitspanne des Einsatzes."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Leverkusen: Ermittlungen gegen Bewohner, weitere Todesopfer",
-          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-          "publishedAt": "2026-12-30T01:03:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Fünftes Todesopfer geborgen",
-            "Ermittlungen gegen 56-jährigen Bewohner",
-            "Verdacht auf verursachte Explosion"
-          ],
-          "omittedContext": "Ausführliche Analysen zum baulichen Zustand des Hauses fehlen.",
-          "framingNote": "Übersichtliche Zusammenfassung für das öffentlich-rechtliche Online-Angebot."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Fünfte Leiche nach Hauseinsturz in Leverkusen geborgen",
-          "url": "https://www.focus.de/panorama/welt/fuenfte-leiche-nach-hauseinsturz-in-leverkusen-geborgen_70c94b9c-a794-44a6-ba72-f3e2ecd063d2.html",
-          "publishedAt": "2026-12-30T00:39:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Fünfte Leiche geborgen",
-            "Zahl der Toten steigt auf fünf",
-            "Suche läuft unter schwierigen Bedingungen weiter"
-          ],
-          "omittedContext": "Details zu den Ermittlungen gegen den Bewohner werden hier nicht vertieft.",
-          "framingNote": "Fokussiert auf die Fortdauer der Bergungsarbeiten."
-        }
-      ]
-    },
-    {
-      "id": "story_e83217989406",
-      "title": "Reaktionen auf den US-Militärschlag gegen Kuba und diplomatische Entwicklungen",
-      "summary": "Nach den US-Luftschlägen gegen militärische Anlagen in Havanna steht das Vorgehen der Regierung in Washington in der Kritik des UN-Sicherheitsrats. Während US-Vertreter und Präsident Trump die Angriffe als Schutzmaßnahme rechtfertigen und von Gesprächen durch Außenminister Rubio sprechen, betonen US-Senatoren und internationale Partner die Notwendigkeit von Zurückhaltung. Zugleich distanziert sich Rubio von einer dauerhaften Herrschaft über den Inselstaat, während andere Staaten wie Nordkorea und Russland reagieren.",
-      "articleCount": 16,
-      "sourceCount": 10,
-      "leftPercent": 25,
-      "centerPercent": 38,
-      "rightPercent": 37,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T03:09:29.000Z",
-      "articles": [
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "USA: Kritik im UN-Sicherheitsrat an USA wegen des Angriffs auf Kuba",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852",
-          "publishedAt": "2026-12-30T03:09:29.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kritik im UN-Sicherheitsrat am US-Angriff auf Havanna",
-            "UN-Generalsekretär Guterres fordert maximale Zurückhaltung und Verzicht auf militärische Handlungen",
-            "Grosse Mehrheit der Diplomaten verurteilt den Angriff"
-          ],
-          "omittedContext": "Die genauen Beweggründe der US-Regierung werden in dieser Meldung nicht detailliert aus der Sicht Washingtons beleuchtet.",
-          "framingNote": "Kritischer und diplomatieorientierter Blickwinkel mit Schwerpunkt auf der internationalen Verurteilung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
-          "publishedAt": "2026-12-30T03:01:22.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Außenminister Marco Rubio bestreitet Vorherrschaft der USA über Kuba",
-            "Nordkoreas Machthaber Kim will nuklear aufrüsten"
-          ],
-          "omittedContext": "Der genaue Verlauf der Debatte im UN-Sicherheitsrat wird nur am Rande erwähnt.",
-          "framingNote": "Nachricht im Liveblog-Format, die verschiedene internationale Krisenherde miteinander verknüpft."
+          "omittedContext": "Die Hintergründe des Verdachts gegen den Hausbewohner werden nicht näher erläutert.",
+          "framingNote": "Traditioneller, nüchterner Agenturstil mit Schwerpunkt auf den Aussagen von Feuerwehr und Rettungskräften."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
-          "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
-          "publishedAt": "2026-12-30T02:49:12.000Z",
+          "title": "Liveblog zu Leverkusen: ++ Letzte vermisste Person tot geborgen ++",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "publishedAt": "2026-12-30T06:46:52.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Mahnungen, Kritik und Rechtfertigungen im UN-Sicherheitsrat",
-            "Kritik am Vorgehen der Trump-Regierung auch von Verbündeten",
-            "US-Vertreter gibt sich unbeeindruckt"
+            "Die letzte vermisste Person wurde tot geborgen.",
+            "Insgesamt starben acht Menschen bei der Explosion.",
+            "Die Staatsanwaltschaft führt Ermittlungen gegen einen Hausbewohner."
           ],
-          "omittedContext": "Der Artikel blendet tiefergehende innenpolitische Debatten innerhalb der USA weitgehend aus.",
-          "framingNote": "Analytischer Korrespondentenbericht, der die Skepsis gegenüber dem US-Kurs betont."
+          "omittedContext": "Der genaue Zeitpunkt und die technischen Details der Explosion bleiben in der Kurzmeldung unerwähnt.",
+          "framingNote": "Kompakter Ticker-Stil, der die wichtigsten Fakten schnell auf den Punkt bringt."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Letzte vermisste Person tot in Trümmern gefunden – Bewohner soll Hauseinsturz verursacht haben",
+          "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-letzte-vermisste-person-tot-in-truemmern-gefunden-bewohner-soll-hauseinsturz-verursacht-haben.html",
+          "publishedAt": "2026-12-30T06:38:00.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Das achte Todesopfer wurde bei Bergungsarbeiten gefunden.",
+            "Ein 56-jähriger Bewohner steht unter Verdacht, die Tragödie verursacht zu haben."
+          ],
+          "omittedContext": "Details über das Motiv oder die Art des verdächtigen Handelns des Bewohners fehlen.",
+          "framingNote": "Fokussiert stark auf den Verdacht gegen den Hausbewohner als mutmaßlichen Verursacher."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "Mehrfamilienhaus in Leverkusen eingestürzt: Anzahl Tote steigt auf sieben. Die Polizei ermittelt gegen einen Bewohner",
+          "url": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
+          "publishedAt": "2026-12-30T06:32:53.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "Das Unglück ereignete sich am frühen Montagmorgen.",
+            "Ein Bewohner wird verdächtigt, eine Explosion mit Sprengstoff ausgelöst zu haben.",
+            "Unter den Toten soll sich auch die Ex-Freundin des Verdächtigen befinden."
+          ],
+          "omittedContext": "Die konkrete Herkunft des mutmaßlichen Sprengstoffs wird nicht genannt.",
+          "framingNote": "Hebt besonders die dramatische persönliche Komponente (Verdacht gegen den Ex-Partner und Opfer) hervor."
+        }
+      ]
+    },
+    {
+      "id": "story_7856828e494f",
+      "title": "Reaktionen und internationale Diplomatie nach US-Militärschlag gegen Kuba",
+      "summary": "Nach dem US-Militärangriff auf Kuba betonen Regierungsvertreter wie Außenminister Rubio, dass die USA keine dauerhafte Herrschaft über den Inselstaat anstreben. Während US-Präsident Trump von laufenden Gesprächen spricht und im UN-Sicherheitsrat die Angriffe verteidigt werden, gibt es international scharfe Kritik. Unter anderem verurteilt Nordkorea das Vorgehen und kündigt die Stärkung des eigenen Atomwaffenarsenals an.",
+      "articleCount": 9,
+      "sourceCount": 6,
+      "leftPercent": 22,
+      "centerPercent": 56,
+      "rightPercent": 22,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T06:47:51.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nach Militärangriff - Außenminister Rubio: \"USA wollen keine Herrschaft über Kuba\"",
+          "url": "https://www.deutschlandfunk.de/aussenminister-rubio-usa-wollen-keine-herrschaft-ueber-kuba-100.html",
+          "publishedAt": "2026-12-30T06:47:51.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Außenminister Rubio erklärte, die USA wollen keine Kontrolle über Kuba.",
+            "Die Kubaner sollen selbst über ihre Führung und Richtung bestimmen."
+          ],
+          "omittedContext": "Die konkreten militärischen Ziele und Verluste des Angriffs werden in dieser Meldung nicht detailliert beziffert.",
+          "framingNote": "Konzentriert sich primär auf die diplomatischen Aussagen und Rechtfertigungen der US-Regierung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
           "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-          "publishedAt": "2026-12-30T02:47:19.000Z",
+          "publishedAt": "2026-12-30T06:47:51.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "UNO-Sicherheitsrat berät in Dringlichkeitssitzung über US-Angriff auf Kuba",
-            "US-Vertreter Waltz verteidigt Angriff als Schutz vor militärischer Bedrohung",
-            "Russland erhebt schwere Vorwürfe"
+            "Der UN-Sicherheitsrat hielt eine Dringlichkeitssitzung zu dem Angriff ab.",
+            "US-Vertreter Waltz verteidigte den Militärschlag als Schutz vor einer Bedrohung für die USA.",
+            "Russland erhob schwere Vorwürfe gegen das Vorgehen."
           ],
-          "omittedContext": "Die Positionen der kubanischen Regierung selbst oder lokale Reaktionen vor Ort werden kaum vertieft.",
-          "framingNote": "Klassischer, neutraler Audio-Nachrichtenüberblick mit Fokus auf die Reden im Sicherheitsrat."
+          "omittedContext": "Welche konkreten Resolutionen oder Gegenmaßnahmen im UN-Sicherheitsrat diskutiert wurden, bleibt offen.",
+          "framingNote": "Dokumentiert den internationalen Streit auf diplomatischer Ebene zwischen den Großmächten."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
           "url": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html",
-          "publishedAt": "2026-12-30T02:47:19.000Z",
+          "publishedAt": "2026-12-30T06:47:51.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "18 US-Senatoren fordern Trump auf, von weiteren Angriffen ohne Kongresszustimmung abzusehen",
-            "Militärschlag gegen Kuba vorausgegangen"
+            "18 US-Senatoren forderten Präsident Trump auf, von weiteren Angriffen abzusehen.",
+            "Die Senatoren verlangen eine Zustimmung des Kongresses für künftige Militäraktionen."
           ],
-          "omittedContext": "Die Reaktionen der internationalen Gemeinschaft außerhalb der US-Senatoren werden hier nicht im Detail beleuchtet.",
-          "framingNote": "Konzentriert sich primär auf den inneramerikanischen Widerstand gegen die Exekutive."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-          "url": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7",
-          "publishedAt": "2026-12-30T02:44:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Marco Rubio kündigt Richtungswechsel an",
-            "Kubanisches Volk soll selbst über Regierung bestimmen",
-            "Donald Trump hatte zuvor mit Übernahme gedroht"
-          ],
-          "omittedContext": "Die völkerrechtliche Kritik des UN-Sicherheitsrats wird in diesem Text nicht primär behandelt.",
-          "framingNote": "Hebt den überraschenden Tonwechsel in Washington und die diplomatische Kehrtwende hervor."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Sherritt International: Kanadischer Bergbaukonzern hofft auf US-Lizenz für Mine in Kuba",
-          "url": "https://www.handelsblatt.com/unternehmen/sherritt-international-kanadischer-bergbaukonzern-hofft-auf-us-lizenz-fuer-mine-in-kuba/100280958.html",
-          "publishedAt": "2026-12-30T02:29:36.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kanadischer Bergbaukonzern Sherritt International hofft auf US-Lizenz für Nickel- und Kobaltmine in Kuba",
-            "Betrieb soll schnell wieder aufgenommen werden",
-            "Genehmigung des US-Finanzministeriums steht aus"
-          ],
-          "omittedContext": "Die militärischen und sicherheitspolitischen Hintergründe des Konflikts werden nicht weiter ausgeführt.",
-          "framingNote": "Wirtschaftsfokus, der die kommerziellen Auswirkungen des Konflikts auf ausländische Unternehmen beleuchtet."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
-          "url": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
-          "publishedAt": "2026-12-30T02:20:25.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Rubio erklärt, USA wollen keine Herrschaft über Kuba",
-            "Trump hatte zuvor mehrfach mit Übernahme gedroht",
-            "Ziel der US-Regierung wird neu eingeordnet"
-          ],
-          "omittedContext": "Reaktionen von Verbündeten oder dem UN-Sicherheitsrat bleiben unerwähnt.",
-          "framingNote": "Konzentriert sich ganz auf die Entschärfung der Rhetorik durch das US-Außenministerium."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Krise zwischen USA und Kuba: Rubio nach Schlag gegen Kuba: „Wir wollen keine Herrschaft“",
-          "url": "https://www.handelsblatt.com/politik/international/krise-zwischen-usa-und-kuba-rubio-nach-schlag-gegen-kuba-wir-wollen-keine-herrschaft/100280947.html",
-          "publishedAt": "2026-12-30T02:04:45.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Rubio betont nach Schlag gegen Kuba: „Wir wollen keine Herrschaft“",
-            "Trump drohte zuvor mit Übernahme",
-            "Überraschender Richtungswechsel in Washington"
-          ],
-          "omittedContext": "Konkrete internationale Reaktionen oder Details zur Zerstörung vor Ort fehlen.",
-          "framingNote": "Aktuelle Meldung im Handelsblatt mit starkem Fokus auf die veränderte offizielle US-Linie."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
-          "url": "https://www.focus.de/politik/ausland/trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba_a42bd667-b8af-4382-bb91-17c8ea67b737.html",
-          "publishedAt": "2026-12-30T01:42:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Regierung setzt nach Militärschlag auf Gespräche",
-            "Trump teilt mit, Rubio überbringe US-Bedingungen"
-          ],
-          "omittedContext": "Die Kritik anderer UN-Mitglieder wird in dieser Meldung nicht ausgeführt.",
-          "framingNote": "Sehr kurz gefasste Zusammenfassung der jüngsten Aussagen des US-Präsidenten."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Rubio nach Schlag gegen Kuba: „Wir wollen keine Herrschaft“",
-          "url": "https://www.focus.de/politik/ausland/rubio-nach-schlag-gegen-kuba-wir-wollen-keine-herrschaft_f3646b2c-c65a-4304-a1bb-fc9eb02564a9.html",
-          "publishedAt": "2026-12-30T01:40:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Rubio erklärt, USA streben keine Herrschaft an",
-            "Trump hatte zuvor mit Übernahme gedroht",
-            "Richtungswechsel in der US-Politik gegenüber Kuba"
-          ],
-          "omittedContext": "Auswirkungen auf den globalen Aktienmarkt oder die Energieversorgung werden nicht genannt.",
-          "framingNote": "Kompakte Agenturmeldung, die auf die Diskrepanz zwischen vorherigen Drohungen und aktuellen Aussagen abhebt."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Rubio führt laut Trump «äusserst gute Gespräche» mit Kuba +++ Kritik an USA im Uno-Sicherheitsrat",
-          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
-          "publishedAt": "2026-12-30T01:31:55.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Militäranlage und Marinewerft in Havanna angegriffen",
-            "Trump meldet äußerst gute Gespräche durch Rubio",
-            "Kritik an den USA im UN-Sicherheitsrat"
-          ],
-          "omittedContext": "Hintergründe zu den genauen Verhandlungspunkten zwischen Washington und Havanna fehlen.",
-          "framingNote": "Ticker-Format, das militärische Fakten und diplomatische Reaktionen parallel abbildet."
+          "omittedContext": "Die parteipolitische Zusammensetzung der Unterzeichner der Forderung wird nicht näher aufgeschlüsselt.",
+          "framingNote": "Beleuchtet den innenpolitischen Widerstand und die institutionelle Gewaltenteilung in den USA."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "publishedAt": "2026-12-30T01:23:57.000Z",
+          "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+          "publishedAt": "2026-12-30T06:34:34.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Kuba nimmt nach US-Angriff offenbar mehrere Regime-Gegner fest",
-            "Russlands Präsident Putin erklärt sich in Telefonat mit Diaz-Canel solidarisch"
+            "US-Außenminister Rubio versicherte, man strebe keine Vorherrschaft über Kuba an.",
+            "Präsident Trump hat zuvor den Sturz der kubanischen Führung angestrebt.",
+            "Es gibt Hinweise auf Gespräche hinter den Kulissen."
           ],
-          "omittedContext": "Die Reaktionen innerhalb der USA oder im US-Senat werden hier nicht behandelt.",
-          "framingNote": "Liveblog-Beitrag, der die innenpolitischen Repressionen in Kuba als Reaktion auf den Angriff beleuchtet."
+          "omittedContext": "Wer mögliche Gesprächspartner auf kubanischer Seite sind, bleibt Spekulation.",
+          "framingNote": "Analysiert die Widersprüche zwischen den erklärten Zielen und den realen Verhandlungen."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+          "publishedAt": "2026-12-30T06:33:57.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Nordkorea verurteilte die Angriffe und kündigte den Ausbau des Atomwaffenarsenals an.",
+            "Brasiliens Präsident da Silva bekundete Solidarität mit Kuba."
+          ],
+          "omittedContext": "Die ökonomischen und diplomatischen Konsequenzen dieser internationalen Bündnisse werden nicht vertieft.",
+          "framingNote": "Fokussiert auf die globalen Reaktionen verschiedener Staaten auf den US-Militärschlag."
         },
         {
           "sourceId": "welt",
           "sourceName": "WELT",
-          "title": "„Wir werden ein freies Kuba haben“, sagt Trump – Rubio führe Gespräche mit kubanischer Regierung",
-          "url": "https://www.welt.de/politik/ausland/article6b3459ce5a25007e0a370ad9/nach-us-militaerschlag-wir-werden-ein-freies-kuba-haben-sagt-trump-rubio-fuehregespraeche-mit-kubanischer-regierung.html",
-          "publishedAt": "2026-12-30T01:21:39.000Z",
+          "title": "Rubio betont, „keine Vorherrschaft“ über Kuba anzustreben – „Da ist hinter den Kulissen was passiert“",
+          "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
+          "publishedAt": "2026-12-30T06:25:16.000Z",
           "bias": "right",
           "biasScore": 2,
           "ownership": "Axel Springer SE",
           "factuality": "high",
           "keyFacts": [
-            "Trump kündigt freies Kuba an und verweist auf Gespräche durch Rubio",
-            "Geduld mit kubanischer Diktatur laut Trump begrenzt",
-            "Möglicher Bezug von Waffentechnik aus dem Iran im Raum"
+            "Trump vermutet, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
+            "Rubio bekräftigte das Ziel, keine dauerhafte Kontrolle über den Inselstaat zu erlangen."
           ],
-          "omittedContext": "Die völkerrechtliche Kritik am Vorgehen der USA wird in diesem Artikel nicht vertieft.",
-          "framingNote": "Gibt die harte US-Rhetorik wieder und ergänzt strategische Mutmaßungen über iranische Einflüsse."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
-          "publishedAt": "2026-12-30T00:39:41.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Marco Rubio ist bekannter US-Politiker mit kubanischen Wurzeln",
-            "Gilt in Kuba-Politik als eher vorsichtig",
-            "Trumps Politik könnte für Rubios Ambitionen schädlich sein"
-          ],
-          "omittedContext": "Die direkten Details des Angriffs oder der UN-Sitzung stehen hier nicht im Vordergrund.",
-          "framingNote": "Hintergrundanalyse über die innenpolitische Motivation und Rolle von Außenminister Rubio."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Kim Jong Un verurteilt US-Angriff auf Kuba und spricht über »gute Gefühle« für Donald Trump",
-          "url": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f",
-          "publishedAt": "2026-12-30T00:39:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Kim Jong Un verurteilt US-Angriff auf Kuba als tyrannisch",
-            "Nennt USA Feind und betont Atomwaffenschutz",
-            "Betont zugleich Bereitschaft zu guten Beziehungen mit Trump"
-          ],
-          "omittedContext": "Die Reaktionen anderer westlicher Staaten auf den Angriff werden in diesem Kontext nicht genannt.",
-          "framingNote": "Konzentriert sich primär auf die widersprüchliche und markante Reaktion aus Pjöngjang."
-        }
-      ]
-    },
-    {
-      "id": "story_a194bd95fdcd",
-      "title": "Erwarteter Preissprung bei Kraftstoffen zum Jahreswechsel",
-      "summary": "Der Tankstellen-Interessenverband warnt vor massiven Preissteigerungen für Benzin und Diesel ab dem 1. Januar. Autofahrern wird geraten, ihre Tanks noch vor dem Jahreswechsel vollzumachen, da verschiedene steuerliche und regulatorische Änderungen zu einem sprunghaften Anstieg der Literpreise um bis zu über 20 Cent führen könnten. Auch der Mineralölverband blickt besorgt auf die anstehende Preisentwicklung.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 20,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T02:47:19.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
-          "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
-          "publishedAt": "2026-12-30T02:47:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
-            "Deutlicher Anstieg nach dem Jahreswechsel in Aussicht gestellt"
-          ],
-          "omittedContext": "Genaue Cent-Beträge oder die spezifischen gesetzlichen Ursachen für die Erhöhung werden nicht detailliert genannt.",
-          "framingNote": "Sachliche Rundfunkmeldung, die Verbraucher kurz und prägnant vor höheren Kosten warnt."
+          "omittedContext": "Beweise für die iranischen Waffenlieferungen werden im Artikel nicht vorgelegt.",
+          "framingNote": "Kombiniert US-Begründungen mit Einschätzungen von Korrespondenten vor Ort."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Spritpreise: Tankstellenverband erwartet Preissprung ab 1. Januar",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/spritpreise-tankrabatt-thg-quote-diesel-super-e10",
-          "publishedAt": "2026-12-30T00:27:48.000Z",
+          "title": "Konflikt in der Karibik: Trump: USA führen nach Militärschlag Gespräche mit Kuba",
+          "url": "https://www.zeit.de/news/2026-12/30/trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba",
+          "publishedAt": "2026-12-30T06:17:22.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Tankstellenverband erwartet Preissprung ab 1. Januar",
-            "Diesel und Benzin könnten mehr als 20 Cent teurer werden",
-            "Sprecher rät Autofahrern zum Volltanken"
+            "Trump bestätigte direkte Gespräche mit Kuba nach dem Militärschlag.",
+            "Das erklärte Ziel der US-Führung bleibt der Sturz der aktuellen Regierung in Havanna."
           ],
-          "omittedContext": "Eine tiefergehende ökonomische Analyse der genauen Steuerungseffekte fehlt.",
-          "framingNote": "Ratgeberorientierter Nachrichtenbeitrag mit klarem Fokus auf die unmittelbaren Verbraucherfolgen."
+          "omittedContext": "Wann und wo diese Gespräche stattfinden sollen, wird nicht genannt.",
+          "framingNote": "Kurze, faktenorientierte Agenturmeldung zu den jüngsten Äußerungen des US-Präsidenten."
         },
         {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
-          "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1",
-          "publishedAt": "2026-12-29T23:35:00.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Konflikt in der Karibik: Trump: USA führen nach Militärschlag Gespräche mit Kuba",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trump-usa-fuehren-nach-militaerschlag-gespraeche-mit-kuba/100280947.html",
+          "publishedAt": "2026-12-30T06:17:22.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump strebt den Sturz der kubanischen Führung an.",
+            "Außenminister Rubio betonte den Verzicht auf langfristige Vorherrschaft.",
+            "Laut Trump laufen bereits Kontakte und Gespräche mit Havanna."
+          ],
+          "omittedContext": "Die Reaktion der kubanischen Regierung auf diese vermeintlichen Gespräche fehlt.",
+          "framingNote": "Zusammenfassender Überblick über die US-Strategie und die diplomatischen Manöver."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "USA: Rubio: Wollen keine Herrschaft über Kuba",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
+          "publishedAt": "2026-12-30T06:01:39.000Z",
           "bias": "center_left",
           "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
-            "Empfehlung zum Volltanken bis zum Mittag des 31. Dezember",
-            "Angaben stammen vom Tankstellen-Interessenverband"
+            "US-Außenminister Rubio betonte das Selbstbestimmungsrecht des kubanischen Volkes.",
+            "Im UN-Sicherheitsrat wurde scharfe Kritik an dem US-Militärschlag geübt."
           ],
-          "omittedContext": "Die politischen Diskussionen über die zugrundeliegenden Gesetzesänderungen werden nicht vertieft.",
-          "framingNote": "Pragmatischer Verbraucherhinweis mit konkreter Zeitempfehlung für Autofahrer."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Tankstellenverband geht von Preissprung ab Neujahr aus",
-          "url": "https://www.welt.de/wirtschaft/article6b344165a11b8fcd3184e45c/benzin-und-diesel-tankstellenverband-geht-von-preissprung-ab-neujahr-aus.html",
-          "publishedAt": "2026-12-29T23:33:43.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Tankstellenverband rechnet mit Preissprung ab Neujahr",
-            "Super E10 könnte um 20 Cent steigen, Diesel auf bis zu 2,30 Euro",
-            "Mineralölverband rechnet ebenfalls mit Preisanstieg"
-          ],
-          "omittedContext": "Konkrete Hintergrundinformationen zu den parlamentarischen Beschlüssen der Preisanpassung fehlen.",
-          "framingNote": "Fokussiert stark auf die drohenden Höchstpreise an den Zapfsäulen."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Tankstellenverband erwartet Preissprung ab 1. Januar",
-          "url": "https://www.focus.de/panorama/welt/tankstellenverband-erwartet-preissprung-ab-1-januar_55e04f2e-5e6d-4173-b7e3-715193467201.html",
-          "publishedAt": "2026-12-29T23:13:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Tankstellenverband erwartet Preissprung ab 1. Januar",
-            "Autofahrer werden zum schnellen Volltanken aufgerufen"
-          ],
-          "omittedContext": "Die genaue Zusammensetzung der Preiserhöhung wird nicht aufgeschlüsselt.",
-          "framingNote": "Kurze, warnende Verbrauchermeldung im Fokus."
-        }
-      ]
-    },
-    {
-      "id": "story_9043115c0631",
-      "title": "Nato rüstet sich im All gegen russische Atomwaffenpläne",
-      "summary": "Angesichts möglicher Pläne Russlands zur Stationierung von Atomwaffen im Weltraum kündigt die Nato Entschlossenheit an. Nato-Generalsekretär Rutte betont, dass das Bündnis im All alles Nötige tun werde, um der Bedrohung zu begegnen. Russland weist die Vorwürfe derweil zurück, während Experten an frühere Satellitenschäden durch atomare Explosionen im Orbit erinnern.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T03:23:09.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
-          "url": "https://www.welt.de/politik/ausland/article6b347514a11b8fcd3184e4d4/mark-rutte-immer-einen-schritt-voraus-bleiben-nato-ruestet-sich-gegen-russische-atomwaffen-im-weltraum.html",
-          "publishedAt": "2026-12-30T03:23:09.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Nato rüstet sich gegen russische Atomwaffen im Weltraum",
-            "Nato-Generalsekretär Rutte kündigt notwendige Maßnahmen an",
-            "Russland weist die Vorwürfe zurück"
-          ],
-          "omittedContext": "Technische Details zu den angeblichen russischen Weltraumwaffen oder konkreten Stationierungsorten fehlen.",
-          "framingNote": "Einordnung im klassischen Sicherheits- und Verteidigungsstil mit klarem Fokus auf die Aussagen der Nato-Führung."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
-          "url": "https://www.handelsblatt.com/politik/international/wettruesten-im-orbit-nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all/100280973.html",
-          "publishedAt": "2026-12-30T03:07:06.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Berichte über russische Pläne für Atomwaffen im All sorgen für Unruhe",
-            "Historischer Hinweis: Atomexplosionen im All haben früher bereits Satelliten beschädigt"
-          ],
-          "omittedContext": "Konkrete Gegenmaßnahmen der Nato im All werden nicht im Detail erläutert.",
-          "framingNote": "Analytischer Ansatz, der historische Präzedenzfälle heranzieht, um die aktuelle Bedrohung zu untermauern."
-        }
-      ]
-    },
-    {
-      "id": "story_493ae44f24a7",
-      "title": "Debatte um drohende Steuererhöhungen zur Bewältigung künftiger Haushaltslöcher",
-      "summary": "Der Wirtschaftsweise Achim Truger warnt vor erheblichen Finanzierungslücken ab dem Jahr 2028 und hält Steuererhöhungen bei Einkommen oder Mehrwertsteuer für unvermeidbar, um schnell genug Volumen zu generieren. Während die Bundesregierung den Haushalt für 2027 mühsam aufgestellt hat, wird in der Wirtschaftspolitik kontrovers diskutiert, welche Abgaben gerecht und notwendig sind.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T03:14:35.000Z",
-      "articles": [
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Wirtschaftsweiser hält Erhöhung von Einkommen- oder Mehrwertsteuer kaum für vermeidbar",
-          "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-kaum-fuer-vermeidbar.html",
-          "publishedAt": "2026-12-30T03:14:35.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Wirtschaftsweiser Truger hält Erhöhung von Einkommen- oder Mehrwertsteuer für kaum vermeidbar",
-            "Haushaltslöcher ab 2028 erwartet",
-            "Steuererhöhungen sollen schnell Finanzbedarf decken"
-          ],
-          "omittedContext": "Konkrete Einsparpotenziale auf der Ausgabenseite des Staates werden in diesem Artikel nicht diskutiert.",
-          "framingNote": "Wirtschaftspolitischer Ausblick, der Steuererhöhungen als fast logische Konsequenz darstellt."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Deutschlands Finanzlage: „Wirtschaftsweiser“ hält höhere Steuern für kaum vermeidbar",
-          "url": "https://www.handelsblatt.com/politik/deutschland/deutschlands-finanzlage-wirtschaftsweiser-haelt-hoehere-steuern-fuer-kaum-vermeidbar/100280963.html",
-          "publishedAt": "2026-12-30T03:00:49.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Haushalt 2027 mit Ach und Krach beschlossen",
-            "Milliardenlücken für das Folgejahr müssen gestopft werden",
-            "Wirtschaftsweiser hält höhere Steuern für kaum vermeidbar"
-          ],
-          "omittedContext": "Die Frage, welche konkreten Steuern angehoben werden könnten, bleibt offen.",
-          "framingNote": "Konzentriert sich auf die finanzpolitische Realität der Bundesregierung und die Warnungen der Sachverständigen."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Wirtschaftsweiser Truger: Steuererhöhungen kaum vermeidbar",
-          "url": "https://www.focus.de/finanzen/news/wirtschaftsweiser-truger-steuererhoehungen-kaum-vermeidbar_cdd77438-3663-464b-9e5d-b627c7cd84c6.html",
-          "publishedAt": "2026-12-30T03:00:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Wirtschaftsweiser Truger hält Steuererhöhungen für kaum vermeidbar",
-            "Erholung der Wirtschaft wird von ihm ebenfalls für möglich gehalten"
-          ],
-          "omittedContext": "Details zu den Haushaltszahlen oder dem Jahr 2027 fehlen.",
-          "framingNote": "Sehr knappe Zusammenfassung der Aussagen des Wirtschaftsweisen."
-        }
-      ]
-    },
-    {
-      "id": "story_5f0554484f3c",
-      "title": "NABU verleiht Negativpreis „Dinosaurier des Jahres“ an die Bundesregierung",
-      "summary": "Der Naturschutzbund Deutschland (NABU) hat der Bundesregierung den Negativpreis „Dinosaurier des Jahres“ verliehen. Stellvertretend nahm Wirtschaftsministerin Katherina Reiche die Auszeichnung entgegen. Kritisiert wird von Seiten des Verbandes insbesondere die energiepolitische Ausrichtung der Regierung, darunter das Vorgehen beim Bau neuer Gaskaskadierungen beziehungsweise Gaskraftwerke.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 33,
-      "rightPercent": 67,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T02:47:19.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
-          "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
-          "publishedAt": "2026-12-30T02:47:19.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Negativpreis Dinosaurier des Jahres an Wirtschaftsministerin Reiche übergeben",
-            "Preis richtet sich stellvertretend gegen die Energiepolitik der Bundesregierung"
-          ],
-          "omittedContext": "Reaktionen aus dem Wirtschaftsministerium oder der Bundesregierung auf die Auszeichnung fehlen.",
-          "framingNote": "Kurze Meldung über eine traditionelle Umweltverband-Aktion."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Umwelt-Negativpreis für Energiepolitik der Bundesregierung",
-          "url": "https://www.focus.de/panorama/welt/umwelt-negativpreis-fuer-energiepolitik-der-bundesregierung_95a3c2d7-82bc-4ed9-bff9-5f6fa012687d.html",
-          "publishedAt": "2026-12-30T00:40:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "NABU vergibt Negativauszeichnung seit 1993",
-            "Kritik betrifft unter anderem das Vorgehen der Regierung zum Bau neuer Gaskraftwerke",
-            "Wirtschaftsministerin Reiche erhält den Preis stellvertretend"
-          ],
-          "omittedContext": "Der genaue Wortlaut der NABU-Begründung wird nicht in vollem Umfang dargelegt.",
-          "framingNote": "Einordnender Bericht über die Hintergründe der NABU-Kritik an der Energiepolitik."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Naturschutzbund verleiht „Dinosaurier des Jahres“ an Bundesregierung",
-          "url": "https://www.welt.de/wissenschaft/article6b33ee132e7f6136c9ba8459/negativpreis-naturschutzbund-verleiht-dinosaurier-des-jahres-an-bundesregierung.html",
-          "publishedAt": "2026-12-29T23:14:54.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Nabu kürt Energiepolitik der Bundesregierung zum Dinosaurier des Jahres",
-            "Wirtschaftsministerin Katherina Reiche erhält den Negativpreis stellvertretend"
-          ],
-          "omittedContext": "Ausführliche Gegenpositionen der Koalitionsparteien werden nicht genannt.",
-          "framingNote": "Direkte und kompakte Agenturmeldung über die NABU-Entscheidung."
-        }
-      ]
-    },
-    {
-      "id": "story_a20678f327fe",
-      "title": "US-Behörde weitet Sicherheitsprüfung von Tesla-Türschlössern aus",
-      "summary": "Die US-Straßenverkehrs-Aufsichtsbehörde hat ihre Untersuchung von elektrischen Türschlössern bei Tesla-Fahrzeugen ausgeweitet. Im Fokus stehen rund 3,7 Millionen Autos, bei denen ein Stromausfall im Falle eines Unfalls dazu führen kann, dass sich die Türen nicht mehr öffnen lassen. Kritiker sehen darin ein erhebliches Sicherheitsrisiko.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 0,
-      "rightPercent": 100,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-29T23:57:00.000Z",
-      "articles": [
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
-          "url": "https://www.focus.de/panorama/welt/us-behoerde-weitet-untersuchung-von-teslas-tuerschloessern-aus_8cb11003-a86c-4101-b6cb-5d18bc684f19.html",
-          "publishedAt": "2026-12-29T23:57:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
-            "Elektrische Türschlösser gelten Kritikern als Sicherheitsrisiko bei Unfällen"
-          ],
-          "omittedContext": "Reaktionen von Tesla oder Stellungnahmen des Unternehmens zu den Vorwürfen fehlen.",
-          "framingNote": "Verbraucherschutzorientierte Meldung mit Fokus auf technische Risiken."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Türschloss-Fehlfunktion – US-Behörde will 3,7 Millionen Tesla-Fahrzeuge prüfen",
-          "url": "https://www.welt.de/wirtschaft/article6b3444695a25007e0a370a92/elektroautos-tuerschloss-fehlfunktion-us-behoerde-will-3-7-millionen-tesla-fahrzeuge-pruefen.html",
-          "publishedAt": "2026-12-29T23:52:37.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Straßenverkehrs-Aufsicht will 3,7 Millionen Tesla-Fahrzeuge prüfen",
-            "Türschloss-Fehlfunktion bei Stromausfall als Hauptproblem genannt",
-            "Besonders bei Unfällen kann die Störung gefährlich werden"
-          ],
-          "omittedContext": "Ob Tesla bereits Modifikationen angekündigt hat, wird nicht erwähnt.",
-          "framingNote": "Technisch fokussierter Bericht über behördliche Massnahmen gegen den Autohersteller."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Sicherheitsbedenken: US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
-          "url": "https://www.handelsblatt.com/technik/it-internet/sicherheitsbedenken-us-behoerde-weitet-untersuchung-von-teslas-tuerschloessern-aus/100280942.html",
-          "publishedAt": "2026-12-29T23:15:21.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Behörde weitet Untersuchung von Teslas Türschlössern aus",
-            "Elektrische Türschlösser stehen wegen Unfall-Sicherheitsrisiken in der Kritik"
-          ],
-          "omittedContext": "Genaue Fristen für den Abschluss der Untersuchung werden nicht genannt.",
-          "framingNote": "Wirtschaftlich und regulatorisch ausgerichtete Meldung im Handelsblatt."
+          "omittedContext": "Die Details der Wortgefechte im Sicherheitsrat werden nur angerissen.",
+          "framingNote": "Kompakter Überblick über Außenminister-Zitate und UN-Reaktionen."
         }
       ]
     }
