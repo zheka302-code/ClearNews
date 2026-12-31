@@ -1,89 +1,234 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:42:04.482Z",
-  "storyCount": 1,
+  "generatedAt": "2026-12-31T15:40:30.553Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_15b0b783202b",
-      "title": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
-      "summary": "Russland und die Ukraine haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. An der Grenze zwischen Belarus und der Ukraine wurden jeweils 350 Gefangene von jeder Seite übergeben. Damit wurden insgesamt rund 1.400 Menschen im Zuge dieser Vereinbarung freigelassen.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 50,
-      "centerPercent": 25,
-      "rightPercent": 25,
+      "id": "story_ceb4ce18d222",
+      "title": "Vierschanzentournee: Anna-Fay Scharfenberg auf dem Podest",
+      "summary": "Die deutsche Skispringerin Anna-Fay Scharfenberg hat bei der Vierschanzentournee überraschend den dritten Platz belegt. Der Tagessieg in Garmisch-Partenkirchen ging an die Norwegerin Ström. Scharfenberg zeigte sich nach ihrem Erfolg emotional.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T12:13:44.000Z",
+      "latestPublishedAt": "2026-12-31T15:30:36.000Z",
       "articles": [
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Russland und Ukraine beenden Gefangenenaustausch",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-gefangenenaustausch-li.3597521",
-          "publishedAt": "2026-12-31T12:13:44.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "In Belarus wurden 350 Gefangene von jeder Seite übergeben",
-            "Das russische Verteidigungsministerium und die Ukraine bestätigten die Angaben"
-          ],
-          "omittedContext": "Es fehlen Hintergründe zur Gesamtzahl der bisher im Krieg ausgetauschten Gefangenen oder dem genauen Zustand der Freigelassenen.",
-          "framingNote": "Die Süddeutsche Zeitung berichtet sachlich und direkt aus dem Live-Geschehen des Austauschs."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Zum Jahreswechsel - Russland und Ukraine tauschen hunderte Gefangene aus",
-          "url": "https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
-          "publishedAt": "2026-12-31T11:50:58.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ukraine und Russland haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen",
-            "Insgesamt wurden seit gestern 1.400 Menschen freigelassen",
-            "Übergabe von jeweils 350 Gefangenen an der Grenze zwischen Belarus und der Ukraine"
-          ],
-          "omittedContext": "Details zu den Verhandlungen, die zu diesem historischen Austausch führten, werden nicht genannt.",
-          "framingNote": "Der Deutschlandfunk fasst das Ereignis im Rückblick als Meilenstein zusammen."
-        },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html",
-          "publishedAt": "2026-12-31T11:35:10.000Z",
+          "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
+          "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html",
+          "publishedAt": "2026-12-31T15:30:36.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Beide Seiten haben jeweils 350 weitere Gefangene übergeben",
-            "Moskau wirft Kiew vereinzelte Verstöße gegen die Waffenruhe vor",
-            "Trump spricht mit Putin"
+            "Anna-Fay Scharfenberg erreichte den ersten Podestplatz für Deutschland bei der Vierschanzentournee.",
+            "Scharfenberg wurde Zweite (laut Artikeltext, widerspricht anderen Quellen).",
+            "Die Favoritin landete auf Platz zwei."
           ],
-          "omittedContext": "Die genauen Umstände der angeblichen Verstöße werden im Ticker nicht vertieft.",
-          "framingNote": "Die F.A.Z. bettet die Meldung in einen breiteren Liveblog ein, der verschiedene Aspekte des Kriegstages beleuchtet."
+          "omittedContext": "Der Artikel widerspricht der ZDF-Meldung bezüglich der exakten Platzierung (Platz 2 vs. Platz 3).",
+          "framingNote": "Sportlich-emotionales Framing mit Fokus auf die Überraschung durch die Athletin."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Russland und Ukraine tauschen jeweils 350 Kriegsgefangene aus",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-31T11:32:38.000Z",
+          "title": "Vierschanzentournee: Skisprung-Sensation: Scharfenberg wird Dritte und weint",
+          "url": "https://www.zeit.de/news/2026-12/31/skisprung-sensation-scharfenberg-wird-dritte-und-weint",
+          "publishedAt": "2026-12-31T15:14:47.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Russland und Ukraine haben die vorerst letzte Phase ihres Gefangenenaustauschs abgeschlossen",
-            "In Belarus wurden jeweils 350 Kriegsgefangene übergeben"
+            "Anna-Fay Scharfenberg wurde Dritte.",
+            "Die Athletin weinte nach dem Erfolg."
           ],
-          "omittedContext": "Der genaue Zeitplan für mögliche künftige Austausche bleibt offen.",
-          "framingNote": "Die Zeit behandelt das Thema in ihrem fortlaufenden Live-Ticker mit Fokus auf die Modalitäten vor Ort."
+          "omittedContext": "Keine Informationen zum Sieger oder zum Austragungsort.",
+          "framingNote": "Kurze, faktenorientierte Meldung."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Scharfenberg sensationell auf Podest, Sieg geht an Ström",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-garmisch-partenkirchen-scharfenberg-reisch-freitag-100.html",
+          "publishedAt": "2026-12-31T15:13:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Anna-Fay Scharfenberg wurde Dritte.",
+            "Der Tagessieg ging an die Norwegerin Ström.",
+            "Der Wettkampf fand in Garmisch-Partenkirchen statt."
+          ],
+          "omittedContext": "Keine Erwähnung der emotionalen Reaktion der Athletin.",
+          "framingNote": "Sachliche Sportberichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_5a6286cd6c2f",
+      "title": "Rassistisch motivierter Mord an Roma-Mädchen in Ungarn",
+      "summary": "In Ungarn hat der gewaltsame Tod eines neunjährigen Roma-Mädchens landesweites Entsetzen ausgelöst. Der Vorfall wird als vermutlich rassistisch motiviert eingestuft. Beobachter ziehen Parallelen zu früheren Mordserien in der Region.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T15:25:03.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ungarn - Vermutlich rassistischer Mord an Roma-Kind löst Entsetzen aus",
+          "url": "https://www.deutschlandfunk.de/vermutlich-rassistischer-mord-an-roma-kind-loest-entsetzen-aus-100.html",
+          "publishedAt": "2026-12-31T15:25:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein neunjähriges Roma-Mädchen wurde in Ungarn getötet.",
+            "Der Mord wird als vermutlich rassistisch motiviert eingestuft."
+          ],
+          "omittedContext": "Keine Details zu den Hintergründen oder dem Tathergang.",
+          "framingNote": "Kurze, neutrale Nachrichtenzusammenfassung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+          "url": "https://www.zeit.de/news/2026-12/31/nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet",
+          "publishedAt": "2026-12-31T15:15:44.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Roma-Mädchen wurde in Ungarn getötet.",
+            "Es gab vor der Tat rassistische Drohungen."
+          ],
+          "omittedContext": "Keine Informationen zu den Tätern oder dem aktuellen Ermittlungsstand.",
+          "framingNote": "Fokus auf den Kontext der rassistischen Drohungen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+          "url": "https://www.handelsblatt.com/politik/international/minderheiten-nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet/100281248.html",
+          "publishedAt": "2026-12-31T15:15:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Roma-Mädchen wurde in Ungarn getötet.",
+            "Der Fall weckt Erinnerungen an eine frühere Serie rassistischer Mordanschläge."
+          ],
+          "omittedContext": "Keine Details zum konkreten Tathergang.",
+          "framingNote": "Analytisches Framing mit historischem Bezug."
+        }
+      ]
+    },
+    {
+      "id": "story_178513d0ad90",
+      "title": "Lawinenunglück in Kaschmir",
+      "summary": "Ein schwerer Lawinenabgang hat in der indisch kontrollierten Region Kaschmir ein Dorf verschüttet. Es werden zahlreiche Todesopfer befürchtet, während Rettungskräfte nach Verschütteten suchen. Die Region leidet unter einem heftigen Wintereinbruch.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T15:25:03.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet – mehr als 60 Todesopfer befürchtet",
+          "url": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-100.html",
+          "publishedAt": "2026-12-31T15:25:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Lawinenabgang in Kaschmir.",
+            "Mehr als 60 Todesopfer befürchtet."
+          ],
+          "omittedContext": "Keine Details zur genauen Lage des Dorfes.",
+          "framingNote": "Sachliche Kurzmeldung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Dutzende Vermisste: Lawine verschüttet ganzes Dorf in Indien – mindestens 31 Tote",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
+          "publishedAt": "2026-12-31T15:23:24.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Dorf in Kaschmir verschüttet.",
+            "Mindestens 31 Tote bestätigt.",
+            "Etwa 25 Menschen werden noch vermisst."
+          ],
+          "omittedContext": "Keine Erwähnung der Gesamtzahl der befürchteten Opfer.",
+          "framingNote": "Fokus auf die Opferzahlen und die schwierige Lage vor Ort."
+        }
+      ]
+    },
+    {
+      "id": "story_01b67520c164",
+      "title": "US-Importverbot für chinesische Autos",
+      "summary": "US-Präsident Donald Trump hat ein Importverbot für chinesische Fahrzeuge in die USA unterzeichnet. Die Maßnahme soll den amerikanischen Markt vor chinesischer Konkurrenz schützen. Das Verbot ist langfristig angelegt.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T15:25:03.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
+          "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
+          "publishedAt": "2026-12-31T15:25:03.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump unterschrieb Importverbot für chinesische Autos.",
+            "Zusätzlich wurden Zölle auf Kupfer verhängt."
+          ],
+          "omittedContext": "Keine Informationen zur Dauer des Verbots.",
+          "framingNote": "Kurze, faktenorientierte Meldung."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Trump verbietet Import von China Autos in USA bis 2042",
+          "url": "https://www.focus.de/politik/ausland/trump-verbietet-import-von-china-autos-in-usa-bis-2042_8b163846-f58d-4593-83d6-59ac02102910.html",
+          "publishedAt": "2026-12-31T15:12:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Importverbot für chinesische Autos in die USA.",
+            "Das Verbot soll bis 2042 gelten."
+          ],
+          "omittedContext": "Keine Erwähnung der Zölle auf Kupfer.",
+          "framingNote": "Fokus auf die langfristige wirtschaftspolitische Entscheidung."
         }
       ]
     }
