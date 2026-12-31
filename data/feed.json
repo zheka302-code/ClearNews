@@ -1,203 +1,269 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:51:52.791Z",
-  "storyCount": 3,
+  "generatedAt": "2026-12-31T09:44:48.893Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_dd56c0fa4f23",
-      "title": "Tödliches Busunglück im Osten der Türkei",
-      "summary": "Im Osten der Türkei ist ein Reisebus auf einer vereisten Straße eine Klippe hinuntergestürzt. Bei dem schweren Unglück kamen mindestens 23 Menschen ums Leben. Zudem wurden 25 weitere Personen verletzt.",
-      "articleCount": 4,
-      "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 0,
-      "rightPercent": 75,
+      "id": "story_ba2867cd9423",
+      "title": "US-Importverbot für chinesische Autos",
+      "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das den Import chinesischer Autos in die USA bis mindestens 2042 untersagt. Die US-Regierung begründet den Schritt mit nationaler Sicherheit und dem Schutz von Arbeitsplätzen. China reagierte mit scharfer Kritik und warf den USA Protektionismus sowie den Missbrauch wirtschaftlicher Fragen als politische Waffe vor.",
+      "articleCount": 5,
+      "sourceCount": 5,
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T06:38:43.000Z",
+      "latestPublishedAt": "2026-12-31T09:39:06.000Z",
       "articles": [
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Bei einem Busunglück in der Türkei kommen mindestens 23 Menschen ums Leben",
-          "url": "https://www.nzz.ch/panorama/bei-einem-busunglueck-in-der-tuerkei-kommen-mindestens-23-menschen-ums-leben-ld.10105062",
-          "publishedAt": "2026-12-31T06:38:43.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+          "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+          "publishedAt": "2026-12-31T09:39:06.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Ein Reisebus ist im Osten der Türkei verunglückt.",
-            "Der Bus stürzte auf vereister Straße eine Klippe hinunter.",
-            "Mindestens 23 Menschen kamen ums Leben."
+            "Importverbot für chinesische Autos in Kraft",
+            "Beschluss erfolgte im Dezember",
+            "China wirft USA Protektionismus vor"
           ],
-          "omittedContext": "Es werden keine Angaben zu den genauen Ursachen, der Identität der Passagiere oder dem genauen Unfallort gemacht.",
-          "framingNote": "Die NZZ berichtet knapp, sachlich und fokussiert auf die Kernfakten des Unfalls."
+          "omittedContext": "Die genaue Dauer des Verbots bis 2042 wird nicht erwähnt.",
+          "framingNote": "Sachlich-berichtend, fokussiert auf die diplomatische Reaktion Chinas."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
+          "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
+          "publishedAt": "2026-12-31T09:35:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Trump unterschreibt Importverbot für chinesische Autos",
+            "Zusätzliche Zölle auf Kupfer verhängt"
+          ],
+          "omittedContext": "Die Begründung der US-Regierung und die Reaktion Chinas fehlen.",
+          "framingNote": "Kurze, nachrichtliche Zusammenfassung der Maßnahmen."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
+          "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html",
+          "publishedAt": "2026-12-31T09:25:45.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Verbot gilt bis mindestens 2042",
+            "USA verweisen auf nationale Sicherheit und Arbeitsplätze"
+          ],
+          "omittedContext": "Die konkrete Reaktion der chinesischen Regierung wird nur angedeutet.",
+          "framingNote": "Analytisch, ordnet das Verbot in den Kontext der US-Wirtschaftspolitik ein."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Handelsstreit: USA verbieten chinesische Autos bis 2042",
+          "url": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html",
+          "publishedAt": "2026-12-31T09:23:29.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gesetz schließt chinesische Autos bis 2042 aus",
+            "US-Autobauer hatten für das Verbot geworben"
+          ],
+          "omittedContext": "Die geopolitischen Hintergründe werden nur kurz angerissen.",
+          "framingNote": "Wirtschaftsorientierte Berichterstattung."
         },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Unfälle: 23 Tote bei Busunglück im Osten der Türkei",
-          "url": "https://www.zeit.de/news/2026-12/31/23-tote-bei-busunglueck-im-osten-der-tuerkei",
-          "publishedAt": "2026-12-31T06:37:42.000Z",
+          "title": "US-Gesetz zu chinesischen Autos: China kritisiert US-Importverbot für chinesische Autos",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-gesetz-china-autos-donald-trump-gxe",
+          "publishedAt": "2026-12-31T09:15:43.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Es gab ein Busunglück im Osten der Türkei.",
-            "Dabei starben 23 Menschen."
+            "Chinesisches Außenministerium kritisiert US-Importverbot",
+            "Vorwurf: USA nutzen Wirtschaftsfragen als politische Waffe"
           ],
-          "omittedContext": "Der Artikel enthält kaum Fließtext und lässt jegliche Details zu Verletzten oder Hintergründen aus.",
-          "framingNote": "ZEIT Online bietet hier lediglich eine ultrakurze Meldung an."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Mindestens 23 Tote bei Busunglück im Osten der Türkei",
-          "url": "https://www.focus.de/panorama/welt/mindestens-23-tote-bei-busunglueck-im-osten-der-tuerkei_682e4747-5a32-47c0-a1e4-3a43f7ecebff.html",
-          "publishedAt": "2026-12-31T06:30:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Reisebus verunglückte im Osten der Türkei.",
-            "Es gibt mindestens 23 Tote."
-          ],
-          "omittedContext": "Es fehlen Informationen über Verletzte, die genaue Unfallursache oder den Hergang.",
-          "framingNote": "Focus fasst das Ereignis in einer sehr kurzen Eilmeldung zusammen."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "23 Tote bei Busunglück im Osten der Türkei",
-          "url": "https://www.welt.de/politik/ausland/article6b35f2c25a25007e0a3723f0/provinz-erzurum-23-tote-bei-busunglueck-im-osten-der-tuerkei.html",
-          "publishedAt": "2026-12-31T06:17:56.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Mindestens 23 Menschen starben bei einem Reisebusunglück im Osten der Türkei.",
-            "25 weitere Personen wurden verletzt.",
-            "Straßen- und Wetterverhältnisse könnten ursächlich gewesen sein."
-          ],
-          "omittedContext": "Es wird nicht genannt, von welchem Reiseunternehmen der Bus stammte oder wohin die Fahrt ging.",
-          "framingNote": "WELT liefert einen etwas ausführlicheren Kurzbericht, der auch mögliche Wetterfaktoren einbezieht."
+          "omittedContext": "Die Details des US-Gesetzes werden nicht erläutert.",
+          "framingNote": "Fokussiert auf die chinesische Perspektive."
         }
       ]
     },
     {
-      "id": "story_2df2b06cd660",
-      "title": "Wachstum der Elektromobilität in Deutschland im Jahr 2026",
-      "summary": "Bundesverkehrsminister Steffen Bilger zieht eine positive Bilanz der Elektromobilität für das Jahr 2026. Demnach war mehr als jeder vierte Neuzulassung ein Elektroauto. Insgesamt wurden im Laufe des Jahres über 800.000 E-Autos neu zugelassen.",
+      "id": "story_fe648653747e",
+      "title": "Neujahrsansprache von Bundeskanzler Merz",
+      "summary": "In seiner vorab veröffentlichten Neujahrsansprache mahnt Bundeskanzler Merz zu Zuversicht und Geduld. Er betont die Notwendigkeit, den Reformkurs in den Bereichen Gesundheit, Pflege und Rente fortzusetzen, um den Sozialstaat für kommende Generationen bezahlbar zu halten. Zudem bekräftigt er die Absicht, die Wirtschaft zu entlasten und die Ukraine weiterhin zu unterstützen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 0,
+      "centerPercent": 50,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T09:35:22.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+          "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+          "publishedAt": "2026-12-31T09:35:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz fordert Fortsetzung des Reformkurses",
+            "Reformbedarf bei Gesundheit, Pflege und Rente",
+            "Forderung nach Erleichterungen für die Wirtschaft"
+          ],
+          "omittedContext": "Die Unterstützung für die Ukraine wird in diesem Artikel nicht explizit genannt.",
+          "framingNote": "Fokussiert auf die innenpolitische Agenda und die Begründung der Reformen."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Neujahrsansprache: Merz ruft trotz Krisen zu Hoffnung im neuen Jahr auf",
+          "url": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html",
+          "publishedAt": "2026-12-31T08:55:29.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz ruft zu Hoffnung auf",
+            "Festhalten an Reformen bei Rente, Gesundheit und Soziales",
+            "Ukraine-Unterstützung bleibt Ziel"
+          ],
+          "omittedContext": "Die wirtschaftlichen Entlastungsforderungen werden weniger detailliert dargestellt.",
+          "framingNote": "Neutral-zusammenfassend."
+        }
+      ]
+    },
+    {
+      "id": "story_4b13a79e4cf3",
+      "title": "Lawinenunglück in Indien",
+      "summary": "Im Norden Indiens haben schwere Schneefälle zu Lawinen und Erdrutschen geführt, bei denen zahlreiche Menschen ums Leben kamen. Ein ganzes Dorf im indischen Teil Kaschmirs wurde verschüttet und von der Außenwelt abgeschnitten. Behörden befürchten bis zu 60 Todesopfer durch die Naturkatastrophe.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T09:35:22.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Starker Schneefall - 28 Tote in Nordindien durch Lawinen und Erdrutsche",
+          "url": "https://www.deutschlandfunk.de/28-tote-in-nordindien-durch-lawinen-und-erdrutsche-102.html",
+          "publishedAt": "2026-12-31T09:35:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 28 Tote in Nordindien",
+            "Ursache: tagelanger starker Schneefall"
+          ],
+          "omittedContext": "Die spezifische Situation des verschütteten Dorfes wird nicht erwähnt.",
+          "framingNote": "Sachliche Kurzmeldung."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "60 Tote befürchtet: Lawine in Indien verschüttet ganzes Dorf",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/lawine-in-kaschmir-verschuettet-ganzes-dorf-bis-zu-60-tote-befuerchtet-accg-201817449.html",
+          "publishedAt": "2026-12-31T09:33:38.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "60 Tote befürchtet",
+            "Dorf in Kaschmir verschüttet",
+            "Rettungsarbeiten laufen an"
+          ],
+          "omittedContext": "Die Gesamtzahl der Opfer in der Region wird nicht mit der Zahl der Vermissten im Dorf abgeglichen.",
+          "framingNote": "Dramatisierend, fokussiert auf das Schicksal des Dorfes."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Schneefälle und Lawinen: Lawine in Indien verschüttet Dorf - etwa 60 Tote befürchtet",
+          "url": "https://www.zeit.de/news/2026-12/31/lawine-in-indien-verschuettet-dorf-etwa-60-tote-befuerchtet",
+          "publishedAt": "2026-12-31T09:21:27.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Lawine verschüttet Dorf",
+            "Etwa 60 Tote befürchtet"
+          ],
+          "omittedContext": "Hintergrundinformationen zur Rettungssituation fehlen.",
+          "framingNote": "Kurze Nachrichtenzusammenfassung."
+        }
+      ]
+    },
+    {
+      "id": "story_b08eba2f872c",
+      "title": "Sicherheitsvorkehrungen zu Silvester in Berlin",
+      "summary": "Die Berliner Polizei bereitet sich mit einem Großaufgebot auf die Silvesternacht vor, um einen reibungslosen Ablauf zu gewährleisten. Rund 3000 Beamte sind im Einsatz, zudem wurden spezielle Böller-Verbotszonen eingerichtet. Die Behörden reagieren damit auf die Erfahrungen der Vorjahre und die allgemeine Sicherheitslage.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T06:42:45.000Z",
+      "latestPublishedAt": "2026-12-31T09:28:12.000Z",
       "articles": [
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "verletzte einsatzkräfte: Berliner Polizei bereit für Silvester",
+          "url": "https://www.faz.net/video/berliner-polizei-bereit-fuer-silvester-201817442.html",
+          "publishedAt": "2026-12-31T09:28:12.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Rund 3000 Beamte im Einsatz",
+            "Böller-Verbotszonen eingerichtet"
+          ],
+          "omittedContext": "Die Begründung für die Maßnahmen wird nur implizit durch den Titel angedeutet.",
+          "framingNote": "Fokussiert auf die Einsatzbereitschaft."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Elektroautos: Mehr als jeder vierte Neuwagen war 2026 ein E-Auto",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/elektroauto-neuzulassungen-verkehrsminister-steffen-bilger-cdu-ladeinfrastruktur",
-          "publishedAt": "2026-12-31T06:42:45.000Z",
+          "title": "Berliner Polizei bereit für Silvester",
+          "url": "https://www.zeit.de/video/2026-12/berliner-polizei-bereit-fuer-silvester",
+          "publishedAt": "2026-12-31T09:09:25.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Mehr als jeder vierte Neuwagen war 2026 ein Elektroauto.",
-            "Es wurden in diesem Jahr mehr als 800.000 E-Autos neu zugelassen.",
-            "Verkehrsminister Steffen Bilger sieht die E-Mobilität auf Wachstumskurs."
+            "Polizei mit Großaufgebot",
+            "Ziel: reibungslose Silvesternacht"
           ],
-          "omittedContext": "Es fehlen Vergleiche zu den Vorjahren oder Details zur künftigen staatlichen Förderung.",
-          "framingNote": "ZEIT Online berichtet wirtschafts- und verkehrspolitisch neutral über die Zulassungszahlen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
-          "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
-          "publishedAt": "2026-12-31T06:41:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Verkehrsminister Bilger sieht die Elektromobilität auf Wachstumskurs.",
-            "Gut jeder vierte Neuwagen im Jahr 2026 war ein E-Auto."
-          ],
-          "omittedContext": "Konkrete Gesamtzahlen oder die genaue Aufschlüsselung der Neuzulassungen werden nicht erwähnt.",
-          "framingNote": "Der Deutschlandfunk zitiert den Verkehrsminister direkt und setzt den Fokus auf die offizielle politische Einordnung."
-        }
-      ]
-    },
-    {
-      "id": "story_df52d45b5435",
-      "title": "SPD drängt auf Reform der Erbschaftsteuer",
-      "summary": "Angesichts eines anstehenden Urteils des Bundesverfassungsgerichts fordert die SPD eine zeitnahe Reform der Erbschaftsteuer. Die Partei kritisiert bestehende Privilegien für große Vermögen und Unternehmensvermögen als ungerechte Ungleichbehandlung. Ziel ist es, Steuerprivilegien abzuschaffen.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-31T06:41:43.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Regierungskoalition - SPD drängt erneut auf Reform der Erbschaftsteuer",
-          "url": "https://www.deutschlandfunk.de/spd-draengt-erneut-auf-reform-der-erbschaftsteuer-100.html",
-          "publishedAt": "2026-12-31T06:41:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die SPD spricht sich erneut für eine Erbschaftsteuerreform aus."
-          ],
-          "omittedContext": "Gründe, genaue Forderungen und der Bezug zum Bundesverfassungsgericht fehlen in dieser Kurzmeldung.",
-          "framingNote": "Der Deutschlandfunk bringt eine sehr knappe, neutrale Nachricht über den Vorstoß."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "„Diese Ungleichbehandlung ist ungerecht“ – SPD drängt auf Reform der Erbschaftssteuer",
-          "url": "https://www.welt.de/politik/deutschland/article6b35e4e85a25007e0a37237d/erbschaftssteuer-reform-diese-ungleichbehandlung-ist-ungerecht-spd-draengt-auf-reform-der-erbschaftssteuer.html",
-          "publishedAt": "2026-12-31T06:13:38.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Ein Urteil des Bundesverfassungsgerichts zum Erbschaftsteuerrecht steht im kommenden Jahr an.",
-            "Die SPD drängt auf ein Ende der Privilegien für große Vermögen."
-          ],
-          "omittedContext": "Es wird nicht im Detail beleuchtet, wie die CDU oder der Koalitionspartner zu diesen Forderungen stehen.",
-          "framingNote": "WELT rahmt das Thema mit emotionaleren Zitaten („Diese Ungleichbehandlung ist ungerecht“) und ordnet es politisch ein."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "\"Ungerechte Ungleichbehandlung\": SPD drängt auf zeitnahe Erbschaftsteuer-Reform",
-          "url": "https://www.n-tv.de/politik/SPD-draengt-auf-zeitnahe-Erbschaftsteuer-Reform-id31691345.html",
-          "publishedAt": "2026-12-31T06:13:07.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Die SPD fordert eine zeitnahe Reform der Erbschaftsteuer.",
-            "Im kommenden Monat wird ein Urteil des Bundesverfassungsgerichts erwartet.",
-            "Die Partei hofft auf ein Einlenken der CDU bei Privilegien für Unternehmensvermögen."
-          ],
-          "omittedContext": "Es wird offen gelassen, welche konkreten Steuersätze oder Freigrenzen die SPD anstrebt.",
-          "framingNote": "n-tv berichtet sachlich über den politischen Druck vor dem anstehenden Karlsruher Urteil."
+          "omittedContext": "Details zu Verbotszonen fehlen.",
+          "framingNote": "Sachlich-berichtend."
         }
       ]
     }
