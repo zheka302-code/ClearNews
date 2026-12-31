@@ -1,169 +1,309 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T21:31:12.096Z",
-  "storyCount": 5,
+  "generatedAt": "2026-12-31T00:35:09.234Z",
+  "storyCount": 8,
   "stories": [
     {
-      "id": "story_82d41ecbc897",
-      "title": "US-Angriff auf Kuba und internationale Reaktionen",
-      "summary": "Die USA haben Hafenanlagen in Kuba bombardiert, was international auf scharfe Kritik und völkerrechtliche Bedenken stößt. Während Präsident Trump den Angriff als notwendige Maßnahme gegen den Kommunismus verteidigt, zweifelt die Bundesregierung an der Rechtmäßigkeit des Einsatzes. Die Schweiz hat sich als Vermittler zwischen den beiden Staaten angeboten.",
-      "articleCount": 8,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 88,
-      "rightPercent": 12,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T21:08:14.000Z",
+      "id": "story_b00865ea9a2c",
+      "title": "Neujahrsansprache von Bundeskanzler Friedrich Merz",
+      "summary": "Bundeskanzler Friedrich Merz hat in seiner Neujahrsansprache die Bevölkerung zu Zuversicht, Geduld und Zusammenhalt aufgerufen. Er betonte die Notwendigkeit, Reformen schrittweise anzugehen und die Stärke der Demokratie zu wahren. Trotz Kritik an der Koalition warb er für Vertrauen in den eingeschlagenen politischen Kurs für das Jahr 2027.",
+      "articleCount": 11,
+      "sourceCount": 10,
+      "leftPercent": 37,
+      "centerPercent": 36,
+      "rightPercent": 27,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-30T23:20:36.000Z",
       "articles": [
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
-          "url": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
-          "publishedAt": "2026-12-30T21:08:14.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "US-Angriff auf Einrichtungen am Hafen von Havanna",
-            "Donald Trump spricht von guten Gesprächen mit Kuba",
-            "Havanna widerspricht der Darstellung von Trump"
-          ],
-          "omittedContext": "Die völkerrechtliche Einordnung des Angriffs wird hier nur durch die Gegenüberstellung der Positionen angedeutet, aber nicht vertieft.",
-          "framingNote": "Berichtet neutral über die widersprüchlichen Aussagen der beteiligten Regierungen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-          "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Bundesregierung zweifelt an Völkerrechts-Konformität des US-Angriffs",
-            "Regierungssprecher betont fehlende Beweise für Rechtmäßigkeit"
-          ],
-          "omittedContext": "Die konkreten Gründe für den Angriff seitens der USA werden hier nicht genannt.",
-          "framingNote": "Fokussiert auf die offizielle Haltung der deutschen Regierung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Interview der Woche - Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
-          "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Völkerrechtler Claus Kreß bewertet Angriff als Völkerrechtsverstoß",
-            "USA wenden sich laut Kreß vom Gewaltverbot ab"
-          ],
-          "omittedContext": "Die US-amerikanische Begründung für den Angriff fehlt in diesem Beitrag.",
-          "framingNote": "Analytisch-kritische Einordnung durch einen Experten."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
-          "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "UNO-Sicherheitsrat beriet über US-Angriff auf Kuba",
-            "US-Vertreter Waltz verteidigt Angriff als Schutz vor militärischer Bedrohung"
-          ],
-          "omittedContext": "Die Reaktionen anderer Sicherheitsratsmitglieder außer Russland werden nicht detailliert aufgeführt.",
-          "framingNote": "Sachliche Zusammenfassung der Sitzung im Sicherheitsrat."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\"",
-          "url": "https://www.deutschlandfunk.de/trump-zu-angriff-auf-kuba-wollen-kommunismus-aus-dieser-hemisphaere-vertreiben-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump begründet Angriff mit Ziel, Kommunismus aus der Hemisphäre zu vertreiben",
-            "Außenminister Rubio betont, USA streben keine Herrschaft über Kuba an"
-          ],
-          "omittedContext": "Die völkerrechtliche Debatte wird hier zugunsten der politischen Begründung Trumps in den Hintergrund gestellt.",
-          "framingNote": "Konzentriert sich auf die politische Rhetorik der US-Regierung."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Sicherheitsberater - Ex-Botschafter Heusgen: Reaktion der Bundesregierung auf US-Angriff in Kuba \"sehr schwach\"",
-          "url": "https://www.deutschlandfunk.de/ex-botschafter-heusgen-reaktion-der-bundesregierung-auf-us-angriff-in-kuba-sehr-schwach-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Ex-Botschafter Heusgen kritisiert Reaktion der Bundesregierung als sehr schwach"
-          ],
-          "omittedContext": "Die Hintergründe der diplomatischen Zurückhaltung der Bundesregierung werden nicht erläutert.",
-          "framingNote": "Kritische Einordnung durch einen ehemaligen Diplomaten."
-        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
-          "url": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html",
-          "publishedAt": "2026-12-30T19:36:38.000Z",
+          "title": "\"Ich kenne Ihre Erwartungen\": Merz bittet Bevölkerung um Geduld und Zuversicht für 2027",
+          "url": "https://www.n-tv.de/politik/Merz-bittet-Bevoelkerung-um-Geduld-und-Zuversicht-fuer-2027-id31690163.html",
+          "publishedAt": "2026-12-30T23:20:36.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bundesregierung hält US-Angriff für völkerrechtswidrig",
-            "Forderung nach Diplomatie statt Eskalation"
+            "Friedrich Merz hält seine zweite Neujahrsansprache",
+            "Aufruf zu Geduld und Zuversicht für 2027",
+            "Fokus auf Reformen und Erfolge"
           ],
-          "omittedContext": "Die konkreten militärischen Auswirkungen des Angriffs auf Kuba werden nicht beschrieben.",
-          "framingNote": "Fokussiert auf die Verschärfung des diplomatischen Tons der Bundesregierung."
+          "omittedContext": "Die spezifischen Reformvorhaben, auf die sich Merz bezieht, werden nicht im Detail erläutert.",
+          "framingNote": "Der Artikel rahmt die Rede als Versuch des Kanzlers, trotz schwieriger Weltlage und interner Kritik Optimismus zu verbreiten."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Neujahrsansprache: „Seien wir geduldig, wenn die Demokratie Zeit braucht“",
+          "url": "https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606",
+          "publishedAt": "2026-12-30T23:11:01.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kanzler bittet um Vertrauen",
+            "Regierungskurs soll in kleinen Schritten fortgesetzt werden"
+          ],
+          "omittedContext": "Die konkreten Krisen, auf die der Kanzler anspielt, werden nicht näher benannt.",
+          "framingNote": "Der Artikel fokussiert auf die Bitte um Geduld und die Fortsetzung des Regierungskurses."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
+          "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362",
+          "publishedAt": "2026-12-30T23:07:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz fordert Geduld, Kompromissbereitschaft und Ausdauer",
+            "Zitat: 'Seien wir geduldig, wenn die Demokratie Zeit braucht'"
+          ],
+          "omittedContext": "Die Hintergründe zur Kritik an der Koalition werden nur angedeutet.",
+          "framingNote": "Der Artikel zitiert direkt aus dem vorab verbreiteten Redetext."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe",
+          "publishedAt": "2026-12-30T23:04:45.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz beschwört Kurs der Mitte",
+            "Bitte um Verständnis für Reformschritte"
+          ],
+          "omittedContext": "Es fehlen Details zu den inhaltlichen Schwerpunkten der Reformen.",
+          "framingNote": "Der Artikel ordnet die Rede als Appell zur Mäßigung ein."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "„Lassen wir nicht zu, dass die Spaltung unser Land prägt“, appelliert Merz an die Deutschen",
+          "url": "https://www.welt.de/politik/article6b3517f2a11b8fcd3184f3d9/friedrich-merz-lassen-wir-nicht-zu-dass-die-spaltung-unser-land-praegt-appelliert-der-kanzler-an-die-deutschen.html",
+          "publishedAt": "2026-12-30T23:02:42.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Appell gegen Spaltung des Landes",
+            "Sicherheit als wichtigste Nachricht hervorgehoben"
+          ],
+          "omittedContext": "Die genauen Gründe für die Sorge vor Spaltung werden nicht vertieft.",
+          "framingNote": "Der Artikel hebt den emotionalen Appell gegen gesellschaftliche Spaltung hervor."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Bundesregierung: Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
+          "url": "https://www.zeit.de/news/2026-12/31/merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition",
+          "publishedAt": "2026-12-30T23:01:06.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz wirbt für Zuversicht",
+            "Aufruf zum Zutrauen in die Koalition"
+          ],
+          "omittedContext": "Die Gründe für die Skepsis gegenüber der Koalition werden nicht explizit genannt.",
+          "framingNote": "Der Artikel ist neutral und kurz gehalten."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Bundesregierung: Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition/100281179.html",
+          "publishedAt": "2026-12-30T23:01:06.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweite Neujahrsansprache von Merz",
+            "Aufruf zur Stärkung von Gemeinsamkeiten"
+          ],
+          "omittedContext": "Die Frage nach dem Zustand der Koalition wird nur rhetorisch gestellt.",
+          "framingNote": "Der Artikel stellt die Frage nach der internen Stabilität der Regierung in den Vordergrund."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+          "publishedAt": "2026-12-30T23:00:35.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Aufruf zu Zuversicht und Zusammenhalt",
+            "Ankündigung von Entschlossenheit bei Sozial- und Wirtschaftspolitik"
+          ],
+          "omittedContext": "Die spezifischen Maßnahmen der Sozial- und Wirtschaftspolitik fehlen.",
+          "framingNote": "Der Artikel ordnet die Rede in den Kontext der Kritik an der Koalition ein."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Merz: \"Lassen wir nicht zu, dass Spaltung unser Land prägt\"",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+          "publishedAt": "2026-12-30T23:00:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Merz wirbt für Geduld und Zuversicht",
+            "Vertrauen in freiheitliche Demokratie gefordert"
+          ],
+          "omittedContext": "Die Bedrohungsszenarien für die Demokratie werden nicht konkretisiert.",
+          "framingNote": "Der Artikel ist sachlich und zusammenfassend."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Neujahrsansprache: Merz warnt vor dem Einfluss radikaler Kräfte",
+          "url": "https://www.faz.net/aktuell/politik/inland/merz-ruft-in-neujahrsrede-zu-vertrauen-in-deutschlands-staerke-auf-201815185.html",
+          "publishedAt": "2026-12-30T23:00:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Warnung vor radikalen Kräften",
+            "Aufruf, stolz auf das Land zu sein"
+          ],
+          "omittedContext": "Die Definition der 'radikalen Kräfte' bleibt vage.",
+          "framingNote": "Der Artikel betont die mahnende Komponente der Rede."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Nach US-Angriff auf Kuba - Schweiz bietet sich zur Vermittlung an",
-          "url": "https://www.deutschlandfunk.de/schweiz-bietet-sich-zur-vermittlung-an-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "title": "Neujahrsansprache - Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
+          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Schweiz bietet Vermittlung zwischen USA und Kuba an"
+            "Merz kündigt Fortsetzung des Reformkurses für 2027 an",
+            "Schwarz-rote Koalition als Akteur genannt"
           ],
-          "omittedContext": "Die Erfolgsaussichten einer solchen Vermittlung werden nicht bewertet.",
-          "framingNote": "Kurze Meldung über diplomatische Bemühungen."
+          "omittedContext": "Die inhaltlichen Details des Reformkurses fehlen.",
+          "framingNote": "Der Artikel konzentriert sich auf die politische Ankündigung der Koalition."
         }
       ]
     },
     {
-      "id": "story_a4f041ff73f8",
-      "title": "Ukraine-Krieg: Waffenruhe und Gefangenenaustausch",
-      "summary": "Kurz vor einer geplanten 48-stündigen Waffenruhe zum Jahreswechsel kam es in der Ukraine zu massiven russischen Angriffen, die weite Teile Kyjiws von der Stromversorgung abschnitten. Parallel dazu findet ein umfangreicher Gefangenenaustausch zwischen Russland und der Ukraine statt. Präsident Selenskyj forderte angesichts der Lage eine deutliche Reaktion der USA.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
+      "id": "story_032311b8dceb",
+      "title": "Zweite Waffenruhe im Ukraine-Krieg zum Jahreswechsel",
+      "summary": "Im Ukraine-Krieg ist eine zweitägige Waffenruhe in Kraft getreten, die bis Freitagabend andauern soll. Trotz der Vereinbarung kam es im Vorfeld zu heftigen gegenseitigen Angriffen und einem Gefangenenaustausch. Die Lage bleibt angespannt, während Russland zudem die Verstärkung seiner Truppen in Kaliningrad plant.",
+      "articleCount": 7,
+      "sourceCount": 7,
+      "leftPercent": 29,
+      "centerPercent": 28,
+      "rightPercent": 43,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T21:17:57.000Z",
+      "latestPublishedAt": "2026-12-30T23:51:16.000Z",
       "articles": [
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft – nach heftigen gegenseitigen Angriffen",
+          "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html",
+          "publishedAt": "2026-12-30T23:51:16.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweite von drei Feuerpausen läuft",
+            "Tödliche Angriffe vor Beginn der Waffenruhe"
+          ],
+          "omittedContext": "Die Hintergründe der drei vereinbarten Feuerpausen werden nicht erklärt.",
+          "framingNote": "Der Artikel betont die Fragilität der Waffenruhe."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht",
+          "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-in-kraft-getreten-erneut-gefangene-ausgetauscht-100.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Waffenruhe begann um 22 Uhr",
+            "Dauer: zwei Tage",
+            "Gefangenenaustausch stattgefunden"
+          ],
+          "omittedContext": "Die Details zum Gefangenenaustausch fehlen.",
+          "framingNote": "Der Artikel ist rein informativ und chronologisch."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Ukraine-Krieg: Zweite von drei Feuerpausen im Ukraine-Krieg läuft",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft/100280974.html",
+          "publishedAt": "2026-12-30T22:33:44.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "48-stündige Waffenruhe",
+            "Gefangenenaustausch erfolgt"
+          ],
+          "omittedContext": "Die strategischen Ziele der Waffenruhe werden nicht beleuchtet.",
+          "framingNote": "Der Artikel stellt die Belastbarkeit der Vereinbarung in Frage."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Ukrainekrieg: Russland und Ukraine lassen zum Jahreswechsel die Waffen schweigen",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-tukraine-und-russland-halten-zu-silvester-die-waffen-an-faz-110683325.html",
+          "publishedAt": "2026-12-30T21:38:36.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Zweite von drei Feuerpausen",
+            "Trump sprach mit Putin",
+            "Bergleute in Krywyj Rih befreit"
+          ],
+          "omittedContext": "Die Details zum Gespräch zwischen Trump und Putin fehlen.",
+          "framingNote": "Der Artikel bietet eine Übersicht in Liveblog-Form."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Krieg in der Ukraine: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+          "publishedAt": "2026-12-30T21:33:58.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Waffenruhe zwischen Moskau und Kiew vereinbart",
+            "Heftige Angriffe im Vorfeld"
+          ],
+          "omittedContext": "Die diplomatischen Kanäle, die zur Waffenruhe führten, werden nicht genannt.",
+          "framingNote": "Der Artikel ordnet die Waffenruhe in den Kontext der vorangegangenen Gewalt ein."
+        },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
@@ -175,12 +315,12 @@
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "48-stündige Waffenruhe zum Jahreswechsel geplant",
-            "Gefangenenaustausch zwischen Ukraine und Russland",
-            "Heftige Angriffe kurz vor Beginn der Feuerpause"
+            "48 Stunden Waffenruhe",
+            "Gefangenenaustausch",
+            "Heftige Angriffe kurz vor Inkrafttreten"
           ],
-          "omittedContext": "Die Auswirkungen der Angriffe auf die Infrastruktur werden nur allgemein erwähnt.",
-          "framingNote": "Neutraler Überblick über die aktuelle militärische Lage."
+          "omittedContext": "Die Auswirkungen der Angriffe auf die Zivilbevölkerung werden nur kurz erwähnt.",
+          "framingNote": "Der Artikel ist sachlich und faktenorientiert."
         },
         {
           "sourceId": "spiegel",
@@ -193,143 +333,211 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Großflächiger Angriff Russlands auf Kyjiw",
-            "Große Teile der Hauptstadt ohne Strom",
-            "Selenskyj fordert Reaktion von Donald Trump"
+            "Großflächiger Angriff Russlands vor Waffenruhe",
+            "Kyjiw teilweise ohne Strom",
+            "Selenskyj fordert Reaktion von Trump"
           ],
-          "omittedContext": "Die Details zum geplanten Gefangenenaustausch werden hier nicht genannt.",
-          "framingNote": "Fokussiert auf die humanitären Folgen und die politische Forderung Selenskyjs."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
-          "url": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Größter Gefangenenaustausch zwischen Ukraine und Russland",
-            "Insgesamt 1.400 Soldaten betroffen",
-            "Eingeschlossene Bergleute befreit"
-          ],
-          "omittedContext": "Die zeitliche Nähe zur Waffenruhe wird hier nicht explizit als Kontext für die Gesamtlage genutzt.",
-          "framingNote": "Fokussiert auf den humanitären Aspekt des Gefangenenaustauschs."
-        },
+          "omittedContext": "Die genaue Art der geforderten Reaktion von Trump wird nicht spezifiziert.",
+          "framingNote": "Der Artikel fokussiert auf die humanitäre Lage und die politische Forderung Selenskyjs."
+        }
+      ]
+    },
+    {
+      "id": "story_321d371d2db3",
+      "title": "US-Angriff auf Kuba und diplomatische Spannungen",
+      "summary": "Nach einem US-Angriff auf Einrichtungen am Hafen von Havanna gibt es widersprüchliche Aussagen über den Status der diplomatischen Beziehungen. Während die USA von Gesprächen sprechen, bestreitet Kuba formelle Verhandlungen und betont seine Souveränität. Die Bundesregierung hat ihre Zweifel an der Völkerrechtskonformität des Angriffs bekräftigt.",
+      "articleCount": 6,
+      "sourceCount": 4,
+      "leftPercent": 50,
+      "centerPercent": 33,
+      "rightPercent": 17,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T00:14:09.000Z",
+      "articles": [
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-30T20:03:34.000Z",
+          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+          "url": "https://www.zeit.de/news/2026-12/28/fuenf-dinge-die-man-ueber-kuba-wissen-sollte",
+          "publishedAt": "2026-12-31T00:14:09.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Großteil Kyjiws nach Raketenangriffen ohne Strom",
-            "Russland kündigt neue Verhandlungen für Januar an"
+            "Kein formeller Dialog mit Washington",
+            "Aussage des kubanischen Vizeaußenministers"
           ],
-          "omittedContext": "Die Details zur Waffenruhe werden nur kurz angerissen.",
-          "framingNote": "Kurze Zusammenfassung der aktuellen Lage im Liveblog-Stil."
+          "omittedContext": "Der Kontext des US-Angriffs wird hier nicht erwähnt.",
+          "framingNote": "Der Artikel konzentriert sich rein auf die diplomatische Dementi-Ebene."
         },
         {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Grosse Teile von Kiew nach russischen Angriffen ohne Strom +++ Trump: Habe das Gefühl, Putin will Frieden",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
-          "publishedAt": "2026-12-30T19:39:25.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+          "url": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
+          "publishedAt": "2026-12-31T00:14:09.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Große Teile von Kiew ohne Strom",
-            "Trump äußert Gefühl, dass Putin Frieden will"
+            "US-Angriff auf Hafen von Havanna",
+            "Trump spricht von guten Gesprächen",
+            "Kuba widerspricht"
           ],
-          "omittedContext": "Die Hintergründe zu Trumps Aussage werden nicht weiter ausgeführt.",
-          "framingNote": "Ticker-Format mit Fokus auf aktuelle Ereignisse."
+          "omittedContext": "Die Gründe für den US-Angriff werden nicht genannt.",
+          "framingNote": "Der Artikel stellt die gegensätzlichen Narrative von Trump und Havanna gegenüber."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+          "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung zweifelt an Völkerrechtskonformität des US-Angriffs",
+            "Regierungssprecher äußert sich in Berlin"
+          ],
+          "omittedContext": "Die Details der völkerrechtlichen Argumentation fehlen.",
+          "framingNote": "Der Artikel beleuchtet die deutsche diplomatische Position."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro",
+          "publishedAt": "2026-12-30T21:36:48.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kubas Präsident ruft zur Einheit auf",
+            "Keine Verhandlungen laut Außenministerium"
+          ],
+          "omittedContext": "Die Auswirkungen des Angriffs auf die Infrastruktur werden nicht beschrieben.",
+          "framingNote": "Der Artikel fokussiert auf die kubanische Innenpolitik und den Widerstand gegen US-Druck."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
+          "url": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd",
+          "publishedAt": "2026-12-30T21:35:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Präsident Díaz-Canel attackiert Trump-Regierung",
+            "Kubanische Exilgemeinde als 'Mafia' bezeichnet"
+          ],
+          "omittedContext": "Die Hintergründe der Spannungen mit der Exilgemeinde werden nur angerissen.",
+          "framingNote": "Der Artikel ist in einem konfrontativen Ton verfasst."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Interview der Woche - Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
+          "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Völkerrechtler Claus Kreß wertet Angriff als Völkerrechtsverstoß",
+            "USA wenden sich laut Kreß vom Gewaltverbot ab"
+          ],
+          "omittedContext": "Gegenargumente oder die US-Sichtweise werden nicht angeführt.",
+          "framingNote": "Der Artikel präsentiert eine dezidiert völkerrechtliche Expertenmeinung."
         }
       ]
     },
     {
-      "id": "story_f9acad78b4e3",
-      "title": "Sicherheitsvorkehrungen und illegale Pyrotechnik zu Silvester",
-      "summary": "Vor dem Jahreswechsel warnt die Polizei bundesweit vor Ausschreitungen und illegaler Pyrotechnik. In mehreren Bundesländern wurden bereits tonnenweise verbotene Feuerwerkskörper beschlagnahmt. Experten und Politiker weisen zudem auf die steigende Gefahr durch unsachgemäßen Gebrauch von Böllern hin.",
-      "articleCount": 7,
+      "id": "story_4e6d94c185ed",
+      "title": "Beschlagnahmung illegaler Pyrotechnik vor Silvester",
+      "summary": "Kurz vor Silvester hat die Polizei in mehreren deutschen Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Die Funde umfassen Böller, Raketen und Kugelbomben, die teilweise in Lagerhallen sichergestellt wurden. Die Behörden warnen vor den Gefahren und bereiten sich auf herausfordernde Einsätze in der Silvesternacht vor.",
+      "articleCount": 5,
       "sourceCount": 4,
       "leftPercent": 0,
-      "centerPercent": 57,
-      "rightPercent": 43,
+      "centerPercent": 40,
+      "rightPercent": 60,
       "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2026-12-30T20:49:46.000Z",
+      "latestPublishedAt": "2026-12-30T22:43:41.000Z",
       "articles": [
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-          "publishedAt": "2026-12-30T20:49:46.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Tonnenweise illegale Pyrotechnik beschlagnahmt",
-            "Große Funde nahe Stuttgart und in Dortmund"
-          ],
-          "omittedContext": "Die Hintergründe zu den Aufrufen für Ausschreitungen werden hier nicht thematisiert.",
-          "framingNote": "Sachliche Berichterstattung über polizeiliche Erfolge."
-        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
-          "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
+          "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Polizei beschlagnahmt vielerorts illegale Böller"
+            "Polizei beschlagnahmt illegale Böller und Feuerwerk",
+            "Einsätze an zahlreichen Orten"
           ],
-          "omittedContext": "Keine Details zu den Fundorten oder Mengen.",
-          "framingNote": "Kurze Meldung zur allgemeinen Sicherheitslage."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
-          "url": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Polizeigewerkschaft besorgt wegen Aufrufen zu Chaos in Silvesternacht"
-          ],
-          "omittedContext": "Die Herkunft der Aufrufe wird nicht spezifiziert.",
-          "framingNote": "Warnender Tonfall mit Fokus auf die Einschätzung der Gewerkschaft."
+          "omittedContext": "Die genauen Mengen und Orte werden nicht spezifiziert.",
+          "framingNote": "Der Artikel ist kurz und sachlich."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Jahreswechsel: Worauf sich die Polizei in der Silvesternacht einstellt",
-          "url": "https://www.faz.net/aktuell/politik/inland/silvester-worauf-sich-die-polizei-in-der-nacht-einstellt-201815823.html",
-          "publishedAt": "2026-12-30T20:18:54.000Z",
+          "title": "Böller und Raketen: Berliner Polizei findet fünf Tonnen Pyrotechnik in Lagerhalle",
+          "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/berliner-polizei-beschlagnahmt-fuenf-tonnen-pyrotechnik-in-lagerhalle-201816933.html",
+          "publishedAt": "2026-12-30T22:34:49.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Gewerkschaft der Polizei warnt vor Chaos-Aufrufen"
+            "Fünf Tonnen Pyrotechnik in Berlin gefunden",
+            "Lagerhalle neben Asia-Großmarkt"
           ],
-          "omittedContext": "Konkrete Maßnahmen der Polizei werden nur allgemein benannt.",
-          "framingNote": "Analytischer Blick auf die Herausforderungen für Sicherheitskräfte."
+          "omittedContext": "Die rechtlichen Konsequenzen für die Betreiber werden nicht genannt.",
+          "framingNote": "Der Artikel beschreibt den Fundweg über ein Werbeplakat."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Fünf Tonnen Pyrotechnik in Berlin beschlagnahmt",
+          "url": "https://www.focus.de/panorama/welt/fuenf-tonnen-pyrotechnik-in-berlin-beschlagnahmt_08e43933-69c2-4951-8c01-6af81d0915b7.html",
+          "publishedAt": "2026-12-30T22:17:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Mehr als 100 Kugelbomben sichergestellt",
+            "Mehrere Lkw-Ladungen beschlagnahmt"
+          ],
+          "omittedContext": "Die Herkunft der illegalen Ware wird nicht geklärt.",
+          "framingNote": "Der Artikel betont die Intensität der polizeilichen Bemühungen."
+        },
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+          "publishedAt": "2026-12-30T21:38:30.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Große Funde nahe Stuttgart, Berlin und Dortmund",
+            "Beschlagnahmung von Kugelbomben"
+          ],
+          "omittedContext": "Die Hintergründe der illegalen Vertriebswege fehlen.",
+          "framingNote": "Der Artikel gibt einen Überblick über die bundesweite Lage."
         },
         {
           "sourceId": "faz",
@@ -342,107 +550,188 @@
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Polizei rechnet in Berlin mit herausfordernden Einsätzen",
-            "Viel illegale Pyrotechnik beschlagnahmt"
+            "Polizei rechnet mit herausfordernden Einsätzen in Berlin",
+            "Viel illegale Pyrotechnik bereits beschlagnahmt"
           ],
-          "omittedContext": "Die spezifischen Sicherheitskonzepte für Berlin werden nicht im Detail erläutert.",
-          "framingNote": "Fokussiert auf die Situation in der Hauptstadt."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Silvester - Vizekanzler Klingbeil warnt vor illegalen Böllern",
-          "url": "https://www.deutschlandfunk.de/vizekanzler-klingbeil-warnt-vor-illegalen-boellern-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Vizekanzler Klingbeil warnt vor Gefahren durch verbotenes Feuerwerk"
-          ],
-          "omittedContext": "Die politische Debatte über ein generelles Böllerverbot wird hier nicht vertieft.",
-          "framingNote": "Politische Einordnung der Sicherheitslage."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Böller-Unfälle werden laut Chirurgin immer schlimmer: „Sind häufig nicht mehr in der Lage, Hände und Finger zu retten, sondern können nur noch amputieren.“",
-          "url": "https://www.focus.de/gesundheit/ratgeber/boellerunfaelle-werden-laut-chirurgin-immer-schlimmer-sind-haeufig-nicht-mehr-in-der-lage-haende-und-finger-zu-retten-sondern-koennen-nur-noch-amputieren_a8c88f2b-2484-4e4b-9056-74e2bae1f3ad.html",
-          "publishedAt": "2026-12-30T19:40:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Berliner Handchirurgin berichtet von schwereren Verletzungen durch illegale Böller",
-            "Amputationen bei Kugelbomben-Unfällen häufiger nötig"
-          ],
-          "omittedContext": "Die rechtliche Situation zum Verkauf von Pyrotechnik wird hier nicht diskutiert.",
-          "framingNote": "Warnender, medizinisch fundierter Bericht."
+          "omittedContext": "Die spezifischen Sicherheitskonzepte für Berlin werden nicht detailliert.",
+          "framingNote": "Der Artikel fokussiert auf die Einsatzvorbereitung der Polizei."
         }
       ]
     },
     {
-      "id": "story_1290e0cfe113",
-      "title": "Snapchat-Vergleich wegen Jugendschutz",
-      "summary": "Der Messenger-Dienst Snapchat hat sich mit zahlreichen US-Bundesstaaten auf einen Vergleich geeinigt, um Klagen wegen mangelnden Jugendschutzes beizulegen. Das Unternehmen zahlt hunderte Millionen Dollar und verpflichtet sich zur Überarbeitung seiner App. Die Maßnahmen sollen die Sicherheit von Minderjährigen auf der Plattform erhöhen.",
+      "id": "story_71c1c119946c",
+      "title": "Rekord bei Elektroauto-Zulassungen 2026",
+      "summary": "Bundesverkehrsminister Steffen Bilger meldet für das Jahr 2026 einen Zulassungsrekord von mehr als 800.000 neuen Elektroautos in Deutschland. Die Bundesregierung plant, die Ladeinfrastruktur weiter auszubauen, um den Trend zu unterstützen. Die Branche zeigt sich optimistisch, wenngleich Herausforderungen bei der Infrastruktur bestehen bleiben.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
+      "centerPercent": 0,
+      "rightPercent": 50,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T20:20:11.000Z",
+      "latestPublishedAt": "2026-12-31T00:01:05.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "USA - Jugendschutz: Betreiber von Snappchat zahlt hunderte Millionen Dollar und überarbeitet Messenger-App",
-          "url": "https://www.deutschlandfunk.de/jugendschutz-betreiber-von-snappchat-zahlt-hunderte-millionen-dollar-und-ueberarbeitet-messenger-app-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Snapchat zahlt hunderte Millionen Dollar Vergleichssumme",
-            "Überarbeitung der Messenger-App zur Verbesserung des Jugendschutzes"
-          ],
-          "omittedContext": "Die genaue Anzahl der beteiligten Bundesstaaten wird nicht genannt.",
-          "framingNote": "Sachliche Zusammenfassung der rechtlichen Einigung."
-        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Online-Jugendschutz : Snapchat muss mindestens 350 Millionen Dollar Strafe zahlen",
-          "url": "https://www.zeit.de/digital/2026-12/snap-us-generalstaatsanwaelte-vergleich-snapchat-jugendschutz",
-          "publishedAt": "2026-12-30T19:35:27.000Z",
+          "title": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+          "url": "https://www.zeit.de/news/2026-12/31/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen",
+          "publishedAt": "2026-12-31T00:01:05.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Snapchat zahlt mindestens 350 Millionen Dollar Strafe",
-            "Vergleich mit 34 US-Bundesstaaten"
+            "Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+            "Aussage von Verkehrsminister Bilger"
           ],
-          "omittedContext": "Die spezifischen technischen Änderungen an der App werden nicht detailliert beschrieben.",
-          "framingNote": "Fokussiert auf die finanzielle Dimension des Vergleichs."
+          "omittedContext": "Vergleichszahlen zu Vorjahren fehlen.",
+          "framingNote": "Der Artikel ist eine knappe Meldung."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+          "url": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-bilger-mehr-als-800000-neue-elektroautos-2026-zugelassen/100281182.html",
+          "publishedAt": "2026-12-31T00:01:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Zulassungsrekord bestätigt",
+            "Ausbau der Ladeinfrastruktur geplant"
+          ],
+          "omittedContext": "Die Finanzierung des Infrastrukturausbaus wird nicht thematisiert.",
+          "framingNote": "Der Artikel ordnet die Zahlen als Erfolg der Verkehrspolitik ein."
         }
       ]
     },
     {
-      "id": "story_22418773f735",
-      "title": "Boykott des Wiener Neujahrskonzerts",
-      "summary": "Mehrere baltische Rundfunkanstalten haben angekündigt, das Wiener Neujahrskonzert in diesem Jahr nicht zu übertragen. Grund für den Boykott ist die Verpflichtung eines russischen Dirigenten. Die Entscheidung wird als Reaktion auf den russischen Angriffskrieg gegen die Ukraine begründet.",
+      "id": "story_417504b906fc",
+      "title": "Kellerbrand in Leipzig führt zu Evakuierung",
+      "summary": "In Leipzig musste ein Mehrfamilienhaus nach einem Kellerbrand evakuiert werden. Das Gebäude ist aufgrund der Schäden vorerst nicht bewohnbar. Die Einsatzkräfte waren vor Ort, um die Bewohner in Sicherheit zu bringen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T00:14:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Kellerbrand in Leipzig: Bewohner aus Wohnblock evakuiert",
+          "url": "https://www.focus.de/panorama/welt/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert_2fb0f607-4882-404a-852a-06b86d8ade1c.html",
+          "publishedAt": "2026-12-31T00:14:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Kellerbrand in Leipzig",
+            "Bewohner evakuiert",
+            "Gebäude vorerst unbewohnbar"
+          ],
+          "omittedContext": "Die Brandursache wird nicht genannt.",
+          "framingNote": "Der Artikel ist ein klassischer Lokalbericht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Brände: Kellerbrand in Leipzig: Bewohner aus Wohnblock evakuiert",
+          "url": "https://www.zeit.de/news/2026-12/31/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert",
+          "publishedAt": "2026-12-30T23:57:35.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kellerbrand in Leipzig",
+            "Evakuierung des Wohnblocks"
+          ],
+          "omittedContext": "Details zum Ausmaß des Schadens fehlen.",
+          "framingNote": "Der Artikel ist eine kurze Zusammenfassung des Vorfalls."
+        }
+      ]
+    },
+    {
+      "id": "story_43e86dd1aea8",
+      "title": "Fußgänger bei Gütersloh lebensgefährlich verletzt",
+      "summary": "Bei einem Verkehrsunfall in der Nähe von Gütersloh wurde ein Fußgänger von einem Auto erfasst und lebensgefährlich verletzt. Der Unfall ereignete sich auf der Fahrbahn, die Polizei ermittelt zum Hergang.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 0,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T00:14:00.000Z",
+      "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Fußgänger bei Gütersloh von Auto erfasst - Lebensgefahr",
+          "url": "https://www.focus.de/panorama/welt/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr_280159ef-577d-43e2-971a-fe88e69ae0fd.html",
+          "publishedAt": "2026-12-31T00:14:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Fußgänger bei Gütersloh von Auto erfasst",
+            "Lebensgefährliche Verletzungen"
+          ],
+          "omittedContext": "Die genauen Umstände des Unfalls werden nicht beschrieben.",
+          "framingNote": "Der Artikel ist ein kurzer Polizeibericht."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Verkehrsunfall: Fußgänger bei Gütersloh von Auto erfasst - Lebensgefahr",
+          "url": "https://www.zeit.de/news/2026-12/31/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr",
+          "publishedAt": "2026-12-30T23:47:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Fußgänger bei Gütersloh erfasst",
+            "Lebensgefahr"
+          ],
+          "omittedContext": "Es fehlen Angaben zum Alter oder zur Identität der Beteiligten.",
+          "framingNote": "Der Artikel ist eine knappe Meldung."
+        }
+      ]
+    },
+    {
+      "id": "story_10653bc43cb4",
+      "title": "Baltische Sender boykottieren Wiener Neujahrskonzert",
+      "summary": "Die Rundfunkanstalten aus Estland, Lettland und Litauen haben angekündigt, das Wiener Neujahrskonzert in diesem Jahr nicht zu übertragen. Grund für den Boykott ist die Teilnahme des russischen Dirigenten. Die Entscheidung spiegelt die anhaltenden Spannungen aufgrund des Ukraine-Krieges wider.",
       "articleCount": 2,
       "sourceCount": 2,
       "leftPercent": 0,
       "centerPercent": 100,
       "rightPercent": 0,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-30T20:48:44.000Z",
+      "latestPublishedAt": "2026-12-30T22:43:41.000Z",
       "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+          "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+          "publishedAt": "2026-12-30T22:43:41.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Lettland, Estland und Litauen boykottieren Konzert",
+            "Grund: russischer Dirigent"
+          ],
+          "omittedContext": "Der Name des Dirigenten wird nicht genannt.",
+          "framingNote": "Der Artikel ordnet den Boykott als politische Geste ein."
+        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
@@ -454,28 +743,11 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Estland, Lettland und Litauen boykottieren Übertragung des Wiener Neujahrskonzerts",
-            "Grund: russischer Dirigent"
+            "Baltische Sender übertragen nicht",
+            "Konzert ist dort sehr beliebt"
           ],
-          "omittedContext": "Der Name des Dirigenten wird im Text nicht genannt.",
-          "framingNote": "Neutraler Bericht über die kulturelle Auswirkung des politischen Konflikts."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-          "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-102.html",
-          "publishedAt": "2026-12-30T20:20:11.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Lettland, Estland und Litauen übertragen Neujahrskonzert nicht",
-            "Boykott folgt auf Entscheidung der Ukraine"
-          ],
-          "omittedContext": "Die Hintergründe zur Auswahl des Dirigenten durch die Wiener Philharmoniker fehlen.",
-          "framingNote": "Kurze Zusammenfassung der Boykott-Entscheidung."
+          "omittedContext": "Die Reaktion der Wiener Philharmoniker wird nicht erwähnt.",
+          "framingNote": "Der Artikel betont die Popularität des Konzerts im Baltikum trotz des Boykotts."
         }
       ]
     }
