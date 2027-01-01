@@ -1,362 +1,730 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T10:38:43.940Z",
-  "storyCount": 3,
+  "generatedAt": "2027-01-01T19:24:50.254Z",
+  "storyCount": 10,
   "stories": [
     {
-      "id": "story_3230fa22884f",
-      "title": "Eskalation im US-Handelsstreit: Hohe Zölle auf Autos aus Kanada und Gegenmaßnahmen aus Peking",
-      "summary": "Die USA haben die Zölle auf Autos und Autoteile aus Kanada drastisch auf 35 Prozent erhöht, was in Ottawa scharfe Kritik und den Vorwurf des Wortbruchs auslöste. Gleichzeitig plant die Volksrepublik China Gegenmaßnahmen als Reaktion auf das US-Verbot chinesischer Autos. Der internationale Handelskonflikt verschärft sich damit zu Beginn des neuen Jahres deutlich.",
+      "id": "story_ed544e9a15d5",
+      "title": "US-Militärschlag gegen Kuba und Drohnenkapazitäten",
+      "summary": "Nach einem US-Militärschlag auf Anlagen in Havanna rufen kubanische Regierungsvertreter zur Geschlossenheit auf. US-Geheimdienste begründen die Aktion mit dem Ausbau kubanischer Drohnenkapazitäten unter russischer und chinesischer Unterstützung. US-Präsident Trump schließt eine Invasion der Insel nicht aus.",
       "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 20,
-      "centerPercent": 60,
+      "sourceCount": 5,
+      "leftPercent": 40,
+      "centerPercent": 40,
       "rightPercent": 20,
       "blindspotType": "none",
-      "latestPublishedAt": "2027-01-01T10:29:00.000Z",
+      "latestPublishedAt": "2027-01-01T19:14:06.000Z",
+      "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+          "url": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste",
+          "publishedAt": "2027-01-01T19:14:06.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Geheimdienste berichten von Drohnenkapazitäten in Kuba",
+            "Russland und China sollen Kuba beim Ausbau unterstützt haben",
+            "Keine unmittelbare Bedrohung für die USA erwähnt"
+          ],
+          "omittedContext": "Der konkrete militärische Angriff auf Havanna wird hier nicht als bereits geschehen thematisiert.",
+          "framingNote": "Sachlich-analytische Darstellung der geheimdienstlichen Einschätzung."
+        },
+        {
+          "sourceId": "zdfheute",
+          "sourceName": "ZDFheute",
+          "title": "Kubas Führung ruft nach US-Angriff zu Geschlossenheit auf",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html",
+          "publishedAt": "2027-01-01T19:05:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Kubas Führung ruft zu Geschlossenheit auf",
+            "Trump schließt Invasion nicht aus",
+            "Trump erwartet Abkehr der Castro-Familie"
+          ],
+          "omittedContext": "Die technischen Details zum Drohnenprogramm werden nicht genannt.",
+          "framingNote": "Fokussiert auf die politische Reaktion und Rhetorik der beteiligten Staatschefs."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+          "url": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Präsident Díaz-Canel ruft zu Geschlossenheit auf",
+            "Raul Castro äußerte sich ähnlich",
+            "Angriff auf Havanna bestätigt"
+          ],
+          "omittedContext": "Hintergründe zu den Drohnenkapazitäten fehlen.",
+          "framingNote": "Neutraler Bericht über die offizielle kubanische Reaktion."
+        },
+        {
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Kuba hat laut Geheimdiensten Drohnenkapazitäten ausgebaut",
+          "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
+          "publishedAt": "2027-01-01T17:53:20.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-Militär griff Militäranlage und Marinewerft in Havanna an",
+            "Angriff erfolgte am Montag",
+            "Geheimdienste bestätigen Drohnenkapazitäten"
+          ],
+          "omittedContext": "Die langfristigen diplomatischen Folgen werden nicht vertieft.",
+          "framingNote": "Ticker-Stil, fokussiert auf die militärische Chronologie."
+        },
+        {
+          "sourceId": "taz",
+          "sourceName": "taz",
+          "title": "US-Angriff auf Havanna: Corona und Trump stürzen Kuba in seine schwerste Krise",
+          "url": "https://taz.de/US-Angriff-auf-Havanna/!6242346/",
+          "publishedAt": "2027-01-01T18:34:00.000Z",
+          "bias": "left",
+          "biasScore": -2,
+          "ownership": "taz Verlags- und Vertriebsgesellschaft mbH (Genossenschaft)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA bekämpfen kubanisches Regime seit den 1960ern mit Embargo",
+            "Trump verschärft Embargo massiv"
+          ],
+          "omittedContext": "Der aktuelle militärische Angriff wird nur als Kontext für die Krise genannt.",
+          "framingNote": "Historisch einordnende Perspektive auf die US-Kuba-Beziehungen."
+        }
+      ]
+    },
+    {
+      "id": "story_7258a373ba85",
+      "title": "Spannungen zwischen USA und Iran",
+      "summary": "Aufgrund wachsender Spannungen ziehen mehrere Länder ihr Botschaftspersonal aus dem Iran ab. US-Präsident Trump widersprach Spekulationen über unmittelbar bevorstehende Militärschläge. Der Iran kündigte für Sonntag ein Treffen zur regionalen Sicherheit mit mehreren Anrainerstaaten an.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T19:10:00.000Z",
       "articles": [
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
-          "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef",
-          "publishedAt": "2027-01-01T10:29:00.000Z",
+          "title": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab",
+          "url": "https://www.spiegel.de/ausland/iran-usa-spannungen-grossbritannien-zieht-botschaftspersonal-aus-iran-ab-a-8f84283d-0880-48d5-b62b-7b51396e1f0f",
+          "publishedAt": "2027-01-01T19:10:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Die USA erhöhen Zölle auf Autos aus Kanada auf 35 Prozent.",
-            "Kanada wirft den USA Wortbruch vor und droht mit Konsequenzen."
+            "Großbritannien zieht Botschaftspersonal aus Iran ab",
+            "Trump widerspricht Spekulationen über US-Schläge"
           ],
-          "omittedContext": "Es fehlen genaue Angaben darüber, welche konkreten Gegenmaßnahmen Kanada ergreifen will und wann die neuen Zölle formell in Kraft treten.",
-          "framingNote": "Der Artikel betont die diplomatische Spannung und den Vorwurf des Abkommensbruchs durch den nördlichen Nachbarn."
+          "omittedContext": "Die genauen Ursachen der aktuellen Eskalation werden nur vage als Spannungen bezeichnet.",
+          "framingNote": "Fokussiert auf die diplomatische Reaktion Großbritanniens."
         },
         {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Handelsstreit: Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos",
-          "url": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
-          "publishedAt": "2027-01-01T09:47:53.000Z",
+          "sourceId": "nzz",
+          "sourceName": "NZZ",
+          "title": "LIVE-TICKER - Iran-Krieg: Briten ziehen wegen möglicherweise bevorstehenden US-Militärschlägen Botschaftspersonal aus Iran ab",
+          "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+          "publishedAt": "2027-01-01T19:01:40.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos.",
-            "China kündigt Vergeltung an, nennt jedoch zunächst keine Details."
+            "Briten ziehen Personal ab",
+            "Möglicherweise bevorstehende US-Militärschläge"
           ],
-          "omittedContext": "Die konkrete Ausgestaltung und der zeitliche Rahmen der angekündigten chinesischen Gegenmaßnahmen bleiben unklar.",
-          "framingNote": "Die Quelle fokussiert sich stark auf die wirtschaftspolitische Vergeltungsdrohung Pekings im Handelsstreit."
+          "omittedContext": "Die offizielle Dementi-Haltung von Trump wird nicht erwähnt.",
+          "framingNote": "Dramatisierende Ticker-Sprache."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Liveblog Nahost: Briten ziehen Botschaftspersonal aus Iran ab",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-briten-ziehen-botschaftspersonal-aus-iran-ab-faz-200583539.html",
+          "publishedAt": "2027-01-01T18:56:56.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "London begründet Abzug mit Sicherheitslage",
+            "Trump tritt Spekulationen über Militärschläge entgegen"
+          ],
+          "omittedContext": "Keine Details zu den Inhalten des geplanten iranischen Sicherheitstreffens.",
+          "framingNote": "Ausgewogene Zusammenfassung der gegensätzlichen Meldungen."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-          "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "title": "Mittlerer Osten - Iran kündigt Treffen zur regionalen Sicherheit an",
+          "url": "https://www.deutschlandfunk.de/iran-kuendigt-treffen-zur-regionalen-sicherheit-an-102.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die US-Regierung kündigt einen 35-Prozent-Zoll auf Autos aus Kanada an.",
-            "Der Schritt erfolgt im Rahmen des anhaltenden Zoll- und Handelskonflikts."
+            "Iran kündigt Treffen zur regionalen Sicherheit an",
+            "Teilnehmer: Saudi-Arabien, Ägypten, Türkei, Katar, Pakistan"
           ],
-          "omittedContext": "Die längerfristigen wirtschaftlichen Folgen für die Zuliefererindustrie in beiden Ländern werden nicht näher beleuchtet.",
-          "framingNote": "Die Berichterstattung ist sachlich, neutral und konzentriert sich auf die amtliche Bestätigung der US-Zollpläne."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
-          "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
-          "publishedAt": "2027-01-01T09:41:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Die USA sperren chinesische Autos vom Markt aus.",
-            "China kündigt eine entschlossene Reaktion auf das Autoverbot an."
-          ],
-          "omittedContext": "Welche Auswirkungen das Verbot konkret auf den europäischen Automarkt hat, wird nur am Rande als möglicher Druckfaktor erwähnt.",
-          "framingNote": "Der Text rahmt den Konflikt als drastische protektionistische Maßnahme der USA, auf die China hart reagieren muss."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
-          "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
-          "publishedAt": "2027-01-01T09:47:22.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "China will zu gegebener Zeit auf das US-Autoverbot reagieren.",
-            "Im Handelsstreit wurden offiziell Gegenmaßnahmen angekündigt."
-          ],
-          "omittedContext": "Es wird nicht spezifiziert, wann genau China handeln will oder welche Bereiche der Wirtschaft betroffen sein könnten.",
-          "framingNote": "Eine knappe, rein faktenorientierte Meldung ohne emotionale Überhöhung."
+          "omittedContext": "Der Zusammenhang zum Abzug des Botschaftspersonals wird nicht explizit hergestellt.",
+          "framingNote": "Sachliche Meldung über diplomatische Aktivitäten."
         }
       ]
     },
     {
-      "id": "story_70c411dcca31",
-      "title": "Bilanz der Silvesternacht: Zwischenfälle, Angriffe auf Einsatzkräfte und Todesfälle in Deutschland",
-      "summary": "Deutschland hat das Jahr 2027 überwiegend gefeiert, doch die Silvesternacht war vielerorts von schweren Zwischenfällen geprägt. Mindestens zwei Menschen starben im Zusammenhang mit Pyrotechnik, und in mehreren Städten kam es zu massiven Angriffen auf Einsatzkräfte sowie zahlreichen Bränden. Politische Vertreter und Polizeigewerkschaften forderten daraufhin konsequente Strafen und eine Aufstockung des Personals.",
-      "articleCount": 8,
-      "sourceCount": 6,
-      "leftPercent": 25,
-      "centerPercent": 25,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2027-01-01T10:01:00.000Z",
+      "id": "story_295d87ea9601",
+      "title": "Sturmtief Eric trifft Frankreich und Deutschland",
+      "summary": "Das Sturmtief Eric hat in Frankreich zu massiven Stromausfällen bei 400.000 Haushalten geführt und zieht weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch sportliche Großveranstaltungen sind betroffen. Meteorologen warnen vor orkanartigen Böen.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 0,
+      "centerPercent": 75,
+      "rightPercent": 25,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2027-01-01T19:00:49.000Z",
       "articles": [
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
-          "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-          "publishedAt": "2027-01-01T10:01:00.000Z",
+          "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+          "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+          "publishedAt": "2027-01-01T19:00:49.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Millionen Menschen begrüßten das Jahr 2027 in Deutschland.",
-            "Die größte Silvesterfeier fand in Berlin statt.",
-            "Es gab Zwischenfälle, Festnahmen und zwei Todesfälle."
+            "400.000 Haushalte in Frankreich ohne Strom",
+            "Seilbahnen in Alpen eingestellt",
+            "Vierschanzentournee betroffen"
           ],
-          "omittedContext": "Die genauen Hintergründe und Ursachen der beiden Todesfälle werden im Text nicht detailliert erläutert.",
-          "framingNote": "Die Tagesschau berichtet ausgewogen über das allgemeine Feiern und die negativen Begleiterscheinungen."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Gewerkschaft der Polizei: Polizeigewerkschaft fordert harte Strafen nach Silvesterangriffen",
-          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/gewerkschaft-der-polizei-forderungen-personal-einsatzhundertschaften-ki-gxe",
-          "publishedAt": "2027-01-01T09:51:35.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Polizeigewerkschaften fordern harte Strafen nach Silvesterangriffen.",
-            "Einsatzkräfte wurden in vielen Städten attackiert.",
-            "Es wird eine Aufstockung des Polizeipersonals gefordert."
-          ],
-          "omittedContext": "Zahlen zu verletzten Polizisten oder konkreten Festnahmezahlen werden in dieser Meldung nicht genannt.",
-          "framingNote": "Der Fokus liegt klar auf der gewerkschaftlichen Forderung nach härterer Bestrafung und mehr Schutz für Beamte."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Bilanz der Silvesternacht: Böller-Tote, Einsatzkräfte attackiert, Dutzende Brände",
-          "url": "https://www.focus.de/panorama/welt/bilanz-der-silvesternacht-boeller-tote-einsatzkraefte-attackiert-dutzende-braende_e155fe54-1474-4315-a2b5-74d22091f68f.html",
-          "publishedAt": "2027-01-01T09:50:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Zwei Menschen starben in der Silvesternacht durch Böller.",
-            "Feuerwehren kämpften mit Dutzenden Bränden.",
-            "In mehreren Städten kam es zu Angriffen auf Einsatzkräfte."
-          ],
-          "omittedContext": "Der genaue Verlauf der erwähnten Gen-Z-Proteste und deren Verbindung zu den Bränden bleibt vage.",
-          "framingNote": "Der Artikel betont reißerisch die negativen Aspekte und die Gewalteskalation der Nacht."
+          "omittedContext": "Keine Angaben zur Dauer der Stromausfälle.",
+          "framingNote": "Bericht über die Auswirkungen auf Infrastruktur und Sport."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Jahreswechsel - Zwei Tote und mehrere Verletzte nach Feuerwerksunfällen - Polizei spricht von \"normalem\" Silvester",
-          "url": "https://www.deutschlandfunk.de/zwei-tote-und-mehrere-verletzte-nach-feuerwerksunfaellen-polizei-spricht-von-normalem-silvester-102.html",
-          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 400.000 Haushalte ohne Strom",
+          "url": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens zwei Tote und mehrere Verletzte nach Feuerwerksunfällen in Deutschland.",
-            "In Niedersachsen erlitt ein 39-Jähriger tödliche Kopfverletzungen.",
-            "Die Polizei spricht insgesamt von einem normalen Silvester."
+            "Sturmtief Eric in Frankreich",
+            "400.000 Haushalte ohne Strom"
           ],
-          "omittedContext": "Es fehlen landesweite Gesamtzahlen zu Verletzten außerhalb der explizit genannten Einzelfälle.",
-          "framingNote": "Die Meldung ordnet die Todesfälle sachlich ein, während die Polizei-Einschätzung für Realismus sorgt."
+          "omittedContext": "Keine Informationen zur Lage in Deutschland.",
+          "framingNote": "Kurze, faktenorientierte Meldung."
         },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "400.000 Haushalte in Frankreich nach Sturm ohne Strom – „orkanartige Böen“ erreichen Deutschland",
+          "url": "https://www.welt.de/wirtschaft/article6b37ef9b5a25007e0a374358/tief-lotta-400-000-haushalte-in-frankreich-nach-sturm-ohne-strom-orkanartige-boeen-erreichen-deutschland.html",
+          "publishedAt": "2027-01-01T18:44:19.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "DWD warnt vor schweren Sturmböen in Süddeutschland",
+            "Höhepunkt in der Nacht auf Samstag erwartet"
+          ],
+          "omittedContext": "Keine Details zur Situation in Frankreich.",
+          "framingNote": "Warnorientierte Berichterstattung."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Sturmtief sorgt für Unwetter: 400.000 Haushalte in Frankreich ohne Strom",
+          "url": "https://www.n-tv.de/panorama/400-000-Haushalte-in-Frankreich-ohne-Strom-id31694207.html",
+          "publishedAt": "2027-01-01T18:08:06.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Sturm Eric sorgt für Stromausfälle in Frankreich",
+            "Zugverkehr eingeschränkt"
+          ],
+          "omittedContext": "Keine Details zu den Auswirkungen in Deutschland.",
+          "framingNote": "Sachliche Zusammenfassung der Lage."
+        }
+      ]
+    },
+    {
+      "id": "story_cd51c619340e",
+      "title": "Tod des Fußballprofis Arthur Sales",
+      "summary": "Der brasilianische Fußballprofi Arthur Sales ist im Alter von 24 Jahren verstorben. Der Stürmer der Mamelodi Sundowns erlag den Folgen eines schweren Trainingsunfalls, der sich am 19. Dezember ereignete. Der Verein und die Öffentlichkeit trauern um den Spieler.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 33,
+      "centerPercent": 0,
+      "rightPercent": 67,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T19:18:00.000Z",
+      "articles": [
         {
           "sourceId": "focus",
           "sourceName": "Focus",
-          "title": "Silvester in Berlin: Ein Verkehrstoter, 20 Böllerverletzte und ein Terrorverdacht",
-          "url": "https://www.focus.de/panorama/ein-verkehrstoter-20-boellerverletzte-und-ein-terrorverdacht_28327f2c-574a-4ba6-8830-e7d0174b5353.html",
-          "publishedAt": "2027-01-01T09:41:00.000Z",
+          "title": "Fußballprofi Arthur Sales (24) stirbt nach Trainingsunfall",
+          "url": "https://www.focus.de/sport/fussball/fussballprofi-arthur-sales-24-stirbt-nach-trainingsunfall_a2d3d8e3-1748-4e5c-be16-e547c708d2a1.html",
+          "publishedAt": "2027-01-01T19:18:00.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Focus Medien GmbH",
           "factuality": "high",
           "keyFacts": [
-            "In Berlin gab es mindestens einen Verkehrstoten, 20 Böllerverletzte und einen Terrorverdacht.",
-            "Über 200 Festnahmen und mehr als 600 Brände wurden verzeichnet.",
-            "Ein Unfall in Adlershof wurde auf einen möglichen Terroranschlag überprüft."
+            "Arthur Sales (24) verstorben",
+            "Spieler der Mamelodi Sundowns",
+            "Folgen eines Trainingsunfalls vom 19. Dezember"
           ],
-          "omittedContext": "Der Ausgang der Überprüfung bezüglich des Terrorverdachts in Adlershof wird nicht abschließend geklärt.",
-          "framingNote": "Die Darstellung konzentriert sich auf die extremen Einsatzzahlen und den potenziellen Terrorverdacht in Berlin."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Einsatzgeschehen an Silvester: Deutschland feiert ins neue Jahr – ein Toter, mehrere Festnahmen",
-          "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
-          "publishedAt": "2027-01-01T09:38:47.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Silvesterfeiern verliefen weitgehend ohne Tumulte, aber die Polizei musste vielfach einschreiten.",
-            "In den Niederlanden starb ein Mensch, in Frankreich gab es nach einer Explosion 20 Verletzte.",
-            "Eine erste bundesweite Bilanz wurde gezogen."
-          ],
-          "omittedContext": "Die genauen Umstände der Explosion in Frankreich oder des Todesfalls in den Niederlanden werden nicht vertieft.",
-          "framingNote": "Der Artikel bietet einen internationalen Überblick und bewertet die Lage als insgesamt moderat."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Silvester: Zwei Todesfälle, Seniorin nach Böllerwurf verletzt",
-          "url": "https://www.focus.de/panorama/welt/explosion-von-selbstgezuendeter-rohrbombe-mann-47-stirbt_cb34e156-1629-47e4-bc12-77b4e9097973.html",
-          "publishedAt": "2027-01-01T09:25:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Deutschland ist überwiegend friedlich ins neue Jahr gestartet.",
-            "Die Polizei musste vielfach einschreiten.",
-            "Es gab Tote und schwere Verletzungen durch Pyrotechnik sowie eine verletzte Seniorin nach Böllerwurf."
-          ],
-          "omittedContext": "Die genauen Ortsangaben der Vorfälle und die Identität der Opfer werden nicht genannt.",
-          "framingNote": "Eine klassische chronikalische Zusammenfassung der polizeilichen Silvesterbilanz."
+          "omittedContext": "Keine Details zur Art der Verletzung.",
+          "framingNote": "Nachruf-Stil."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
-          "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
-          "publishedAt": "2027-01-01T09:21:24.000Z",
+          "title": "Nach Trainingsunfall: Brasilianischer Fußball-Profi gestorben",
+          "url": "https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html",
+          "publishedAt": "2027-01-01T18:55:45.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Millionen Menschen begrüßten das neue Jahr in Deutschland.",
-            "In einigen Städten waren Einsatzkräfte stark gefordert.",
-            "In Berlin nahm die Polizei noch vor Mitternacht mehr als 200 Menschen fest."
+            "Arthur Sales verstorben",
+            "Zusammenprall im Training vor rund zwei Wochen"
           ],
-          "omittedContext": "Gründe für die frühen Festnahmen in Berlin werden nur pauschal benannt.",
-          "framingNote": "Der Ton ist journalistisch abgewogen und betont sowohl die friedliche Feierlaune als auch die Hotspots der Gewalt."
+          "omittedContext": "Keine Informationen zum Verein oder Alter.",
+          "framingNote": "Kurze Nachricht über den Vorfall."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
+          "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa",
+          "publishedAt": "2027-01-01T18:02:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Arthur Sales (24) verstorben",
+            "Schwere Kopfverletzung im Training"
+          ],
+          "omittedContext": "Keine Angaben zum genauen Unfalltag.",
+          "framingNote": "Sportjournalistische Trauermeldung."
         }
       ]
     },
     {
-      "id": "story_5f924f191264",
-      "title": "Steigende Spritpreise zum Jahreswechsel: Ende des Tankrabatts in Deutschland",
-      "summary": "Zum Start des neuen Jahres machen sich spürbare Preissteigerungen an deutschen Tankstellen bemerkbar. Nach dem offiziellen Auslaufen des Tankrabatts kletterten die Kraftstoffpreise um rund zwölf bis siebzehn Cent nach oben. Autofahrer müssen sich somit auf dauerhaft höhere Kosten einstellen.",
-      "articleCount": 5,
-      "sourceCount": 4,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
+      "id": "story_7c6dab89979e",
+      "title": "Vierschanzentournee: Neujahrsspringen in Garmisch",
+      "summary": "Das Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen wurde aufgrund schwieriger Windverhältnisse nach nur einem Durchgang abgebrochen. Der Schweizer Gregor Deschwanden sicherte sich den Sieg. Andreas Wellinger erreichte einen überraschenden siebten Platz.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2027-01-01T10:15:05.000Z",
+      "latestPublishedAt": "2027-01-01T19:01:00.000Z",
       "articles": [
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Wind-Abbruch in Garmisch! Kein 2. Durchgang, Schweizer Deschwanden siegt",
+          "url": "https://www.focus.de/sport/wintersport/vierschanzentournee-neujahrsspringen-in-garmisch-im-liveticker_d5eeccf8-aeef-4ad0-ae41-ebe8e67e12e0.html",
+          "publishedAt": "2027-01-01T19:01:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Neujahrsspringen nach 1. Durchgang abgebrochen",
+            "Sieger: Gregor Deschwanden",
+            "Andreas Wellinger wurde Siebter"
+          ],
+          "omittedContext": "Keine Erwähnung der Gesamtwertung.",
+          "framingNote": "Sportbericht mit Fokus auf den Abbruch."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Vierschanzentournee - Schweizer Gregor Deschwanden gewinnt Neujahrsspringen",
+          "url": "https://www.deutschlandfunk.de/schweizer-gregor-deschwanden-gewinnt-neujahrsspringen-102.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Gregor Deschwanden gewinnt Neujahrsspringen",
+            "75. Vierschanzentournee"
+          ],
+          "omittedContext": "Keine Erwähnung des Abbruchs oder der Windverhältnisse.",
+          "framingNote": "Kurze Ergebnismeldung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Skispringen: Windchaos beim Neujahrsspringen – Wellinger setzt Hoffnungszeichen",
+          "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4",
+          "publishedAt": "2027-01-01T18:23:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Windchaos beim Neujahrsspringen",
+            "Domen Prevc stürzte ab",
+            "Norweger führt nun Gesamtwertung"
+          ],
+          "omittedContext": "Keine explizite Erwähnung des Abbruchs nach einem Durchgang.",
+          "framingNote": "Analytischer Sportbericht."
+        }
+      ]
+    },
+    {
+      "id": "story_151c14ecf0f5",
+      "title": "Unifil-Rückzug aus dem Libanon",
+      "summary": "Die UNO-Friedenstruppe Unifil hat nach fast 50 Jahren mit dem geordneten Rückzug aus dem Südlibanon begonnen. Das Mandat der Mission ist ausgelaufen. Beobachter äußern Sorge vor einem Sicherheitsvakuum in der Region.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T18:54:00.000Z",
+      "articles": [
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Libanon: Unifil-Blauhelme beginnen geordneten Rückzug aus dem Süden",
+          "url": "https://www.spiegel.de/ausland/libanon-unifil-blauhelme-beginnen-geordneten-rueckzug-aus-dem-sueden-a-3b7f8bfb-a3fe-4838-8d5b-2597437cd2c1",
+          "publishedAt": "2027-01-01T18:54:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Unifil-Einsatz endet nach fast 50 Jahren",
+            "USA hatten auf Rückzug gedrängt"
+          ],
+          "omittedContext": "Keine Details zum genauen Ablauf des Rückzugs.",
+          "framingNote": "Politische Analyse mit Fokus auf Sicherheitsrisiken."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "UNO - Blauhelm-Mission Unifil beginnt \"geordneten Rückzug\" aus dem Libanon",
+          "url": "https://www.deutschlandfunk.de/blauhelm-mission-unifil-beginnt-geordneten-rueckzug-aus-dem-libanon-102.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Unifil beginnt geordneten Rückzug",
+            "Mandat abgelaufen"
+          ],
+          "omittedContext": "Keine Erwähnung der politischen Hintergründe oder der USA.",
+          "framingNote": "Sachliche Kurzmeldung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Ende der Unifil-Mission - Der Südlibanon ohne UNO-Truppen: Wie geht es weiter?",
+          "url": "https://www.deutschlandfunk.de/der-suedlibanon-ohne-uno-truppen-wie-geht-es-weiter-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Unifil-Mandat zum Jahresende ausgelaufen",
+            "Rückzug im Laufe des Jahres geplant"
+          ],
+          "omittedContext": "Keine Erwähnung des sofortigen Beginns.",
+          "framingNote": "Hintergrundbericht in Frage-Antwort-Form."
+        }
+      ]
+    },
+    {
+      "id": "story_e5c58e872c7b",
+      "title": "Silvesterbilanz in Deutschland",
+      "summary": "Die Silvesternacht in Deutschland verlief überwiegend friedlich, dennoch kam es zu vereinzelten schweren Vorfällen, Angriffen auf Einsatzkräfte und Todesfällen. Behörden zogen eine gemischte Bilanz mit hunderten Festnahmen und Verletzten durch Böller.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 67,
+      "centerPercent": 33,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2027-01-01T18:49:13.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Silvester - Deutschland startet größtenteils friedlich ins neue Jahr - einzelne schwerwiegende Vorfälle",
+          "url": "https://www.deutschlandfunk.de/deutschland-startet-groesstenteils-friedlich-ins-neue-jahr-einzelne-schwerwiegende-vorfaelle-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Silvester überwiegend friedlich",
+            "Einzelne schwerwiegende Vorfälle"
+          ],
+          "omittedContext": "Keine Details zu den Vorfällen.",
+          "framingNote": "Beruhigende, zusammenfassende Darstellung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Silvester in Deutschland: Tote bei Böllerunfällen und Angriffe auf Einsatzkräfte",
+          "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-tote-bei-boellerunfaellen-und-angriffe-auf-einsatzkraefte-a-9b018bfb-0078-41bd-b693-c1fcc457f10a",
+          "publishedAt": "2027-01-01T18:31:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Tote bei Böllerunfällen",
+            "Angriffe auf Einsatzkräfte",
+            "Brände"
+          ],
+          "omittedContext": "Keine genauen Zahlen zu Festnahmen.",
+          "framingNote": "Fokussiert auf die negativen Aspekte der Nacht."
+        },
         {
           "sourceId": "zeit",
           "sourceName": "ZEIT Online",
-          "title": "Tanken: ADAC: Spritpreise springen am Morgen um knapp 17 Cent hoch",
-          "url": "https://www.zeit.de/news/2027-01/01/tankrabatt-vorbei-preissprung-an-den-zapfsaeulen-erwartet",
-          "publishedAt": "2027-01-01T10:15:05.000Z",
+          "title": "Jahreswechsel: Silvester-Bilanz: 400 Festnahmen, rund 30 Böller-Verletzte",
+          "url": "https://www.zeit.de/news/2027-01/01/bilanz-der-partynacht-409-festnahmen-294-strafanzeigen",
+          "publishedAt": "2027-01-01T18:19:35.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Spritpreise springen am Morgen um knapp 17 Cent hoch.",
-            "Der ADAC meldet die Preissteigerungen zu Beginn des neuen Jahres."
+            "400 Festnahmen",
+            "Rund 30 Böller-Verletzte"
           ],
-          "omittedContext": "Die genauen regionalen Unterschiede an den Tankstellen werden nicht aufgeschlüsselt.",
-          "framingNote": "Sehr knappe, rein faktenbasierte Kurzmeldung ohne redaktionellen Kommentar."
+          "omittedContext": "Keine Erwähnung der Angriffe auf Einsatzkräfte.",
+          "framingNote": "Datenorientierte Kurzmeldung."
+        }
+      ]
+    },
+    {
+      "id": "story_d07b2ddcbd27",
+      "title": "Cyberangriff auf Landtage",
+      "summary": "Mehrere deutsche Landtage sind möglicherweise Ziel eines Cyberangriffs auf den IT-Dienstleister Glomas geworden. Als Vorsichtsmaßnahme wurden Anwendungen vom Netz getrennt. Die Ermittlungen zu den Hintergründen laufen.",
+      "articleCount": 2,
+      "sourceCount": 2,
+      "leftPercent": 50,
+      "centerPercent": 50,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T18:49:13.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Brandenburg - Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+          "url": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mutmaßlicher Cyberangriff auf Landtage",
+            "Dienstleister Glomas betroffen"
+          ],
+          "omittedContext": "Keine Details zu den betroffenen Systemen.",
+          "framingNote": "Sachliche Meldung."
+        },
+        {
+          "sourceId": "spiegel",
+          "sourceName": "DER SPIEGEL",
+          "title": "Brandenburg: Dienstleister des Landtags offenbar Ziel von Cyberangriff",
+          "url": "https://www.spiegel.de/panorama/brandenburg-dienstleister-des-landtags-offenbar-ziel-von-cyberangriff-a-a666e139-8c78-435c-a2d7-c946de14d663",
+          "publishedAt": "2027-01-01T18:21:00.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
+          "factuality": "high",
+          "keyFacts": [
+            "Verdacht auf Cyberangriff bei Dienstleister des Brandenburger Landtags",
+            "Anwendungen vom Netz getrennt"
+          ],
+          "omittedContext": "Keine Erwähnung anderer betroffener Bundesländer.",
+          "framingNote": "Fokussiert auf die Sicherheitsmaßnahmen."
+        }
+      ]
+    },
+    {
+      "id": "story_ba0682313aa6",
+      "title": "Israelische Angriffe im Gazastreifen",
+      "summary": "Bei israelischen Angriffen im Gazastreifen sind nach palästinensischen Angaben zahlreiche Menschen getötet worden. Israel begründet die Einsätze mit der Bekämpfung von Terroristen. Die internationale Lage bleibt angespannt.",
+      "articleCount": 4,
+      "sourceCount": 3,
+      "leftPercent": 50,
+      "centerPercent": 25,
+      "rightPercent": 25,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T18:49:13.000Z",
+      "articles": [
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Gazastreifen - Mindestens 18 Tote nach israelischen Angriffen auf Palästinensergebiet",
+          "url": "https://www.deutschlandfunk.de/mindestens-18-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens 18 Tote nach israelischen Angriffen"
+          ],
+          "omittedContext": "Keine Details zu den Zielen der Angriffe.",
+          "framingNote": "Kurze Meldung."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+          "url": "https://www.zeit.de/news/2027-01/01/bericht-viele-tote-bei-neuen-angriffen-israels-in-gaza",
+          "publishedAt": "2027-01-01T18:32:40.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Viele Tote bei neuen Angriffen"
+          ],
+          "omittedContext": "Keine genauen Zahlen.",
+          "framingNote": "Kurze Eilmeldung."
         },
         {
           "sourceId": "handelsblatt",
           "sourceName": "Handelsblatt",
-          "title": "Tanken: ADAC: Spritpreise springen am Morgen um knapp 17 Cent hoch",
-          "url": "https://www.handelsblatt.com/politik/deutschland/tanken-adac-spritpreise-springen-am-morgen-um-knapp-17-cent-hoch/100281300.html",
-          "publishedAt": "2027-01-01T10:15:05.000Z",
+          "title": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-kreise-viele-tote-bei-neuen-angriffen-israels-in-gaza/100281361.html",
+          "publishedAt": "2027-01-01T18:32:40.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Spritpreise steigen zu Beginn des neuen Jahres kräftig an.",
-            "Das Ende des Tankrabatts macht sich sofort an den Zapfsäulen bemerkbar."
+            "Israel will Hamas zerschlagen",
+            "Frist zur Entwaffnung gesetzt"
           ],
-          "omittedContext": "Es fehlen Aussagen darüber, wie lange das aktuelle Preisniveau voraussichtlich anhalten wird.",
-          "framingNote": "Die Quelle verbindet die Preiserhöhung direkt mit dem politischen Beschluss zum Ende des Tankrabatts."
+          "omittedContext": "Keine Erwähnung der aktuellen Opferzahlen.",
+          "framingNote": "Politische Einordnung der israelischen Strategie."
         },
         {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Deutschland Liveblog: Tankrabatt vorbei – Preise steigen an den Zapfsäulen",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-tankrabatt-vorbei-preise-steigen-an-den-zapfsaeulen-faz-110093143.html",
-          "publishedAt": "2027-01-01T09:47:31.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Angriffe im Gazastreifen: Mindestens 20 Tote durch israelische Angriffe im Gazastreifen",
+          "url": "https://www.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe",
+          "publishedAt": "2027-01-01T18:14:41.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
           "factuality": "high",
           "keyFacts": [
-            "Diesel und Benzin sind im Schnitt um zwölf Cent teurer geworden.",
-            "Der Tankrabatt ist offiziell vorbei."
+            "Mindestens 20 Tote",
+            "Israel spricht von Angriffen auf Terroristen"
           ],
-          "omittedContext": "Die weiteren im Liveblog genannten Themen (Cyberangriff, Neujahrsansprache) stehen in keinem inhaltlichen Zusammenhang mit dem Spritpreis.",
-          "framingNote": "Die Information ist in einen breiteren Nachrichtenticker eingebettet."
-        },
+          "omittedContext": "Keine Erwähnung der politischen Forderungen.",
+          "framingNote": "Sachliche Berichterstattung."
+        }
+      ]
+    },
+    {
+      "id": "story_1f7a1d196dce",
+      "title": "Änderungen bei Spritpreisen und Tankrabatt",
+      "summary": "Mit dem Auslaufen des Tankrabatts sind die Kraftstoffpreise in Deutschland zum Jahresbeginn spürbar gestiegen. Experten und Medien diskutieren die Auswirkungen auf Verbraucher und die Sinnhaftigkeit der vorherigen Subventionen.",
+      "articleCount": 3,
+      "sourceCount": 2,
+      "leftPercent": 33,
+      "centerPercent": 67,
+      "rightPercent": 0,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T18:49:13.000Z",
+      "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
-          "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+          "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Der Tankrabatt in Deutschland fällt nach drei Monaten wieder weg.",
-            "Spritpreise dürften als Folge deutlich steigen."
+            "Ende des Tankrabatts",
+            "Preise steigen um rund 17 Cent"
           ],
-          "omittedContext": "Es werden keine konkreten Cent-Beträge oder prozentualen Erwartungen genannt.",
-          "framingNote": "Eine offizielle Ankündigungsmeldung des öffentlich-rechtlichen Rundfunks."
+          "omittedContext": "Keine Analyse der langfristigen Folgen.",
+          "framingNote": "Sachliche Meldung."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
+          "url": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
+          "publishedAt": "2027-01-01T18:40:01.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Tankrabatt beendet",
+            "Subvention hat Milliarden gekostet"
+          ],
+          "omittedContext": "Keine aktuellen Preisdaten.",
+          "framingNote": "Kommentierend-kritische Einordnung."
         },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Tankrabatt und Preisdeckel - Spritpreise: Was sich zum Jahreswechsel ändert",
           "url": "https://www.deutschlandfunk.de/spritpreise-was-sich-zum-jahreswechsel-aendert-104.html",
-          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "publishedAt": "2027-01-01T18:49:13.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Autofahrer müssen sich auf einen Anstieg der Kraftstoffpreise einstellen.",
-            "Der Tankrabatt endet zum Jahreswechsel.",
-            "Ein Spritpreisdeckel soll wenige Tage später in Kraft treten."
+            "Tankrabatt endet",
+            "Spritpreisdeckel tritt bald in Kraft"
           ],
-          "omittedContext": "Die genaue Funktionsweise des angekündigten Spritpreisdeckels wird im Text nicht näher erläutert.",
-          "framingNote": "Der Artikel dient als Ratgeber-Übersicht für Verbraucher zu den Änderungen zum Jahreswechsel."
+          "omittedContext": "Keine konkreten Preisangaben.",
+          "framingNote": "Serviceorientierte Erklärung."
         }
       ]
     }
