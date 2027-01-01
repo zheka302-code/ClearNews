@@ -1,37 +1,55 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:28:16.763Z",
-  "storyCount": 3,
+  "generatedAt": "2027-01-01T00:37:57.333Z",
+  "storyCount": 4,
   "stories": [
     {
-      "id": "story_491906c29745",
-      "title": "Verstöße gegen die Neujahrs-Waffenruhe im Ukraine-Krieg",
-      "summary": "Obwohl eine Waffenruhe zum Jahreswechsel vereinbart war, meldet die Ukraine zahlreiche russische Angriffe und Verstöße. Laut Kiew kam es zu Tausenden Drohnen- und Artillerieangriffen, bei denen Menschen getötet wurden. Beide Konfliktparteien werfen sich gegenseitig vor, die Feuerpause gebrochen zu haben.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 40,
-      "centerPercent": 40,
-      "rightPercent": 20,
+      "id": "story_b63d47e3c5fd",
+      "title": "Vorwürfe von Verstößen gegen die Neujahrs-Waffenruhe in der Ukraine",
+      "summary": "Russland und die Ukraine werfen sich gegenseitig massive Verstöße gegen die vereinbarte Neujahrs-Waffenruhe vor. Nach Angaben aus Kiew kam es zu Tausenden Angriffen, darunter Drohnen- und Artillerieangriffe. Bei den Kämpfen beziehungsweise Angriffen wurden laut Berichten mehrere Menschen getötet, darunter auch Zivilisten.",
+      "articleCount": 6,
+      "sourceCount": 6,
+      "leftPercent": 50,
+      "centerPercent": 33,
+      "rightPercent": 17,
       "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T21:15:03.000Z",
+      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
-          "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-106.html",
-          "publishedAt": "2026-12-31T21:15:03.000Z",
+          "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-110.html",
+          "publishedAt": "2027-01-01T00:12:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die Ukraine wirft Russland Verstöße gegen die Neujahrs-Waffenruhe vor.",
-            "Drei Menschen wurden getötet.",
-            "Die Vorwürfe betreffen wiederholte Angriffe."
+            "Die Ukraine wirft Russland wiederholte Verstöße gegen die Neujahrs-Waffenruhe vor",
+            "Drei Menschen wurden getötet",
+            "Kiew meldet die Angriffe über den Jahreswechsel"
           ],
-          "omittedContext": "Es fehlen genaue Angaben zu den Orten der Angriffe sowie detaillierte Aussagen der russischen Seite.",
-          "framingNote": "Die Quelle berichtet primär aus ukrainischer Perspektive über die Vorwürfe."
+          "omittedContext": "Es fehlen unabhängige Bestätigungen der genauen Opferzahlen sowie Details zu den tatsächlichen Frontverläufen während der Waffenruhe.",
+          "framingNote": "Der Artikel fokussiert sich stark auf die ukrainischen Anschuldigungen und transportiert eine besorgte, kriegskritische Tonalität."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "publishedAt": "2026-12-31T23:32:02.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Russland und Ukraine werfen sich gegenseitig Verstöße vor",
+            "Die Ukraine meldet drei Tote während der Waffenruhe",
+            "Der ukrainische Militärchef erwartet für 2027 auch Erfolge"
+          ],
+          "omittedContext": "Hintergründe zu den Verhandlungen über das Zustandekommen der Waffenruhe werden nicht näher beleuchtet.",
+          "framingNote": "Sachlich-analytische Berichterstattung, die den Liveblog-Charakter und die gegenseitigen Schuldzuweisungen betont."
         },
         {
           "sourceId": "n-tv",
@@ -44,12 +62,12 @@
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Die Waffenruhe wurde laut Berichten nicht eingehalten.",
-            "Zu Silvester gibt es erneut Verstöße.",
-            "Beide Seiten werfen sich gegenseitig Angriffe vor."
+            "Kiew meldet Tote und Verletzte trotz vereinbarter Waffenruhe",
+            "Beide Seiten werfen sich gegenseitig Angriffe vor",
+            "Die von beiden Seiten genannten Statistiken und Zahlen gehen weit auseinander"
           ],
-          "omittedContext": "Die konkreten Hintergründe der Vereinbarung der Waffenruhe werden nicht näher beleuchtet.",
-          "framingNote": "Der Text fasst die Vorwürfe beider Seiten zusammen und betont die Diskrepanz in den Angaben."
+          "omittedContext": "Die militärische Gesamtsituation an der Frontlinie wird nicht detailliert eingeordnet.",
+          "framingNote": "Der Nachrichtensender betont die Diskrepanz der Angaben beider Kriegsparteien und die anhaltende Gewalt."
         },
         {
           "sourceId": "spiegel",
@@ -62,12 +80,12 @@
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Kyjiw wirft Russland massive Verstöße gegen die Neujahrswaffenruhe vor.",
-            "Besonders viele Angriffe erfolgten mit Drohnen.",
-            "Dabei sollen drei Menschen ums Leben gekommen sein."
+            "Kyjiw wirft Russland massive Verstöße gegen die Neujahrs-Waffenruhe vor",
+            "Besonders Angriffe mit Drohnen werden beklagt",
+            "Drei Menschen sollen ums Leben gekommen sein"
           ],
-          "omittedContext": "Hintergründe zur Entstehung der Waffenruhe und eine Stellungnahme Russlands fehlen in diesem Ausschnitt.",
-          "framingNote": "Die Quelle formuliert klar, dass Kyjiw Russland beschuldigt."
+          "omittedContext": "Die genauen Reaktionen der russischen Seite auf diese konkreten Vorwürfe werden nicht vertieft.",
+          "framingNote": "Dringlicher, nachrichtlicher Tonfall mit Fokus auf die Eskalation zum Jahreswechsel."
         },
         {
           "sourceId": "sueddeutsche",
@@ -80,12 +98,12 @@
           "ownership": "Südwestdeutsche Medien Holding (SWMH)",
           "factuality": "high",
           "keyFacts": [
-            "Kiew meldet viele Verstöße gegen die Feuerpause.",
-            "Genannt werden unter anderem 3142 Drohnenangriffe und 750 Artillerieüberfälle.",
-            "Russland hatte zuvor ebenfalls die Ukraine beschuldigt."
+            "Kiew meldet zahlreiche Verstöße gegen die Feuerpause",
+            "Die Generalität nennt 3142 Drohnenangriffe und 750 Artillerieüberfälle",
+            "Auch Russland hatte zuvor der Ukraine Angriffe vorgeworfen"
           ],
-          "omittedContext": "Die strategische Bedeutung der gemeldeten Angriffe wird nicht eingeordnet.",
-          "framingNote": "Die Quelle nennt sehr spezifische Zahlen und Statistiken zu den gemeldeten Angriffen."
+          "omittedContext": "Die strategische Bedeutung dieser Angriffe für den Kriegsverlauf bleibt unerwähnt.",
+          "framingNote": "Faktenorientierte und zahlenlastige Zusammenfassung der militärischen Berichte."
         },
         {
           "sourceId": "nzz",
@@ -98,110 +116,231 @@
           "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
           "factuality": "high",
           "keyFacts": [
-            "Kiew meldet Tausende Verstösse gegen die Waffenruhe.",
-            "Der Krieg dauert bereits fast fünf Jahre an.",
-            "Die Entwicklungen werden in einem Live-Ticker dokumentiert."
+            "Kiew meldet Tausende Verstösse gegen die Waffenruhe",
+            "Der Krieg dauert bereits fast fünf Jahre an",
+            "Die Entwicklungen werden über einen Live-Ticker dokumentiert"
           ],
-          "omittedContext": "Die politischen Reaktionen internationaler Partner auf den Bruch der Waffenruhe fehlen.",
-          "framingNote": "Der Artikel dient als fortlaufender Ticker und listet die aktuellen Meldungen auf."
+          "omittedContext": "Der genaue Wortlaut und die Bedingungen der ursprünglichen Waffenruhevereinbarung fehlen.",
+          "framingNote": "Ticker-Stil, der fortlaufend über die Ereignisse des Krieges informiert."
         }
       ]
     },
     {
-      "id": "story_486d6f77c5ed",
-      "title": "Lawinenabgang im indisch kontrollierten Kaschmir",
-      "summary": "Schwere Schneefälle im indisch kontrollierten Teil Kaschmirs haben dazu geführt, dass ganze Ortschaften von der Außenwelt abgeschnitten wurden. Im Gurez-Tal verschüttete eine Lawine ein Dorf komplett. Die Behörden befürchten und vermuten mindestens 65 Todesopfer.",
-      "articleCount": 2,
-      "sourceCount": 2,
+      "id": "story_392c5730f12c",
+      "title": "Trumps Zollerhöhungen für Autoimporte aus Kanada",
+      "summary": "Die US-Regierung unter Präsident Donald Trump setzt ihre Handlungsankündigungen im Handelskonflikt mit Kanada um und erhöht die Zölle auf Autos sowie Autoteile. Zuvor galten bereits 25 Prozent, nun droht eine Verdopplung beziehungsweise es wird ein Satz von 35 Prozent ins Gespräch gebracht. Die Maßnahmen unterstreichen den konfrontativen handelspolitischen Kurs der US-Regierung.",
+      "articleCount": 3,
+      "sourceCount": 3,
       "leftPercent": 0,
-      "centerPercent": 100,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T21:15:03.000Z",
+      "centerPercent": 67,
+      "rightPercent": 33,
+      "blindspotType": "left_blindspot",
+      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet – mehr als 60 Todesopfer befürchtet",
-          "url": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-100.html",
-          "publishedAt": "2026-12-31T21:15:03.000Z",
+          "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+          "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+          "publishedAt": "2027-01-01T00:12:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Ein Dorf im indisch kontrollierten Kaschmir wurde von einer Lawine verschüttet.",
-            "Es werden mehr als 60 Todesopfer befürchtet.",
-            "Ursache waren schwere Schneefälle."
+            "Die US-Regierung will im Handelskonflikt höhere Zölle auf Autos und Autoteile verhängen",
+            "Betroffen ist Kanada",
+            "Es ist von einem 35-Prozent-Zoll die Rede"
           ],
-          "omittedContext": "Konkrete Rettungsmaßnahmen oder Hilfen für die betroffene Region werden nicht genannt.",
-          "framingNote": "Die Quelle berichtet knapp über die Dimension der Katastrophe."
+          "omittedContext": "Reaktionen der kanadischen Regierung oder betroffener Automobilkonzerne werden nicht genannt.",
+          "framingNote": "Kompakte, neutrale Kurzmeldung über die handelspolitische Maßnahme."
         },
         {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-          "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-          "publishedAt": "2026-12-31T19:18:26.000Z",
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+          "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+          "publishedAt": "2026-12-31T23:50:51.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Schwere Schneefälle schnitten Ortschaften von der Außenwelt ab.",
-            "Im Gurez-Tal verschüttete eine Lawine ein Dorf.",
-            "Die Behörden gehen von mindestens 65 Toten aus."
+            "Bisher galten 25 Prozent Zoll auf Autos und Teile aus Kanada",
+            "Trump kündigt an, den Satz zu verdoppeln",
+            "Die Umsetzung erfolgt nun, weicht jedoch leicht von den ursprünglichen Plänen ab"
           ],
-          "omittedContext": "Es fehlen Informationen über den aktuellen Stand der Evakuierungs- oder Bergungsarbeiten.",
-          "framingNote": "Die Quelle beschreibt die Situation sachlich und beziffert die geschätzte Opferzahl präzise."
+          "omittedContext": "Die ökonomischen Langzeitfolgen für die nordamerikanische Lieferkette werden nicht analysiert.",
+          "framingNote": "Wirtschaftsjournalistisch zugespitzter Text mit kritischem Blick auf die sprunghafte US-Politik."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html",
+          "publishedAt": "2026-12-31T22:03:17.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Donald Trump erhöht Zölle auf Autos aus Kanada",
+            "Die Nachricht wird über einen Live-Ticker zur US-Politik verbreitet",
+            "Gleichzeitig wird die Reduzierung von Militärübungen mit Südkorea gemeldet"
+          ],
+          "omittedContext": "Kontext zur Reaktion Kanadas oder handelspolitische Hintergründe fehlen im Ticker-Eintrag.",
+          "framingNote": "Knapper Live-Ticker-Eintrag ohne tiefgehende Einordnung."
         }
       ]
     },
     {
-      "id": "story_9c249513c456",
-      "title": "Tragisches Reisebusunglück in der Türkei fordert zahlreiche Menschenleben",
-      "summary": "Im Osten der Türkei hat sich ein schweres Reisebusunglück ereignet, bei dem mindestens 23 Menschen ums Leben kamen. Darüber hinaus wurden zahlreiche weitere Personen verletzt. Die genauen Umstände des Unfalls sind Teil der Berichterstattung.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 0,
-      "centerPercent": 100,
+      "id": "story_47f1e9cc9fc8",
+      "title": "Trumps Ernennung von Lee Zeldin zum UN-Botschafter",
+      "summary": "Der bisherige Leiter der US-Umweltschutzbehörde, Lee Zeldin, übernimmt von Donald Trump den Posten des US-Botschafters bei den Vereinten Nationen. Er tritt damit die Nachfolge von Mike Waltz an, welcher zum Pressesprecher des Weißen Hauses ernannt wurde. Zeldin gilt als Mann, der zuvor bereits Klimaschutzregeln stark zurückgefahren hat.",
+      "articleCount": 4,
+      "sourceCount": 4,
+      "leftPercent": 25,
+      "centerPercent": 75,
       "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T21:15:03.000Z",
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
       "articles": [
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "Türkei - Mindestens 23 Tote bei Reisebusunglück",
-          "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
-          "publishedAt": "2026-12-31T21:15:03.000Z",
+          "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
+          "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+          "publishedAt": "2027-01-01T00:12:42.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Mindestens 23 Menschen starben bei einem Reisebusunglück.",
-            "Das Unglück ereignete sich in der Türkei."
+            "US-Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den UN",
+            "Zeldin leitete zuvor die Umweltschutzbehörde"
           ],
-          "omittedContext": "Die genaue Unfallursache und Details über die Identität der Insassen werden nicht genannt.",
-          "framingNote": "Der Artikel berichtet kurz und direkt über das Unglück und die Zahl der Opfer."
+          "omittedContext": "Die politische Tragweite dieser Personalie für das Verhältnis der USA zu den Vereinten Nationen wird nicht bewertet.",
+          "framingNote": "Sachliche Personalmeldung im Radio-Stil."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Weißes Haus: Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
+          "url": "https://www.zeit.de/news/2027-01/01/trump-macht-lee-zeldin-zum-amtierenden-un-botschafter",
+          "publishedAt": "2026-12-31T23:45:38.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Donald Trump macht Lee Zeldin zum amtierenden UN-Botschafter"
+          ],
+          "omittedContext": "Hintergründe zu Zeldins vorheriger Tätigkeit und zum Wechsel von Mike Waltz fehlen völlig.",
+          "framingNote": "Sehr knappe Kurzmeldung ohne redaktionellen Kontext."
         },
         {
           "sourceId": "zdfheute",
           "sourceName": "ZDFheute",
-          "title": "Viele Tote bei Busunglück in der Türkei",
-          "url": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html",
-          "publishedAt": "2026-12-31T19:01:19.000Z",
+          "title": "Trump ernennt Lee Zeldin zum amtierenden UN-Botschafter",
+          "url": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
+          "publishedAt": "2026-12-31T23:22:00.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Im Osten der Türkei starben 23 Menschen bei einem Busunglück.",
-            "25 weitere Personen wurden verletzt."
+            "Lee Zeldin wird kommissarischer UN-Botschafter der USA",
+            "Er folgt auf Mike Waltz",
+            "Mike Waltz wird neuer Pressesprecher des Weißen Hauses"
           ],
-          "omittedContext": "Informationen zum Hergang oder zum Zustand der Verletzten fehlen.",
-          "framingNote": "Die Quelle liefert eine kompakte Zusammenfassung der Unfallbilanz."
+          "omittedContext": "Die programmatischen Absichten Zeldins im neuen Amt werden nicht weiter hinterfragt.",
+          "framingNote": "Informativ und neutral gehaltene Personalnachricht."
+        },
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Nachfolge für Mike Waltz: Trump besetzt UN-Posten mit Umweltbehörden-Chef Lee Zeldin",
+          "url": "https://www.n-tv.de/politik/Trump-besetzt-UN-Posten-mit-Umweltbehoerden-Chef-Lee-Zeldin-id31692575.html",
+          "publishedAt": "2026-12-31T22:55:31.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Der UN-Botschafterposten wird zum Jahreswechsel frei",
+            "Lee Zeldin übernimmt den Posten",
+            "Zeldin hat in seiner bisherigen Laufbahn Klimaschutzregeln eingestampft"
+          ],
+          "omittedContext": "Internationale Reaktionen auf die Besetzung des UNO-Postens bleiben unerwähnt.",
+          "framingNote": "Kritisch-einordnender Blick auf die politische Vita des ernannten Politikers."
+        }
+      ]
+    },
+    {
+      "id": "story_92572cce798a",
+      "title": "Tödlicher Silvester-Unfall und Krawalle trotz Böllerverbot in den Niederlanden",
+      "summary": "In den Niederlanden galt zum Jahreswechsel erstmals ein grundsätzliches Verbot von Feuerwerk. Dennoch wurde in vielen Regionen massiv geböllert, was zu Bränden, Krawallen und Angriffen auf Polizeikräfte führte. Nahe der deutschen Grenze kam es zu einem tödlichen Zwischenfall, bei dem ein Mensch starb; viele feiernde Personen hatten sich zuvor im Ausland mit Pyrotechnik eingedeckt.",
+      "articleCount": 3,
+      "sourceCount": 3,
+      "leftPercent": 34,
+      "centerPercent": 33,
+      "rightPercent": 33,
+      "blindspotType": "none",
+      "latestPublishedAt": "2026-12-31T23:59:40.000Z",
+      "articles": [
+        {
+          "sourceId": "n-tv",
+          "sourceName": "n-tv",
+          "title": "Feuerwerkskörper aus Deutschland: Tödlicher Silvester-Unfall trotz Böllerverbots in den Niederlanden",
+          "url": "https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html",
+          "publishedAt": "2026-12-31T23:59:40.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "n-tv Nachrichrichten GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "In den Niederlanden gilt erstmals ein Pyrotechnik-Verbot",
+            "Böllerfans decken sich im Ausland, insbesondere in Deutschland, ein",
+            "Es kommt zu einem tödlichen Zwischenfall"
+          ],
+          "omittedContext": "Genaue rechtliche Konsequenzen für den grenzüberschreitenden Feuerwerkskauf werden nicht erläutert.",
+          "framingNote": "Analytischer und problematisierender Bericht über die Umgehung nationaler Verbote durch grenznahen Einkauf."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Silvester: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden",
+          "url": "https://www.zeit.de/gesellschaft/2027-01/feuerwerksverbot-niederlande-silvester-boeller-polizei-grenzkontrollen",
+          "publishedAt": "2026-12-31T23:55:40.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "In den Niederlanden gilt erstmals ein Böllerverbot",
+            "Trotzdem zünden zahlreiche Menschen Feuerwerk",
+            "Es gibt Verletzte und einen Toten"
+          ],
+          "omittedContext": "Die genauen Hintergründe und Ursachen für den Todesfall werden nicht im Detail geschildert.",
+          "framingNote": "Knappe, faktenorientierte Nachricht über die Ereignisse in den Nachbarländern."
+        },
+        {
+          "sourceId": "welt",
+          "sourceName": "WELT",
+          "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+          "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
+          "publishedAt": "2026-12-31T23:13:42.000Z",
+          "bias": "right",
+          "biasScore": 2,
+          "ownership": "Axel Springer SE",
+          "factuality": "high",
+          "keyFacts": [
+            "Trotz Böllerverbot viel Feuerwerk in den Niederlanden",
+            "Ein 40-Jähriger verlor nahe der deutschen Grenze sein Leben",
+            "Es kam zu Bränden und Krawallen sowie Angriffen auf Polizisten"
+          ],
+          "omittedContext": "Die Wirksamkeit oder Durchsetzbarkeit des staatlichen Verbots wird von der Quelle nicht umfassend bewertet.",
+          "framingNote": "Dramatisierender Ton mit Fokus auf Krawalle und den Todesfall nahe der Grenze."
         }
       ]
     }
