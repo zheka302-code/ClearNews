@@ -1,21 +1,15 @@
 {
   "version": 1,
-  "runId": "6a0a1e33-f6b2-491b-9b10-a4a71e1b380d",
-  "startedAt": "2027-01-01T00:37:46.808Z",
-  "finishedAt": "2027-01-01T00:37:57.335Z",
-  "durationMs": 10527,
+  "runId": "42507fcf-79b0-461d-bd7f-f81d74fb4810",
+  "startedAt": "2027-01-01T10:38:28.634Z",
+  "finishedAt": "2027-01-01T10:38:43.941Z",
+  "durationMs": 15307,
   "status": "partial",
   "model": "gemini-3.5-flash-lite",
   "feedWritten": true,
   "articleCount": 200,
-  "storyCount": 4,
+  "storyCount": 3,
   "failedFeeds": [
-    {
-      "sourceId": "handelsblatt",
-      "sourceName": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
-      "error": "fetch failed"
-    },
     {
       "sourceId": "dw",
       "sourceName": "Deutsche Welle",
@@ -66,8 +60,8 @@
     }
   ],
   "warnings": [
-    "386 Artikel wurden wegen des Limits von 200 verworfen.",
-    "9 von 23 Feeds konnten nicht geladen werden."
+    "356 Artikel wurden wegen des Limits von 200 verworfen.",
+    "8 von 23 Feeds konnten nicht geladen werden."
   ],
   "error": null
 }

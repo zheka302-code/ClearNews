@@ -1,346 +1,362 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T00:37:57.333Z",
-  "storyCount": 4,
+  "generatedAt": "2027-01-01T10:38:43.940Z",
+  "storyCount": 3,
   "stories": [
     {
-      "id": "story_b63d47e3c5fd",
-      "title": "Vorwürfe von Verstößen gegen die Neujahrs-Waffenruhe in der Ukraine",
-      "summary": "Russland und die Ukraine werfen sich gegenseitig massive Verstöße gegen die vereinbarte Neujahrs-Waffenruhe vor. Nach Angaben aus Kiew kam es zu Tausenden Angriffen, darunter Drohnen- und Artillerieangriffe. Bei den Kämpfen beziehungsweise Angriffen wurden laut Berichten mehrere Menschen getötet, darunter auch Zivilisten.",
-      "articleCount": 6,
-      "sourceCount": 6,
-      "leftPercent": 50,
-      "centerPercent": 33,
-      "rightPercent": 17,
+      "id": "story_3230fa22884f",
+      "title": "Eskalation im US-Handelsstreit: Hohe Zölle auf Autos aus Kanada und Gegenmaßnahmen aus Peking",
+      "summary": "Die USA haben die Zölle auf Autos und Autoteile aus Kanada drastisch auf 35 Prozent erhöht, was in Ottawa scharfe Kritik und den Vorwurf des Wortbruchs auslöste. Gleichzeitig plant die Volksrepublik China Gegenmaßnahmen als Reaktion auf das US-Verbot chinesischer Autos. Der internationale Handelskonflikt verschärft sich damit zu Beginn des neuen Jahres deutlich.",
+      "articleCount": 5,
+      "sourceCount": 4,
+      "leftPercent": 20,
+      "centerPercent": 60,
+      "rightPercent": 20,
       "blindspotType": "none",
-      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
+      "latestPublishedAt": "2027-01-01T10:29:00.000Z",
       "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
-          "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-110.html",
-          "publishedAt": "2027-01-01T00:12:42.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Die Ukraine wirft Russland wiederholte Verstöße gegen die Neujahrs-Waffenruhe vor",
-            "Drei Menschen wurden getötet",
-            "Kiew meldet die Angriffe über den Jahreswechsel"
-          ],
-          "omittedContext": "Es fehlen unabhängige Bestätigungen der genauen Opferzahlen sowie Details zu den tatsächlichen Frontverläufen während der Waffenruhe.",
-          "framingNote": "Der Artikel fokussiert sich stark auf die ukrainischen Anschuldigungen und transportiert eine besorgte, kriegskritische Tonalität."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "publishedAt": "2026-12-31T23:32:02.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Russland und Ukraine werfen sich gegenseitig Verstöße vor",
-            "Die Ukraine meldet drei Tote während der Waffenruhe",
-            "Der ukrainische Militärchef erwartet für 2027 auch Erfolge"
-          ],
-          "omittedContext": "Hintergründe zu den Verhandlungen über das Zustandekommen der Waffenruhe werden nicht näher beleuchtet.",
-          "framingNote": "Sachlich-analytische Berichterstattung, die den Liveblog-Charakter und die gegenseitigen Schuldzuweisungen betont."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
-          "url": "https://www.n-tv.de/politik/Kiew-meldet-Tote-und-Verletzte-trotz-Waffenruhe-id31692518.html",
-          "publishedAt": "2026-12-31T20:41:05.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Kiew meldet Tote und Verletzte trotz vereinbarter Waffenruhe",
-            "Beide Seiten werfen sich gegenseitig Angriffe vor",
-            "Die von beiden Seiten genannten Statistiken und Zahlen gehen weit auseinander"
-          ],
-          "omittedContext": "Die militärische Gesamtsituation an der Frontlinie wird nicht detailliert eingeordnet.",
-          "framingNote": "Der Nachrichtensender betont die Diskrepanz der Angaben beider Kriegsparteien und die anhaltende Gewalt."
-        },
         {
           "sourceId": "spiegel",
           "sourceName": "DER SPIEGEL",
-          "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-          "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03",
-          "publishedAt": "2026-12-31T20:14:00.000Z",
+          "title": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
+          "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef",
+          "publishedAt": "2027-01-01T10:29:00.000Z",
           "bias": "center_left",
           "biasScore": -1,
           "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
           "factuality": "high",
           "keyFacts": [
-            "Kyjiw wirft Russland massive Verstöße gegen die Neujahrs-Waffenruhe vor",
-            "Besonders Angriffe mit Drohnen werden beklagt",
-            "Drei Menschen sollen ums Leben gekommen sein"
+            "Die USA erhöhen Zölle auf Autos aus Kanada auf 35 Prozent.",
+            "Kanada wirft den USA Wortbruch vor und droht mit Konsequenzen."
           ],
-          "omittedContext": "Die genauen Reaktionen der russischen Seite auf diese konkreten Vorwürfe werden nicht vertieft.",
-          "framingNote": "Dringlicher, nachrichtlicher Tonfall mit Fokus auf die Eskalation zum Jahreswechsel."
+          "omittedContext": "Es fehlen genaue Angaben darüber, welche konkreten Gegenmaßnahmen Kanada ergreifen will und wann die neuen Zölle formell in Kraft treten.",
+          "framingNote": "Der Artikel betont die diplomatische Spannung und den Vorwurf des Abkommensbruchs durch den nördlichen Nachbarn."
         },
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
-          "publishedAt": "2026-12-31T19:27:21.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Kiew meldet zahlreiche Verstöße gegen die Feuerpause",
-            "Die Generalität nennt 3142 Drohnenangriffe und 750 Artillerieüberfälle",
-            "Auch Russland hatte zuvor der Ukraine Angriffe vorgeworfen"
-          ],
-          "omittedContext": "Die strategische Bedeutung dieser Angriffe für den Kriegsverlauf bleibt unerwähnt.",
-          "framingNote": "Faktenorientierte und zahlenlastige Zusammenfassung der militärischen Berichte."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Kiew meldet Tausende Verstösse gegen die Waffenruhe",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
-          "publishedAt": "2026-12-31T19:19:20.000Z",
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Handelsstreit: Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos",
+          "url": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
+          "publishedAt": "2027-01-01T09:47:53.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
           "factuality": "high",
           "keyFacts": [
-            "Kiew meldet Tausende Verstösse gegen die Waffenruhe",
-            "Der Krieg dauert bereits fast fünf Jahre an",
-            "Die Entwicklungen werden über einen Live-Ticker dokumentiert"
+            "Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos.",
+            "China kündigt Vergeltung an, nennt jedoch zunächst keine Details."
           ],
-          "omittedContext": "Der genaue Wortlaut und die Bedingungen der ursprünglichen Waffenruhevereinbarung fehlen.",
-          "framingNote": "Ticker-Stil, der fortlaufend über die Ereignisse des Krieges informiert."
-        }
-      ]
-    },
-    {
-      "id": "story_392c5730f12c",
-      "title": "Trumps Zollerhöhungen für Autoimporte aus Kanada",
-      "summary": "Die US-Regierung unter Präsident Donald Trump setzt ihre Handlungsankündigungen im Handelskonflikt mit Kanada um und erhöht die Zölle auf Autos sowie Autoteile. Zuvor galten bereits 25 Prozent, nun droht eine Verdopplung beziehungsweise es wird ein Satz von 35 Prozent ins Gespräch gebracht. Die Maßnahmen unterstreichen den konfrontativen handelspolitischen Kurs der US-Regierung.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 67,
-      "rightPercent": 33,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
-      "articles": [
+          "omittedContext": "Die konkrete Ausgestaltung und der zeitliche Rahmen der angekündigten chinesischen Gegenmaßnahmen bleiben unklar.",
+          "framingNote": "Die Quelle fokussiert sich stark auf die wirtschaftspolitische Vergeltungsdrohung Pekings im Handelsstreit."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
           "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
           "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-          "publishedAt": "2027-01-01T00:12:42.000Z",
+          "publishedAt": "2027-01-01T09:47:22.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Die US-Regierung will im Handelskonflikt höhere Zölle auf Autos und Autoteile verhängen",
-            "Betroffen ist Kanada",
-            "Es ist von einem 35-Prozent-Zoll die Rede"
+            "Die US-Regierung kündigt einen 35-Prozent-Zoll auf Autos aus Kanada an.",
+            "Der Schritt erfolgt im Rahmen des anhaltenden Zoll- und Handelskonflikts."
           ],
-          "omittedContext": "Reaktionen der kanadischen Regierung oder betroffener Automobilkonzerne werden nicht genannt.",
-          "framingNote": "Kompakte, neutrale Kurzmeldung über die handelspolitische Maßnahme."
+          "omittedContext": "Die längerfristigen wirtschaftlichen Folgen für die Zuliefererindustrie in beiden Ländern werden nicht näher beleuchtet.",
+          "framingNote": "Die Berichterstattung ist sachlich, neutral und konzentriert sich auf die amtliche Bestätigung der US-Zollpläne."
         },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
-          "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
-          "publishedAt": "2026-12-31T23:50:51.000Z",
+          "title": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
+          "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+          "publishedAt": "2027-01-01T09:41:12.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Bisher galten 25 Prozent Zoll auf Autos und Teile aus Kanada",
-            "Trump kündigt an, den Satz zu verdoppeln",
-            "Die Umsetzung erfolgt nun, weicht jedoch leicht von den ursprünglichen Plänen ab"
+            "Die USA sperren chinesische Autos vom Markt aus.",
+            "China kündigt eine entschlossene Reaktion auf das Autoverbot an."
           ],
-          "omittedContext": "Die ökonomischen Langzeitfolgen für die nordamerikanische Lieferkette werden nicht analysiert.",
-          "framingNote": "Wirtschaftsjournalistisch zugespitzter Text mit kritischem Blick auf die sprunghafte US-Politik."
+          "omittedContext": "Welche Auswirkungen das Verbot konkret auf den europäischen Automarkt hat, wird nur am Rande als möglicher Druckfaktor erwähnt.",
+          "framingNote": "Der Text rahmt den Konflikt als drastische protektionistische Maßnahme der USA, auf die China hart reagieren muss."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+          "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
+          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "China will zu gegebener Zeit auf das US-Autoverbot reagieren.",
+            "Im Handelsstreit wurden offiziell Gegenmaßnahmen angekündigt."
+          ],
+          "omittedContext": "Es wird nicht spezifiziert, wann genau China handeln will oder welche Bereiche der Wirtschaft betroffen sein könnten.",
+          "framingNote": "Eine knappe, rein faktenorientierte Meldung ohne emotionale Überhöhung."
+        }
+      ]
+    },
+    {
+      "id": "story_70c411dcca31",
+      "title": "Bilanz der Silvesternacht: Zwischenfälle, Angriffe auf Einsatzkräfte und Todesfälle in Deutschland",
+      "summary": "Deutschland hat das Jahr 2027 überwiegend gefeiert, doch die Silvesternacht war vielerorts von schweren Zwischenfällen geprägt. Mindestens zwei Menschen starben im Zusammenhang mit Pyrotechnik, und in mehreren Städten kam es zu massiven Angriffen auf Einsatzkräfte sowie zahlreichen Bränden. Politische Vertreter und Polizeigewerkschaften forderten daraufhin konsequente Strafen und eine Aufstockung des Personals.",
+      "articleCount": 8,
+      "sourceCount": 6,
+      "leftPercent": 25,
+      "centerPercent": 25,
+      "rightPercent": 50,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T10:01:00.000Z",
+      "articles": [
+        {
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+          "publishedAt": "2027-01-01T10:01:00.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
+          "factuality": "high",
+          "keyFacts": [
+            "Millionen Menschen begrüßten das Jahr 2027 in Deutschland.",
+            "Die größte Silvesterfeier fand in Berlin statt.",
+            "Es gab Zwischenfälle, Festnahmen und zwei Todesfälle."
+          ],
+          "omittedContext": "Die genauen Hintergründe und Ursachen der beiden Todesfälle werden im Text nicht detailliert erläutert.",
+          "framingNote": "Die Tagesschau berichtet ausgewogen über das allgemeine Feiern und die negativen Begleiterscheinungen."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Gewerkschaft der Polizei: Polizeigewerkschaft fordert harte Strafen nach Silvesterangriffen",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/gewerkschaft-der-polizei-forderungen-personal-einsatzhundertschaften-ki-gxe",
+          "publishedAt": "2027-01-01T09:51:35.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Polizeigewerkschaften fordern harte Strafen nach Silvesterangriffen.",
+            "Einsatzkräfte wurden in vielen Städten attackiert.",
+            "Es wird eine Aufstockung des Polizeipersonals gefordert."
+          ],
+          "omittedContext": "Zahlen zu verletzten Polizisten oder konkreten Festnahmezahlen werden in dieser Meldung nicht genannt.",
+          "framingNote": "Der Fokus liegt klar auf der gewerkschaftlichen Forderung nach härterer Bestrafung und mehr Schutz für Beamte."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Bilanz der Silvesternacht: Böller-Tote, Einsatzkräfte attackiert, Dutzende Brände",
+          "url": "https://www.focus.de/panorama/welt/bilanz-der-silvesternacht-boeller-tote-einsatzkraefte-attackiert-dutzende-braende_e155fe54-1474-4315-a2b5-74d22091f68f.html",
+          "publishedAt": "2027-01-01T09:50:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Zwei Menschen starben in der Silvesternacht durch Böller.",
+            "Feuerwehren kämpften mit Dutzenden Bränden.",
+            "In mehreren Städten kam es zu Angriffen auf Einsatzkräfte."
+          ],
+          "omittedContext": "Der genaue Verlauf der erwähnten Gen-Z-Proteste und deren Verbindung zu den Bränden bleibt vage.",
+          "framingNote": "Der Artikel betont reißerisch die negativen Aspekte und die Gewalteskalation der Nacht."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Jahreswechsel - Zwei Tote und mehrere Verletzte nach Feuerwerksunfällen - Polizei spricht von \"normalem\" Silvester",
+          "url": "https://www.deutschlandfunk.de/zwei-tote-und-mehrere-verletzte-nach-feuerwerksunfaellen-polizei-spricht-von-normalem-silvester-102.html",
+          "publishedAt": "2027-01-01T09:47:22.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens zwei Tote und mehrere Verletzte nach Feuerwerksunfällen in Deutschland.",
+            "In Niedersachsen erlitt ein 39-Jähriger tödliche Kopfverletzungen.",
+            "Die Polizei spricht insgesamt von einem normalen Silvester."
+          ],
+          "omittedContext": "Es fehlen landesweite Gesamtzahlen zu Verletzten außerhalb der explizit genannten Einzelfälle.",
+          "framingNote": "Die Meldung ordnet die Todesfälle sachlich ein, während die Polizei-Einschätzung für Realismus sorgt."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Silvester in Berlin: Ein Verkehrstoter, 20 Böllerverletzte und ein Terrorverdacht",
+          "url": "https://www.focus.de/panorama/ein-verkehrstoter-20-boellerverletzte-und-ein-terrorverdacht_28327f2c-574a-4ba6-8830-e7d0174b5353.html",
+          "publishedAt": "2027-01-01T09:41:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "In Berlin gab es mindestens einen Verkehrstoten, 20 Böllerverletzte und einen Terrorverdacht.",
+            "Über 200 Festnahmen und mehr als 600 Brände wurden verzeichnet.",
+            "Ein Unfall in Adlershof wurde auf einen möglichen Terroranschlag überprüft."
+          ],
+          "omittedContext": "Der Ausgang der Überprüfung bezüglich des Terrorverdachts in Adlershof wird nicht abschließend geklärt.",
+          "framingNote": "Die Darstellung konzentriert sich auf die extremen Einsatzzahlen und den potenziellen Terrorverdacht in Berlin."
+        },
+        {
+          "sourceId": "sueddeutsche",
+          "sourceName": "Süddeutsche Zeitung",
+          "title": "Einsatzgeschehen an Silvester: Deutschland feiert ins neue Jahr – ein Toter, mehrere Festnahmen",
+          "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+          "publishedAt": "2027-01-01T09:38:47.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "factuality": "high",
+          "keyFacts": [
+            "Die Silvesterfeiern verliefen weitgehend ohne Tumulte, aber die Polizei musste vielfach einschreiten.",
+            "In den Niederlanden starb ein Mensch, in Frankreich gab es nach einer Explosion 20 Verletzte.",
+            "Eine erste bundesweite Bilanz wurde gezogen."
+          ],
+          "omittedContext": "Die genauen Umstände der Explosion in Frankreich oder des Todesfalls in den Niederlanden werden nicht vertieft.",
+          "framingNote": "Der Artikel bietet einen internationalen Überblick und bewertet die Lage als insgesamt moderat."
+        },
+        {
+          "sourceId": "focus",
+          "sourceName": "Focus",
+          "title": "Silvester: Zwei Todesfälle, Seniorin nach Böllerwurf verletzt",
+          "url": "https://www.focus.de/panorama/welt/explosion-von-selbstgezuendeter-rohrbombe-mann-47-stirbt_cb34e156-1629-47e4-bc12-77b4e9097973.html",
+          "publishedAt": "2027-01-01T09:25:00.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Focus Medien GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Deutschland ist überwiegend friedlich ins neue Jahr gestartet.",
+            "Die Polizei musste vielfach einschreiten.",
+            "Es gab Tote und schwere Verletzungen durch Pyrotechnik sowie eine verletzte Seniorin nach Böllerwurf."
+          ],
+          "omittedContext": "Die genauen Ortsangaben der Vorfälle und die Identität der Opfer werden nicht genannt.",
+          "framingNote": "Eine klassische chronikalische Zusammenfassung der polizeilichen Silvesterbilanz."
         },
         {
           "sourceId": "faz",
           "sourceName": "FAZ.NET",
-          "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html",
-          "publishedAt": "2026-12-31T22:03:17.000Z",
+          "title": "Silvesternacht: Deutschland startet überwiegend friedlich ins neue Jahr – Viele Festnahmen in Berlin",
+          "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-ueberwiegend-ist-deutschland-friedlich-ins-neue-jahr-gestartet-dutzende-festnahmen-in-berlin-201818228.html",
+          "publishedAt": "2027-01-01T09:21:24.000Z",
           "bias": "center_right",
           "biasScore": 1,
           "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Donald Trump erhöht Zölle auf Autos aus Kanada",
-            "Die Nachricht wird über einen Live-Ticker zur US-Politik verbreitet",
-            "Gleichzeitig wird die Reduzierung von Militärübungen mit Südkorea gemeldet"
+            "Millionen Menschen begrüßten das neue Jahr in Deutschland.",
+            "In einigen Städten waren Einsatzkräfte stark gefordert.",
+            "In Berlin nahm die Polizei noch vor Mitternacht mehr als 200 Menschen fest."
           ],
-          "omittedContext": "Kontext zur Reaktion Kanadas oder handelspolitische Hintergründe fehlen im Ticker-Eintrag.",
-          "framingNote": "Knapper Live-Ticker-Eintrag ohne tiefgehende Einordnung."
+          "omittedContext": "Gründe für die frühen Festnahmen in Berlin werden nur pauschal benannt.",
+          "framingNote": "Der Ton ist journalistisch abgewogen und betont sowohl die friedliche Feierlaune als auch die Hotspots der Gewalt."
         }
       ]
     },
     {
-      "id": "story_47f1e9cc9fc8",
-      "title": "Trumps Ernennung von Lee Zeldin zum UN-Botschafter",
-      "summary": "Der bisherige Leiter der US-Umweltschutzbehörde, Lee Zeldin, übernimmt von Donald Trump den Posten des US-Botschafters bei den Vereinten Nationen. Er tritt damit die Nachfolge von Mike Waltz an, welcher zum Pressesprecher des Weißen Hauses ernannt wurde. Zeldin gilt als Mann, der zuvor bereits Klimaschutzregeln stark zurückgefahren hat.",
-      "articleCount": 4,
+      "id": "story_5f924f191264",
+      "title": "Steigende Spritpreise zum Jahreswechsel: Ende des Tankrabatts in Deutschland",
+      "summary": "Zum Start des neuen Jahres machen sich spürbare Preissteigerungen an deutschen Tankstellen bemerkbar. Nach dem offiziellen Auslaufen des Tankrabatts kletterten die Kraftstoffpreise um rund zwölf bis siebzehn Cent nach oben. Autofahrer müssen sich somit auf dauerhaft höhere Kosten einstellen.",
+      "articleCount": 5,
       "sourceCount": 4,
-      "leftPercent": 25,
-      "centerPercent": 75,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2027-01-01T00:12:42.000Z",
+      "leftPercent": 20,
+      "centerPercent": 40,
+      "rightPercent": 40,
+      "blindspotType": "none",
+      "latestPublishedAt": "2027-01-01T10:15:05.000Z",
       "articles": [
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Tanken: ADAC: Spritpreise springen am Morgen um knapp 17 Cent hoch",
+          "url": "https://www.zeit.de/news/2027-01/01/tankrabatt-vorbei-preissprung-an-den-zapfsaeulen-erwartet",
+          "publishedAt": "2027-01-01T10:15:05.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Spritpreise springen am Morgen um knapp 17 Cent hoch.",
+            "Der ADAC meldet die Preissteigerungen zu Beginn des neuen Jahres."
+          ],
+          "omittedContext": "Die genauen regionalen Unterschiede an den Tankstellen werden nicht aufgeschlüsselt.",
+          "framingNote": "Sehr knappe, rein faktenbasierte Kurzmeldung ohne redaktionellen Kommentar."
+        },
+        {
+          "sourceId": "handelsblatt",
+          "sourceName": "Handelsblatt",
+          "title": "Tanken: ADAC: Spritpreise springen am Morgen um knapp 17 Cent hoch",
+          "url": "https://www.handelsblatt.com/politik/deutschland/tanken-adac-spritpreise-springen-am-morgen-um-knapp-17-cent-hoch/100281300.html",
+          "publishedAt": "2027-01-01T10:15:05.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "factuality": "high",
+          "keyFacts": [
+            "Spritpreise steigen zu Beginn des neuen Jahres kräftig an.",
+            "Das Ende des Tankrabatts macht sich sofort an den Zapfsäulen bemerkbar."
+          ],
+          "omittedContext": "Es fehlen Aussagen darüber, wie lange das aktuelle Preisniveau voraussichtlich anhalten wird.",
+          "framingNote": "Die Quelle verbindet die Preiserhöhung direkt mit dem politischen Beschluss zum Ende des Tankrabatts."
+        },
+        {
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Deutschland Liveblog: Tankrabatt vorbei – Preise steigen an den Zapfsäulen",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-tankrabatt-vorbei-preise-steigen-an-den-zapfsaeulen-faz-110093143.html",
+          "publishedAt": "2027-01-01T09:47:31.000Z",
+          "bias": "center_right",
+          "biasScore": 1,
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
+          "factuality": "high",
+          "keyFacts": [
+            "Diesel und Benzin sind im Schnitt um zwölf Cent teurer geworden.",
+            "Der Tankrabatt ist offiziell vorbei."
+          ],
+          "omittedContext": "Die weiteren im Liveblog genannten Themen (Cyberangriff, Neujahrsansprache) stehen in keinem inhaltlichen Zusammenhang mit dem Spritpreis.",
+          "framingNote": "Die Information ist in einen breiteren Nachrichtenticker eingebettet."
+        },
         {
           "sourceId": "deutschlandfunk",
           "sourceName": "Deutschlandfunk",
-          "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-          "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-          "publishedAt": "2027-01-01T00:12:42.000Z",
+          "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
+          "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+          "publishedAt": "2027-01-01T09:47:22.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "US-Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den UN",
-            "Zeldin leitete zuvor die Umweltschutzbehörde"
+            "Der Tankrabatt in Deutschland fällt nach drei Monaten wieder weg.",
+            "Spritpreise dürften als Folge deutlich steigen."
           ],
-          "omittedContext": "Die politische Tragweite dieser Personalie für das Verhältnis der USA zu den Vereinten Nationen wird nicht bewertet.",
-          "framingNote": "Sachliche Personalmeldung im Radio-Stil."
+          "omittedContext": "Es werden keine konkreten Cent-Beträge oder prozentualen Erwartungen genannt.",
+          "framingNote": "Eine offizielle Ankündigungsmeldung des öffentlich-rechtlichen Rundfunks."
         },
         {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Weißes Haus: Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
-          "url": "https://www.zeit.de/news/2027-01/01/trump-macht-lee-zeldin-zum-amtierenden-un-botschafter",
-          "publishedAt": "2026-12-31T23:45:38.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Donald Trump macht Lee Zeldin zum amtierenden UN-Botschafter"
-          ],
-          "omittedContext": "Hintergründe zu Zeldins vorheriger Tätigkeit und zum Wechsel von Mike Waltz fehlen völlig.",
-          "framingNote": "Sehr knappe Kurzmeldung ohne redaktionellen Kontext."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Trump ernennt Lee Zeldin zum amtierenden UN-Botschafter",
-          "url": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
-          "publishedAt": "2026-12-31T23:22:00.000Z",
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Tankrabatt und Preisdeckel - Spritpreise: Was sich zum Jahreswechsel ändert",
+          "url": "https://www.deutschlandfunk.de/spritpreise-was-sich-zum-jahreswechsel-aendert-104.html",
+          "publishedAt": "2027-01-01T09:47:22.000Z",
           "bias": "center",
           "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
           "factuality": "high",
           "keyFacts": [
-            "Lee Zeldin wird kommissarischer UN-Botschafter der USA",
-            "Er folgt auf Mike Waltz",
-            "Mike Waltz wird neuer Pressesprecher des Weißen Hauses"
+            "Autofahrer müssen sich auf einen Anstieg der Kraftstoffpreise einstellen.",
+            "Der Tankrabatt endet zum Jahreswechsel.",
+            "Ein Spritpreisdeckel soll wenige Tage später in Kraft treten."
           ],
-          "omittedContext": "Die programmatischen Absichten Zeldins im neuen Amt werden nicht weiter hinterfragt.",
-          "framingNote": "Informativ und neutral gehaltene Personalnachricht."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Nachfolge für Mike Waltz: Trump besetzt UN-Posten mit Umweltbehörden-Chef Lee Zeldin",
-          "url": "https://www.n-tv.de/politik/Trump-besetzt-UN-Posten-mit-Umweltbehoerden-Chef-Lee-Zeldin-id31692575.html",
-          "publishedAt": "2026-12-31T22:55:31.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Der UN-Botschafterposten wird zum Jahreswechsel frei",
-            "Lee Zeldin übernimmt den Posten",
-            "Zeldin hat in seiner bisherigen Laufbahn Klimaschutzregeln eingestampft"
-          ],
-          "omittedContext": "Internationale Reaktionen auf die Besetzung des UNO-Postens bleiben unerwähnt.",
-          "framingNote": "Kritisch-einordnender Blick auf die politische Vita des ernannten Politikers."
-        }
-      ]
-    },
-    {
-      "id": "story_92572cce798a",
-      "title": "Tödlicher Silvester-Unfall und Krawalle trotz Böllerverbot in den Niederlanden",
-      "summary": "In den Niederlanden galt zum Jahreswechsel erstmals ein grundsätzliches Verbot von Feuerwerk. Dennoch wurde in vielen Regionen massiv geböllert, was zu Bränden, Krawallen und Angriffen auf Polizeikräfte führte. Nahe der deutschen Grenze kam es zu einem tödlichen Zwischenfall, bei dem ein Mensch starb; viele feiernde Personen hatten sich zuvor im Ausland mit Pyrotechnik eingedeckt.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
-      "rightPercent": 33,
-      "blindspotType": "none",
-      "latestPublishedAt": "2026-12-31T23:59:40.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Feuerwerkskörper aus Deutschland: Tödlicher Silvester-Unfall trotz Böllerverbots in den Niederlanden",
-          "url": "https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html",
-          "publishedAt": "2026-12-31T23:59:40.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "In den Niederlanden gilt erstmals ein Pyrotechnik-Verbot",
-            "Böllerfans decken sich im Ausland, insbesondere in Deutschland, ein",
-            "Es kommt zu einem tödlichen Zwischenfall"
-          ],
-          "omittedContext": "Genaue rechtliche Konsequenzen für den grenzüberschreitenden Feuerwerkskauf werden nicht erläutert.",
-          "framingNote": "Analytischer und problematisierender Bericht über die Umgehung nationaler Verbote durch grenznahen Einkauf."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Silvester: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden",
-          "url": "https://www.zeit.de/gesellschaft/2027-01/feuerwerksverbot-niederlande-silvester-boeller-polizei-grenzkontrollen",
-          "publishedAt": "2026-12-31T23:55:40.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "In den Niederlanden gilt erstmals ein Böllerverbot",
-            "Trotzdem zünden zahlreiche Menschen Feuerwerk",
-            "Es gibt Verletzte und einen Toten"
-          ],
-          "omittedContext": "Die genauen Hintergründe und Ursachen für den Todesfall werden nicht im Detail geschildert.",
-          "framingNote": "Knappe, faktenorientierte Nachricht über die Ereignisse in den Nachbarländern."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
-          "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
-          "publishedAt": "2026-12-31T23:13:42.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Trotz Böllerverbot viel Feuerwerk in den Niederlanden",
-            "Ein 40-Jähriger verlor nahe der deutschen Grenze sein Leben",
-            "Es kam zu Bränden und Krawallen sowie Angriffen auf Polizisten"
-          ],
-          "omittedContext": "Die Wirksamkeit oder Durchsetzbarkeit des staatlichen Verbots wird von der Quelle nicht umfassend bewertet.",
-          "framingNote": "Dramatisierender Ton mit Fokus auf Krawalle und den Todesfall nahe der Grenze."
+          "omittedContext": "Die genaue Funktionsweise des angekündigten Spritpreisdeckels wird im Text nicht näher erläutert.",
+          "framingNote": "Der Artikel dient als Ratgeber-Übersicht für Verbraucher zu den Änderungen zum Jahreswechsel."
         }
       ]
     }
