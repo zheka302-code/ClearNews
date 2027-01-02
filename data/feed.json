@@ -1,749 +1,192 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:49:28.903Z",
-  "storyCount": 7,
+  "generatedAt": "2027-01-02T09:52:08.389Z",
+  "storyCount": 2,
   "stories": [
     {
-      "id": "story_e92371a5a715",
-      "title": "Militärische Eskalation zwischen USA/Israel und dem Iran",
-      "summary": "Die USA und Israel haben eine gemeinsame Angriffswelle gegen Ziele im Iran gestartet, die laut Berichten unter anderem den obersten Führer Modschtaba Chamenei zum Ziel hatte. Der Iran reagierte mit Vergeltungsangriffen auf Israel, während international die Sorge vor einer weiteren Eskalation wächst. In den USA fordern Demokraten aufgrund der militärischen Aktionen ein Amtsenthebungsverfahren gegen Präsident Trump.",
-      "articleCount": 19,
-      "sourceCount": 12,
-      "leftPercent": 37,
-      "centerPercent": 32,
-      "rightPercent": 31,
-      "blindspotType": "none",
-      "latestPublishedAt": "2027-01-02T01:44:08.000Z",
+      "id": "story_4624a84be39c",
+      "title": "Militärische Eskalation zwischen USA, Israel und Iran",
+      "summary": "Die USA und Israel haben eine koordinierte Großoffensive gegen den Iran gestartet, die zu Explosionen in mehreren iranischen Städten und dem Einsatz der GBU-43 'Superbombe' führte. Der Iran reagierte mit Gegenangriffen auf Israel sowie Drohnenangriffen auf US-Botschaften in Riad und Bagdad. Die internationale Gemeinschaft und die Bundesregierung reagieren mit Sorge, während US-Geheimdienste dem Iran Mordpläne und die Entwicklung von Chemiewaffen vorwerfen.",
+      "articleCount": 6,
+      "sourceCount": 4,
+      "leftPercent": 17,
+      "centerPercent": 83,
+      "rightPercent": 0,
+      "blindspotType": "right_blindspot",
+      "latestPublishedAt": "2027-01-02T09:49:31.000Z",
       "articles": [
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "LIVE-TICKER - Iran-Krieg: Trump verkündet Angriff auf Iran +++ Israel meldet Vergeltung aus Teheran +++ Demokraten wollen Krieg stoppen",
-          "url": "https://www.nzz.ch/international/iran-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021246",
-          "publishedAt": "2027-01-02T01:44:08.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verkündet Angriff auf Iran",
-            "Israel meldet Vergeltung aus Teheran",
-            "Demokraten wollen Krieg stoppen"
-          ],
-          "omittedContext": "Die genauen Hintergründe für den plötzlichen Beginn der massiven Angriffswelle werden nicht detailliert erläutert.",
-          "framingNote": "Der Artikel ist als Live-Ticker strukturiert und fokussiert auf die unmittelbare Eskalation."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "USA setzen wohl „Mutter aller Bomben“ gegen den Iran ein",
-          "url": "https://www.focus.de/politik/ausland/usa-setzen-wohl-mutter-aller-bomben-gegen-den-iran-ein_64c4f75b-ef38-4c10-8d1f-40661b36f91b.html",
-          "publishedAt": "2027-01-02T01:26:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "USA setzen wohl 'Mutter aller Bomben' gegen Iran ein",
-            "Größte nicht-atomare Bombe der US-Streitkräfte"
-          ],
-          "omittedContext": "Die Bestätigung für den Einsatz dieser spezifischen Waffe durch offizielle Stellen fehlt.",
-          "framingNote": "Fokussiert auf die militärische Schlagkraft und die eingesetzten Waffensysteme."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Iran-Krieg im Live-Ticker: USA und Israel fliegen neue Angriffe auf den Iran",
-          "url": "https://www.focus.de/politik/ausland/iran-krieg-im-live-ticker-alle-news-zum-krieg-in-nahost_79d47c75-b933-47fd-a0d2-4e7da6cb334b.html",
-          "publishedAt": "2027-01-02T01:25:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und Israel fliegen neue Angriffe auf den Iran",
-            "Iran startet Gegenschläge"
-          ],
-          "omittedContext": "Die strategischen Ziele der Angriffe werden nur oberflächlich behandelt.",
-          "framingNote": "Neutraler, nachrichtlicher Tonfall in einem Live-Ticker-Format."
-        },
-        {
-          "sourceId": "faz",
-          "sourceName": "FAZ.NET",
-          "title": "Liveblog Nahost: USA und Israel greifen Iran an",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
-          "publishedAt": "2027-01-02T01:20:42.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bestätigt Angriffe mit Raketen und Drohnen",
-            "Iranische Staatsmedien melden erste Tote",
-            "Israel meldet Angriffe aus Iran"
-          ],
-          "omittedContext": "Die langfristigen diplomatischen Folgen für die Region werden nicht analysiert.",
-          "framingNote": "Sachliche Zusammenfassung der Ereignisse aus verschiedenen Quellen."
-        },
-        {
-          "sourceId": "tagesschau",
-          "sourceName": "Tagesschau",
-          "title": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-          "publishedAt": "2027-01-02T01:11:45.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Norddeutscher Rundfunk (ARD)",
-          "factuality": "high",
-          "keyFacts": [
-            "Israel meldet Raketen aus Iran",
-            "Modschtaba Chamenei soll Ziel der Angriffe gewesen sein"
-          ],
-          "omittedContext": "Der aktuelle Aufenthaltsort oder Status von Chamenei bleibt unklar.",
-          "framingNote": "Fokussiert auf die Zielperson der Angriffe."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "USA und Israel greifen Iran an - Luftalarm in Israel",
-          "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
-          "publishedAt": "2027-01-02T01:05:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriffe auf Teheran und Maschhad",
-            "Luftalarm in Israel"
-          ],
-          "omittedContext": "Die Auswirkungen auf die Zivilbevölkerung in den betroffenen Städten werden nur kurz erwähnt.",
-          "framingNote": "Berichtet direkt aus der Perspektive der betroffenen Regionen."
-        },
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Nahost - Präsident Trump: USA haben erneut Luftangriffe auf den Iran geflogen - auch israelisches Militär bestätigt gemeinsame Angriffe",
-          "url": "https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
-          "publishedAt": "2027-01-02T00:58:32.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bestätigt Luftangriffe",
-            "Israelisches Militär bestätigt Beteiligung"
-          ],
-          "omittedContext": "Die völkerrechtliche Einordnung der gemeinsamen Angriffe fehlt.",
-          "framingNote": "Formell und distanziert."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Naher Osten: Israel und die USA greifen den Iran erneut an – Angriff galt offenbar Irans oberstem Führer",
-          "url": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-greifen-den-iran-erneut-an/100281432.html",
-          "publishedAt": "2027-01-02T00:55:07.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Angriffe auf Teheran und Maschhad",
-            "Angriff galt offenbar Irans oberstem Führer"
-          ],
-          "omittedContext": "Die Reaktion der internationalen Gemeinschaft auf die gezielte Tötungsabsicht wird nicht beleuchtet.",
-          "framingNote": "Betont die gezielte Natur der Angriffe."
-        },
         {
           "sourceId": "n-tv",
           "sourceName": "n-tv",
-          "title": "Wegen neuem Iran-Krieg: US-Demokraten wollen Amtsenthebung Trumps beantragen",
-          "url": "https://www.n-tv.de/politik/US-Demokraten-wollen-Amtsenthebung-Donald-Trumps-beantragen-id31694460.html",
-          "publishedAt": "2027-01-02T00:54:50.000Z",
+          "title": "Trump ausspioniert?: US-Geheimdienste werfen Iran Mordpläne und Waffenbau vor",
+          "url": "https://www.n-tv.de/politik/US-Geheimdienste-werfen-Iran-Mordplaene-und-Waffenbau-vor-id31694836.html",
+          "publishedAt": "2027-01-02T09:49:31.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "n-tv Nachrichrichten GmbH",
           "factuality": "high",
           "keyFacts": [
-            "US-Demokraten wollen Amtsenthebung Trumps beantragen",
-            "Raketenangriffe im Nahen Osten"
+            "US-Geheimdienste werfen Iran Mordpläne und Waffenbau vor",
+            "Ein hochrangiger US-Demokrat äußert Zweifel an den Vorwürfen"
           ],
-          "omittedContext": "Die Erfolgsaussichten eines solchen Amtsenthebungsverfahrens werden nicht diskutiert.",
-          "framingNote": "Konzentriert sich auf die innenpolitischen Konsequenzen in den USA."
+          "omittedContext": "Die unmittelbare militärische Eskalation und die Angriffe auf US-Botschaften werden hier nur als Hintergrund für die Geheimdienstvorwürfe behandelt.",
+          "framingNote": "Fokussiert auf die geheimdienstliche Begründung und politische Skepsis innerhalb der USA."
         },
         {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in Nahost: USA und Israel greifen Iran an",
-          "url": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
-          "publishedAt": "2027-01-02T00:21:53.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
+          "sourceId": "tagesschau",
+          "sourceName": "Tagesschau",
+          "title": "Liveblog: ++ Offenbar US-Botschaft in Riad angegriffen ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+          "publishedAt": "2027-01-02T09:48:17.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "Trump bestätigt Luftangriffe",
-            "Explosionen in mehreren Landesteilen des Iran",
-            "Iran startet Vergeltungsangriffe"
+            "US-Botschaft in Riad von Drohnen getroffen",
+            "Brand im Botschaftsgebäude",
+            "US-Geheimdienste werfen Iran Beschleunigung der Chemiewaffenentwicklung vor"
           ],
-          "omittedContext": "Die Rolle anderer Regionalmächte bleibt unerwähnt.",
-          "framingNote": "Klassische Nachrichtenberichterstattung."
+          "omittedContext": "Die Gesamtzahl der Opfer und die strategischen Ziele der US-israelischen Offensive werden nur am Rande erwähnt.",
+          "framingNote": "Ticker-Stil, konzentriert sich auf aktuelle Ereignisse und Sicherheitsvorfälle."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Irankrieg: USA und Israel greifen Iran an, Luftalarm in Israel",
+          "url": "https://www.zeit.de/politik/deutschland/2027-01/usa-israel-angriffe-iran-atomprogramm-gadi-eisenkot-gxe",
+          "publishedAt": "2027-01-02T09:46:12.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "USA und Israel greifen Iran an",
+            "Tote im Iran gemeldet",
+            "Zwei Männer bei Gegenangriffen in Israel verletzt"
+          ],
+          "omittedContext": "Die genauen Hintergründe der Eskalation und die diplomatischen Reaktionen fehlen weitgehend.",
+          "framingNote": "Sachlich-berichtend, betont die unmittelbare Gewaltanwendung."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Nahost - US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote",
+          "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html",
+          "publishedAt": "2027-01-02T09:37:27.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "US-israelische Großoffensive gegen den Iran",
+            "Mindestens 25 Tote laut iranischen Staatsmedien",
+            "Begründung durch atomare Bedrohung"
+          ],
+          "omittedContext": "Die Reaktionen der USA auf die iranischen Gegenschläge werden nicht detailliert ausgeführt.",
+          "framingNote": "Neutral, stützt sich auf offizielle Angaben der Konfliktparteien."
+        },
+        {
+          "sourceId": "deutschlandfunk",
+          "sourceName": "Deutschlandfunk",
+          "title": "Newsblog zur Lage im Nahen Osten - Bundesregierung beruft Sicherheitskabinett ein",
+          "url": "https://www.deutschlandfunk.de/bundesregierung-beruft-sicherheitskabinett-ein-100.html",
+          "publishedAt": "2027-01-02T09:37:27.000Z",
+          "bias": "center",
+          "biasScore": 0,
+          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
+          "factuality": "high",
+          "keyFacts": [
+            "Bundesregierung beruft Sicherheitskabinett ein",
+            "Lufthansa setzt Flüge in den Nahen Osten für drei Tage aus",
+            "Iran droht mit vernichtender Antwort"
+          ],
+          "omittedContext": "Die militärischen Details der Angriffe werden nur als Anlass für die politischen Maßnahmen genannt.",
+          "framingNote": "Fokus auf die Auswirkungen der Eskalation auf Deutschland und die internationale Luftfahrt."
         },
         {
           "sourceId": "tagesschau",
           "sourceName": "Tagesschau",
           "title": "USA und Israel greifen Iran an",
           "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-          "publishedAt": "2027-01-02T00:02:49.000Z",
+          "publishedAt": "2027-01-02T08:24:55.000Z",
           "bias": "center",
           "biasScore": 0,
           "ownership": "Norddeutscher Rundfunk (ARD)",
           "factuality": "high",
           "keyFacts": [
-            "USA und Israel griffen mit Drohnen und Raketen an",
-            "Iran reagierte mit Raketen auf Israel"
+            "USA und Israel greifen Iran an",
+            "Explosionen in mehreren iranischen Großstädten",
+            "Iran reagiert mit Raketenbeschuss auf Israel"
           ],
-          "omittedContext": "Die genaue Anzahl der eingesetzten Mittel wird nicht genannt.",
-          "framingNote": "Kurz und prägnant."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "USA und Israel greifen Iran an: Liveticker zum Krieg in Nahost",
-          "url": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2",
-          "publishedAt": "2027-01-02T00:00:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verkündet gemeinsamen Militäreinsatz",
-            "Iran hat mit Vergeltungsschlägen begonnen"
-          ],
-          "omittedContext": "Die langfristige Strategie hinter dem gemeinsamen Einsatz wird nicht hinterfragt.",
-          "framingNote": "Analytisch orientiert."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Konflikte: Israel und USA bestätigen Angriffe auf Ziele im Iran",
-          "url": "https://www.zeit.de/news/2027-01/02/israel-und-usa-bestaetigen-angriffe-auf-ziele-im-iran",
-          "publishedAt": "2027-01-01T23:32:41.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Israel und USA bestätigen Angriffe auf Iran"
-          ],
-          "omittedContext": "Die Details der Angriffsziele fehlen.",
-          "framingNote": "Sehr knappe Meldung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Iran-Krieg: Iran: Vergeltungsangriffe mit Raketen begonnen",
-          "url": "https://www.zeit.de/news/2027-01/02/iran-vergeltungsangriffe-mit-raketen-begonnen",
-          "publishedAt": "2027-01-01T23:28:07.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Iran beginnt Vergeltungsangriffe mit Raketen"
-          ],
-          "omittedContext": "Die Ziele der iranischen Raketen werden nicht spezifiziert.",
-          "framingNote": "Fokussiert auf die iranische Reaktion."
-        },
-        {
-          "sourceId": "sueddeutsche",
-          "sourceName": "Süddeutsche Zeitung",
-          "title": "Krieg in Nahost: Explosionen in Maschhad und Teheran",
-          "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
-          "publishedAt": "2027-01-01T23:21:33.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Südwestdeutsche Medien Holding (SWMH)",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosionen in Teheran",
-            "Drei Explosionen in Maschhad"
-          ],
-          "omittedContext": "Die Ursache der Explosionen wird nur indirekt mit den Angriffen verknüpft.",
-          "framingNote": "Berichtet aus der Perspektive der betroffenen iranischen Städte."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Krieg: Medien: USA und Israel greifen Iran an",
-          "url": "https://www.zeit.de/news/2027-01/02/medien-usa-und-israel-greifen-iran-an",
-          "publishedAt": "2027-01-01T23:08:34.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "USA und Israel greifen Iran an"
-          ],
-          "omittedContext": "Keine weiteren Details zu den Angriffen.",
-          "framingNote": "Kurzmeldung."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Irankrieg: USA und Israel greifen den Iran erneut an",
-          "url": "https://www.zeit.de/politik/ausland/2027-01/iran-meldet-explosionen-in-mehreren-staedten",
-          "publishedAt": "2027-01-01T23:06:34.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump bestätigt Angriffe",
-            "Israel beteiligt sich",
-            "Iran startet Vergeltung"
-          ],
-          "omittedContext": "Die diplomatische Vorgeschichte wird nicht erwähnt.",
-          "framingNote": "Zusammenfassend."
-        },
-        {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran – Explosionen in Dubai",
-          "url": "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-usa-und-israel-greifen-iran-an-ziel-sei-terrorregime-in-teheran-explosionen-in-dubai.html",
-          "publishedAt": "2027-01-01T22:59:35.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Trump verkündet Angriff mit Raketen, Kampfflugzeugen und Drohnen",
-            "Iran antwortet mit Raketen auf Jerusalem und Tel Aviv"
-          ],
-          "omittedContext": "Die Auswirkungen auf die Zivilbevölkerung in Israel werden nicht detailliert beschrieben.",
-          "framingNote": "Dramatisierende Sprache."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "USA und Israel greifen an: Explosionen in Teheran, Maschhad und Isfahan",
-          "url": "https://www.n-tv.de/politik/Explosionen-in-Teheran-Maschhad-und-Isfahan-id31694424.html",
-          "publishedAt": "2027-01-01T22:53:02.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Explosionen in Teheran, Maschhad und Isfahan"
-          ],
-          "omittedContext": "Die Verbindung zwischen der Beratung des Sicherheitsteams und den Explosionen wird als zeitlich korrelierend dargestellt.",
-          "framingNote": "Spekulativ in Bezug auf den zeitlichen Ablauf."
+          "omittedContext": "Die Hintergründe der US-Geheimdienstvorwürfe werden nicht erläutert.",
+          "framingNote": "Kurze, zusammenfassende Darstellung der militärischen Lage."
         }
       ]
     },
     {
-      "id": "story_6da1247dff78",
-      "title": "Sturmtief 'Eric' verursacht Schäden in Europa",
-      "summary": "Das Sturmtief 'Eric' hat in Frankreich, der Schweiz und Teilen Deutschlands zu erheblichen Problemen geführt. Es kam zu Stromausfällen, Flugannullierungen und Verkehrsbehinderungen. Die Wetterdienste warnten vor Orkanböen und schwierigen Wetterbedingungen zum Jahresbeginn.",
-      "articleCount": 5,
-      "sourceCount": 5,
-      "leftPercent": 20,
-      "centerPercent": 40,
-      "rightPercent": 40,
-      "blindspotType": "none",
-      "latestPublishedAt": "2027-01-02T00:58:32.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
-          "url": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
-          "publishedAt": "2027-01-02T00:58:32.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich"
-          ],
-          "omittedContext": "Das Ausmaß der Schäden wird nicht quantifiziert.",
-          "framingNote": "Kurze, sachliche Meldung."
-        },
-        {
-          "sourceId": "nzz",
-          "sourceName": "NZZ",
-          "title": "Sturmtief «Eric» sorgt in Frankreich und der Schweiz für Stromausfälle und beeinträchtigt den Flugverkehr",
-          "url": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
-          "publishedAt": "2027-01-01T23:42:17.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "NZZ Mediengruppe (Aktiengesellschaft)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sturm 'Eric' sorgt in Frankreich für Stromausfälle",
-            "Flugannullierungen und Straßensperrungen in der Schweiz"
-          ],
-          "omittedContext": "Die Dauer der Störungen wird nicht genannt.",
-          "framingNote": "Berichtet über die Auswirkungen auf die Infrastruktur."
-        },
-        {
-          "sourceId": "focus",
-          "sourceName": "Focus",
-          "title": "Wetter im Ticker: Orkanböen und Schnee! Alarmstufe Rot in 123 Kreisen",
-          "url": "https://www.focus.de/wetter/wetter-im-ticker-orkanboeen-und-schnee-alarmstufe-rot-in-123-kreisen_b4934754-6074-4fd8-9704-ddb4025331fd.html",
-          "publishedAt": "2027-01-01T21:44:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Focus Medien GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "DWD warnt vor Orkanböen und Schneefall",
-            "Unfälle im Sauerland"
-          ],
-          "omittedContext": "Die langfristige Wetterprognose fehlt.",
-          "framingNote": "Warnender Tonfall."
-        },
-        {
-          "sourceId": "zdfheute",
-          "sourceName": "ZDFheute",
-          "title": "Wetterdienst warnt vor Orkan: Schwerer Sturm zum Jahresstart",
-          "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html",
-          "publishedAt": "2027-01-01T22:14:00.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Zweites Deutsches Fernsehen (ZDF, Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Sturm in Süddeutschland",
-            "Orkan im Hochschwarzwald und Alpen"
-          ],
-          "omittedContext": "Die Auswirkungen auf den Fernverkehr werden nicht explizit genannt.",
-          "framingNote": "Informierend."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
-          "url": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4",
-          "publishedAt": "2027-01-01T20:28:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Sturm 'Eric' legt Stromversorgung in Frankreich lahm",
-            "Mehr als eine halbe Million Haushalte ohne Strom"
-          ],
-          "omittedContext": "Die Reparaturmaßnahmen werden nicht erwähnt.",
-          "framingNote": "Fokussiert auf die Schwere der Auswirkungen."
-        }
-      ]
-    },
-    {
-      "id": "story_91d72bfcf0eb",
-      "title": "Ende der Neujahrs-Waffenruhe in der Ukraine",
-      "summary": "Die zweitägige Neujahrs-Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet. Beide Seiten meldeten zahlreiche Verstöße und Angriffe während des Zeitraums. Nach Ablauf der Frist wurde erneut Luftalarm in der Ukraine ausgelöst.",
-      "articleCount": 4,
-      "sourceCount": 3,
-      "leftPercent": 0,
-      "centerPercent": 50,
-      "rightPercent": 50,
-      "blindspotType": "left_blindspot",
-      "latestPublishedAt": "2027-01-02T00:58:32.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
-          "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
-          "publishedAt": "2027-01-02T00:58:32.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Waffenruhe zwischen Russland und Ukraine beendet",
-            "Luftalarm ausgerufen"
-          ],
-          "omittedContext": "Die genauen Orte der Angriffe werden nicht genannt.",
-          "framingNote": "Sachlich."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Tausende Angriffe gemeldet: Neujahrs-Waffenruhe in der Ukraine verläuft wenig friedlich",
-          "url": "https://www.n-tv.de/politik/Neujahrs-Waffenruhe-in-der-Ukraine-verlaeuft-wenig-friedlich-id31694400.html",
-          "publishedAt": "2027-01-01T23:38:43.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Waffenruhe verläuft wenig friedlich",
-            "Beide Seiten klagen über Tausende Militärschläge"
-          ],
-          "omittedContext": "Die diplomatischen Bemühungen hinter der Waffenruhe werden nicht beleuchtet.",
-          "framingNote": "Kritisch gegenüber der Wirksamkeit der Waffenruhe."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "+++ Ukraine-Krieg +++: Raketenalarm in Kiew kurz nach Ende der Neujahrs-Waffenruhe",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-raketenalarm-in-kiew-kurz-nach-ende-der-neujahrs-waffenruhe/27982126.html",
-          "publishedAt": "2027-01-01T21:59:00.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Raketenalarm in Kiew",
-            "Sechs tote Zivilisten"
-          ],
-          "omittedContext": "Die strategische Bedeutung der angegriffenen Ziele bleibt unklar.",
-          "framingNote": "Live-Ticker-Stil."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Ukraine-Krieg: Neujahrs-Waffenruhe in der Ukraine beendet",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html",
-          "publishedAt": "2027-01-01T21:43:39.000Z",
-          "bias": "center_right",
-          "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
-          "factuality": "high",
-          "keyFacts": [
-            "Neujahrs-Waffenruhe beendet",
-            "Alarm vor russischen Angriffen"
-          ],
-          "omittedContext": "Die Reaktion der internationalen Gemeinschaft fehlt.",
-          "framingNote": "Nachrichtlich."
-        }
-      ]
-    },
-    {
-      "id": "story_2e58129fe25c",
-      "title": "Tod des Musikers Louie Pérez",
-      "summary": "Der Musiker Louie Pérez, Mitgründer der Band Los Lobos und bekannt durch den Hit 'La Bamba', ist im Alter von 73 Jahren gestorben. Er war maßgeblich am Erfolg der Band beteiligt, die mehrere Grammys gewann.",
+      "id": "story_9d8fd1efb5d2",
+      "title": "Sturmtief 'Eric' sorgt für Schäden in Europa",
+      "summary": "Das Sturmtief 'Eric' hat in Frankreich, Süddeutschland und Österreich zu erheblichen Beeinträchtigungen geführt. Hunderttausende Haushalte sind ohne Strom, der Bahn- und Straßenverkehr ist stark eingeschränkt. In Österreich wurde ein Todesfall durch einen umstürzenden Baum gemeldet.",
       "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 33,
-      "centerPercent": 67,
-      "rightPercent": 0,
-      "blindspotType": "right_blindspot",
-      "latestPublishedAt": "2027-01-02T00:58:32.000Z",
-      "articles": [
-        {
-          "sourceId": "deutschlandfunk",
-          "sourceName": "Deutschlandfunk",
-          "title": "US-Band - \"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben",
-          "url": "https://www.deutschlandfunk.de/la-bamba-machte-sie-beruehmt-los-lobos-mitgruender-louie-p-rez-gestorben-112.html",
-          "publishedAt": "2027-01-02T00:58:32.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "Deutschlandradio (Anstalt des öffentlichen Rechts)",
-          "factuality": "high",
-          "keyFacts": [
-            "Louie Pérez im Alter von 73 Jahren gestorben",
-            "Bekannt durch 'La Bamba'"
-          ],
-          "omittedContext": "Die Todesursache wird nicht explizit genannt.",
-          "framingNote": "Würdigend."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Schlaganfall mit 73 Jahren: \"La Bamba\"-Star Louie Pérez ist tot",
-          "url": "https://www.n-tv.de/leute/La-Bamba-Star-Louie-Perez-ist-tot-id31694395.html",
-          "publishedAt": "2027-01-01T22:03:09.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Schlaganfall mit 73 Jahren",
-            "Vier Grammys gewonnen"
-          ],
-          "omittedContext": "Die musikalische Bedeutung über 'La Bamba' hinaus wird nur kurz gestreift.",
-          "framingNote": "Biografisch orientiert."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Louie Pérez: »La Bamba«-Star ist tot",
-          "url": "https://www.spiegel.de/panorama/leute/louie-perez-la-bamba-star-ist-tot-a-f57e8fa8-c66d-4201-806c-4cb49c398187",
-          "publishedAt": "2027-01-01T21:09:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "Louie Pérez ist tot",
-            "Über ein halbes Jahrzehnt bei Los Lobos"
-          ],
-          "omittedContext": "Die Zukunft der Band Los Lobos wird nicht thematisiert.",
-          "framingNote": "Kurze Nachricht."
-        }
-      ]
-    },
-    {
-      "id": "story_a991e4c0c405",
-      "title": "Luke Littler bei der Darts-WM 2027",
-      "summary": "Der 19-jährige Darts-Spieler Luke Littler hat sich bei der Weltmeisterschaft 2027 durch einen Sieg gegen Rob Cross für das Halbfinale qualifiziert. Er gilt als einer der Favoriten und trifft nun auf seinen größten Konkurrenten.",
-      "articleCount": 3,
-      "sourceCount": 3,
-      "leftPercent": 34,
-      "centerPercent": 33,
+      "sourceCount": 2,
+      "leftPercent": 67,
+      "centerPercent": 0,
       "rightPercent": 33,
       "blindspotType": "none",
-      "latestPublishedAt": "2027-01-02T00:35:31.000Z",
+      "latestPublishedAt": "2027-01-02T09:49:41.000Z",
       "articles": [
         {
-          "sourceId": "welt",
-          "sourceName": "WELT",
-          "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
-          "url": "https://www.welt.de/sport/darts/article6b3813365118494813acbf83/darts-wm-luke-littler-uebersteht-echten-haertetest-jetzt-steht-das-traumduell-an.html",
-          "publishedAt": "2027-01-02T00:35:31.000Z",
-          "bias": "right",
-          "biasScore": 2,
-          "ownership": "Axel Springer SE",
-          "factuality": "high",
-          "keyFacts": [
-            "Luke Littler besiegt Rob Cross",
-            "Halbfinale erreicht"
-          ],
-          "omittedContext": "Die genauen Statistiken des Spiels fehlen.",
-          "framingNote": "Sportjournalistisch, enthusiastisch."
-        },
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Sieg im Weltmeister-Duell: Luke Littler macht Traum-Halbfinale bei der Darts-WM perfekt",
-          "url": "https://www.n-tv.de/sport/Luke-Littler-macht-Traum-Halbfinale-bei-der-Darts-WM-perfekt-id31694357.html",
-          "publishedAt": "2027-01-01T22:53:12.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Sieg gegen Weltmeister von 2018",
-            "Ergebnis 5:3"
-          ],
-          "omittedContext": "Die Bedeutung des Halbfinalgegners wird nur angedeutet.",
-          "framingNote": "Fokussiert auf den sportlichen Erfolg."
-        },
-        {
-          "sourceId": "spiegel",
-          "sourceName": "DER SPIEGEL",
-          "title": "Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale",
-          "url": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd",
-          "publishedAt": "2027-01-01T22:44:00.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG",
-          "factuality": "high",
-          "keyFacts": [
-            "19 Jahre alt",
-            "Doppelweltmeister",
-            "Chance auf Revanche im Halbfinale"
-          ],
-          "omittedContext": "Die bisherige Karriere von Littler wird nur kurz zusammengefasst.",
-          "framingNote": "Sportliche Analyse."
-        }
-      ]
-    },
-    {
-      "id": "story_a7c61a1a4a8c",
-      "title": "Debatte um Spritpreisdeckel",
-      "summary": "Politiker von SPD und Union haben eingeräumt, dass der geplante Spritpreisdeckel kaum Auswirkungen auf die Preise an der Zapfsäule haben wird. Die Maßnahme wird als unzureichend bewertet, um die Folgen internationaler Krisen abzufedern.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 50,
-      "rightPercent": 0,
-      "blindspotType": "none",
-      "latestPublishedAt": "2027-01-02T00:19:53.000Z",
-      "articles": [
-        {
-          "sourceId": "n-tv",
-          "sourceName": "n-tv",
-          "title": "Tankstellen zocken nicht ab?: Schwarz-Rot räumt ein: Spritpreisdeckel wird nichts bringen",
-          "url": "https://www.n-tv.de/wirtschaft/Schwarz-Rot-raeumt-ein-Spritpreisdeckel-wird-nichts-bringen-id31694199.html",
-          "publishedAt": "2027-01-02T00:19:53.000Z",
-          "bias": "center",
-          "biasScore": 0,
-          "ownership": "n-tv Nachrichrichten GmbH",
-          "factuality": "high",
-          "keyFacts": [
-            "Spritpreisdeckel wird nichts bringen",
-            "Fraktionsvize von Union und SPD räumen dies ein"
-          ],
-          "omittedContext": "Die ursprüngliche Zielsetzung des Deckels wird nicht detailliert erläutert.",
-          "framingNote": "Kritisch gegenüber der Regierungspolitik."
-        },
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Spritpreisdeckel: Koalitionspolitiker räumen geringe Wirkung von Spritpreisdeckel ein",
-          "url": "https://www.zeit.de/mobilitaet/2027-01/spritpreisdeckel-benzin-diesel-tankstellen-cdu-spd",
-          "publishedAt": "2027-01-01T23:11:38.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "Spritpreisdeckel nur bedingt spürbar",
-            "SPD-Fraktionsvize Zorn bestätigt geringe Wirkung"
-          ],
-          "omittedContext": "Alternative Maßnahmen zur Entlastung werden nicht genannt.",
-          "framingNote": "Sachlich-nüchtern."
-        }
-      ]
-    },
-    {
-      "id": "story_7d86af2a9dd9",
-      "title": "Forderungen der CSU zur inneren Sicherheit",
-      "summary": "Die CSU hat zu Beginn des Jahres 2027 Forderungen nach härteren Strafen für Plünderer und einem Kopftuchverbot erhoben. Diese Positionen sind Teil ihres Schwerpunkts auf die innere Sicherheit und sorgen für politische Diskussionen.",
-      "articleCount": 2,
-      "sourceCount": 2,
-      "leftPercent": 50,
-      "centerPercent": 0,
-      "rightPercent": 50,
-      "blindspotType": "none",
-      "latestPublishedAt": "2027-01-01T23:01:05.000Z",
-      "articles": [
-        {
-          "sourceId": "zeit",
-          "sourceName": "ZEIT Online",
-          "title": "Klausur der CSU im Bundestag: CSU will härtere Strafen für Plünderer und Kopftuchverbot",
-          "url": "https://www.zeit.de/news/2027-01/02/csu-will-haertere-strafen-fuer-pluenderer-und-kopftuchverbot",
-          "publishedAt": "2027-01-01T23:01:05.000Z",
-          "bias": "center_left",
-          "biasScore": -1,
-          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
-          "factuality": "high",
-          "keyFacts": [
-            "CSU will härtere Strafen für Plünderer",
-            "CSU fordert Kopftuchverbot"
-          ],
-          "omittedContext": "Die rechtliche Umsetzbarkeit der Forderungen wird nicht diskutiert.",
-          "framingNote": "Berichtet über politische Forderungen."
-        },
-        {
-          "sourceId": "handelsblatt",
-          "sourceName": "Handelsblatt",
-          "title": "Klausur der CSU im Bundestag: CSU will härtere Strafen für Plünderer und Kopftuchverbot",
-          "url": "https://www.handelsblatt.com/politik/deutschland/klausur-der-csu-im-bundestag-csu-will-haertere-strafen-fuer-pluenderer-und-kopftuchverbot/100281424.html",
-          "publishedAt": "2027-01-01T23:01:05.000Z",
+          "sourceId": "faz",
+          "sourceName": "FAZ.NET",
+          "title": "Sturm „Eric“: 550.000 Haushalte in Frankreich ohne Strom – Eiffelturm geschlossen",
+          "url": "https://www.faz.net/aktuell/gesellschaft/sturm-eric-in-frankreich-550-000-haushalte-ohne-strom-eiffelturm-geschlossen-accg-201820221.html",
+          "publishedAt": "2027-01-02T09:49:41.000Z",
           "bias": "center_right",
           "biasScore": 1,
-          "ownership": "Handelsblatt Media Group (Dieter von Holtzbrinck Medien)",
+          "ownership": "FAZIT-Stiftung / Frankfurter Allgemeine Zeitung GmbH",
           "factuality": "high",
           "keyFacts": [
-            "Innere Sicherheit als wichtiges Thema",
-            "Fülle von Forderungen zum Jahresstart"
+            "550.000 Haushalte in Frankreich ohne Strom",
+            "Eiffelturm geschlossen",
+            "Hunderte Feuerwehreinsätze in Süddeutschland"
           ],
-          "omittedContext": "Die Reaktion anderer Parteien auf diese Forderungen fehlt.",
-          "framingNote": "Analytisch."
+          "omittedContext": "Die Gesamtzahl der Verletzten oder Todesopfer in den betroffenen Regionen wird nicht genannt.",
+          "framingNote": "Fokus auf die infrastrukturellen Auswirkungen des Sturms."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Unter Baum eingeklemmt: Sturm «Eric» fegt über die Alpen - ein Toter in Österreich",
+          "url": "https://www.zeit.de/news/2027-01/02/sturm-eric-fegt-ueber-die-alpen-ein-toter-in-oesterreich",
+          "publishedAt": "2027-01-02T09:44:07.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Ein Toter in Österreich durch umstürzenden Baum",
+            "Sturm fegt über die Alpen"
+          ],
+          "omittedContext": "Die Auswirkungen in anderen Ländern werden hier nicht thematisiert.",
+          "framingNote": "Kurzmeldung mit Fokus auf das Todesopfer."
+        },
+        {
+          "sourceId": "zeit",
+          "sourceName": "ZEIT Online",
+          "title": "Süddeutschland: Mehrere Verletzte und Hunderte Einsätze bei Sturm in Süddeutschland",
+          "url": "https://www.zeit.de/wissenschaft/umwelt/2027-01/sturm-sueddeutschland-baden-wuerttemberg-bayern-gxe",
+          "publishedAt": "2027-01-02T09:42:20.000Z",
+          "bias": "center_left",
+          "biasScore": -1,
+          "ownership": "Zeitverlag Gerd Bucerius GmbH & Co. KG (Holtzbrinck)",
+          "factuality": "high",
+          "keyFacts": [
+            "Mindestens drei Verletzte bei Sturm in Süddeutschland",
+            "Zahlreiche Einschränkungen im Bahn- und Straßenverkehr"
+          ],
+          "omittedContext": "Die überregionale Dimension des Sturms in Frankreich oder Österreich wird nicht erwähnt.",
+          "framingNote": "Fokus auf die lokale Betroffenheit in Süddeutschland."
         }
       ]
     }
